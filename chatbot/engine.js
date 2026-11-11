@@ -75,7 +75,7 @@ export function saveKey(provider, key, remember) {
   if (key) store.set(remember ? L : S, keyName(provider), key);
 }
 export function settings() {
-  const st = { model: "claude-opus-5-5", autoJump: true, ...readJSON(L, K.settings, {}) };
+  const st = { model: "claude-opus-5-5", autoJump: true, autoNeo: true, ...readJSON(L, K.settings, {}) };
   st.model = modelInfo(st.model).id;
   return st;
 }
@@ -509,7 +509,8 @@ async function answerFromManual(question, past, onStatus) {
     out ??= { answer: "The manual does not address this. Check with the attending neonatologist or pharmacy.",
       not_in_manual: true, sources: [] };
     let neo = null, neoNote = "";
-    if (out.not_in_manual) {
+    const neoOff = out.not_in_manual && !st.autoNeo; // turned off in Settings: offer the button instead
+    if (out.not_in_manual && !neoOff) {
       onStatus("Checking In[Neo]Sight articles…");
       // the question's own words first: In[Neo]Sight uses only the first 12 (a trial name typed by the user must survive)
       const words = [...new Set(tokenize(question + " " + terms.join(" ")))];
@@ -523,7 +524,7 @@ async function answerFromManual(question, past, onStatus) {
       const ok = s.quote && squash(sec.text).includes(squash(s.quote));
       return { title: sec.title, url: sec.url, quote: ok ? s.quote : "" };
     });
-    return { role: "assistant", text: out.answer || "(no answer)", rephrased, neo, ...(neoNote ? { neoNote } : {}),
+    return { role: "assistant", text: out.answer || "(no answer)", rephrased, neo, ...(neoNote ? { neoNote } : {}), ...(neoOff ? { neoOffered: true } : {}),
       sources: out.not_in_manual ? sources.slice(0, 1) : sources, offerExternal: !!out.not_in_manual };
   } catch (e) {
     return { role: "assistant", error: true, text: friendlyError(e, provider) };
@@ -781,7 +782,7 @@ export function renderMessage(m, i, busy) {
       `<a class="nc-art" href="${esc(/^https?:\/\//i.test(a.url) ? a.url : "#")}" target="_blank" rel="noopener">${esc(a.title)}${a.reviewed ? ` <small>(${esc(a.reviewed.slice(0, 7))})</small>` : ""}</a>`).join("")}</div>`
     : m.neoBusy ? `<p class="nc-neo-wait">Checking In[Neo]Sight articles…</p>`
     : m.neoNote ? `<p class="nc-neo-note">${esc(m.neoNote)}</p>`
-    : m.offerExternal || m.externalAsked || busy ? "" // the manual had no answer: In[Neo]Sight was already searched
+    : (m.offerExternal && !m.neoOffered) || m.externalAsked || busy ? "" // the manual had no answer: In[Neo]Sight was already searched
     : `<p>See what recent neonatal research says about this question (takes 10-25 seconds).</p>
       <button type="button" class="nc-btn nc-neo-btn" data-neo="1" data-msg="${i}">Check In[Neo]Sight research</button>`;
   const neo = neoBody ? `<div class="nc-neo" data-of="${i}"><div class="nc-ext-banner">Not from the KP manual — In[Neo]Sight research summaries</div>
@@ -803,6 +804,7 @@ export function renderSettings(container, { onSaved, onBack, extraHTML = "" }) {
     container.innerHTML = `<div class="nc-set">
       <p class="nc-note">Ask uses <b>${esc(STUDY_MODEL.label)}</b> (xAI) through the study's account, so no API key is needed.</p>
       <label class="nc-check"><input id="nc-jump" type="checkbox"${st.autoJump ? " checked" : ""}> Open and highlight the source automatically</label>
+      <label class="nc-check"><input id="nc-autoneo" type="checkbox"${st.autoNeo ? " checked" : ""}> Search In[Neo]Sight automatically when the manual has no answer</label>
       ${extraHTML}
       <div class="nc-disc"><b>Disclaimer</b>${disclaimerHTML()}</div>
       <div class="nc-row">
@@ -813,7 +815,7 @@ export function renderSettings(container, { onSaved, onBack, extraHTML = "" }) {
       const act = ev.target.closest("button")?.dataset.set;
       if (act === "back") onBack();
       else if (act === "save") {
-        store.set(L, K.settings, JSON.stringify({ ...readJSON(L, K.settings, {}), autoJump: container.querySelector("#nc-jump").checked }));
+        store.set(L, K.settings, JSON.stringify({ ...readJSON(L, K.settings, {}), autoJump: container.querySelector("#nc-jump").checked, autoNeo: container.querySelector("#nc-autoneo").checked }));
         onSaved();
       }
     });
@@ -830,6 +832,7 @@ export function renderSettings(container, { onSaved, onBack, extraHTML = "" }) {
     <input id="nc-key" type="password" autocomplete="off">
     <label class="nc-check"><input id="nc-remember" type="checkbox"${keyRemembered() ? " checked" : ""}> Remember on this device (don't check on shared NICU computers)</label>
     <label class="nc-check"><input id="nc-jump" type="checkbox"${st.autoJump ? " checked" : ""}> Open and highlight the source automatically</label>
+      <label class="nc-check"><input id="nc-autoneo" type="checkbox"${st.autoNeo ? " checked" : ""}> Search In[Neo]Sight automatically when the manual has no answer</label>
     ${extraHTML}
     <div class="nc-disc"><b>Disclaimer</b>${disclaimerHTML()}</div>
     <div class="nc-row">
@@ -861,7 +864,7 @@ export function renderSettings(container, { onSaved, onBack, extraHTML = "" }) {
       saveKey(model.provider, key, remember);
       // move the other providers' saved keys to match the "remember" choice
       for (const other of Object.keys(PROVIDERS)) if (other !== model.provider && getKey(other)) saveKey(other, getKey(other), remember);
-      store.set(L, K.settings, JSON.stringify({ model: model.id, autoJump: $("#nc-jump").checked }));
+      store.set(L, K.settings, JSON.stringify({ model: model.id, autoJump: $("#nc-jump").checked, autoNeo: $("#nc-autoneo").checked }));
       onSaved();
     }
   });
