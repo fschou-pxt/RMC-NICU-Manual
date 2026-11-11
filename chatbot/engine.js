@@ -322,16 +322,19 @@ function browserId() {
   return neoId;
 }
 export const NEO_LIMIT = "In[Neo]Sight allows 5 searches a minute. Wait a minute and try again.";
+const NEO_DOWN = "In[Neo]Sight could not be searched just now";
+const NEO_NONE = "No In[Neo]Sight article covers this question.";
 async function searchNeo(terms) {
   const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), 20000);
   let r;
   try {
     r = await fetch(ROOT + "api/neo", { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ q: terms.join(" ").slice(0, 500), browser: browserId() }), signal: ctrl.signal });
-  } catch { return []; } // offline or blocked: the other options still show
+  } catch { throw Object.assign(new Error(NEO_DOWN), { neoMsg: true }); } // offline or blocked: said so; the other options still show
   finally { clearTimeout(timer); }
-  if (r.status === 429) throw Object.assign(new Error(NEO_LIMIT), { neoLimit: true });
-  return r.ok ? (await r.json()).articles || [] : [];
+  if (r.status === 429) throw Object.assign(new Error(NEO_LIMIT), { neoMsg: true });
+  if (!r.ok) throw Object.assign(new Error(NEO_DOWN + ` (error ${r.status})`), { neoMsg: true });
+  return (await r.json()).articles || [];
 }
 async function answerFromNeo(ask, question, terms) {
   const articles = await searchNeo(terms);
@@ -352,10 +355,10 @@ export async function checkNeo(history, msgIndex) {
   const prior = before.at(-2)?.text || "";
   let neo = null, error = "";
   try { neo = await answerFromNeo(asker(provider, key, model.id), user.text || "", [...new Set(tokenize((user.text || "") + " " + prior))]); }
-  catch (e) { error = e?.neoLimit ? e.message : friendlyError(e, provider); }
+  catch (e) { error = e?.neoMsg ? e.message : friendlyError(e, provider); }
   if (STUDY) record({ conversation: conversationId(false), turn: Math.max(1, before.length), kind: "inneosight", question: user.text || "",
     phi_removed: (user.removed || []).join(", "), seconds: (Date.now() - started) / 1000,
-    ...recordOf(error ? { error: true, text: error } : { text: neo ? neo.text : "No In[Neo]Sight article covers this question.", neo }) });
+    ...recordOf(error ? { error: true, text: error } : { text: neo ? neo.text : NEO_NONE, neo }) });
   return error ? { error } : { neo };
 }
 
@@ -510,7 +513,8 @@ async function answerFromManual(question, past, onStatus) {
       onStatus("Checking In[Neo]Sight articles…");
       // the question's own words first: In[Neo]Sight uses only the first 12 (a trial name typed by the user must survive)
       const words = [...new Set(tokenize(question + " " + terms.join(" ")))];
-      neo = await answerFromNeo(ask, question, words).catch((e) => { if (e?.neoLimit) neoNote = e.message; return null; });
+      neo = await answerFromNeo(ask, question, words).catch((e) => { neoNote = e?.neoMsg ? e.message + "." : NEO_DOWN + "."; return null; });
+      if (!neo && !neoNote) neoNote = NEO_NONE; // say it was searched
     }
     const byId = new Map(excerpts.map((s) => [s.id, s]));
     const seen = new Set();
