@@ -1,0 +1,1447 @@
+{
+ "chapter": "hemonc",
+ "section": "Anemia of Prematurity Management for ELGAN/ELBW",
+ "anchor": "hemonc.html#anemia-of-prematurity-management-for-elganelbw",
+ "source": {
+  "file": "site/src/content/docs/hemonc.mdx",
+  "lines": "140-291",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-12",
+ "generated_with": "Researcher: Claude Opus 5.5 (claude-opus-5-5); Comparer: Claude Opus 5.5 (claude-opus-5-5); Reviewer: Claude Opus 5.5 (claude-opus-5-5)",
+ "triage": {
+  "clinical": 20,
+  "operational": 17,
+  "definition": 0,
+  "context": 27
+ },
+ "scope": {
+  "population": "Extremely low gestational age newborns (<28 weeks' gestation) and extremely low birth weight infants (<1000 g) in the NICU, from birth through the period of anemia of prematurity",
+  "topic": "Prevention and treatment of anemia of prematurity: reference values at birth, blood conservation, erythropoietin and iron, and pRBC transfusion criteria, thresholds, volume, peri-transfusion feeding and routes",
+  "basis": "Section heading 'Anemia of Prematurity Management for ELGAN/ELBW' (line 140); the broad phrases 'preterm infants' and 'Most infants' (lines 155-158) and 'infants with good tone' (line 169) are read within this heading, per the evidence sheet's Population context",
+  "set_aside": [
+   {
+    "ref": "Forestier1986",
+    "population": "Fetuses at 18-30 weeks sampled in utero by cordocentesis",
+    "reason": "Fetal blood values, not liveborn newborns at birth"
+   },
+   {
+    "ref": "Nicolaides1989",
+    "population": "Fetuses at 16-36 weeks sampled by cordocentesis",
+    "reason": "Fetal MCV values, not liveborn newborns at birth"
+   },
+   {
+    "ref": "Kim2016",
+    "population": "Preterm NICU infants 23-40 weeks (mean 31.4 weeks)",
+    "reason": "Mixed study; ELGAN/ELBW infants not reported separately"
+   },
+   {
+    "ref": "Sabaresh2025",
+    "population": "30 preterm neonates, mean 31.6 weeks (2 born <28 weeks)",
+    "reason": "Mixed study; ELGAN/ELBW infants not reported separately"
+   },
+   {
+    "ref": "Rashid2013",
+    "population": "Neonates of all gestational ages in intermediate or intensive care",
+    "reason": "Mixed study; ELGAN/ELBW infants not reported separately"
+   },
+   {
+    "ref": "Paul2002",
+    "population": "Infants with birth weight 500-1500 g",
+    "reason": "Mixed VLBW trial; ELBW infants not reported separately in the retrieved abstract"
+   },
+   {
+    "ref": "Chen2023",
+    "population": "Anemic preterm infants <32 weeks",
+    "reason": "Mixed trial; ELGAN/ELBW infants not reported separately"
+   },
+   {
+    "ref": "Joy2014",
+    "population": "Preterm VLBW infants",
+    "reason": "Mixed trial; ELBW infants not reported separately"
+   },
+   {
+    "ref": "Ongun2025",
+    "population": "56 VLBW neonates",
+    "reason": "Mixed trial; ELBW infants not reported separately"
+   },
+   {
+    "ref": "AslanTuncay2026",
+    "population": "45 infants <32 weeks",
+    "reason": "Mixed pilot trial; ELGAN infants not reported separately"
+   },
+   {
+    "ref": "Houben2024",
+    "population": "Neonates transfused in European NICUs (point-prevalence study)",
+    "reason": "Volume and duration data quoted in the evidence sheet are not reported separately for ELGAN/ELBW infants"
+   },
+   {
+    "ref": "Carson2025",
+    "population": "Patients with any clinical condition, predominantly adults",
+    "reason": "Adult and general-population transfusion threshold review"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "| Week of GA | RBC (×10¹²/L) | Hemoglobin (g/dL) | Hematocrit (%) | Mean Corpuscular Volume (fL) |\n|----|----|----|----|----|\n| 18–21 | 2.85 ± 0.36 | 11.7 ± 1.3 | 37.3 ± 4.3 | 131.11 ± 10.97 |\n| 22–25 | 3.09 ± 0.34 | 12.2 ± 1.6 | 38.6 ± 3.9 | 125.1 ± 7.84 |\n| 26–29 | 3.46 ± 0.41 | 12.9 ± 1.4 | 40.9 ± 4.4 | 118.5 ± 7.96 |\n| &gt;36 | 4.70 ± 0.40 | 16.5 ± 1.5 | 51.0 ± 4.5 | 108.0 ± 5.00 |",
+   "verdict": "partly_concordant",
+   "summary": "On the first day after birth, neonates born at 23-27 weeks had median hemoglobin of 15.0-17.3 g/dL and median hematocrit of 42.3-49.4% [Wolfsberger2025], first-day MCV was 119+/-7 fl at <=25 weeks [Christensen2008], hemoglobin and hematocrit rise approximately linearly with gestational age from 22 weeks [Jopling2009; AOPGuideline2025], and a 2025 Chinese guideline for preterm infants gives day-of-birth reference intervals from hospitalized liveborn neonates as 5th and 1st percentiles for each week from 22 weeks (for example 5th-percentile hemoglobin 98-113 g/L and hematocrit 28.0-33.7% at 22-27 weeks), with no RBC count or MCV [AOPGuideline2025]; the 18-21 week row has no liveborn counterpart (fetal cordocentesis data were set aside) and the >36 week row is outside this section's population.",
+   "note": "Current evidence suggests that hemoglobin and hematocrit on the first day after birth in neonates born at 23-27 weeks are higher than these rows show, with median hemoglobin 15.0-17.3 g/dL and median hematocrit 42.3-49.4% [Wolfsberger2025]. Both values rise approximately linearly with gestational age from 22 weeks [Jopling2009; AOPGuideline2025]. A 2025 guideline uses day-of-birth reference intervals from hospitalized liveborn neonates, given as 5th and 1st percentiles for each week of gestation [AOPGuideline2025].",
+   "evidence": [
+    {
+     "ref": "Wolfsberger2025",
+     "quote": "for each gestational age (23 + 0 to 34 + 0 weeks) on the first day after birth",
+     "location": "Table 2 caption"
+    },
+    {
+     "ref": "Wolfsberger2025",
+     "quote": "| 23 | 36 | 12.8 | 13.9 | 15.0 | 16.8 | 18.3 | 36 | 37.1 | 40.5 | 43.1 | 48.9 | 50.4 |",
+     "location": "Table 2, hemoglobin (g/dL) and hematocrit (%) 10th-90th percentiles, 23 weeks"
+    },
+    {
+     "ref": "Wolfsberger2025",
+     "quote": "| 24 | 85 | 12.8 | 13.8 | 15.2 | 17.3 | 18.4 | 85 | 37.4 | 39.4 | 43.0 | 48.4 | 52.2 |",
+     "location": "Table 2, 24 weeks"
+    },
+    {
+     "ref": "Wolfsberger2025",
+     "quote": "| 25 | 67 | 12.5 | 13.7 | 15.0 | 16.3 | 18.4 | 67 | 35.0 | 39.7 | 42.3 | 46.5 | 50.6 |",
+     "location": "Table 2, 25 weeks"
+    },
+    {
+     "ref": "Wolfsberger2025",
+     "quote": "| 26 | 105 | 12.9 | 14.5 | 16.0 | 17.3 | 19.3 | 105 | 37.6 | 40.9 | 44.6 | 49.2 | 54.3 |",
+     "location": "Table 2, 26 weeks"
+    },
+    {
+     "ref": "Wolfsberger2025",
+     "quote": "| 27 | 107 | 14.4 | 15.8 | 17.3 | 18.8 | 20.4 | 107 | 40.9 | 44.2 | 49.4 | 52.0 | 56.8 |",
+     "location": "Table 2, 27 weeks"
+    },
+    {
+     "ref": "Christensen2008",
+     "quote": "the MCV diminished from 119+/-7 fl (mean+/-s.d.) in neonates < or =25 weeks gestation to 106+/-4 fl at 40 weeks.",
+     "location": "Abstract, Result"
+    },
+    {
+     "ref": "Jopling2009",
+     "quote": "During the interval from 22 to 40 weeks' gestation, the hematocrit and blood hemoglobin concentration increased approximately linearly.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "新生儿出生当天的Hb和Hct在胎龄22~40周者之间近似线性增加（图2）［39］，胎龄每增加1周，Hb增加2.1 g/L，Hct增加0.64%，无性别差异［37］。因此出生当天AOP的定义必须考虑胎龄因素［37-39］。",
+     "location": "3.4 临床问题4, 推荐意见8 推荐说明 (rationale)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "由于伦理学原因，无法获取非住院早产儿CBC的正常范围，依据住院早产儿CBC建立的参考区间定义AOP切实可行［37］。",
+     "location": "3.4 临床问题4, 推荐意见8 推荐说明 (rationale)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "出生当天不同胎龄新生儿贫血诊断主要指标的参考区间值［39］",
+     "location": "3.4, 表2 (title)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 胎龄 [rowspan=2] | Hb (g/L) [colspan=2] | Hct (%) [colspan=2] |",
+     "location": "3.4, 表2 (header row 1)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 5th | 1st | 5th | 1st |",
+     "location": "3.4, 表2 (header row 2)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 22周 | 98 | 83 | 28.0 | 22.7 |",
+     "location": "3.4, 表2, row 22周"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 23周 | 102 | 87 | 30.0 | 25.4 |",
+     "location": "3.4, 表2, row 23周"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 24周 | 104 | 89 | 31.5 | 27.4 |",
+     "location": "3.4, 表2, row 24周"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 25周 | 106 | 91 | 32.0 | 27.7 |",
+     "location": "3.4, 表2, row 25周"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 26周 | 109 | 93 | 33.0 | 28.7 |",
+     "location": "3.4, 表2, row 26周"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 27周 | 113 | 97 | 33.7 | 29.0 |",
+     "location": "3.4, 表2, row 27周"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Anemia of prematurity is an earlier and more dramatic physiologic anemia that occurs in preterm infants, often around 4–6 weeks of age, with hemoglobin nadirs of **7–10 g/dL** (hematocrit **21–30%**).",
+   "verdict": "partly_concordant",
+   "summary": "A review reports that preterm infants have a more rapid and severe postnatal fall in hemoglobin than term infants, often to a nadir of 7.0 to 8.0 g/dL, with the lowest values in the smallest, least mature infants [Widness2008], and a 2025 Chinese guideline for preterm infants defines anemia of prematurity as hemoglobin or hematocrit below the 5th percentile for gestational and postnatal age and describes an almost linear fall in both over the first 28 days [AOPGuideline2025]; the retrieved evidence gives no week of nadir for preterm infants and no hematocrit range.",
+   "note": "Current evidence suggests the hemoglobin nadir in preterm infants is often 7.0 to 8.0 g/dL, with the lowest values in the smallest, least mature infants [Widness2008]. The same review notes that its older reference data do not reflect the more rapid decline in many of today's critically ill preterm infants [Widness2008]. A 2025 guideline defines anemia of prematurity as hemoglobin or hematocrit below the 5th percentile for gestational and postnatal age [AOPGuideline2025].",
+   "evidence": [
+    {
+     "ref": "Widness2008",
+     "quote": "Even in the absence of iatrogenic laboratory phlebotomy loss, preterm infants experience a more rapid and severe decrease in Hb than term infants, often to a nadir of 7.0 to 8.0 g/dL (70 to 80 g/L). The lowest values are encountered in the smallest, least mature preterm infants.",
+     "location": "Definition and Natural History of AOP, paragraph 2"
+    },
+    {
+     "ref": "Widness2008",
+     "quote": "they do not accurately reflect the more rapid Hb decline among many of today’s critically ill preterm infants.",
+     "location": "Definition and Natural History of AOP, paragraph 2"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见8：建议采用住院早产儿全血细胞计数（complete blood count, CBC）建立的参考区间作为AOP的标准化定义。AOP定义为Hb或Hct低于同胎龄同日龄参考区间第5百分位数，中度贫血定义为Hb或Hct介于同胎龄同日龄参考区间第1~5百分位数之间，重度贫血定义为Hb或Hct低于同胎龄同日龄参考区间第1百分位数（A级证据，强推荐）。",
+     "location": "3.4 临床问题4, 推荐意见8"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "出生后28 d内，Hb和Hct几乎线性下降（图3~4），主要是红细胞生成减少的结果，此外与体重和血容量增加导致的血液稀释以及新生儿红细胞寿命较成人短亦有关［39］。",
+     "location": "3.4 临床问题4, 推荐意见8 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "**Common symptoms** (when present): tachycardia, pallor, poor feeding, reduced weight gain.  \nMost infants remain asymptomatic.",
+   "verdict": "concordant",
+   "summary": "A review reports that the decline in hemoglobin in preterm infants is often without clinical signs and that progressive anemia is associated with poor weight gain, inability to take oral feeds, tachycardia and more apnea and bradycardia [Cibulskis2021], and a 2025 Chinese guideline for preterm infants describes the presentation as non-specific, listing more frequent and longer apnea and bradycardia, higher oxygen or respiratory support needs, feeding intolerance, slow weight gain, pallor and reduced activity [AOPGuideline2025].",
+   "evidence": [
+    {
+     "ref": "Cibulskis2021",
+     "quote": "Phlebotomy losses exacerbate the gradual decline of hemoglobin levels which is insidious in presentation, often without any clinical signs. Progressive anemia in preterm infants is associated with poor weight gain, inability to take oral feeds, tachycardia and exacerbation of apneic, and bradycardic events.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "AOP临床表现缺乏特异性，常见症状包括呼吸暂停和心动过缓发作的频率和持续时间增加、氧疗需求增加、呼吸支持升级、喂养不耐受、体重增长缓慢、面色苍白、活动减少［3］。AOP的相关症状体征仅提供疑诊线索，确诊仍需结合实验室检查。",
+     "location": "3.2 临床问题2, 推荐意见2 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "- Early high-dose EPO is safe in GA ≤&nbsp;26 weeks but does not improve short- or long-term outcomes (Juul et al. 2020).",
+   "verdict": "concordant",
+   "summary": "PENUT, in infants born at 24 0/7 to 27 6/7 weeks, found no difference in death or severe neurodevelopmental impairment at 2 years, in major neonatal morbidities, or in serious adverse events, and infants born at 22 to 23 weeks were not studied [Juul2020]; a darbepoetin trial in infants born at 23 0/7 to 28 6/7 weeks did not improve cognitive scores at 22 to 26 months' corrected age [Ohls2025]; a 2026 Cochrane review pooling early-ESA trials across all preterm or low-birthweight infants, with no separate result for extremely preterm infants, found they may reduce moderate to severe NDI (low certainty) and probably reduce NEC and severe IVH (moderate certainty) [Anarna2026]; a 2025 Chinese guideline for preterm infants recommends against routine EPO to prevent anemia of prematurity (grade A, strong), noting from a Cochrane review that early EPO reduced transfused volume by 7 mL/kg and transfusions by one or more without more stage 3 or higher ROP but that the overall benefit may not be important [AOPGuideline2025].",
+   "evidence": [
+    {
+     "ref": "Juul2020",
+     "quote": "we assigned 941 infants who were born at 24 weeks 0 days to 27 weeks 6 days of gestation to receive erythropoietin or placebo within 24 hours after birth.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "There were no significant differences between the groups in the rates of retinopathy of prematurity, intracranial hemorrhage, sepsis, necrotizing enterocolitis, bronchopulmonary dysplasia, or death or in the frequency of serious adverse events.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "High-dose erythropoietin treatment administered to extremely preterm infants from 24 hours after birth through 32 weeks of postmenstrual age did not result in a lower risk of severe neurodevelopmental impairment or death at 2 years of age.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Ohls2025",
+     "quote": "This randomized clinical trial was conducted between September 2017 and November 2019 for infants 23 0/7 to 28 6/7 weeks' gestation in 19 US Neonatal Research Network centers comprising 33 neonatal intensive care units.",
+     "location": "Abstract, Design, Setting, and Participants"
+    },
+    {
+     "ref": "Ohls2025",
+     "quote": "this dose and dosing schedule of darbepoetin did not improve cognitive scores of preterm infants at 22 to 26 months' corrected age.",
+     "location": "Abstract, Conclusions and Relevance"
+    },
+    {
+     "ref": "Anarna2026",
+     "quote": "Early use of ESAs probably results in little to no difference in mortality (moderate-certainty evidence); may reduce moderate to severe NDI at 18 to 26 months' corrected age (low-certainty evidence); has little to no effect on ROP (high-certainty evidence); may reduce the proportion of infants exposed to one or more RBC transfusions (low-certainty evidence); and probably reduces both NEC and sIVH (moderate-certainty evidence).",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见14：不建议常规使用EPO预防AOP（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见14"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "与安慰剂或不干预比较，早期接受EPO的每个早产儿输血总量减少7 mL/kg，输血次数减少1次或多次，不增加早产儿视网膜病变（retinopathy of prematurity, ROP）（≥3期）的发生风险。然而，除1项RCT外，其余33项RCT纳入的早产儿试验前多数已接受输血，因此无法避免供血暴露的影响，总体获益可能并不重要，不推荐常规早期EPO预防AOP［2］；",
+     "location": "3.5 临床问题5, 推荐意见14 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "- pRBC transfusions may be associated with transfusion-related acute lung injury (TRALI) and transfusion-associated necrotizing enterocolitis (ta-NEC), although evidence remains limited and inconsistent (Maria et al. 2017; Khashu et al. 2022).",
+   "verdict": "concordant",
+   "summary": "A 2022 review found that retrospective studies suggest an association between transfusion and NEC while meta-analyses of RCTs did not confirm one [Khashu2022]; in ELBW infants in the TOP trial, transfusion was not temporally associated with NEC within 72 hours [Salas2024], and a retrospective ELBW cohort found no significant increase in acute respiratory decompensation after transfusion [Grev2017].",
+   "evidence": [
+    {
+     "ref": "Khashu2022",
+     "quote": "Although multiple retrospective human studies have strongly suggested an association between blood transfusions and subsequent occurrence of NEC, meta-analyses of randomized controlled trials (RCTs) testing RBC transfusion thresholds or the use of recombinant erythropoiesis-stimulating growth factors did not confirm an association of anemia with ta-NEC.",
+     "location": "Abstract, Areas covered"
+    },
+    {
+     "ref": "Salas2024",
+     "quote": "exposure to RBC transfusions was not temporally associated with a higher risk of NEC during 72-hour posttransfusion hazard periods.",
+     "location": "Abstract, Conclusions and Relevance"
+    },
+    {
+     "ref": "Grev2017",
+     "quote": "pRBC transfusions in ELBW neonates are not associated with statistically significant rates of ARD compared with nontransfusion control time periods.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "- Deferred cord clamping for up to 60 seconds in infants with good tone in the delivery room (NRP 9th edition).",
+   "verdict": "partly_concordant",
+   "summary": "The 2025 AHA-AAP and ERC guidelines support deferred cord clamping for at least 60 s in term and preterm infants who do not require immediate resuscitation [Lee2025; Trevisanuto2026], the 2025 European RDS guideline recommends 60 s or longer, with longer deferral preferable when stabilisation with an intact cord is safe in infants <34 weeks [Sweet2025], a 2025 Chinese guideline recommends at least 60 s in vigorous preterm infants, citing ACOG's description of vigor as normal breathing, normal tone and heart rate >100/min [AOPGuideline2025], and in an IPD network meta-analysis of preterm births long deferral (>=120 s) reduced death before discharge the most [Seidler2023b]; the NRP 9th edition itself was not retrieved.",
+   "note": "Current evidence suggests deferred cord clamping for at least 60 s in term and preterm infants who do not need immediate resuscitation [Trevisanuto2026; Sweet2025] and in vigorous preterm infants [AOPGuideline2025]. Longer deferral is preferred when stabilisation with an intact cord can be done safely in infants <34 weeks [Sweet2025], and long deferral (>=120 s) reduced death before discharge the most in preterm births [Seidler2023b].",
+   "evidence": [
+    {
+     "ref": "Lee2025",
+     "quote": "Newborn infants who are proceeding to normal transition can benefit from deferred cord clamping for at least 60 seconds in most instances",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Trevisanuto2026",
+     "quote": "In the guideline text, both emphasize the benefits of deferred cord clamping for at least 60 s for most term and preterm infants that do not require immediate resuscitation.",
+     "location": "Algorithm Design and Structure"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "If clinical condition allows, defer clamping the umbilical cord for 60 s or longer (A1). If stabilisation with intact cord (PBCC) can be safely undertaken, longer deferred cord clamping is preferable, especially in infants <34 weeks (A1).",
+     "location": "Delivery room stabilisation, Recommendation 1"
+    },
+    {
+     "ref": "Seidler2023b",
+     "quote": "Of all interventions, long deferral reduced death before discharge the most (compared with immediate clamping; odds ratio 0·31 [95% credibility interval] 0·11-0·80; moderate certainty).",
+     "location": "Abstract, Findings"
+    },
+    {
+     "ref": "Seidler2023b",
+     "quote": "long deferral (≥120 s)",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见11：建议有活力的早产儿延迟脐带结扎（delayed cord clamping, DCC）至少60 s增加胎盘输血；对需要复苏的早产儿，脐带挤压（umbilical cord milking, UCM）可作为胎龄>28周早产儿胎盘输血的替代方案（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见11"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "美国妇产科医师学会建议：DCC适用于有活力的早产儿（呼吸正常、肌张力正常、心率>100次/min），推荐DCC持续30~60 s，至少30 s；",
+     "location": "3.5 临床问题5, 推荐意见11 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "- Correlate serum electrolytes with ABG electrolytes (Na, K, iCa) and trend using ABG when frequent monitoring is required.  \n  *Attempt daily correlation during the acute phase.*",
+   "verdict": "concordant",
+   "summary": "In ELBW infants, introducing a bedside blood gas analyzer that measures sodium, potassium and ionized calcium on smaller samples (100 vs 300-500 microl) was associated with fewer RBC transfusions in the first 2 weeks [Madan2005], an RCT in infants <28 weeks and <1000 g found that sampling stewardship including point-of-care testing lowered early transfusion rates [Balasubramanian2024], and a 2025 Chinese guideline for preterm infants recommends minimizing iatrogenic blood loss from sampling (grade A, strong) and using cord-blood testing and transcutaneous monitoring to reduce it (grade D, weak) [AOPGuideline2025]; no matching evidence addresses agreement between blood gas and laboratory electrolytes in this population or how often to correlate them.",
+   "evidence": [
+    {
+     "ref": "Madan2005",
+     "quote": "the use of the POC iSTAT analyzer that measures pH, PCO(2), PO(2), hemoglobin, hematocrit, serum sodium, serum potassium and ionized calcium",
+     "location": "Abstract, Objective"
+    },
+    {
+     "ref": "Madan2005",
+     "quote": "The smaller volume of blood required for sampling (100 vs 300-500 microl)",
+     "location": "Abstract, Background"
+    },
+    {
+     "ref": "Madan2005",
+     "quote": "Use of a bedside blood gas analyzer is associated with clinically important reductions in RBC transfusions in the ELBW infant during the first two weeks of life.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Balasubramanian2024",
+     "quote": "The stewardship intervention in the RS group included targeted reduction in blood sampling volume and frequency and point of care testing methods in the first 6 weeks after birth.",
+     "location": "Abstract, Study design"
+    },
+    {
+     "ref": "Balasubramanian2024",
+     "quote": "The RS group had a significantly lower rate of early postnatal RBC transfusions (41% vs 73%, RR: 0.56 [0.39-0.81], P = .001).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见12：建议最大限度减少抽血导致的医源性失血（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见12"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见13：建议开展脐带血检测、连续皮下血糖及经皮氧分压和二氧化碳分压监测，减少医源性失血（D级证据，弱推荐）。",
+     "location": "3.5 临床问题5, 推荐意见13"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "- Combine laboratory tests whenever possible to minimize blood draws.",
+   "verdict": "concordant",
+   "summary": "An RCT in infants <28 weeks and <1000 g found that reducing blood sampling volume and frequency lowered early RBC transfusion rates [Balasubramanian2024], a meta-analysis found that sampling stewardship practices reduced transfusions in very and extremely preterm infants with no significant effects on mortality or other morbidities [Khedkar2025], and a 2025 Chinese guideline for preterm infants recommends minimizing iatrogenic blood loss from sampling (grade A, strong), which it calls the main reason preterm infants reach transfusion thresholds [AOPGuideline2025]; a 2026 Cochrane review rated effects of sampling-reduction strategies on mortality and major morbidities as very uncertain [Nissimov2026], and combining tests is not named as a specific measure.",
+   "evidence": [
+    {
+     "ref": "Balasubramanian2024",
+     "quote": "Minimization of blood sampling losses by approximately one-third in the first 6 weeks after birth leads to substantial reduction in the early red blood cell transfusion rate in infants born extremely preterm and weighing <1000 g at birth.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Khedkar2025",
+     "quote": "There were no significant effects on mortality and other morbidities.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Khedkar2025",
+     "quote": "SSPs are associated with a significant reduction in RBC transfusion rates among very and extremely preterm infants.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Nissimov2026",
+     "quote": "The evidence is very uncertain regarding the effects on mortality and major morbidities of (1) devices that reintroduce blood after analysis and (2) strict sampling protocols.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见12：建议最大限度减少抽血导致的医源性失血（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见12"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "频繁抽血导致的医源性失血是引发AOP首要且最重要的非生理因素，是早产儿达到输血阈值的主要原因［45］。",
+     "location": "3.5 临床问题5, 推荐意见12 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "- May be started earlier than 7 days of life if there is a rapid drop in hematocrit (at the discretion of the neonatologist) or if Hct &lt;&nbsp;32%.",
+   "verdict": "insufficient",
+   "summary": "Trials of early ESAs pooled across all preterm or low-birthweight infants started them before eight days of life as prophylaxis, which may reduce exposure to RBC transfusion [Anarna2026], PENUT started erythropoietin within 24 hours after birth [Juul2020], and a 2025 Chinese guideline for preterm infants recommends against routine EPO to prevent anemia of prematurity and, summarizing a Cochrane review of EPO started at 8 to 28 days, reports one or more fewer transfusions but no reduction in transfused volume and a trend toward more stage 3 or higher ROP [AOPGuideline2025]; no retrieved guideline or trial uses a hematocrit below 32% or a rapid fall in hematocrit as the trigger to start.",
+   "evidence": [
+    {
+     "ref": "Anarna2026",
+     "quote": "early (initiated before eight days of life) ESAs (erythropoietin or darbepoetin) to placebo or no intervention",
+     "location": "Abstract, Eligibility criteria"
+    },
+    {
+     "ref": "Anarna2026",
+     "quote": "ESAs may reduce the proportion of infants exposed to one or more RBC transfusions (RR 0.79, 95% CI 0.76 to 0.83; I² = 56%; 21 studies, 3507 participants; low-certainty evidence).",
+     "location": "Abstract, Synthesis of results"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "we assigned 941 infants who were born at 24 weeks 0 days to 27 weeks 6 days of gestation to receive erythropoietin or placebo within 24 hours after birth.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见14：不建议常规使用EPO预防AOP（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见14"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "Cochrane系统评价分别评价了早产儿或LBWI生后早期（<8 d）［2］和晚期（≥8 d至28 d）［47］接受EPO减少输血的有效性和安全性，前者纳入34项随机和半随机对照试验，共计3 643例患儿，后者纳入31项随机和半随机对照试验，共计1 651例患儿。",
+     "location": "3.5 临床问题5, 推荐意见14 推荐说明 (rationale)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "晚期接受EPO的每个早产儿输血次数减少1次或多次，但不减少输血总量，且ROP（≥3期）的发生风险有增加趋势，由于大多数RCT纳入的早产儿试验前已接受输血，因此无法避免供血暴露的影响［47］。",
+     "location": "3.5 临床问题5, 推荐意见14 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "- From the PENUT trial: Safe to administer from birth. No significant benefit in short- or long-term outcomes, but associated with fewer pRBC transfusions (2 \\[0–5\\] vs 4 \\[2–7\\]).",
+   "verdict": "concordant",
+   "summary": "In PENUT (24 0/7 to 27 6/7 weeks, started within 24 hours after birth), erythropoietin did not lower the risk of death or severe neurodevelopmental impairment at 2 years or change major morbidities or serious adverse events, and in post hoc analyses the median number of transfusions was 2 (IQR 0 to 5) vs 4 (IQR 2 to 7) [Juul2020]; a separate post hoc analysis reported a transfusion relative rate of 0.66 [Juul2020b], and pooled early-ESA trials across preterm and low-birthweight infants suggest possible reductions in NDI, NEC and severe IVH [Anarna2026]; a 2025 Chinese guideline for preterm infants, summarizing a Cochrane review, reports that early EPO reduced transfused volume by 7 mL/kg and transfusions by one or more per infant without more stage 3 or higher ROP, and recommends against routine EPO to prevent anemia of prematurity [AOPGuideline2025].",
+   "evidence": [
+    {
+     "ref": "Juul2020",
+     "quote": "High-dose erythropoietin treatment administered to extremely preterm infants from 24 hours after birth through 32 weeks of postmenstrual age did not result in a lower risk of severe neurodevelopmental impairment or death at 2 years of age.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "There were no significant differences between the groups in the rates of retinopathy of prematurity, intracranial hemorrhage, sepsis, necrotizing enterocolitis, bronchopulmonary dysplasia, or death or in the frequency of serious adverse events.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "In post hoc analyses, the median number of transfusions was 2 (interquartile range, 0 to 5) in the erythropoietin group and 4 (interquartile range, 2 to 7) in the placebo group.",
+     "location": "Results, Adverse Events"
+    },
+    {
+     "ref": "Juul2020b",
+     "quote": "Erythropoietin treatment (vs placebo) decreased the number of transfusions (unadjusted mean [SD], 3.5 [4.0] vs 5.2 [4.4]), with a relative rate (RR) of 0.66 (95% CI, 0.59-0.75)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Anarna2026",
+     "quote": "may reduce moderate to severe NDI at 18 to 26 months' corrected age (low-certainty evidence)",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Anarna2026",
+     "quote": "probably reduces both NEC and sIVH (moderate-certainty evidence)",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见14：不建议常规使用EPO预防AOP（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见14"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "与安慰剂或不干预比较，早期接受EPO的每个早产儿输血总量减少7 mL/kg，输血次数减少1次或多次，不增加早产儿视网膜病变（retinopathy of prematurity, ROP）（≥3期）的发生风险。",
+     "location": "3.5 临床问题5, 推荐意见14 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "- **Dose**: 400 U/kg on Monday, Wednesday, and Friday.",
+   "verdict": "insufficient",
+   "summary": "PENUT gave erythropoietin 1000 U/kg intravenously every 48 hours for six doses, then maintenance subcutaneous doses of 400 U/kg three times per week through 32 weeks 6 days of postmenstrual age, and earlier trials used 400 U/kg three times a week [Juul2020]; the 2025 Chinese guideline for preterm infants gives no erythropoietin dose and recommends against routine EPO to prevent anemia of prematurity [AOPGuideline2025], and no other retrieved guideline specifies an erythropoietin dose.",
+   "evidence": [
+    {
+     "ref": "Juul2020",
+     "quote": "Infants received erythropoietin at a dose of 1000 U per kilogram or placebo (saline) intravenously every 48 hours for a total of six doses; thereafter, infants received maintenance subcutaneous injections of erythropoietin at a dose of 400 U per kilogram of body weight or sham injections, three times per week through 32 weeks 6 days of postmenstrual age.",
+     "location": "Methods, Patients, Trial Design, and Oversight"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "Previous studies have used different dosing regimens and different durations of treatment: 400 U per kilogram, starting within 48 hours after birth29 or within 96 hours after birth30 and administered three times a week through 35 weeks of postmenstrual age",
+     "location": "Discussion, paragraph 1"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见14：不建议常规使用EPO预防AOP（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见14"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "- Begin once the infant tolerates **100 mL/kg/day** of enteral feeds.",
+   "verdict": "partly_concordant",
+   "summary": "ESPGHAN 2022 recommends iron 2-3 mg/kg/day starting at 2 weeks of age for very low birth weight infants and notes that starting at ~2-3 weeks rather than ~4-8 weeks is associated with fewer transfusions [Embleton2023], a 2025 Chinese guideline for preterm infants recommends starting enteral iron, or iron-fortified formula, when full enteral feeding is reached, citing a 2023 WHO recommendation that gives full enteral feeding as 150 mL/kg/day [AOPGuideline2025], and PENUT started iron at an enteral volume of 60 ml/kg/day and at least 7 days of age [Juul2020].",
+   "note": "Current evidence suggests starting enteral iron at 2 weeks of age in very low birth weight infants [Embleton2023], or once full enteral feeding is reached in preterm infants [AOPGuideline2025]. Starting at about 2-3 weeks rather than 4-8 weeks is associated with fewer blood transfusions [Embleton2023].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "A daily iron intake of 2-3 mg/kg/day starting at 2 weeks of age is recommended for very low birth weight infants. LOE 1+, GOR A",
+     "location": "Iron, Recommendations, page 27"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "Furthermore, starting at ~2-3 weeks vs later ~4-8 weeks of age is associated with a lower need for blood transfusions in VLBW infants (117).",
+     "location": "Iron, text, page 27"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "All infants began receiving iron supplementation when their enteral feeding volume had reached 60 ml per kilogram per day and they were at least 7 days old.",
+     "location": "Methods, Ultrasonography, Iron Supplementation, and Transfusions"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见16：对于母乳喂养或母乳喂养为主的早产儿，建议达到全肠道喂养时开始肠道补铁，2~4 mg/（kg·d）元素铁，持续至可以从其他来源获取铁剂，定期监测SF，根据SF水平增加肠道补铁量或暂停肠道补铁（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见16"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见17：对于配方粉喂养的早产儿，建议达到全肠道喂养时开始强化铁配方粉喂养（D级证据，强推荐），铁含量为1.7~3.0 mg/100 kcal，元素铁摄入量2~4 mg/（kg·d），定期监测SF，根据SF水平额外肠道补铁或暂停额外肠道补铁直至SF恢复正常（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见17"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "2023年WHO提出纯母乳喂养的早产儿或LBWI肠道补铁的最新建议：达到全肠道喂养［150 mL/（kg·d）］时开始肠道补铁，2~4 mg/（kg·d）元素铁，持续至可以从其他来源获取铁剂［55］。",
+     "location": "3.5 临床问题5, 推荐意见16 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "- **Dose**: 3 mg/kg/day divided twice daily.",
+   "verdict": "concordant",
+   "summary": "ESPGHAN 2022 recommends iron 2-3 mg/kg/day for very low birth weight infants, finds no benefit in exceeding these standard doses, and advises avoiding prolonged intakes above 3 mg/kg/day [Embleton2023], and a 2025 Chinese guideline for preterm infants recommends 2-4 mg/kg/day elemental iron with regular ferritin monitoring [AOPGuideline2025]; no retrieved source addresses once- versus twice-daily dosing.",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "A daily iron intake of 2-3 mg/kg/day starting at 2 weeks of age is recommended for very low birth weight infants. LOE 1+, GOR A",
+     "location": "Iron, Recommendations, page 27"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "Prolonged dietary iron intakes of >3 mg/kg/day should be avoided in most cases because of possible adverse effects. LOE 1-, GOR B",
+     "location": "Iron, Recommendations, page 27"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "there is no benefit in exceeding standard doses of iron (i.e. 2-3 mg/kg/day) in VLBW infants (116).",
+     "location": "Iron, text, page 26"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见16：对于母乳喂养或母乳喂养为主的早产儿，建议达到全肠道喂养时开始肠道补铁，2~4 mg/（kg·d）元素铁，持续至可以从其他来源获取铁剂，定期监测SF，根据SF水平增加肠道补铁量或暂停肠道补铁（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见16"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见17：对于配方粉喂养的早产儿，建议达到全肠道喂养时开始强化铁配方粉喂养（D级证据，强推荐），铁含量为1.7~3.0 mg/100 kcal，元素铁摄入量2~4 mg/（kg·d），定期监测SF，根据SF水平额外肠道补铁或暂停额外肠道补铁直至SF恢复正常（A级证据，强推荐）。",
+     "location": "3.5 临床问题5, 推荐意见17"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "| Category | Not Acutely Ill | Acutely Ill |\n|----|----|----|\n| **Respiratory** | FiO₂ &lt;&nbsp;30% on invasive ventilation with adequate support<br />FiO₂ &lt;&nbsp;40% on non-invasive ventilation with adequate support | FiO₂ ≥&nbsp;30% on invasive ventilation despite adequate support<br />FiO₂ ≥&nbsp;40% on non-invasive ventilation despite adequate support |\n| **Metabolic** | No acute severe metabolic acidosis | Acute severe metabolic acidosis (pH &lt;&nbsp;7.2, BE &lt; -6, or HCO₃ &lt;&nbsp;12) |\n| **Clinical Status** | Not on NEC watch<br />Not undergoing sepsis evaluation<br />No upcoming surgery<br />No recent major bleeding<br />Asymptomatic | On NEC watch<br />Being evaluated for sepsis<br />Upcoming surgery<br />Major bleeding (e.g., Grade 3 IVH, pulmonary hemorrhage) within 3 days<br />Symptomatic |",
+   "verdict": "discordant",
+   "summary": "The 2024 international guideline for neonates <30 weeks sets thresholds by postnatal week and respiratory support needs [Deschmann2024], the 2025 European RDS guideline sets them for infants on respiratory support versus no or minimal support [Sweet2025], a 2025 Chinese guideline for preterm infants sets them by respiratory support in normovolemic anemia and tabulates the ETTNO definitions of respiratory support (invasive ventilation or CPAP with FiO2 >0.25 for >12 h a day) and of critical illness (treated PDA, sepsis or NEC with circulatory failure needing inotropes or vasopressors, more than 6 apneas needing intervention per 24 h, or more than 4 hypoxemic episodes with SpO2 <60%) [AOPGuideline2025], and TOP defined respiratory support as mechanical ventilation, CPAP, FiO2 >0.35 or nasal cannula flow of 1 L/min or more, allowing temporary deviation for bleeding, surgery, severe hypoxemia, hypotension or sepsis [Kirpalani2020; AOPGuideline2025]; no retrieved source uses FiO2 cut-offs of 30% or 40% by ventilation mode or the pH, base excess or bicarbonate criteria.",
+   "note": "Current evidence suggests the higher transfusion thresholds apply to preterm infants on respiratory support and the lower ones to those on no or minimal respiratory support [Deschmann2024; Sweet2025; AOPGuideline2025]. In the TOP trial, respiratory support included mechanical ventilation, CPAP, an FiO2 above 0.35, or nasal cannula flow of 1 L/min or more [Kirpalani2020]. A 2025 guideline tabulates ETTNO's critical-illness criteria: treated PDA, sepsis or NEC with circulatory failure needing vasoactive support, more than 6 apneas needing intervention per 24 h, or more than 4 hypoxemic episodes [AOPGuideline2025].",
+   "evidence": [
+    {
+     "ref": "Deschmann2024",
+     "quote": "The recommended hemoglobin thresholds varied on the basis of postnatal week and respiratory support needs.",
+     "location": "Abstract, Findings"
+    },
+    {
+     "ref": "Deschmann2024",
+     "quote": "for neonates on respiratory support, the recommended thresholds were 11, 10, and 9 g/dL, respectively; for neonates on no or minimal respiratory support, the recommended thresholds were 10, 8.5, and 7 g/dL, respectively",
+     "location": "Abstract, Findings"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "Thresholds for red blood cell transfusion in infants can be set to 11, 10, 9 g/dL in weeks 1, 2, and 3 for those on respiratory support and 10, 8.5, and 7 g/dL for those on no (or minimal) respiratory support (A2).",
+     "location": "Managing Blood Pressure and Perfusion, Recommendations, item 3"
+    },
+    {
+     "ref": "Kirpalani2020",
+     "quote": "Respiratory support was defined as mechanical ventilation, continuous positive airway pressure, a fraction of inspired oxygen (Fio2) greater than 0.35, or delivery of oxygen or room air by nasal cannula at a flow of 1 liter per minute or more.",
+     "location": "Methods, Interventions"
+    },
+    {
+     "ref": "Kirpalani2020",
+     "quote": "The clinicians were permitted to deviate from the applicable algorithm temporarily for reasons specified in the protocol (e.g., if the infant had bleeding or anticipated bleeding during or after surgery, severe hypoxemia, hypotension, or sepsis).",
+     "location": "Methods, Interventions"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "正常血容量贫血早产儿Hb输血阈值 （g/L）",
+     "location": "3.6, 表3 (title)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 日龄 [rowspan=2] | ETTNO试验宽松Hb 输血阈值 [ 62] | ETTNO试验限制性Hb输血阈值 [ 62] [colspan=2] | TOP试验限制性Hb 输血阈值 [ 63] | TOP试验宽松Hb 输血阈值 [ 63] |",
+     "location": "3.6, 表3 (header row 1)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 呼吸支持 a | 危重 b | 非危重 | 无呼吸支持 | 呼吸支持 c |",
+     "location": "3.6, 表3 (header row 2)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "a“呼吸支持”属于危重情况，ETTNO试验定义为有创机械通气或持续气道正压通气（吸入氧分数>0.25）且每天持续时间>12 h［62］。b“危重”定义为至少符合以下标准之一：（1）需要治疗的PDA；（2）脓毒症或坏死性小肠结肠炎伴循环衰竭需要正性肌力/血管加压药支持；（3）每24 h有6次以上需要干预的呼吸暂停；（4）>4次间歇性低氧发作（脉搏血氧饱和度<60%）［62］。c“呼吸支持”属于危重情况，TOP试验定义为符合以下标准之一：（1）机械通气；（2）持续气道正压通气；（3）吸入氧分数>0.35；（4）通过鼻导管以1 L/min或更高的流量输送氧气或室内空气［63］。ETTNO试验采用Hct作为输血阈值，表中Hb系Hct转换而来。",
+     "location": "3.6, 表3 footnotes a–c"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "因此，对于正常血容量的贫血早产儿，本指南推荐无呼吸支持者采用限制性输血策略，有呼吸支持者采用宽松输血策略，临床实际操作中可采用ETTNO试验或TOP试验输血阈值定义（表3）。",
+     "location": "3.6 临床问题6, 推荐意见19 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "| Time Period | Hemoglobin (g/dL) – Not Acutely Ill | Hemoglobin (g/dL) – Acutely Ill | Hematocrit (%) – Not Acutely Ill | Hematocrit (%) – Acutely Ill |\n|----|----|----|----|----|\n| DOL 0–7 | 10 | 11 | 30 | 33 |\n| DOL 8–14 | 8.5 | 10 | 25 | 30 |\n| DOL ≥&nbsp;15 | 7 | 9 | 21 | 27 |",
+   "verdict": "practice_varies",
+   "summary": "The 2024 international guideline for neonates <30 weeks recommends a restrictive strategy with hemoglobin thresholds of 11, 10 and 9 g/dL at postnatal weeks 1, 2 and 3 or more for neonates on respiratory support and 10, 8.5 and 7 g/dL for those on no or minimal support [Deschmann2024], the 2025 European RDS guideline gives the same values [Sweet2025], and higher thresholds did not improve outcomes in ELBW infants in TOP or ETTNO [Kirpalani2020; Franz2020; AOPGuideline2025], whereas a 2025 Chinese guideline for preterm infants recommends low thresholds without respiratory support and high (liberal) thresholds with respiratory support, tabulating TOP thresholds of 100, 85, 85 and 70 g/L without respiratory support and 130, 125, 125 and 110 g/L with it for days <=7, 8-14, 15-21 and >21 [AOPGuideline2025]; the manual's values follow the first two guidelines, its columns are defined by acute illness rather than respiratory support (see c14), and the hematocrit equivalents were not confirmed in a quotable source.",
+   "evidence": [
+    {
+     "ref": "Deschmann2024",
+     "quote": "At postnatal weeks 1, 2, and 3 or more, for neonates on respiratory support, the recommended thresholds were 11, 10, and 9 g/dL, respectively; for neonates on no or minimal respiratory support, the recommended thresholds were 10, 8.5, and 7 g/dL, respectively",
+     "location": "Abstract, Findings"
+    },
+    {
+     "ref": "Deschmann2024",
+     "quote": "This consensus statement recommends a restrictive RBC transfusion strategy, with moderate certainty of evidence, for preterm neonates with less than 30 weeks' gestation.",
+     "location": "Abstract, Conclusions and Relevance"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "Thresholds for red blood cell transfusion in infants can be set to 11, 10, 9 g/dL in weeks 1, 2, and 3 for those on respiratory support and 10, 8.5, and 7 g/dL for those on no (or minimal) respiratory support (A2).",
+     "location": "Managing Blood Pressure and Perfusion, Recommendations, item 3"
+    },
+    {
+     "ref": "Kirpalani2020",
+     "quote": "In extremely-low-birth-weight infants, a higher hemoglobin threshold for red-cell transfusion did not improve survival without neurodevelopmental impairment at 22 to 26 months of age, corrected for prematurity.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Franz2020",
+     "quote": "Among infants in the liberal vs restrictive thresholds groups, the primary outcome occurred in 200/450 (44.4%) vs 205/478 (42.9%), respectively, for a difference of 1.6% (95% CI, -4.8% to 7.9%; P = .72).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见19：建议快速失血导致的低血容量性休克的贫血早产儿紧急输血，每次输血量10~20 mL/kg；正常血容量、无呼吸支持者输血采用低Hb输血阈值，有呼吸支持者采用高Hb输血阈值，每次输血量10~20 mL/kg（A级证据，强推荐）。",
+     "location": "3.6 临床问题6, 推荐意见19"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "正常血容量贫血早产儿Hb输血阈值 （g/L）",
+     "location": "3.6, 表3 (title)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 日龄 [rowspan=2] | ETTNO试验宽松Hb 输血阈值 [ 62] | ETTNO试验限制性Hb输血阈值 [ 62] [colspan=2] | TOP试验限制性Hb 输血阈值 [ 63] | TOP试验宽松Hb 输血阈值 [ 63] |",
+     "location": "3.6, 表3 (header row 1)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 呼吸支持 a | 危重 b | 非危重 | 无呼吸支持 | 呼吸支持 c |",
+     "location": "3.6, 表3 (header row 2)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| ≤7 d | 137 | 113 | 93 | 100 | 130 |",
+     "location": "3.6, 表3, row ≤7 d"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 8~14 d | 123 | 100 | 80 | 85 | 125 |",
+     "location": "3.6, 表3, row 8~14 d"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| 15~21 d | 123 | 100 | 80 | 85 | 125 |",
+     "location": "3.6, 表3, row 15~21 d"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "| >21 d | 113 | 90 | 70 | 70 | 110 |",
+     "location": "3.6, 表3, row >21 d"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "因此，对于正常血容量的贫血早产儿，本指南推荐无呼吸支持者采用限制性输血策略，有呼吸支持者采用宽松输血策略，临床实际操作中可采用ETTNO试验或TOP试验输血阈值定义（表3）。",
+     "location": "3.6 临床问题6, 推荐意见19 推荐说明 (rationale)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "ETTNO试验和TOP试验都显示高Hb输血阈值组和低Hb输血阈值组在矫正月龄24个月时主要不良结局（死亡或神经发育障碍）的发生率差异无统计学意义",
+     "location": "3.6 临床问题6, 推荐意见19 推荐说明 (rationale)"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "- **Standard**: 10–15 mL/kg over 4 hours.\n- If 20 mL/kg is required: Consider splitting into two 10 mL/kg aliquots, each over 4 hours (total 8 hours).\n\n- 10–15 mL/kg per aliquot. If needing 20ml/kg, consider splitting into 2 aliquots.",
+   "verdict": "partly_concordant",
+   "summary": "A 2025 Chinese guideline for preterm infants recommends 10-20 mL/kg per transfusion and, in its rationale, relays British (BCSH) advice to give 10-20 mL/kg over 4 h, that more than 20 mL/kg may increase the risk of volume overload in non-bleeding infants and that 15 mL/kg is a prudent volume, noting that ETTNO gave 20 mL/kg and TOP 15 mL/kg per transfusion in ELBW infants [AOPGuideline2025; Kirpalani2020]; a 2026 Cochrane review found insufficient current evidence to support a specific transfusion volume in children and preterm infants [Roumeliotis2026], a review describes aliquots of 10 to 20 mL/kg over several hours [Holzapfel2023], and no retrieved source addresses splitting one 20 mL/kg dose into two aliquots (the guideline's same-donor small aliquots refer to separate transfusions).",
+   "evidence": [
+    {
+     "ref": "Roumeliotis2026",
+     "quote": "In children and preterm infants, there is insufficient current evidence to support a specific transfusion volume.",
+     "location": "Authors' conclusions, Implications for practice"
+    },
+    {
+     "ref": "Kirpalani2020",
+     "quote": "The transfusion volume was 15 ml per kilogram of body weight.",
+     "location": "Methods, Interventions"
+    },
+    {
+     "ref": "Holzapfel2023",
+     "quote": "RBCs are usually administered in small-volume aliquots of 10 to 20 mL/kg over several hours.",
+     "location": "Use of RBC Transfusions to Treat Anemia of Prematurity"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "推荐意见19：建议快速失血导致的低血容量性休克的贫血早产儿紧急输血，每次输血量10~20 mL/kg；正常血容量、无呼吸支持者输血采用低Hb输血阈值，有呼吸支持者采用高Hb输血阈值，每次输血量10~20 mL/kg（A级证据，强推荐）。",
+     "location": "3.6 临床问题6, 推荐意见19"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "新生儿输血宜采用小容量输血，每次10~20 mL/kg，输注时间4 h，>20 mL/kg的输血量可能会增加无出血患儿容量超负荷风险，对无出血的新生儿15 mL/kg的输血量是合理谨慎的［67］。",
+     "location": "3.6 临床问题6, 推荐意见19 推荐说明 (rationale)"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "其中欧洲ETTNO试验纳入1 013例出生<72 h、出生体重400~999 g且胎龄≤29周的ELBWI，每次输血量20 mL/kg［62］；美国TOP试验纳入1 692例出生<48 h、出生体重<1 000 g且胎龄22~28周的ELBWI，每次输血量15 mL/kg［63］。",
+     "location": "3.6 临床问题6, 推荐意见19 推荐说明 (rationale)"
+    }
+   ],
+   "note": "Current evidence suggests 10-20 mL/kg per transfusion for anemic preterm infants [AOPGuideline2025]. The same guideline relays British advice to give 10-20 mL/kg over 4 h, with 15 mL/kg a prudent volume in non-bleeding neonates, and reports that the ETTNO trial in ELBW infants gave 20 mL/kg per transfusion [AOPGuideline2025]. A 2026 Cochrane review found insufficient evidence to support a specific transfusion volume [Roumeliotis2026]."
+  },
+  {
+   "id": "c17",
+   "manual_text": "- Keep NPO for **1 hour before and 1 hour after** transfusion.\n\n- Transfuse over 4 hours with 1 hour NPO before and after transfusion.",
+   "verdict": "insufficient",
+   "summary": "A Cochrane review found RCT evidence insufficient to show whether stopping feeds around transfusion affects NEC or death [Yeo2019], and a 2026 review states that withholding feeds during transfusion lacks high-quality evidence while the WHEAT trial in infants <30 weeks is ongoing [Krishnan2026]; no retrieved source tests a 1-hour window before and after transfusion.",
+   "evidence": [
+    {
+     "ref": "Yeo2019",
+     "quote": "Randomised controlled trial evidence is insufficient to show whether stopping feeds has an effect on the incidence of subsequent NEC or death.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Krishnan2026",
+     "quote": "The practice of withholding feeds during PRBC transfusion lacks high-quality evidence and may contribute to unintended morbidities.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Krishnan2026",
+     "quote": "This trial aims to enroll approximately 9,000 infants born at <30 weeks gestation, with an estimated primary completion date in March 2027.",
+     "location": "Body, WHEAT paragraph"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "#### 5. Transfusion Routes\n- UVC\n- UAC\n- PIV\n- IO",
+   "verdict": "insufficient",
+   "summary": "A 2026 systematic review found very low certainty evidence that UVC and IO access are feasible during neonatal resuscitation, with most complications reported with IO devices and insufficient evidence on peripheral vein catheters, but it does not address routes for top-up transfusion [VascAccess2026]; a retrospective ELBW study reported transfusion through 27 G PICC lines without signs of hemolysis [Repa2014], and no retrieved source addresses transfusion through a UAC.",
+   "evidence": [
+    {
+     "ref": "VascAccess2026",
+     "quote": "Very low certainty evidence indicates that emergency UVC and IO access are feasible during neonatal resuscitation, but limited evidence on effectiveness, timeliness, and safety highlights the need for additional research.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "VascAccess2026",
+     "quote": "Most complications were reported with use of intraosseous (IO) devices.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "VascAccess2026",
+     "quote": "Evidence was insufficient to evaluate the use of peripheral vein catheters during neonatal resuscitation.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Repa2014",
+     "quote": "We conclude that PRBC transfusions via 27 G PICC lines were feasible and performed without signs of hemolysis in ELBW infants.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c13",
+   "topic": "Iron dose with erythropoietin",
+   "note": "Current evidence suggests infants receiving erythropoietin need a higher iron dose, up to 6 mg/kg/day [Embleton2023; AOPGuideline2025]. In PENUT, infants started enteral iron at 3 mg/kg/day, increased to 6 mg/kg/day at feeds of 100 to 120 ml/kg/day [Juul2020].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "Infants who receive erythropoietin treatment need a higher dose (up to 6 mg/kg/day). LOE 1-, GOR B",
+     "location": "Iron, Recommendations, page 27"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "Infants initially received 3 mg per kilogram per day of enteral iron. The dose was increased to 6 mg per kilogram per day when infants reached a feeding volume of 100 to 120 ml per kilogram per day.",
+     "location": "Methods, iron supplementation"
+    },
+    {
+     "ref": "AOPGuideline2025",
+     "quote": "使用EPO预防输血如未同时增加补铁量将进一步耗尽铁储备［EPO刺激内源性红细胞生成需要更多的铁，补铁量需提高，最高剂量6 mg/（kg·d）［51］］；另一方面，多次输血的早产儿存在铁超载的风险［52］。",
+     "location": "3.5 临床问题5, 推荐意见16 推荐说明 (rationale)"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Deschmann2024",
+   "role": "source",
+   "authors": "Deschmann E, Dame C, Sola-Visner MC, et al.",
+   "title": "Clinical Practice Guideline for Red Blood Cell Transfusion Thresholds in Very Preterm Neonates",
+   "journal": "JAMA Netw Open",
+   "year": "2024",
+   "volume": "7",
+   "issue": "6",
+   "pages": "e2417431",
+   "doi": "10.1001/jamanetworkopen.2024.17431",
+   "pmid": "38874929",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38874929/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2024.17431"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Embleton2023",
+   "role": "source",
+   "authors": "Embleton ND, Jennifer Moltu S, Lapillonne A, et al.",
+   "title": "Enteral Nutrition in Preterm Infants (2022): A Position Paper From the ESPGHAN Committee on Nutrition and Invited Experts",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2023",
+   "volume": "76",
+   "issue": "2",
+   "pages": "248-268",
+   "doi": "10.1097/MPG.0000000000003642",
+   "pmid": "36705703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36705703/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003642"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Lee2025",
+   "role": "source",
+   "authors": "Lee HC, Strand ML, Finan E, et al.",
+   "title": "Part 5: Neonatal Resuscitation: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+   "journal": "Circulation",
+   "year": "2025",
+   "volume": "152",
+   "issue": "16_suppl_2",
+   "pages": "S385-S423",
+   "doi": "10.1161/CIR.0000000000001367",
+   "pmid": "41122887",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41122887/",
+    "https://api.crossref.org/works/10.1161/CIR.0000000000001367"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Sweet2025",
+   "role": "source",
+   "authors": "Sweet DG, Carnielli VP, Greisen G, et al.",
+   "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "123",
+   "issue": "4",
+   "pages": "514-539",
+   "doi": "10.1159/000551062",
+   "pmid": "41802129",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41802129/",
+    "https://api.crossref.org/works/10.1159/000551062"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Trevisanuto2026",
+   "role": "source",
+   "authors": "Trevisanuto D, Ramaswamy VV, Nimbalkar S, Weiner GM",
+   "title": "2025 American and European Guidelines on Neonatal Resuscitation: Concordance and Differences",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "1-8",
+   "doi": "10.1159/000552450",
+   "pmid": "42160231",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42160231/",
+    "https://api.crossref.org/works/10.1159/000552450"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Anarna2026",
+   "role": "source",
+   "authors": "Anarna K, Fiander M, Mitra S",
+   "title": "Early erythropoiesis-stimulating agents in preterm or low-birthweight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2026",
+   "volume": "5",
+   "issue": "5",
+   "pages": "CD004863",
+   "doi": "10.1002/14651858.CD004863.pub7",
+   "pmid": "42170845",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42170845/",
+    "https://api.crossref.org/works/10.1002/14651858.CD004863.pub7"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Roumeliotis2026",
+   "role": "source",
+   "authors": "Roumeliotis N, Sabbagh G, Belkacem M, et al.",
+   "title": "Larger versus smaller red blood cell volume per transfusion in hospitalized adults, children and preterm neonates",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2026",
+   "volume": "7",
+   "issue": "7",
+   "pages": "CD015898",
+   "doi": "10.1002/14651858.CD015898.pub2",
+   "pmid": "42489156",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42489156/",
+    "https://api.crossref.org/works/10.1002/14651858.CD015898.pub2"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Yeo2019",
+   "role": "source",
+   "authors": "Yeo KT, Kong JY, Sasi A, Tan K, Lai NM, Schindler T",
+   "title": "Stopping enteral feeds for prevention of transfusion-associated necrotising enterocolitis in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2019",
+   "volume": "2019",
+   "issue": "10",
+   "pages": "",
+   "doi": "10.1002/14651858.CD012888.pub2",
+   "pmid": "31684689",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31684689/",
+    "https://api.crossref.org/works/10.1002/14651858.CD012888.pub2"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Khedkar2025",
+   "role": "source",
+   "authors": "Khedkar P, Srinivas A, Balasubramanian H, et al.",
+   "title": "Minimisation of blood sampling losses in preterm neonates: a systematic review and meta-analysis",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2025",
+   "volume": "110",
+   "issue": "6",
+   "pages": "532-541",
+   "doi": "10.1136/archdischild-2024-328337",
+   "pmid": "40037775",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40037775/",
+    "https://api.crossref.org/works/10.1136/archdischild-2024-328337"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Khashu2022",
+   "role": "source",
+   "authors": "Khashu M, Dame C, Lavoie PM, et al.",
+   "title": "Current Understanding of Transfusion-associated Necrotizing Enterocolitis: Review of Clinical and Experimental Studies and a Call for More Definitive Evidence",
+   "journal": "Newborn (Clarksville)",
+   "year": "2022",
+   "volume": "1",
+   "issue": "1",
+   "pages": "201-208",
+   "doi": "10.5005/jp-journals-11002-0005",
+   "pmid": "35746957",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35746957/",
+    "https://api.crossref.org/works/10.5005/jp-journals-11002-0005"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "VascAccess2026",
+   "role": "source",
+   "authors": "Kawakami MD, Kong JY, de Almeida MF, et al.",
+   "title": "Initial vascular access for neonatal resuscitation: a systematic review",
+   "journal": "Resuscitation",
+   "year": "2026",
+   "volume": "226",
+   "issue": "",
+   "pages": "111226",
+   "doi": "10.1016/j.resuscitation.2026.111226",
+   "pmid": "42508602",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42508602/",
+    "https://api.crossref.org/works/10.1016/j.resuscitation.2026.111226"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Kirpalani2020",
+   "role": "source",
+   "authors": "Kirpalani H, Bell EF, Hintz SR, et al.",
+   "title": "Higher or Lower Hemoglobin Transfusion Thresholds for Preterm Infants",
+   "journal": "N Engl J Med",
+   "year": "2020",
+   "volume": "383",
+   "issue": "27",
+   "pages": "2639-2651",
+   "doi": "10.1056/NEJMoa2020248",
+   "pmid": "33382931",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33382931/",
+    "https://api.crossref.org/works/10.1056/NEJMoa2020248"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Franz2020",
+   "role": "source",
+   "authors": "Franz AR, Engel C, Bassler D, et al.",
+   "title": "Effects of Liberal vs Restrictive Transfusion Thresholds on Survival and Neurocognitive Outcomes in Extremely Low-Birth-Weight Infants: The ETTNO Randomized Clinical Trial",
+   "journal": "JAMA",
+   "year": "2020",
+   "volume": "324",
+   "issue": "6",
+   "pages": "560-570",
+   "doi": "10.1001/jama.2020.10690",
+   "pmid": "32780138",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32780138/",
+    "https://api.crossref.org/works/10.1001/jama.2020.10690"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Juul2020",
+   "role": "source",
+   "authors": "Juul SE, Comstock BA, Wadhawan R, et al.",
+   "title": "A Randomized Trial of Erythropoietin for Neuroprotection in Preterm Infants",
+   "journal": "N Engl J Med",
+   "year": "2020",
+   "volume": "382",
+   "issue": "3",
+   "pages": "233-243",
+   "doi": "10.1056/NEJMoa1907423",
+   "pmid": "31940698",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31940698/",
+    "https://api.crossref.org/works/10.1056/NEJMoa1907423"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Juul2020b",
+   "role": "source",
+   "authors": "Juul SE, Vu PT, Comstock BA, et al.",
+   "title": "Effect of High-Dose Erythropoietin on Blood Transfusions in Extremely Low Gestational Age Neonates: Post Hoc Analysis of a Randomized Clinical Trial",
+   "journal": "JAMA Pediatr",
+   "year": "2020",
+   "volume": "174",
+   "issue": "10",
+   "pages": "933-943",
+   "doi": "10.1001/jamapediatrics.2020.2271",
+   "pmid": "32804205",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32804205/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2020.2271"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Ohls2025",
+   "role": "source",
+   "authors": "Ohls RK, Das A, Tan S, et al.",
+   "title": "Darbepoetin, Red Cell Mass, and Neuroprotection in Preterm Infants: A Randomized Clinical Trial",
+   "journal": "JAMA Pediatr",
+   "year": "2025",
+   "volume": "179",
+   "issue": "8",
+   "pages": "836-845",
+   "doi": "10.1001/jamapediatrics.2025.0807",
+   "pmid": "40354084",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40354084/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2025.0807"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Balasubramanian2024",
+   "role": "source",
+   "authors": "Balasubramanian H, Bhanushali M, Tripathi V, et al.",
+   "title": "Effect of Minimization of Early Blood Sampling Losses Among Extremely Premature Neonates: A Randomized Clinical Trial",
+   "journal": "J Pediatr",
+   "year": "2024",
+   "volume": "269",
+   "issue": "",
+   "pages": "114002",
+   "doi": "10.1016/j.jpeds.2024.114002",
+   "pmid": "38447757",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38447757/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2024.114002"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Madan2005",
+   "role": "source",
+   "authors": "Madan A, Kumar R, Adams MM, Benitz WE, Geaghan SM, Widness JA",
+   "title": "Reduction in red blood cell transfusions using a bedside analyzer in extremely low birth weight infants",
+   "journal": "J Perinatol",
+   "year": "2005",
+   "volume": "25",
+   "issue": "1",
+   "pages": "21-25",
+   "doi": "10.1038/sj.jp.7211201",
+   "pmid": "15496875",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/15496875/",
+    "https://api.crossref.org/works/10.1038/sj.jp.7211201"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Repa2014",
+   "role": "source",
+   "authors": "Repa A, Mayerhofer M, Worel N, et al.",
+   "title": "Blood transfusions using 27 gauge PICC lines: a retrospective clinical study on safety and feasibility",
+   "journal": "Klin Padiatr",
+   "year": "2014",
+   "volume": "226",
+   "issue": "1",
+   "pages": "3-7",
+   "doi": "10.1055/s-0033-1363244",
+   "pmid": "24435791",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24435791/",
+    "https://api.crossref.org/works/10.1055/s-0033-1363244"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Grev2017",
+   "role": "source",
+   "authors": "Grev JE, Stanclova M, Ellsworth MA, Colby CE",
+   "title": "Does Red Blood Cell Transfusion-Related Acute Lung Injury Occur in Premature Infants? A Retrospective Cohort Analysis",
+   "journal": "Am J Perinatol",
+   "year": "2017",
+   "volume": "34",
+   "issue": "1",
+   "pages": "14-18",
+   "doi": "10.1055/s-0036-1584142",
+   "pmid": "27182996",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27182996/",
+    "https://api.crossref.org/works/10.1055/s-0036-1584142"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Wolfsberger2025",
+   "role": "source",
+   "authors": "Wolfsberger CH, Seidel BN, Fleck L, et al.",
+   "title": "Complete blood count reference intervals for extremely preterm neonates",
+   "journal": "Eur J Pediatr",
+   "year": "2025",
+   "volume": "184",
+   "issue": "11",
+   "pages": "699",
+   "doi": "10.1007/s00431-025-06544-4",
+   "pmid": "41108422",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41108422/",
+    "https://api.crossref.org/works/10.1007/s00431-025-06544-4"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Jopling2009",
+   "role": "source",
+   "authors": "Jopling J, Henry E, Wiedmeier SE, Christensen RD",
+   "title": "Reference ranges for hematocrit and blood hemoglobin concentration during the neonatal period: data from a multihospital health care system",
+   "journal": "Pediatrics",
+   "year": "2009",
+   "volume": "123",
+   "issue": "2",
+   "pages": "e333-337",
+   "doi": "10.1542/peds.2008-2654",
+   "pmid": "19171584",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19171584/",
+    "https://api.crossref.org/works/10.1542/peds.2008-2654"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Christensen2008",
+   "role": "source",
+   "authors": "Christensen RD, Jopling J, Henry E, Wiedmeier SE",
+   "title": "The erythrocyte indices of neonates, defined using data from over 12,000 patients in a multihospital health care system",
+   "journal": "J Perinatol",
+   "year": "2008",
+   "volume": "28",
+   "issue": "1",
+   "pages": "24-28",
+   "doi": "10.1038/sj.jp.7211852",
+   "pmid": "17972890",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17972890/",
+    "https://api.crossref.org/works/10.1038/sj.jp.7211852"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Cibulskis2021",
+   "role": "source",
+   "authors": "Cibulskis CC, Maheshwari A, Rao R, Mathur AM",
+   "title": "Anemia of prematurity: how low is too low?",
+   "journal": "J Perinatol",
+   "year": "2021",
+   "volume": "41",
+   "issue": "6",
+   "pages": "1244-1257",
+   "doi": "10.1038/s41372-021-00992-0",
+   "pmid": "33664467",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33664467/",
+    "https://api.crossref.org/works/10.1038/s41372-021-00992-0"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "AOPGuideline2025",
+   "role": "source",
+   "authors": "Neonatal Clinical Practice Guidelines Expert Committee of the Cross-Strait Medical and Health Exchange Association; Neonatal Evidence-Based Medicine Group of the Commission of Neonatal Medicine of the Cross-Strait Medical and Health Exchange Association; Editorial Office of the Chinese Journal of Contemporary Pediatrics",
+   "title": "[Clinical practice guidelines for the diagnosis and treatment of anemia of prematurity (2025)]",
+   "journal": "Zhongguo Dang Dai Er Ke Za Zhi",
+   "year": "2025",
+   "volume": "27",
+   "issue": "1",
+   "pages": "1-17",
+   "doi": "10.7499/j.issn.1008-8830.2407094",
+   "pmid": "39825646",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39825646/"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Holzapfel2023",
+   "role": "source",
+   "authors": "Holzapfel LF, Rysavy MA, Bell EF",
+   "title": "Red Blood Cell Transfusion Thresholds for Anemia of Prematurity",
+   "journal": "Neoreviews",
+   "year": "2023",
+   "volume": "24",
+   "issue": "6",
+   "pages": "e370-e376",
+   "doi": "10.1542/neo.24-6-e370",
+   "pmid": "37258497",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37258497/",
+    "https://api.crossref.org/works/10.1542/neo.24-6-e370"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Nissimov2026",
+   "role": "source",
+   "authors": "Nissimov S, Sibrecht G, Weerasekara I, Bartocci M, Bruschettini M",
+   "title": "Minimizing blood sampling in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2026",
+   "volume": "8",
+   "issue": "8",
+   "pages": "CD016077",
+   "doi": "10.1002/14651858.CD016077.pub2",
+   "pmid": "42644552",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42644552/",
+    "https://api.crossref.org/works/10.1002/14651858.CD016077.pub2"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Seidler2023b",
+   "role": "source",
+   "authors": "Seidler AL, Libesman S, Hunter KE, et al.",
+   "title": "Short, medium, and long deferral of umbilical cord clamping compared with umbilical cord milking and immediate clamping at preterm birth: a systematic review and network meta-analysis with individual participant data",
+   "journal": "Lancet",
+   "year": "2023",
+   "volume": "402",
+   "issue": "10418",
+   "pages": "2223-2234",
+   "doi": "10.1016/S0140-6736(23)02469-8",
+   "pmid": "37977170",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37977170/",
+    "https://api.crossref.org/works/10.1016/S0140-6736(23)02469-8"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Krishnan2026",
+   "role": "source",
+   "authors": "Krishnan P, Shenberger J, Bolisetty S, Garg PM",
+   "title": "Emerging evidence on the safety of enteral feeding during PRBC transfusion in preterm infants",
+   "journal": "Pediatr Res",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1038/s41390-026-05143-9",
+   "pmid": "42218318",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42218318/",
+    "https://api.crossref.org/works/10.1038/s41390-026-05143-9"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Widness2008",
+   "role": "source",
+   "authors": "Widness JA",
+   "title": "Pathophysiology of Anemia During the Neonatal Period, Including Anemia of Prematurity",
+   "journal": "Neoreviews",
+   "year": "2008",
+   "volume": "9",
+   "issue": "11",
+   "pages": "e520",
+   "doi": "10.1542/neo.9-11-e520",
+   "pmid": "20463861",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20463861/",
+    "https://api.crossref.org/works/10.1542/neo.9-11-e520"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Salas2024",
+   "role": "source",
+   "authors": "Salas AA, Gunn E, Carlo WA, et al.",
+   "title": "Timing of Red Blood Cell Transfusions and Occurrence of Necrotizing Enterocolitis: A Secondary Analysis of a Randomized Clinical Trial",
+   "journal": "JAMA Netw Open",
+   "year": "2024",
+   "volume": "7",
+   "issue": "5",
+   "pages": "e249643",
+   "doi": "10.1001/jamanetworkopen.2024.9643",
+   "pmid": "38700862",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38700862/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2024.9643"
+   ],
+   "verified_date": "2026-11-12"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-12",
+  "quotes_checked": 338,
+  "references_verified": 31,
+  "known_limitations": [
+   "AOPGuideline2025 (2025 Chinese anemia-of-prematurity guideline) is quoted in the original Chinese; English renderings in summaries and notes are AI translations. Its DOI is registered with ISTIC, not CrossRef, so refs.py reports a mismatch; it resolves at doi.org and matches PubMed PMID 39825646, and was accepted",
+   "The 2024 international transfusion-threshold guideline (Deschmann2024) was readable only as its PubMed abstract; its hematocrit equivalents could not be verified",
+   "No retrieved source gives the manual’s tabulated means ± SD at birth, a 4–6 week nadir with hematocrit range, the Hct <32% EPO trigger, an EPO dose from a guideline, the FiO2 30%/40% and pH/BE/HCO3 acute-illness criteria, splitting of 20 mL/kg, feeding around transfusion, or UVC/UAC/IO transfusion routes",
+   "Several mixed preterm or VLBW studies and reviews were used only descriptively, not to set verdicts",
+   "AHA/AAP 2025 resuscitation guideline (Lee2025) and several Wiley pages were blocked (403); many references are abstract only",
+   "The hemonc.mdx working copy has uncommitted edits outside this section (lines 74–84); the checked section text matches commit 398c583",
+   "Consent, order set, emergency blood release and blood-bank logistics are operational and were not checked; linked forms, PDFs and order-set images are not checkable"
+  ]
+ }
+}

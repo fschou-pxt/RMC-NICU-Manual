@@ -1,0 +1,804 @@
+{
+ "chapter": "respiratory",
+ "section": "Neurally adjusted ventilatory assist (NAVA)",
+ "anchor": "respiratory.html#sec-nava",
+ "source": {
+  "file": "site/src/content/docs/respiratory.mdx",
+  "lines": "51-150",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-12",
+ "generated_with": "Researcher: Claude Opus 5.5 (claude-opus-5-5); Comparer: Claude Opus 5.5 (claude-opus-5-5); Reviewer: Claude Opus 5.5 (claude-opus-5-5)",
+ "triage": {
+  "clinical": 19,
+  "operational": 5,
+  "definition": 4,
+  "context": 2
+ },
+ "scope": {
+  "population": "Neonates (preterm and term) in the NICU receiving invasive NAVA or NIV-NAVA through an Edi catheter; no gestational-age or weight limit, except the catheter-size line for neonates below 1000 g. Most matching evidence is in preterm infants.",
+  "topic": "Edi catheter insertion and positioning, initial NAVA/NIV-NAVA settings, weaning and troubleshooting on the SERVO-u/n ventilator.",
+  "basis": "Heading 'Neurally adjusted ventilatory assist (NAVA)' in the respiratory chapter, with subheadings 'Edi Catheter Insertion and Positioning', 'Initial NAVA Set-Up', 'Weaning in NAVA' and 'Troubleshooting'; line 108 'Titrate to neonates' comfort' and line 75 'For neonates below 1000 g'.",
+  "set_aside": [
+   {
+    "ref": "Emeriaud2006",
+    "population": "16 intubated, ready-to-wean infants in a paediatric hospital; age range not limited to neonates",
+    "reason": "Neonates are not reported separately in the abstract; not used for c19."
+   },
+   {
+    "ref": "Lin2020",
+    "population": "Neonates, infants and children (8 studies, 911 participants) pooled",
+    "reason": "Neonates are not reported separately in the abstract; not used for c4."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "3. Measure NEX (nose-ear and xiphoid) distance in cm. 4. Determine the insertion distance.",
+   "verdict": "concordant",
+   "summary": "A multicentre prospective study in infants of 400-2,000 g describes Edi catheter placement as predicting the insertion distance and then confirming it on the ventilator positioning window [Beck2026], and a published unit protocol derives the insertion depth from the NEX measurement with the ventilator's calculation tool [RHW2024]; no published NEX-to-depth formula was retrieved.",
+   "evidence": [
+    {
+     "ref": "Beck2026",
+     "quote": "Positioning the catheter requires (1) predicting the insertion distance and (2) verification using a dedicated positioning window on the ventilator, based on electrocardiogram (ECG) and EAdi signals.",
+     "location": "Abstract, Background"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "Measure infants NEX score (Nare to tragus to xiphisternum) (Picture 2).",
+     "location": "3.2 Clinical Practice, step 4"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "Calculate Edi catheter depth of insertion by entering all necessary information.",
+     "location": "3.2 Clinical Practice, step 7"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "5. Dip the Edi catheter in water and insert.",
+   "verdict": "insufficient",
+   "summary": "Only the manufacturer flowchart that the manual cites as its source gives this step [Getinge2022]; no independent study, guideline or published protocol addressing water versus lubricant for Edi catheter insertion was found.",
+   "evidence": [
+    {
+     "ref": "Getinge2022",
+     "quote": "Dip the Edi catheter in water and insert",
+     "location": "p. 1, Edi catheter insertion and positioning, step 5"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "7. Verify the position in the catheter positioning screen. ... 10. Verify the position regularly.",
+   "verdict": "concordant",
+   "summary": "In a multicentre study of infants of 400-2,000 g, the ventilator positioning window showed all insertions suitable and radiographs placed 92% of tips in the body of the stomach [Beck2026], a feasibility study in preterm infants found that nurses, respiratory therapists and physicians could place the catheter using the positioning window [Gibu2017], a study of non-ventilated preterm neonates placed it successfully in all, with no adverse events [Stein2013], and a published unit protocol checks the Edi signal at least hourly [RHW2024]; no study compares re-check frequencies.",
+   "evidence": [
+    {
+     "ref": "Beck2026",
+     "quote": "The ventilator's positioning window revealed that all insertions were suitable with respect to the diaphragm/sensors position. Radiographs indicated 92% of insertions had the tip of the catheter appropriately in the body of the stomach.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Gibu2017",
+     "quote": "We found that nurses, respiratory therapists, and physicians could easily place the Edi catheter in the appropriate position using the positioning window on the Servo-i ventilator.",
+     "location": "Results, Feasibility"
+    },
+    {
+     "ref": "Stein2013",
+     "quote": "The Edi catheter was placed successfully in 100% of these neonates. There were no adverse events noted.",
+     "location": "Abstract, Result"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "Edi signal should be checked every hour at a minimum, and any changes to signal should be rectified promptly.",
+     "location": "3.1 Educational Notes, Edi Tips"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "8. Check the position of the Edi catheter as a feeding tube according to hospital routines.",
+   "verdict": "concordant",
+   "summary": "The Edi catheter is a naso- or orogastric feeding tube [Beck2026; Karody2026]; in infants of 400-2,000 g whose catheter was placed with the positioning window, radiographs showed 92% of tips in the stomach body and 5 tips touching the greater curvature or near the pylorus [Beck2026], and a published unit protocol confirms pH before feeding through the catheter [RHW2024].",
+   "evidence": [
+    {
+     "ref": "Beck2026",
+     "quote": "EAdi is measured with a naso-/orogastric feeding tube, containing an array of sensors.",
+     "location": "Abstract, Background"
+    },
+    {
+     "ref": "Beck2026",
+     "quote": "Radiographs indicated 92% of insertions had the tip of the catheter appropriately in the body of the stomach. In 5 infants, the catheter tip was either touching the greater curvature of the stomach or near the pylorus.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Karody2026",
+     "quote": "The ventilator uses a neural trigger to detect diaphragmatic electrical activity (Edi) through a specialized nasogastric tube placed at the level of the crural diaphragm.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "Attach ENfit connector adaptor to allow oral syringe attachment to Edi catheter and confirm pH if feeding through.",
+     "location": "3.2 Clinical Practice, step 15"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Note: For neonates below 1000 g, use Edi catheter 6 Fr/49 cm.",
+   "verdict": "concordant",
+   "summary": "A published unit protocol uses the same 6 Fr 49 cm catheter below 1000 g [RHW2025], and adds that another gastric tube is placed when a size 6 catheter is used [RHW2025]; there is no comparative evidence on catheter size.",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "<1000g - 6Fr 49cm (tip is 2.5cm below oesophageal-gastric junction)",
+     "location": "Appendix 2 Edi Catheter, 1. Sizes (p. 14)"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Place another gastric tube into stomach when size 6 Edi catheter is used.",
+     "location": "3.4.3 Monitoring and optimising NIV-NAVA"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Correct position: Look for a diminishing ECG waveform progressing from the 1st to the 4th waveform. Presence of a pink color in the 2nd and 3rd waveforms (may fluctuate to the 1st and 4th waveforms at times).",
+   "verdict": "concordant",
+   "summary": "A published unit protocol describes correct placement as P waves and QRS complexes diminishing from the 1st to the 4th lead with the Edi colour in the 2nd and 3rd leads, which may fluctuate between leads (it names the colour purple) [RHW2025]; a companion protocol notes that in smaller babies P waves may persist in the bottom lead, so some decrease from top to bottom is the aim [RHW2024].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "Observe diminishing P waves and QRS complex on the Electrocardiograph (ECG) waveform progressing from the 1st to the 4th lead and the presence of a purple colour in the 2nd and 3rd lead that may fluctuate between the leads.",
+     "location": "3.4.3 Monitoring and optimising NIV-NAVA"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "On smaller babies, it is not uncommon that P waves will still be pronounced in the bottom waveform due to span of electrodes and cardiac interference. Therefore, the aim should be to see some decreasing size of P waves from top to bottom, even if absence of P wave in bottom waveform can’t be achieved.",
+     "location": "3.1 Educational Notes, Edi Tips"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Too deep: Pull out slightly. P waves gradually decrease and disappear in the lower leads. Dampened QRS. Too shallow: Insert slightly further. QRS gets bigger from the top to bottom leads.",
+   "verdict": "partly_concordant",
+   "summary": "A published unit protocol uses the same corrective directions, but identifies a too-shallow catheter by P waves on all leads increasing in size from the 1st to the 4th lead, a too-deep catheter by absent P waves and dampened QRS on all 4 leads, and adds a curled-catheter pattern that needs reinsertion [RHW2025].",
+   "note": "Current evidence suggests that a published unit protocol recognises a too-deep catheter by absent P waves with dampened QRS on all 4 leads and a too-shallow catheter by P waves on all leads that grow from the 1st to the 4th lead [RHW2025]. The same protocol describes a curled catheter (larger P waves and QRS on the 1st and 4th leads) that is reinserted [RHW2025].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "P waves on all leads and progressively increasing in size from the 1st to 4th lead Push Edi catheter further in (Picture 2) No P waves and dampened QRS complex on all 4 leads Pull out catheter (Picture 3) Larger P waves and QRS complex on 1st and 4th leads - catheter curled Reinsert catheter",
+     "location": "3.4.3, Edi Catheter Malposition table"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "NAVA Level | Start with a low NAVA level (1.0-2 cmH2O/μV)",
+   "verdict": "concordant",
+   "summary": "A published unit protocol starts at a NAVA level of 1-1.5 (1.5-2 when escalating from nCPAP), within the manual's range, although its tables write the unit as μV/cmH2O [RHW2025]; another unit starts NIV-NAVA at 1-2 cmH2O/µV [Lefevere2022], and a preterm feasibility study started at 1 but needed 1.5-2.5 cmH2O/μV on NIV-NAVA [Gibu2017].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "Set the NAVA level to 1-1.5 μV/cmH2O.",
+     "location": "3.4.5.2 Invasive NAVA, Option 1"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Nava level 1.5-2 μV/cmH2O",
+     "location": "3.4.2.2 Escalation during nCPAP, suggested settings"
+    },
+    {
+     "ref": "Gibu2017",
+     "quote": "We started with a NAVA level of 1, but needed to raise it to 1.5–2.5 cm H2O/μV, as the peak Edi was consistently >12–15 μV.",
+     "location": "Results, Physiological Effects of NIV-NAVA"
+    },
+    {
+     "ref": "Lefevere2022",
+     "quote": "In our neonatal unit the current approach for patients on NIV-NAVA is to start with a NAVA level between 1 and 2 cmH2O/µV and then titrating the NAVA level up or down depending on the Edi peak levels, partial carbon dioxide pressure (pCO2) and signs of respiratory distress.",
+     "location": "Introduction"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "NAVA Level management: Titrate to neonates' comfort and Edi peak 10-15 μV. If comfortable and Edi peaks <5 μV, decrease NAVA Level in steps of 0.5 until Edi peak values are 5-15 μV. If increased WOB and Edi peak >20 μV, increase NAVA level in 0.5 increments until comfortable and Edi peaks <15 μV.",
+   "verdict": "partly_concordant",
+   "summary": "Another unit targets Edi peak 10-15 µV on NIV-NAVA [Lefevere2022], but a published unit protocol targets Edi peak 5-15 µV and changes the NAVA level in 0.2 steps, increasing it for Edi peak persistently above 15 µV (above 20 µV in one NIV-NAVA passage) [RHW2025; RHW2024]; reference values in unsupported newborns are 3-17 µV for Edi peak [Gurumahan2022], and in extremely preterm infants on NIV-NAVA raising the NAVA level increased PIP while Edi peak largely remained stable [Lefevere2026].",
+   "note": "Current evidence suggests that a published unit protocol aims for Edi peak 5-15 µV, raises support when Edi peak stays above 15 µV and adjusts the NAVA level in 0.2 steps [RHW2025]. Reference Edi peak values in newborns breathing unsupported are 3-17 µV [Gurumahan2022].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "Titrate NAVA level in 0.2 μV/cmH2O increments in presence of consultant/fellow to achieve Edi peak 5-15µV.",
+     "location": "3.4.5.2 Invasive NAVA, Option 1"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Edi persistently > 15 µV • Increased WOB • Mechanical blockage of the airway • Prongs/mask malpositioned • Increase NAVA level by 0.2 increments until Edi is persistently below 15 µV",
+     "location": "Appendix 3 Optimisation of Ventilation using NIV-NAVA"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "If Edi max is consistently > 20 µV - increase the NAVA level.",
+     "location": "3.4.3 Monitoring and optimising NIV-NAVA"
+    },
+    {
+     "ref": "Lefevere2022",
+     "quote": "Target Edi peak levels are between 10 and 15 µV.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "If Edi peak is >15, this indicates the diaphragm muscle is working hard and that the babies breathing is being under-supported.",
+     "location": "3.1 Educational Notes"
+    },
+    {
+     "ref": "Gurumahan2022",
+     "quote": "which we have used to define reference values for Edi minimum (1–5 μV) and Edi peak (3–17 μV).",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Lefevere2026",
+     "quote": "PIP increased with each increase in NAVA level, whereas Edi peak largely remained stable.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "Edi trigger | 0.5 μV | Avoid “artifact self-triggering” (lower number = more sensitive).",
+   "verdict": "concordant",
+   "summary": "Two published unit protocols set the Edi trigger at 0.5 µV [RHW2025; RHW2024], and one notes that a trigger set too low converts small Edi signals into small breaths and can keep the infant out of backup ventilation [RHW2024]; no study of trigger settings in neonates was found.",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "Edi trigger is generally set at 0.5 µV.",
+     "location": "1 Background, Definitions"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "Usually set at 0.5 microvolts and triggers NAVA to assist with the breath.",
+     "location": "3.1 Educational Notes, Edi Trigger"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "If the Edi trigger is set too low, the ventilator responds to small Edi signals and converts them into small breaths. That prevents neonates from going into backup ventilation and may result in under-ventilation.",
+     "location": "3.1 Educational Notes, Edi Trigger"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "Apnea time | 3-5 sec | Adjust as clinically indicated (minimum rate: 2 seconds = 30 bpm; 1 second = 60 bpm).",
+   "verdict": "partly_concordant",
+   "summary": "In a two-centre interventional study of 15 neonates <30 weeks on NIV-NAVA, a 2 s apnea time increased backup ventilation but reduced clinically important events from 7 to 2 per hour compared with 5 s [Morgan2019], published unit protocols use 2-3 s or 2 s [RHW2025; RHW2024], and the manufacturer flowchart the manual cites lists 2 s [Getinge2022].",
+   "note": "Current evidence suggests shorter apnea times: in neonates <30 weeks on NIV-NAVA, 2 s gave fewer clinically important events than 5 s despite more backup ventilation [Morgan2019]. Published unit protocols start at 2-3 s or 2 s [RHW2025; RHW2024], and the manufacturer flowchart cited as the source lists 2 s [Getinge2022].",
+   "evidence": [
+    {
+     "ref": "Morgan2019",
+     "quote": "When compared to the 5-s apnea time, the 2-s apnea time showed increased switches into backup ventilation from 0.5 switches/min to 2.5 switches/min (P < .001), and time spent in backup ventilation increased from 2%/min to 9%/min (P < .001). However, clinically important events decreased from 7 clinically important events per hour to 2 clinically important events per hour",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Morgan2019",
+     "quote": "Short apnea times resulted in more switches into backup ventilation and longer time in backup ventilation but promoted clinical stability with fewer clinically important events in neonates ventilated with NIV-NAVA.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Initial apnoea time at 2-3 seconds. • If breathing is irregular/apnoeic - decrease apnoea time to between 1-2 seconds.",
+     "location": "3.4.5.3 Optimising Invasive NAVA"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "Apnoea time is generally set at 2 seconds i.e. after 2 seconds of no respiratory effort, the ventilator will switch into back-up mode.",
+     "location": "3.1 Educational Notes, Apnoea Time"
+    },
+    {
+     "ref": "Getinge2022",
+     "quote": "Apnea time 2 Adjust as clinically indicated",
+     "location": "p. 2, Initial NAVA set-up"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "Ppeak | 35-40 cmH2O NOTE: Pressure limited 5 cmH2O below Ppeak alarm limit (blue alarm). | Set Ppeak high enough for recruiting breaths. Increase if pressure limited alarm is constant.",
+   "verdict": "partly_concordant",
+   "summary": "Two published unit protocols confirm that the SERVO-n caps delivered pressure 5 cmH2O below the set peak-pressure alarm [RHW2025; RHW2024], but one sets that alarm 5 cmH2O above the desired peak pressure rather than at a fixed 35-40 cmH2O [RHW2025]; no outcome study of limit values was found.",
+   "note": "Current evidence suggests that the ventilator limits pressure 5 cmH2O below the set peak-pressure alarm [RHW2025; RHW2024]. One published unit protocol sets this alarm relative to the desired peak pressure (5 cmH2O above it) rather than at a fixed value [RHW2025].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "On Servo-N ventilator, some modes, have a built-in pressure limiting function that caps the pressure at 5 cm below the set alarm limit.",
+     "location": "3.10 Education Notes, Points to remember"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Set the peak pressure alarm 5 cmH2O above the desired peakP, otherwise, the ventilator will keep alarming.",
+     "location": "3.4.2.3, Note"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "Note that the ventilator will cap the baby 5 below the set PIP max limit (i.e. if PIP alarm set at 25, maximum PIP that can be delivered is 20).",
+     "location": "Troubleshooting, Volume Delivery Restricted Alarm"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "Backup | Activates Pressure Control mode after apnea time if patient is apneic. | Set PC level and RR to assure adequate ventilation. NOTE: Set appropriate PEEP for the patient and backup settings: PC above PEEP and RR.",
+   "verdict": "concordant",
+   "summary": "A published unit protocol likewise sets backup pressure control above PEEP and the backup rate according to clinical need and blood gases, with suggested values of PEEP 6-8 cmH2O, backup PC 10-12 cmH2O above PEEP and backup rate 40-60 bpm, and warns against backup ventilation that hyperventilates the infant [RHW2025].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "Backup rate 40-60 bpm Backup PC 10-12 cmH2O above PEEP",
+     "location": "3.4.2.1-3.4.2.3 suggested settings"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Set respiratory rate (Back-up PC) according to needs (desaturations, pCO2 and ABG)",
+     "location": "Appendix 5, Optimising Backup PC"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Make sure the backup ventilation does not hyperventilate the patient preventing spontaneous breathing efforts.",
+     "location": "3.4.5.3 Optimising Invasive NAVA"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "Decrease the NAVA level in steps of 0.3-0.5 cmH2O/μV.",
+   "verdict": "partly_concordant",
+   "summary": "A published unit protocol weans the NAVA level by 0.2 at a time, and notes that weaning can be done more often than daily once respiratory distress improves [RHW2025]; no study comparing weaning step sizes was found.",
+   "note": "Current evidence suggests smaller weaning steps: a published unit protocol lowers the NAVA level by 0.2 at a time and reviews respiratory rate, saturations and carbon dioxide after each change [RHW2025].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "Wean NAVA level by 0.2 μV/cmH2O at a time and review respiratory rate, oxygen saturations, carbon dioxide, heat rate",
+     "location": "3.4.4 Weaning from NIV-NAVA"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Although daily weaning of NAVA is recommended, NCC’s experience suggests that, once the neonate’s respiratory distress improves, weaning of NAVA can be done more frequently.",
+     "location": "3.4.5.1, Note"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "Decrease backup settings if in backup frequently.",
+   "verdict": "concordant",
+   "summary": "A published unit protocol likewise reduces backup support (and lengthens the apnea time) when backup is frequent during weaning [RHW2025], while noting that frequent backup with desaturation calls for a shorter apnea time [RHW2025] and, in preterm infants on NAVA, an acute rise in backup ventilation preceded clinical deterioration [Lee2021].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "If back-up is frequent, consider increasing apnoea time and reducing backup PC to increase spontaneous respiratory drive",
+     "location": "3.4.4 Weaning from NIV-NAVA"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Consider decreasing back up ventilation rate.",
+     "location": "3.4.5.4 Weaning from NAVA"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "If the number of backup/min is high and the neonate is stable, the current apnoea time may be too short, and the neonate could tolerate a longer apnoea time. If number of backup/min is high and the neonate is desaturating, the current apnoea time (time without any ventilation) may be too long, consider shortening the apnoea time.",
+     "location": "3.10 Education Notes, Backup trends"
+    },
+    {
+     "ref": "Lee2021",
+     "quote": "An acute increase in the proportion of backup ventilation anticipated clinical deterioration.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "If intubated, extubate to CPAP vs. NIV-NAVA depending on NAVA level, PEEP, and MAP",
+   "verdict": "partly_concordant",
+   "summary": "A published unit protocol uses a NAVA level below 0.5-1 μV/cmH2O as its extubation criterion [RHW2025]; in preterm infants a low-certainty meta-analysis found fewer reintubations with NIV-NAVA than with nCPAP/NIPPV (8% vs 29%) [Kuitunen2024], a 2025 Cochrane network meta-analysis of seven postextubation modes including NIV-NAVA found large reductions in treatment failure only with NIPPV and NIHFV, with other comparisons very uncertain or showing little to no difference [Razak2025], and the European RDS guideline notes the NIV-NAVA finding but finds the data insufficient for firm recommendations [Sweet2026].",
+   "note": "Current evidence suggests that, after extubation of preterm infants, NIV-NAVA may lower reintubation compared with CPAP or NIPPV, but certainty is low [Kuitunen2024]; a 2025 Cochrane network meta-analysis that included NIV-NAVA found clear benefit only for NIPPV and non-invasive HFOV [Razak2025], and the European RDS guideline makes no firm recommendation [Sweet2026]. A published unit protocol uses a NAVA level below 0.5-1 as its extubation criterion [RHW2025].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "Consider extubation when the NAVA level is <0.5-1 μV/cmH2O.",
+     "location": "3.4.5.4 Weaning from NAVA"
+    },
+    {
+     "ref": "Kuitunen2024",
+     "quote": "The reintubation rate in neonates previously invasively ventilated was 8% in the NIV-NAVA group and 29% in the nCPAP/NIPPV group (RR 0.29, 95%CI: 0.10-0.81). Evidence certainty was rated as low for all outcomes.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Razak2025",
+     "quote": "non-invasive neurally adjusted ventilatory assist (NIV-NAVA)",
+     "location": "Abstract, Synthesis methods"
+    },
+    {
+     "ref": "Razak2025",
+     "quote": "NIPPV may result in a large reduction in treatment failure compared to CPAP (nRR 0.48, 95% CrI 0.36 to 0.62; low-certainty evidence) and HFNC (nRR 0.39, 95% CrI 0.26 to 0.57; low-certainty evidence). NIHFV likely results in a large reduction in treatment failure compared to CPAP (nRR 0.39, 95% CrI 0.26 to 0.58; moderate-certainty evidence)",
+     "location": "Abstract, Synthesis of results"
+    },
+    {
+     "ref": "Razak2025",
+     "quote": "For other comparisons, the evidence was very uncertain or there may have been little to no difference.",
+     "location": "Abstract, Synthesis of results"
+    },
+    {
+     "ref": "Sweet2026",
+     "quote": "when used following extubation, NAVA reduced need for re-intubation compared to CPAP or NIPPV, although more data from larger studies are needed before firm recommendations can be made",
+     "location": "Non-Invasive Respiratory Support, Support when Extubating"
+    },
+    {
+     "ref": "Getinge2022",
+     "quote": "Once at NAVA level 0.5– 1 cm H₂O/µV, extubate to NIV NAVA, go from NIV NAVA to CPAP or High Flow.",
+     "location": "p. 2, Weaning in NAVA"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "High Edi-peak >20 μV: WOB increased - Increase NAVA level, increase Ppeak alarm limit; Insufficient backup support - Increase backup pressure; Failing NIV treatment - Intubate and use NAVA; Discomfort and Pain - Consider light analgesics; Edi catheter dislocated - Reposition Edi catheter",
+   "verdict": "partly_concordant",
+   "summary": "A published unit protocol increases the NAVA level for raised Edi peak and lists increased work of breathing, airway, endotracheal tube or chest-drain blockage, interface malposition and pain as causes, but uses Edi peak above 15 µV in its troubleshooting table and on invasive NAVA (above 20 µV in one NIV-NAVA passage) [RHW2025]; a companion protocol stresses correct catheter position because PIP depends on catheter readings [RHW2024], and newborn reference values for Edi peak reach 17 µV [Gurumahan2022].",
+   "note": "Current evidence suggests that a published unit protocol acts on Edi peak persistently above 15 µV, and adds airway, endotracheal tube or chest-drain blockage and interface malposition to the causes to check [RHW2025]. Reference Edi peak values in unsupported newborns reach 17 µV [Gurumahan2022].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "Edi persistently > 15 µV • Increased WOB • Mechanical blockage of the airway • Prongs/mask malpositioned • Increase NAVA level by 0.2 increments until Edi is persistently below 15 µV",
+     "location": "Appendix 3 Optimisation of Ventilation using NIV-NAVA"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Sudden increase in Edi peak on Invasive NAVA • ETT blocked • Chest drain blocked • Pain • Review medical condition",
+     "location": "Appendix 3"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Edi peak is consistently >15µV - increase the NAVA level",
+     "location": "3.4.5.3 Optimising Invasive NAVA"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "Ensuring the Edi catheter is in the correct place is essential to ensuring that the patient is receiving effective ventilation, given that PIP is determined by catheter readings.",
+     "location": "Edi Tips"
+    },
+    {
+     "ref": "Gurumahan2022",
+     "quote": "which we have used to define reference values for Edi minimum (1–5 μV) and Edi peak (3–17 μV).",
+     "location": "Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "Low Edi-peak <5 μV: Over-assist - Decrease NAVA level; Poor respiratory drive - Decrease backup support; Sedation too high - Decrease sedation",
+   "verdict": "concordant",
+   "summary": "A published unit protocol likewise weans the NAVA level for Edi peak persistently below 5 µV and lists over-sedation and over-ventilation by backup as causes of absent effort, adding catheter malposition [RHW2025], and a companion protocol reads Edi peak below 5 µV as over-support [RHW2024].",
+   "evidence": [
+    {
+     "ref": "RHW2025",
+     "quote": "Edi persistently < 5 µV • Low WOB • Consider weaning NAVA level by 0.2 increments",
+     "location": "Appendix 3"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "No patient effort (on Edi signal) • Edi mal-positioned • Over-sedation • Over-ventilation (backup PC rate high)",
+     "location": "Appendix 3"
+    },
+    {
+     "ref": "RHW2024",
+     "quote": "If Edi peak is <5 there is a weak signal from brain to diaphragm and is a sign that the baby is being over-supported.",
+     "location": "3.1 Educational Notes"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "manual_text": "Edi-min consistently >5 μV | Atelectasis | FiO2 high: increase PEEP by 1; Patient stable: no change",
+   "verdict": "partly_concordant",
+   "summary": "Published unit protocols consider raising PEEP when Edi min is 3 µV or more [RHW2024; RHW2025] and list crying, pain and diaphragm splinting as other causes, though one passage of the same protocol advises decreasing PEEP [RHW2025]; reference values for Edi min in unsupported newborns are 1-5 µV and are higher when awake [Gurumahan2022].",
+   "note": "Current evidence suggests that published unit protocols use a lower Edi min threshold of 3 µV for considering a PEEP increase [RHW2024; RHW2025], while reference Edi min values in unsupported newborns are 1-5 µV [Gurumahan2022]. One protocol also lists crying, pain and diaphragm splinting as causes, and one passage of it advises decreasing PEEP instead [RHW2025].",
+   "evidence": [
+    {
+     "ref": "RHW2024",
+     "quote": "If Edi min is consistently greater or equal to 3, consider increasing PEEP to reduce the tonic activity of the diaphragm and to maintain Functional Residual Capacity.",
+     "location": "3.1 Educational Notes"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "Edi min consistently > 3µV • resting activity of the diaphragm high • splinting the diaphragm • crying • pain • Increase PEEP",
+     "location": "Appendix 3 Optimisation of Ventilation using NIV-NAVA"
+    },
+    {
+     "ref": "RHW2025",
+     "quote": "If Edi min is constantly >3µV (a sign of background tonic diaphragmatic activity to maintain functional residual capacity [FRC]) – decrease PEEP",
+     "location": "3.4.5.3 Optimising Invasive NAVA, PEEP"
+    },
+    {
+     "ref": "Gurumahan2022",
+     "quote": "which we have used to define reference values for Edi minimum (1–5 μV) and Edi peak (3–17 μV).",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Gurumahan2022",
+     "quote": "Edi minimum was significantly higher when infants were awake (4.07 [±1.45] μV vs 2.69 [±0.82] μV; p < 0.001).",
+     "location": "Results"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Karody2026",
+   "role": "source",
+   "authors": "Karody VR, Firestone KS, Stein H",
+   "title": "Neurally Adjusted Ventilatory Assist in Neonates",
+   "journal": "Clin Perinatol",
+   "year": "2026",
+   "volume": "53",
+   "issue": "2",
+   "pages": "195-213",
+   "doi": "10.1016/j.clp.2026.02.005",
+   "pmid": "42276716",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42276716/",
+    "https://api.crossref.org/works/10.1016/j.clp.2026.02.005"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Stein2013",
+   "role": "source",
+   "authors": "Stein H, Hall R, Davis K, White DB",
+   "title": "Electrical activity of the diaphragm (Edi) values and Edi catheter placement in non-ventilated preterm neonates",
+   "journal": "J Perinatol",
+   "year": "2013",
+   "volume": "33",
+   "issue": "9",
+   "pages": "707-711",
+   "doi": "10.1038/jp.2013.45",
+   "pmid": "23636099",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23636099/",
+    "https://api.crossref.org/works/10.1038/jp.2013.45"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Beck2026",
+   "role": "source",
+   "authors": "Beck J, Bauer P, Chan SS, et al.",
+   "title": "Positioning of Diaphragm Electrical Activity Catheter in Premature Infants",
+   "journal": "Respir Care",
+   "year": "2026",
+   "volume": "71",
+   "issue": "7",
+   "pages": "740-747",
+   "doi": "10.1177/19433654261424880",
+   "pmid": "41761951",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41761951/",
+    "https://api.crossref.org/works/10.1177/19433654261424880"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Gurumahan2022",
+   "role": "source",
+   "authors": "Gurumahan V, Thavalingam S, Schindler T, Smyth J, Lui K, Bolisetty S",
+   "title": "Reference values for diaphragm electrical activity (Edi) in newborn infants",
+   "journal": "BMC Pediatr",
+   "year": "2022",
+   "volume": "22",
+   "issue": "1",
+   "pages": "559",
+   "doi": "10.1186/s12887-022-03619-1",
+   "pmid": "36151518",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36151518/",
+    "https://api.crossref.org/works/10.1186/s12887-022-03619-1"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Lefevere2022",
+   "role": "source",
+   "authors": "Lefevere J, Van Delft B, Vervoort M, Cools W, Cools F",
+   "title": "Non-invasive neurally adjusted ventilatory assist in preterm infants with RDS: effect of changing NAVA levels",
+   "journal": "Eur J Pediatr",
+   "year": "2022",
+   "volume": "181",
+   "issue": "2",
+   "pages": "701-707",
+   "doi": "10.1007/s00431-021-04244-3",
+   "pmid": "34533644",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34533644/",
+    "https://api.crossref.org/works/10.1007/s00431-021-04244-3"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Lefevere2026",
+   "role": "source",
+   "authors": "Lefevere J, Cools W, Cools F",
+   "title": "Effect of Changing NAVA Levels on Tidal Ventilation in Extremely Preterm Infants Supported with NIV-NAVA",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "123",
+   "issue": "3",
+   "pages": "294-301",
+   "doi": "10.1159/000549869",
+   "pmid": "41591972",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41591972/",
+    "https://api.crossref.org/works/10.1159/000549869"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Morgan2019",
+   "role": "source",
+   "authors": "Morgan EL, Firestone KS, Schachinger SW, Stein HM",
+   "title": "Effects of Changes in Apnea Time on the Clinical Status of Neonates on NIV-NAVA",
+   "journal": "Respir Care",
+   "year": "2019",
+   "volume": "64",
+   "issue": "9",
+   "pages": "1096-1100",
+   "doi": "10.4187/respcare.06662",
+   "pmid": "31164483",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31164483/",
+    "https://api.crossref.org/works/10.4187/respcare.06662"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Lee2021",
+   "role": "source",
+   "authors": "Lee J, Parikka V, Lehtonen L, Soukka H",
+   "title": "Backup ventilation during neurally adjusted ventilatory assist in preterm infants",
+   "journal": "Pediatr Pulmonol",
+   "year": "2021",
+   "volume": "56",
+   "issue": "10",
+   "pages": "3342-3348",
+   "doi": "10.1002/ppul.25583",
+   "pmid": "34310871",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34310871/",
+    "https://api.crossref.org/works/10.1002/ppul.25583"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Razak2025",
+   "role": "source",
+   "authors": "Razak A, Shah PS, Kadam M, Borhan S, Mukerji A",
+   "title": "Postextubation use of non-invasive respiratory support in preterm infants: a network meta-analysis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2025",
+   "volume": "7",
+   "issue": "7",
+   "pages": "CD014509",
+   "doi": "10.1002/14651858.CD014509.pub2",
+   "pmid": "40643582",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40643582/",
+    "https://api.crossref.org/works/10.1002/14651858.CD014509.pub2"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Kuitunen2024",
+   "role": "source",
+   "authors": "Kuitunen I, Räsänen K",
+   "title": "Non-invasive neurally adjusted ventilatory assist (NIV-NAVA) reduces extubation failures in preterm neonates-A systematic review and meta-analysis",
+   "journal": "Acta Paediatr",
+   "year": "2024",
+   "volume": "113",
+   "issue": "9",
+   "pages": "2003-2010",
+   "doi": "10.1111/apa.17261",
+   "pmid": "38703014",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38703014/",
+    "https://api.crossref.org/works/10.1111/apa.17261"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Getinge2022",
+   "role": "context",
+   "citation": "Getinge (Maquet Critical Care AB). NAVA Flowchart — Neonates. Manufacturer flowchart MCV00106173 REVA (EXP11/22), MX-7334; protocol contributed by Howard Stein MD and Kimberly Firestone MSc RRT. Manufacturer document; the manual's stated source (local copy files/mcv00106173_nava_neonatal_flowchart-en-us.pdf; online link returned HTTP 404 on 2026-11-11).",
+   "url": "https://www.getinge.com/dam/hospital/documents/english/mcv00106173_nava_neonatal_flowchart-en-us.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.getinge.com/dam/hospital/documents/english/mcv00106173_nava_neonatal_flowchart-en-us.pdf"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "RHW2025",
+   "role": "context",
+   "citation": "Royal Hospital for Women, South Eastern Sydney Local Health District. Neurally Adjusted Ventilatory Assist (NAVA) in Neonates. Neonatal Clinical Business Rule RHW CLIN183. Bolisetty S, Smyth J. Published December 2025; review December 2030.",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Medical/Neurally%20Adjusted%20Ventilatory%20Assist%20(NAVA)%20in%20Neonates.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Medical/Neurally%20Adjusted%20Ventilatory%20Assist%20(NAVA)%20in%20Neonates.pdf"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "RHW2024",
+   "role": "context",
+   "citation": "Royal Hospital for Women, South Eastern Sydney Local Health District. NAVA Nursing Management for Invasive Ventilation. Neonatal Clinical Business Rule RHW CLIN042. Walter C, Deibe E. Published 20 May 2024; review May 2029.",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Medical/RHW%20CLIN042%20NAVA%20Nursing%20Management%20for%20Invasive%20Ventilation%20%20(1).pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Medical/RHW%20CLIN042%20NAVA%20Nursing%20Management%20for%20Invasive%20Ventilation%20%20(1).pdf"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Gibu2017",
+   "role": "source",
+   "authors": "Gibu CK, Cheng PY, Ward RJ, Castro B, Heldt GP",
+   "title": "Feasibility and physiological effects of noninvasive neurally adjusted ventilatory assist in preterm infants",
+   "journal": "Pediatr Res",
+   "year": "2017",
+   "volume": "82",
+   "issue": "4",
+   "pages": "650-657",
+   "doi": "10.1038/pr.2017.100",
+   "pmid": "28399118",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28399118/",
+    "https://api.crossref.org/works/10.1038/pr.2017.100"
+   ],
+   "verified_date": "2026-11-12"
+  },
+  {
+   "key": "Sweet2026",
+   "role": "source",
+   "authors": "Sweet DG, Carnielli VP, Greisen G, et al.",
+   "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "123",
+   "issue": "4",
+   "pages": "514-539",
+   "doi": "10.1159/000551062",
+   "pmid": "41802129",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41802129/",
+    "https://api.crossref.org/works/10.1159/000551062"
+   ],
+   "verified_date": "2026-11-12"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-12",
+  "quotes_checked": 201,
+  "references_verified": 15,
+  "known_limitations": [
+   "No society guideline, systematic review or RCT gives NAVA device settings; settings evidence rests mainly on two single-centre published protocols from one Sydney hospital (RHW2025, RHW2024), physiology studies and the manufacturer flowchart",
+   "Getinge2022 is the manufacturer flowchart the manual itself cites (no DOI; online URL returns 404, checked against the local copy); it is used only to show where the manual departs from it and as the only source for c2",
+   "Firestone2025 was removed from the references because its PubMed-listed DOI does not resolve at CrossRef or doi.org; it supported no claim",
+   "Expert guidance from Firestone2025 and Karody2026 is paywalled; several cited authors report manufacturer ties or NAVA patents",
+   "15 of 23 references were read as PubMed abstracts only; Maquet pocket guide (403), StatPearls (reCAPTCHA) and three Getinge PDFs (404) could not be retrieved",
+   "Edi catheter positioning images (lines 81, 89, 96) and the linked flowchart PDF are not checkable"
+  ]
+ }
+}

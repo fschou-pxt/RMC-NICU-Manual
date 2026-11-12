@@ -1,0 +1,1086 @@
+{
+ "chapter": "neurology",
+ "section": "Practice Guideline: Therapeutic Hypothermia",
+ "anchor": "neurology.html#sec-th-protocol",
+ "source": {
+  "file": "site/src/content/docs/neurology.mdx",
+  "lines": "470-553",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-12",
+ "generated_with": "Researcher: Claude Opus 5.5 (claude-opus-5-5); Comparer: Claude Opus 5.5 (claude-opus-5-5); Reviewer: Claude Opus 5.5 (claude-opus-5-5)",
+ "triage": {
+  "clinical": 18,
+  "operational": 2,
+  "definition": 0,
+  "context": 6
+ },
+ "scope": {
+  "population": "Newborns at >=35 weeks' gestation and >=1800 g, within 6 hours of birth, who are depressed at birth or have suspected perinatal hypoxia-ischemia and are being evaluated for therapeutic hypothermia for hypoxic-ischemic encephalopathy (including passive cooling before active cooling, e.g., in Labor and Delivery). 'All infants' (line 500) and 'Eligible infants' (line 485) are read as this group, not every newborn.",
+  "topic": "Passive cooling before therapeutic hypothermia and the eligibility (inclusion and exclusion) criteria for starting therapeutic hypothermia.",
+  "basis": "Heading 'Practice Guideline: Therapeutic Hypothermia' (line 470), subsections 'Passive Cooling Prior to the Initiation of Therapeutic Hypothermia (e.g., within Labor and Delivery)' (line 472) and 'Eligibility Criteria' (line 479); exclusion criteria 'Inability to initiate therapeutic hypothermia by 6 hours of age', 'Gestational age less than 35 weeks', 'Birth weight less than 1800 grams' (lines 492-494).",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Begin passive cooling process as equipment and supplies are obtained and assembled.",
+   "verdict": "concordant",
+   "summary": "Guidelines support starting passive cooling early, while transport or full assessment is awaited [Lemyre2018; Ancora2026; BAPM2025], because earlier passive cooling reaches target temperature sooner [Lemyre2018], and in a referral cohort it started therapy 4.6 h earlier [Kendall2010]; BAPM and a transport review favor servo-controlled active cooling where it is available [BAPM2025; Sibrecht2023].",
+   "evidence": [
+    {
+     "ref": "Lemyre2018",
+     "quote": "While awaiting transport to a tertiary care unit, initiation of passive cooling (e.g., removing the infant’s hat, blanket and turning off an overhead warmer) should be strongly considered in community hospitals, following consultation with a receiving neonatologist.",
+     "location": "When should cooling be initiated?"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "The earlier passive cooling is initiated, the earlier target temperature will be reached [33].",
+     "location": "When should cooling be initiated?"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "For newborns ≥ 36 weeks of gestational age requiring Criterion C evaluation, passive cooling must be initiated immediately by switching off warming devices and maintaining a rectal temperature of ~35 °C. Moderate quality evidence. Strong recommendation [7, 37–40].",
+     "location": "Criterion B: neurological evaluation"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "If infants are maintained with passive hypothermia (removal of external heat sources and clothing) while full assessment is undertaken , they must be continuously monitored with rectal temperature, and prevented from cooling below 33.5 C using a servo-controlled system if necessary.",
+     "location": "Case selection, p7"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "All transport services should be able to provide active servo-controlled cooling treatment in both the referring unit and during transportation. (*)",
+     "location": "Case selection, p8"
+    },
+    {
+     "ref": "Kendall2010",
+     "quote": "Initiation of passive cooling before and during transfer resulted in the therapy starting 4.6 (1.8) h earlier than if initiated on arrival at the cooling centre.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Sibrecht2023",
+     "quote": "Servo-controlled active cooling may be the preferred method during transport of newborn infants with HIE.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Begin passive cooling after heart rate and airway have been stabilized. This includes turning off/down the radiant warmer",
+   "verdict": "concordant",
+   "summary": "BAPM advises that cooling be considered only once cardiorespiratory stability, including heart rate and oxygen saturation, has been achieved (consensus level) [BAPM2025], and guidelines describe passive cooling as switching off the overhead warmer or warming devices [Lemyre2018; Ancora2026].",
+   "evidence": [
+    {
+     "ref": "BAPM2025",
+     "quote": "Infants starting any form of TH, including switching the resuscitaire heater off, should have their temperature continuously monitored ideally using an intracorporeal (e.g. rectal) temperature probe. Cooling should only be considered once cardiorespiratory stability has been achieved including heart rate and oxygen saturation. (*)",
+     "location": "Case selection, p7"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "initiation of passive cooling (e.g., removing the infant’s hat, blanket and turning off an overhead warmer) should be strongly considered in community hospitals",
+     "location": "When should cooling be initiated?"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "passive cooling must be initiated immediately by switching off warming devices",
+     "location": "Criterion B: neurological evaluation"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Transport for therapeutic hypothermia must prioritize cardio-respiratory and metabolic stability.",
+     "location": "Stabilization and transport section"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "and closely monitoring infant’s core temperature (esophageal/rectal probe) every 15 minutes.",
+   "verdict": "practice_varies",
+   "summary": "The Canadian statement and the Italian guideline call for rectal temperature monitoring every 15 minutes (the Italian guideline alternatively continuously) during passive cooling [Lemyre2018; Ancora2026], while BAPM requires continuous rectal monitoring [BAPM2025]; a referral cohort found core temperature was often not measured and that cooling without core monitoring may lead to overcooling [Kendall2010].",
+   "evidence": [
+    {
+     "ref": "Lemyre2018",
+     "quote": "Rectal temperature or, if not possible, axillary temperature should be monitored every 15 minutes to ensure the infant’s temperature does not decrease below 33°C.",
+     "location": "When should cooling be initiated?"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Before initiating hypothermia, rectal temperature should be maintained at 35 °C, monitored continuously or every 15 minutes [37, 71–75].",
+     "location": "Stabilization and transport section"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "they must be continuously monitored with rectal temperature, and prevented from cooling below 33.5 C using a servo-controlled system if necessary.",
+     "location": "Case selection, p7"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "Management must involve continuous rectal temperature monitoring and is best delivered using a servo controlled total body cooling mattress or jacket. (*)",
+     "location": "Case selection, p7"
+    },
+    {
+     "ref": "Kendall2010",
+     "quote": "Rectal temperature monitoring is essential; active cooling methods without core temperature monitoring may lead to overcooling.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Goal temperature is 33.5°C–34.0°C.",
+   "verdict": "practice_varies",
+   "summary": "Targets during passive cooling differ: the Canadian statement and BAPM set floors of 33 °C and 33.5 °C around the therapeutic range, with whole-body cooling to 33.5 °C ± 0.5 °C achievable by passive cooling [Lemyre2018; BAPM2025], whereas the Italian guideline (strong recommendation) and a French Delphi consensus maintain about 35 °C before hypothermia is started [Ancora2026; Nguyen2025]; the AAP target for therapeutic hypothermia itself is 33.5 to 34.5 °C [Zanelli2026].",
+   "evidence": [
+    {
+     "ref": "Lemyre2018",
+     "quote": "Whole body cooling to a rectal temperature of 33.5°C ± 0.5°C can be achieved with passive cooling, cool packs and/or commercially available cooling blankets.",
+     "location": "Which method should be used to provide hypothermia?"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Rectal temperature or, if not possible, axillary temperature should be monitored every 15 minutes to ensure the infant’s temperature does not decrease below 33°C.",
+     "location": "When should cooling be initiated?"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "prevented from cooling below 33.5 C using a servo-controlled system if necessary.",
+     "location": "Case selection, p7"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "passive cooling must be initiated immediately by switching off warming devices and maintaining a rectal temperature of ~35 °C. Moderate quality evidence. Strong recommendation [7, 37–40].",
+     "location": "Criterion B: neurological evaluation"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Before initiating hypothermia, rectal temperature should be maintained at 35 °C, monitored continuously or every 15 minutes [37, 71–75].",
+     "location": "Stabilization and transport section"
+    },
+    {
+     "ref": "Nguyen2025",
+     "quote": "Consensus supported passive hypothermia initiation in the delivery room with a target temperature of 35-35.5 °C",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Zanelli2026",
+     "quote": "Therapeutic hypothermia to a temperature of 33.5 to 34.5 °C initiated within 6 hours of birth and continued for 72 hours",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Caution: Cooled babies have depressed metabolism, so generate less heat. Avoid overcooling.",
+   "verdict": "concordant",
+   "summary": "Overcooling below 33 °C occurred with passive cooling alone before arrival at a cooling centre [Kendall2010], guidelines set temperature floors during passive cooling [Lemyre2018; BAPM2025], and deeper cooling to 32 °C did not improve outcomes [BAPM2025; Shankaran2014]; no retrieved source addresses the stated mechanism (depressed metabolism and reduced heat generation).",
+   "evidence": [
+    {
+     "ref": "Kendall2010",
+     "quote": "On arrival at the cooling centre, four babies had cooled to lower than 33°C by passive cooling alone (32.7°C, 32.6°C, 32.2°C and 32.1°C).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Rectal temperature or, if not possible, axillary temperature should be monitored every 15 minutes to ensure the infant’s temperature does not decrease below 33°C.",
+     "location": "When should cooling be initiated?"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "prevented from cooling below 33.5 C using a servo-controlled system if necessary.",
+     "location": "Case selection, p7"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "Cooling for longer periods (120 hours) or lower temperatures (32°C) does not improve outcomes and evidence indicates that such a strategy is associated with higher mortality (20).",
+     "location": "Infants who fall outside of current criteria, p10"
+    },
+    {
+     "ref": "Shankaran2014",
+     "quote": "Among neonates who were full-term with moderate or severe hypoxic ischemic encephalopathy, longer cooling, deeper cooling, or both compared with hypothermia at 33.5°C for 72 hours did not reduce NICU death.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "If therapeutic hypothermia is being utilized outside of the set criteria, the risks and benefits will be discussed with the family prior to using this treatment modality.",
+   "verdict": "partly_concordant",
+   "summary": "Guidelines allow hypothermia outside standard criteria after discussion of risks and benefits with parents for specific groups: after 6 hours [Lemyre2018], at 35 weeks [Ancora2026] and after sudden unexpected postnatal collapse [BAPM2025]; BAPM does not recommend it for mild encephalopathy outside clinical trials [BAPM2025] and the Italian guideline allows it only within a research context when Criterion A is not met, after 6 hours or after sudden unexpected postnatal collapse [Ancora2026], consistent with insufficient evidence in mild encephalopathy [Kariholu2020; Montaldo2024].",
+   "note": "Current evidence suggests guidelines accept parental discussion of risks and benefits for some groups outside standard criteria: infants beyond 6 hours [Lemyre2018], at 35 weeks [Ancora2026] or after postnatal collapse [BAPM2025]. For other groups they limit use to research: BAPM does not recommend hypothermia for mild encephalopathy outside clinical trials, and the Italian guideline allows it only within research when Criterion A is not met, after 6 hours or after postnatal collapse [BAPM2025; Ancora2026].",
+   "evidence": [
+    {
+     "ref": "Lemyre2018",
+     "quote": "Despite a paucity of data showing that initiating cooling after 6 hours of age may be beneficial, therapeutic hypothermia may still be considered after discussion with parents, always recognizing the uncertainty with regards to its benefits and considering possible side effects (e.g., bleeding diathesis, hypotension, pulmonary hypertension and cardiac arrhythmias) [19][27].",
+     "location": "Which infants should not receive hypothermia?"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Therapeutic hypothermia may be beneficial, with a weak/conditional recommendation, in case of newborns of 35 weeks of gestational age, when Criteria A, B, and C are all strong. In such cases, therapeutic hypothermia may be considered after careful discussion with the parent or guardian of possible benefit and associated risk.",
+     "location": "Eligibility"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Additionally, when Criterion A is not satisfied, or when baseline characteristics are classified as weak/conditional because the postnatal age exceeds 6 hours despite Criteria A and B being strong, or in cases of SUPC event when all the other criteria are strong, therapeutic hypothermia may be initiated only within a research context [15].",
+     "location": "Eligibility"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "It is recommended that decision-making involves a second senior person, and that the decision is taken in conjunction with the parents with an explanation of the potential risks and benefits.",
+     "location": "Infants who fall outside of current criteria, SUPC, p10"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "However in the absence of any evidence of benefit, TH for the treatment of mild HIE is not recommended outside clinical trials (24).",
+     "location": "Mild neonatal encephalopathy, p11"
+    },
+    {
+     "ref": "Kariholu2020",
+     "quote": "Current evidence is insufficient to recommend routine therapeutic hypothermia for babies with mild encephalopathy and significant benefits or harm cannot be excluded.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Montaldo2024",
+     "quote": "In this pilot RCT, whole-body hypothermia did not improve cerebral MR biomarkers after mild HIE, although neonates in the hypothermia groups were sicker at baseline. Safety and efficacy of whole-body hypothermia should be evaluated in RCTs.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Eligible infants must meet both physiologic and neurologic criteria, without meeting exclusion criteria. Infants must meet either criteria A1 OR A2, AND criteria B to be eligible for therapeutic hypothermia.",
+   "verdict": "practice_varies",
+   "summary": "The Canadian statement offers hypothermia to infants who meet a physiologic criterion (A or B) plus the neurologic criterion C [Lemyre2018], as in the NICHD trials [Shankaran2014; Laptook2017], and most guideline systems require perinatal hypoxia-ischemia plus moderate-to-severe encephalopathy [Proietti2024]; BAPM's TOBY-based criteria add at least one aEEG (C) criterion, although inability to obtain aEEG should not prevent or delay treatment [BAPM2025].",
+   "evidence": [
+    {
+     "ref": "Lemyre2018",
+     "quote": "Infants who meet criteria A and C or B and C should be offered hypothermia.",
+     "location": "Which infants should be treated with hypothermia?"
+    },
+    {
+     "ref": "Shankaran2014",
+     "quote": "Neonates were evaluated according to physiological criteria and subsequently by a neurological examination.2",
+     "location": "Methods"
+    },
+    {
+     "ref": "Laptook2017",
+     "quote": "Infants who fulfilled biochemical or clinical criteria and were determined to have seizures or moderate or severe encephalopathy on examination by certified examiners were eligible.4",
+     "location": "Methods, Participants"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "Most systems require infants to demonstrate evidence of perinatal hypoxia-ischemia plus clinical findings consistent with moderate to severe encephalopathy using a standardized exam.",
+     "location": "Conclusions"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "This involves meeting three criteria: At least one ‘A’ criterion indicating significant perinatal hypoxia-ischaemia, fulfil ‘B’ criterion representing the presence of significant neonatal encephalopathy, and at least one ‘C’ criterion showing seizures or abnormal background activity on amplitude integrated electroencephalography (aEEG) . (13)",
+     "location": "Case selection, p6"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "It is also recognised that aEEG may not be available in all circumstances, and inability to obtain aEEG should not prevent or delay treatment if there is evidence from A and B criteria.",
+     "location": "Case selection, p6"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "Any of the following: Inability to initiate therapeutic hypothermia by 6 hours of age, or per neonatologist’s discretion.",
+   "verdict": "concordant",
+   "summary": "Benefit is established for hypothermia started within 6 hours of birth [Jacobs2013; Zanelli2026]; starting at 6 to 24 hours has uncertain benefit [Laptook2017] and may be considered by clinicians or after discussion with parents [Lemyre2018; BAPM2025], although the Italian guideline grades postnatal age over 6 hours as weak/conditional and then allows hypothermia only within a research context [Ancora2026].",
+   "evidence": [
+    {
+     "ref": "Jacobs2013",
+     "quote": "Hypothermia should be instituted in term and late preterm infants with moderate‐to‐severe hypoxic ischaemic encephalopathy if identified before six hours of age.",
+     "location": "Authors' conclusions"
+    },
+    {
+     "ref": "Zanelli2026",
+     "quote": "Therapeutic hypothermia to a temperature of 33.5 to 34.5 °C initiated within 6 hours of birth and continued for 72 hours reduces the risk of death or moderate-to-severe neurodevelopmental impairments",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Laptook2017",
+     "quote": "Hypothermia initiated at 6 to 24 hours after birth may have benefit but there is uncertainty in its effectiveness.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Despite a paucity of data showing that initiating cooling after 6 hours of age may be beneficial, therapeutic hypothermia may still be considered after discussion with parents",
+     "location": "Which infants should not receive hypothermia?"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "Every effort should be made to identify and diagnose infants as soon as possible, but in rare cases where this does not happen within 6 hours, in the absence of evidence of harm or other available treatments, clinicians may decide to administer hypothermia in this context.",
+     "location": "Infants identified between 6 and 24 hours, p10"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Strong criteria apply to those with gestational age > 35 weeks, body weight > 1800 g, and postnatal age < 6 hours. High-quality evidence [10–13, 15]. Postnatal age > 6 hours [28] lowers the strength to “Weak/Conditional”",
+     "location": "Newborn characteristics"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Additionally, when Criterion A is not satisfied, or when baseline characteristics are classified as weak/conditional because the postnatal age exceeds 6 hours despite Criteria A and B being strong, or in cases of SUPC event when all the other criteria are strong, therapeutic hypothermia may be initiated only within a research context [15].",
+     "location": "Eligibility"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "Any of the following: Gestational age less than 35 weeks.",
+   "verdict": "partly_concordant",
+   "summary": "Excluding infants below 35 weeks is shared by the Canadian statement and other guidelines [Lemyre2018; Proietti2024], but proven benefit is stated for infants at 36 weeks or more [Zanelli2026; Lemyre2018], an RCT in 33 to 35 weeks found no reduction in death or disability with a 74% probability of increased death or disability [Faix2025], BAPM no longer supports hypothermia below 36+0 weeks [BAPM2025], and other sources keep 35 weeks as a conditional or select option [Lemyre2018; Ancora2026; ElDib2026].",
+   "note": "Current evidence suggests established benefit applies from 36 weeks' gestation [Zanelli2026; Lemyre2018]. A 2025 randomized trial in infants at 33 to 35 weeks found no reduction in death or disability, with a 74% probability of increased death or disability [Faix2025], and BAPM no longer supports hypothermia below 36+0 weeks [BAPM2025]. Other guidelines keep 35 weeks as a case-by-case or weak/conditional option [Lemyre2018; Ancora2026].",
+   "evidence": [
+    {
+     "ref": "Zanelli2026",
+     "quote": "in neonates with moderate-to-severe hypoxic-ischemic encephalopathy (HIE) born at ≥36 0/7 weeks of gestation.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Therapeutic hypothermia is a standard of care for infants ≥36 weeks gestational age (GA) with moderate-to-severe hypoxic-ischemic encephalopathy. Because some studies included infants born at 35 weeks GA, hypothermia should be considered if they meet other criteria. Cooling for infants <35 weeks GA is not recommended.",
+     "location": "Abstract / summary"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Infants ≥35 weeks GA with moderate-to-severe HIE who meet other inclusion criteria should be considered for therapeutic hypothermia. Recommendation grade B.",
+     "location": "Summary of recommendations"
+    },
+    {
+     "ref": "Faix2025",
+     "quote": "Among infants 33 to 35 weeks’ gestation with hypoxic-ischemic encephalopathy, hypothermia at less than 6 hours’ age did not reduce death or disability at 18 to 22 months’ corrected age.",
+     "location": "Abstract, Conclusions and Relevance"
+    },
+    {
+     "ref": "Faix2025",
+     "quote": "Bayesian analysis with neutral prior indicated 74% probability of increased death or disability and 87% probability of increased death with hypothermia.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Faix2025",
+     "quote": "Stratification by GA in exploratory analysis revealed higher incidence of primary outcome in hypothermic infants at each GA and of death at each GA except 33 weeks (eTable 2 in Supplement 3).",
+     "location": "Results"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "Recent evidence from the randomised trial of targeted temperature management with whole body hypothermia for moderate and severe neonatal encephalopathy in premature infants born at 33-35 weeks gestational age does not support the use of therapeutic hypothermia in infants below 36+0 weeks gestation.(21)",
+     "location": "Infants less than 36 weeks gestation, p10"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Therapeutic hypothermia may be beneficial, with a weak/conditional recommendation, in case of newborns of 35 weeks of gestational age, when Criteria A, B, and C are all strong.",
+     "location": "Eligibility"
+    },
+    {
+     "ref": "ElDib2026",
+     "quote": "TH may remain appropriate for select 35 weeks' GA infants, but routine use in 34 weeks' GA and earlier infants should be limited to research settings.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "| Gestational age (weeks) | ≥36 | ≥36 (note on ≥35) | >35 | ≥35 | ≥36 | ≥36 | ≥36 | ≥35 | ≥35 | ≥35 |",
+     "location": "Table 1, columns NICHD-PRIME, Canada, SIBEN, Netherlands, UK-BAPM, Ireland, Japan, Queensland, Sydney NETS, New Zealand"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "Any of the following: Birth weight less than 1800 grams.",
+   "verdict": "concordant",
+   "summary": "Birth weight below 1800 g was an exclusion in the NICHD trials [Shankaran2014; Laptook2017] and the Italian guideline applies its strong criteria to infants over 1800 g [Ancora2026]; a review found the 1800 g minimum consistently in the guidelines that set one, while the Canadian, BAPM and SIBEN criteria name no weight minimum [Proietti2024].",
+   "evidence": [
+    {
+     "ref": "Ancora2026",
+     "quote": "Strong criteria apply to those with gestational age > 35 weeks, body weight > 1800 g, and postnatal age < 6 hours. High-quality evidence [10–13, 15].",
+     "location": "Newborn characteristics"
+    },
+    {
+     "ref": "Shankaran2014",
+     "quote": "Exclusion criteria were an inability to randomize within 6 hours of birth, a major congenital abnormality, severe growth restriction (birth weight <1800 g), a core temperature less than 32.5°C for at least 2 hours at the time of random assignment, and refusal of consent by a parent or an attending neonatologist; moribund neonates for whom no further treatment was planned also were excluded.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Laptook2017",
+     "quote": "Exclusion criteria included a core temperature of less than 34°C for more than 1 hour, known anomaly, chromosomal aberration, birth weight less than 1800 g, in extremis condition, and parental or attending physician refusal.",
+     "location": "Methods, Participants"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "| Minimum weight (kg) | >1,8 | Not mentioned | Not mentioned | >1,8 | Not mentioned | ≥1,8 | ≥1,8 | ≥1,8 | Not mentioned | ≥1,8 |",
+     "location": "Table 1"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "In addition to gestational age, a minimum weight threshold of 1800 g was consistently identified in the various guidelines reviewed.",
+     "location": "Gestational age, birth weight and age following delivery"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "Any of the following: Presence of known chromosomal anomaly or severe congenital anomalies/syndromes/known metabolic disorders, as determined by the neonatologist.",
+   "verdict": "partly_concordant",
+   "summary": "Major congenital and chromosomal anomalies were exclusions in the hypothermia trials [Jacobs2013; Azzopardi2008; Laptook2017], and the Canadian statement recommends (grade A) that hypothermia not be offered to infants with major congenital or genetic abnormalities for whom no further aggressive treatment is planned [Lemyre2018], but the Italian guideline finds that evidence confirms a contraindication only for severe intracranial hemorrhage [Ancora2026]; no retrieved source names known metabolic disorders as an exclusion.",
+   "note": "Current evidence suggests major congenital and chromosomal anomalies were exclusion criteria in the trials [Jacobs2013; Laptook2017], and the Canadian statement frames this exclusion as major congenital or genetic abnormalities for which no further aggressive treatment is planned [Lemyre2018]. The Italian guideline states that available evidence confirms a contraindication only for severe intracranial hemorrhage [Ancora2026].",
+   "evidence": [
+    {
+     "ref": "Jacobs2013",
+     "quote": "We included randomised controlled trials comparing the use of therapeutic hypothermia with standard care in encephalopathic term or late preterm infants with evidence of peripartum asphyxia and without recognisable major congenital anomalies.",
+     "location": "Abstract, Selection criteria"
+    },
+    {
+     "ref": "Azzopardi2008",
+     "quote": "• Major congenital abnormalities, such as diaphragmatic hernia requiring ventilation, or congenital abnormalities suggestive of chromosomal anomaly or other syndromes that include brain dysgenesis",
+     "location": "TOBY protocol, Exclusion criteria"
+    },
+    {
+     "ref": "Laptook2017",
+     "quote": "Exclusion criteria included a core temperature of less than 34°C for more than 1 hour, known anomaly, chromosomal aberration, birth weight less than 1800 g, in extremis condition, and parental or attending physician refusal.",
+     "location": "Methods, Participants"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "moribund infants or infants with major congenital or genetic abnormalities for whom no further aggressive treatment is planned",
+     "location": "Which infants should not receive hypothermia?"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Some studies suggest potential exclusions, including terminal condition, major congenital anomalies, severe coagulation disorders, and intracranial hemorrhages [32, 53–55]. Available evidence confirms contraindications only for severe intracranial hemorrhages [32].",
+     "location": "Exclusion criteria"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Therapeutic hypothermia should not be offered for the following patients: moribund infants or infants with major congenital or genetic abnormalities for whom no further aggressive treatment is planned, infants with severe intra-uterine growth restriction or clinically significant coagulopathy, or infants with evidence of severe head trauma or intracranial bleeding. Recommendation grade A.",
+     "location": "A summary of recommendations"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "Any of the following: Evidence of head trauma or skull fracture causing major intracranial hemorrhage.",
+   "verdict": "concordant",
+   "summary": "Severe head trauma or intracranial bleeding was an exclusion in the trials summarized by the Canadian statement, which recommends (grade A) that hypothermia not be offered in these infants and notes isolated intraventricular hemorrhage may not be an absolute contraindication [Lemyre2018], and the Italian guideline finds evidence confirms a contraindication for severe intracranial hemorrhage [Ancora2026].",
+   "evidence": [
+    {
+     "ref": "Lemyre2018",
+     "quote": "and infants with evidence of severe head trauma or intracranial bleeding. Isolated intraventricular hemorrhage may not constitute an absolute contraindication; however, this guidance is based on very limited evidence [26].",
+     "location": "Which infants should not receive hypothermia?"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Available evidence confirms contraindications only for severe intracranial hemorrhages [32].",
+     "location": "Exclusion criteria"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "Be alert for any evidence of intracranial bleeding particularly in babies where there may have been head trauma at birth and consider correcting coagulation accordingly.",
+     "location": "Appendix 2, General care, Gastrointestinal and liver, p26"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Therapeutic hypothermia should not be offered for the following patients: moribund infants or infants with major congenital or genetic abnormalities for whom no further aggressive treatment is planned, infants with severe intra-uterine growth restriction or clinically significant coagulopathy, or infants with evidence of severe head trauma or intracranial bleeding. Recommendation grade A.",
+     "location": "A summary of recommendations"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "Any of the following: Intractable coagulopathy with active bleeding.",
+   "verdict": "concordant",
+   "summary": "Clinically significant coagulopathy was an exclusion in most hypothermia trials, and the Canadian statement recommends (grade A) that hypothermia not be offered to these infants [Lemyre2018]; BAPM regards coagulopathy during hypothermia as physiological with only active bleeding needing treatment [BAPM2025], and the Italian guideline lists severe coagulation disorders as a suggested but unconfirmed exclusion [Ancora2026].",
+   "evidence": [
+    {
+     "ref": "Lemyre2018",
+     "quote": "In most randomized controlled trials (RCTs) of therapeutic hypothermia, exclusion criteria included: moribund infants or infants with major congenital or genetic abnormalities for whom no further aggressive treatment is planned; infants with severe intrauterine growth restriction; infants with clinically significant coagulopathy; and infants with evidence of severe head trauma or intracranial bleeding.",
+     "location": "Which infants should not receive hypothermia?"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "• Coagulopathy is physiological in TH but only active bleeding needs treatment.",
+     "location": "Appendix 2, General care, p26"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Some studies suggest potential exclusions, including terminal condition, major congenital anomalies, severe coagulation disorders, and intracranial hemorrhages [32, 53–55]. Available evidence confirms contraindications only for severe intracranial hemorrhages [32].",
+     "location": "Exclusion criteria"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Therapeutic hypothermia should not be offered for the following patients: moribund infants or infants with major congenital or genetic abnormalities for whom no further aggressive treatment is planned, infants with severe intra-uterine growth restriction or clinically significant coagulopathy, or infants with evidence of severe head trauma or intracranial bleeding. Recommendation grade A.",
+     "location": "A summary of recommendations"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "All infants will be evaluated for the following: 1. History of an acute perinatal event - Abruptio placentae - Cord prolapse - Severe FHR abnormality: variable or late decelerations 2. Apgar score - ≤ 5 at 10 minutes. 3. Cord pH or first postnatal blood gas pH at <1 hour - pH ≤ 7.0. 4. Base deficit on cord gas or first postnatal blood gas at <1 hour - ≥-16 mEq/L (Negative 16 or more). 5. Continued need for ventilation initiated at birth and continued for at least 10 minutes.",
+   "verdict": "concordant",
+   "summary": "These elements and thresholds (acute perinatal event such as late or variable decelerations, cord prolapse or abruption; 10-minute Apgar 5 or less; pH 7.0 or less or base deficit 16 or more within 1 hour; ventilation for at least 10 minutes) match the NICHD trial criteria and the Canadian statement, which applies them to infants depressed at birth [Shankaran2014; Lemyre2018]; published guideline cut-offs range from ≤7.0 to ≤7.15 for pH and >12 to ≥16 mmol/L for base deficit [Proietti2024], and the base deficit is written with a negative sign as in the Canadian statement whereas the trials give it as a positive value [Lemyre2018; Shankaran2014].",
+   "evidence": [
+    {
+     "ref": "Shankaran2014",
+     "quote": "Eligibility criteria included a pH of 7.0 or less or a base deficit of 16 mmol/L or more in a sample of umbilical cord blood or any blood during the first hour after birth.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Shankaran2014",
+     "quote": "These included an acute perinatal event (eg, late or variable decelerations, cord prolapse, cord rupture, uterine rupture, maternal trauma, hemorrhage, or acute cardiorespiratory arrest) and either a 10-minute Apgar score of 5 or less or assisted ventilation initiated at birth and continued for at least 10 minutes.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "All infants who are depressed at birth should be assessed to determine whether they fulfill criteria A or B.",
+     "location": "Which infants should be treated with hypothermia?, paragraph after Table 1"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "History of acute perinatal event (such as but not limited to cord prolapse, placental abruption or uterine rupture) AND",
+     "location": "Which infants should be treated with hypothermia?, criterion B"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "A. Cord pH ≤7.0 or base deficit ≥−16, OR",
+     "location": "Which infants should be treated with hypothermia?"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "A range in cut-off values are used as entry criteria for TH therapy in the published guidelines, from ≤7.0 to ≤7.15 for pH, and >12 to ≥16 mmol/L for BD.",
+     "location": "Criteria representing perinatal HI"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "Criteria A: Clinical and Biochemical Evaluation. IF BLOOD GAS IS AVAILABLE: A1 - Infant should have: #3 or #4 from above that is: - Cord pH or first postnatal blood gas within 1 hour with pH ≤ 7.0, OR - Base deficit on cord gas or first postnatal blood gas within 1 hour at ≥-16 mEq/L",
+   "verdict": "practice_varies",
+   "summary": "A pH of 7.0 or less or a base deficit of 16 or more on cord or neonatal blood within 1 hour is the stand-alone biochemical criterion in the Canadian statement and the NICHD trials [Lemyre2018; Shankaran2014; Faix2025]; BAPM uses pH <7.00 or base deficit >16 mmol/l within 60 minutes and the Italian guideline accepts base deficit ≥12 mmol/L [BAPM2025; Ancora2026], and published guideline cut-offs range from ≤7.0 to ≤7.15 for pH and >12 to ≥16 mmol/L for base deficit [Proietti2024].",
+   "evidence": [
+    {
+     "ref": "Lemyre2018",
+     "quote": "A. Cord pH ≤7.0 or base deficit ≥−16, OR",
+     "location": "Which infants should be treated with hypothermia?"
+    },
+    {
+     "ref": "Shankaran2014",
+     "quote": "Eligibility criteria included a pH of 7.0 or less or a base deficit of 16 mmol/L or more in a sample of umbilical cord blood or any blood during the first hour after birth.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Faix2025",
+     "quote": "Inclusion criteria required both (1) blood pH (cord or neonatal at <1 hour) of 7.0 or less or base deficit greater than or equal to 16 mEq/L or, if no blood gas or lesser acidosis (pH 7.01-7.15 or base deficit 10.0-15.9 mEq/L), an acute perinatal event with either 10-minute Apgar score of 5 or less or ventilation initiated at birth and continued for 10 minutes or longer",
+     "location": "Methods"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "· Acidosis defined as any occurrence of: • pH <7.00 • Base deficit >16mmol/l in any cord or baby gas sample within 60 minutes of birth",
+     "location": "Case selection, criterion A, p6"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "Metabolic acidosis, confirmed via arterial cord blood or neonatal blood gas analysis within 60 minutes, showing pH ≤ 7.0 [10–14, 18], or base deficit ≥ 12 mmol/L (in extracellular fluid) [15]",
+     "location": "Criterion A: peripartum asphyxia"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "A range in cut-off values are used as entry criteria for TH therapy in the published guidelines, from ≤7.0 to ≤7.15 for pH, and >12 to ≥16 mmol/L for BD.",
+     "location": "Criteria representing perinatal HI"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "IF BLOOD GAS IS NOT AVAILABLE OR pH between 7.01 and 7.15, OR BASE DEFICIT -10 to -15.9 mEq/L. A2 - Infant should have: #1 & 2, or #1 & 5, from above that is: - Acute perinatal event AND - An Apgar score ≤5 at 10 minutes OR - Continued need for ventilation initiated at birth and continued for at least 10 minutes",
+   "verdict": "practice_varies",
+   "summary": "This second pathway (no gas or pH 7.01 to 7.15 or base deficit 10 to 15.9, plus an acute perinatal event and either a 10-minute Apgar of 5 or less or at least 10 minutes of ventilation) matches the NICHD trials and the Canadian statement [Shankaran2014; Lemyre2018], whereas BAPM accepts a 10-minute Apgar <5 or continued resuscitation at 10 minutes on its own without a perinatal event [BAPM2025], and guidelines differ on whether a perinatal event is required [Proietti2024].",
+   "evidence": [
+    {
+     "ref": "Shankaran2014",
+     "quote": "If, during this interval, a pH was between 7.01 and 7.15, a base deficit was between 10 mmol/L and 15.9 mmol/L, or a blood gas was not available, additional criteria were required. These included an acute perinatal event (eg, late or variable decelerations, cord prolapse, cord rupture, uterine rupture, maternal trauma, hemorrhage, or acute cardiorespiratory arrest) and either a 10-minute Apgar score of 5 or less or assisted ventilation initiated at birth and continued for at least 10 minutes.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "B.  pH 7.01 to 7.15 or base deficit −10 to −15.9 on cord gas or  blood gas within 1 h AND",
+     "location": "Which infants should be treated with hypothermia?"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "History of acute perinatal event (such as but not limited to cord prolapse, placental abruption or uterine rupture) AND",
+     "location": "Which infants should be treated with hypothermia?, criterion B"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Apgar score ≤5 at 10 minutes or at least 10 minutes of  positive-pressure ventilation",
+     "location": "Which infants should be treated with hypothermia?"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "A. Infants >36 completed weeks gestation admitted to the NICU with at least one of the following: · Apgar score of <5 at 10 minutes after birth · Continued need for resuscitation, including endotracheal or mask ventilation, at 10 minutes after birth (see notes below)",
+     "location": "Case selection, p6"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "A history of a clearly recognized perinatal event is sometimes included, although never a mandatory element for the definition of perinatal HI.12,14,15,18",
+     "location": "Criteria representing perinatal HI"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "Criteria B: Neurologic Examination. - Presence of electrical (noted on EEG) or clinical seizures. OR - Moderate to severe encephalopathy - presence of one or more signs in 3 of 6 categories of moderate to severe encephalopathy (Table 1 - Neurological Examination Criteria).",
+   "verdict": "practice_varies",
+   "summary": "Seizures or at least one moderate or severe sign in 3 of 6 categories is the Canadian and NICHD definition [Lemyre2018; Shankaran2014], whereas BAPM requires altered consciousness plus one further sign and the Italian guideline at least two signs [BAPM2025; Ancora2026]; the NICHD exam identifies more infants as eligible than the TOBY-BAPM exam [Walsh2022], guidelines differ on whether early seizures alone qualify, and a review advises EEG/aEEG confirmation of suspected seizures when possible [Proietti2024].",
+   "evidence": [
+    {
+     "ref": "Lemyre2018",
+     "quote": "C. Evidence of moderate-to-severe encephalopathy, demonstrated by the presence of seizures OR at least one sign in three or more of the six categories shown in Table 1 .",
+     "location": "Which infants should be treated with hypothermia?"
+    },
+    {
+     "ref": "Shankaran2014",
+     "quote": "Neonates were candidates for the study when seizures or moderate or severe encephalopathy was present.2 Encephalopathy was defined as the presence of either moderate or severe signs in at least 3 of the following 6 categories:",
+     "location": "Methods"
+    },
+    {
+     "ref": "BAPM2025",
+     "quote": "B. Moderate to severe encephalopathy, consisting of altered state of consciousness (lethargy, stupor or coma) AND at least one of the following: · hypotonia · abnormal reflexes including oculomotor or pupillary abnormalities · absent or weak suck · clinical seizures",
+     "location": "Case selection, p6"
+    },
+    {
+     "ref": "Ancora2026",
+     "quote": "A detailed neurological examination must be conducted in such cases, and considered altered if at least two of the following signs are present:Lethargy, stupor or comaReduced or absent mobilityAltered postureHypotonia or flaccidityWeak, incomplete, or absent primitive reflexesPupillary anomaliesSeizures",
+     "location": "Criterion B: neurological evaluation"
+    },
+    {
+     "ref": "Walsh2022",
+     "quote": "Both the NICHD-NRN and TOBY-BAPM exams are evidence-based. Despite this, there is a significant difference in the number of infants eligible for TH depending on which exam is used. The NICHD-NRN exam identifies a greater proportion as eligible.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "In some guidelines, evidence of seizures in the first 6 h is included similar to each domain of the neuro exam, and therefore it is possible to have seizures but not meet threshold for TH.15,17,19 Contrary to this, in other guidelines, seizures in the first six hours among infants with evidence of perinatal HI represent an independent indication for TH, even when infants do not have sufficient additional moderate or severe criteria to meet standard TH threshold based on neurological examination.",
+     "location": "Seizures"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "Seizure like movements are often misinterpreted and only clonic seizures can be reliably diagnosed based on clinical evaluation.40,41 In the case of suspected seizures in the immediate post-natal period, the clinician should seek EEG/aEEG confirmation when possible.",
+     "location": "Seizures"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "Table 1. Neurological Examination Criteria: 1. Level of consciousness: Moderate Lethargic / Severe Stupor or coma; 2. Spontaneous Activity: Decreased activity / No activity; 3. Posture: Distal flexion, complete extension / Decerebrate; 4. Tone: Hypotonia (focal or general) / Flaccid; 5. Primitive Reflexes - Suck: Weak / Absent; - Moro: Incomplete / Absent; 6. Autonomic System - Pupils: Constricted / Deviated, dilated, non-reactive to light; - Heart rate: Bradycardia / Variable HR; - Respirations: Periodic breathing / Apnea",
+   "verdict": "concordant",
+   "summary": "The six categories and their moderate and severe signs match the NICHD trial definitions and Table 1 of the Canadian statement [Shankaran2014; Lemyre2018]; guidelines differ in how individual signs such as distal flexion and abnormal tone are graded [Proietti2024].",
+   "evidence": [
+    {
+     "ref": "Shankaran2014",
+     "quote": "(1) level of consciousness (moderate is lethargic, severe is stupor or coma), (2) spontaneous activity (moderate is decreased activity, severe is no activity), (3) posture (moderate is distal flexion or complete extension, severe is decerebrate), (4) tone (moderate is hypotonia, severe is flaccid), (5) primitive reflexes (moderate is a weak suck [or incomplete Moro reflex], severe is an absent suck [or absent Moro reflex]), and (6) autonomic nervous system; either pupils (moderate is constricted, severe is deviated, dilated, or nonreactive to light), heart rate (moderate is bradycardia, severe is variable heart rate), or respiration (moderate is periodic breathing, severe is apnea).",
+     "location": "Methods"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Lethargy",
+     "location": "Table 1, Level of consciousness, moderate"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Stupor/coma",
+     "location": "Table 1, Level of consciousness, severe"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Decreased activity",
+     "location": "Table 1, Spontaneous activity, moderate"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "No activity",
+     "location": "Table 1, Spontaneous activity, severe"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Distal flexion, full extension",
+     "location": "Table 1, Posture, moderate"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Decerebrate (arms extended and internally rotated, legs extended with feet in forced plantar flexion)",
+     "location": "Table 1, Posture, severe"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Hypotonia (focal, general)",
+     "location": "Table 1, Tone, moderate"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Flaccid",
+     "location": "Table 1, Tone, severe"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Constricted",
+     "location": "Table 1, Autonomic system, Pupils, moderate"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Skew deviation/dilated/ nonreactive to light",
+     "location": "Table 1, Autonomic system, Pupils, severe"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Bradycardia",
+     "location": "Table 1, Autonomic system, Heart rate, moderate"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Variable HR",
+     "location": "Table 1, Autonomic system, Heart rate, severe"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Periodic breathing",
+     "location": "Table 1, Autonomic system, Respirations, moderate"
+    },
+    {
+     "ref": "Lemyre2018",
+     "quote": "Apnea",
+     "location": "Table 1, Autonomic system, Respirations, severe"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "For posture, the interpretation of distal flexion of the limbs is particularly controversial: some guidelines interpret any distal flection as a moderately abnormal posture,14,18 while others distinguish between mild and moderate distal flexion, with each being interpreted as a marker of mild or moderate encephalopathy respectively.13,15,16,21",
+     "location": "Criteria defining moderate or severe encephalopathy"
+    },
+    {
+     "ref": "Proietti2024",
+     "quote": "Regarding tone, both hypotonia and hypertonia are defined as moderate abnormalities in NICHD guidelines whereas in the other systems, only a reduced tone is considered a moderate finding, while having increased tone is often classified as mild.16,18,20,22",
+     "location": "Criteria defining moderate or severe encephalopathy"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Zanelli2026",
+   "role": "source",
+   "authors": "Zanelli SA, Wusthoff CJ, Lucke AM, Kaufman DA",
+   "title": "Therapeutic Hypothermia for Neonatal Hypoxic-Ischemic Encephalopathy: Clinical Report",
+   "journal": "Pediatrics",
+   "year": "2026",
+   "volume": "157",
+   "issue": "2",
+   "pages": "e2025073627",
+   "doi": "10.1542/peds.2025-073627",
+   "pmid": "41581784",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41581784/",
+    "https://api.crossref.org/works/10.1542/peds.2025-073627"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Lemyre2018",
+   "role": "source",
+   "authors": "Lemyre B, Chau V",
+   "title": "Hypothermia for newborns with hypoxic-ischemic encephalopathy",
+   "journal": "Paediatr Child Health",
+   "year": "2018",
+   "volume": "23",
+   "issue": "4",
+   "pages": "285-291",
+   "doi": "10.1093/pch/pxy028",
+   "pmid": "30657134",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30657134/",
+    "https://api.crossref.org/works/10.1093/pch/pxy028"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Ancora2026",
+   "role": "source",
+   "authors": "Ancora G, Gallini F, Fumagalli M, et al.",
+   "title": "Therapeutic hypothermia in newborns: evidence-based guidelines from a systematic review",
+   "journal": "Ital J Pediatr",
+   "year": "2026",
+   "volume": "52",
+   "issue": "1",
+   "pages": "103",
+   "doi": "10.1186/s13052-026-02266-x",
+   "pmid": "42036677",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42036677/",
+    "https://api.crossref.org/works/10.1186/s13052-026-02266-x"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Nguyen2025",
+   "role": "source",
+   "authors": "Nguyen T, Michaud M, Ancel PY, et al.",
+   "title": "Bridging gaps in recommendations for the management of newborns with severe perinatal asphyxia or presumed hypoxic-ischemic encephalopathy: a French Delphi consensus",
+   "journal": "Eur J Pediatr",
+   "year": "2025",
+   "volume": "184",
+   "issue": "11",
+   "pages": "681",
+   "doi": "10.1007/s00431-025-06510-0",
+   "pmid": "41077571",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41077571/",
+    "https://api.crossref.org/works/10.1007/s00431-025-06510-0"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Jacobs2013",
+   "role": "source",
+   "authors": "Jacobs SE, Berg M, Hunt R, Tarnow-Mordi WO, Inder TE, Davis PG",
+   "title": "Cooling for newborns with hypoxic ischaemic encephalopathy",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2013",
+   "volume": "2013",
+   "issue": "1",
+   "pages": "CD003311",
+   "doi": "10.1002/14651858.CD003311.pub3",
+   "pmid": "23440789",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23440789/",
+    "https://api.crossref.org/works/10.1002/14651858.CD003311.pub3"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Azzopardi2008",
+   "role": "source",
+   "authors": "Azzopardi D, Brocklehurst P, Edwards D, et al.",
+   "title": "The TOBY Study. Whole body hypothermia for the treatment of perinatal asphyxial encephalopathy: a randomised controlled trial",
+   "journal": "BMC Pediatr",
+   "year": "2008",
+   "volume": "8",
+   "issue": "",
+   "pages": "17",
+   "doi": "10.1186/1471-2431-8-17",
+   "pmid": "18447921",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18447921/",
+    "https://api.crossref.org/works/10.1186/1471-2431-8-17"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Laptook2017",
+   "role": "source",
+   "authors": "Laptook AR, Shankaran S, Tyson JE, et al.",
+   "title": "Effect of Therapeutic Hypothermia Initiated After 6 Hours of Age on Death or Disability Among Newborns With Hypoxic-Ischemic Encephalopathy: A Randomized Clinical Trial",
+   "journal": "JAMA",
+   "year": "2017",
+   "volume": "318",
+   "issue": "16",
+   "pages": "1550-1560",
+   "doi": "10.1001/jama.2017.14972",
+   "pmid": "29067428",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29067428/",
+    "https://api.crossref.org/works/10.1001/jama.2017.14972"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Faix2025",
+   "role": "source",
+   "authors": "Faix RG, Laptook AR, Shankaran S, et al.",
+   "title": "Whole-Body Hypothermia for Neonatal Encephalopathy in Preterm Infants 33 to 35 Weeks' Gestation: A Randomized Clinical Trial",
+   "journal": "JAMA Pediatr",
+   "year": "2025",
+   "volume": "179",
+   "issue": "4",
+   "pages": "396-406",
+   "doi": "10.1001/jamapediatrics.2024.6613",
+   "pmid": "39992674",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39992674/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2024.6613"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "ElDib2026",
+   "role": "source",
+   "authors": "El-Dib M, Abdelgadir D, Ahmad KA, et al.",
+   "title": "Benefits and risks of therapeutic hypothermia for hypoxic-ischemic encephalopathy in late preterm infants",
+   "journal": "Pediatr Res",
+   "year": "2026",
+   "volume": "99",
+   "issue": "5",
+   "pages": "1693-1697",
+   "doi": "10.1038/s41390-025-04428-9",
+   "pmid": "40968225",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40968225/",
+    "https://api.crossref.org/works/10.1038/s41390-025-04428-9"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Kariholu2020",
+   "role": "source",
+   "authors": "Kariholu U, Montaldo P, Markati T, et al.",
+   "title": "Therapeutic hypothermia for mild neonatal encephalopathy: a systematic review and meta-analysis",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2020",
+   "volume": "105",
+   "issue": "2",
+   "pages": "225-228",
+   "doi": "10.1136/archdischild-2018-315711",
+   "pmid": "30567775",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30567775/",
+    "https://api.crossref.org/works/10.1136/archdischild-2018-315711"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Montaldo2024",
+   "role": "source",
+   "authors": "Montaldo P, Cirillo M, Burgod C, et al.",
+   "title": "Whole-Body Hypothermia vs Targeted Normothermia for Neonates With Mild Encephalopathy: A Multicenter Pilot Randomized Clinical Trial",
+   "journal": "JAMA Netw Open",
+   "year": "2024",
+   "volume": "7",
+   "issue": "5",
+   "pages": "e249119",
+   "doi": "10.1001/jamanetworkopen.2024.9119",
+   "pmid": "38709535",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38709535/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2024.9119"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Shankaran2014",
+   "role": "source",
+   "authors": "Shankaran S, Laptook AR, Pappas A, et al.",
+   "title": "Effect of depth and duration of cooling on deaths in the NICU among neonates with hypoxic ischemic encephalopathy: a randomized clinical trial",
+   "journal": "JAMA",
+   "year": "2014",
+   "volume": "312",
+   "issue": "24",
+   "pages": "2629-2639",
+   "doi": "10.1001/jama.2014.16058",
+   "pmid": "25536254",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25536254/",
+    "https://api.crossref.org/works/10.1001/jama.2014.16058"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Kendall2010",
+   "role": "source",
+   "authors": "Kendall GS, Kapetanakis A, Ratnavel N, Azzopardi D, Robertson NJ",
+   "title": "Passive cooling for initiation of therapeutic hypothermia in neonatal encephalopathy",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2010",
+   "volume": "95",
+   "issue": "6",
+   "pages": "F408-412",
+   "doi": "10.1136/adc.2010.187211",
+   "pmid": "20870910",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20870910/",
+    "https://api.crossref.org/works/10.1136/adc.2010.187211"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Sibrecht2023",
+   "role": "source",
+   "authors": "Sibrecht G, Borys F, Campone C, Bellini C, Davis P, Bruschettini M",
+   "title": "Cooling strategies during neonatal transport for hypoxic-ischaemic encephalopathy",
+   "journal": "Acta Paediatr",
+   "year": "2023",
+   "volume": "112",
+   "issue": "4",
+   "pages": "587-602",
+   "doi": "10.1111/apa.16632",
+   "pmid": "36527301",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36527301/",
+    "https://api.crossref.org/works/10.1111/apa.16632"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Proietti2024",
+   "role": "source",
+   "authors": "Proietti J, Boylan GB, Walsh BH",
+   "title": "Regional variability in therapeutic hypothermia eligibility criteria for neonatal hypoxic-ischemic encephalopathy",
+   "journal": "Pediatr Res",
+   "year": "2024",
+   "volume": "96",
+   "issue": "5",
+   "pages": "1153-1161",
+   "doi": "10.1038/s41390-024-03184-6",
+   "pmid": "38649726",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38649726/",
+    "https://api.crossref.org/works/10.1038/s41390-024-03184-6"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "Walsh2022",
+   "role": "source",
+   "authors": "Walsh BH, El-Shibiny H, Munster C, Yang E, Inder TE, El-Dib M",
+   "title": "Differences in standardized neonatal encephalopathy exam criteria may impact therapeutic hypothermia eligibility",
+   "journal": "Pediatr Res",
+   "year": "2022",
+   "volume": "92",
+   "issue": "3",
+   "pages": "791-798",
+   "doi": "10.1038/s41390-021-01834-7",
+   "pmid": "34754094",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34754094/",
+    "https://api.crossref.org/works/10.1038/s41390-021-01834-7"
+   ],
+   "verified_date": "2026-11-11"
+  },
+  {
+   "key": "BAPM2025",
+   "role": "source",
+   "citation": "British Association of Perinatal Medicine. Therapeutic Hypothermia for Neonatal Encephalopathy: A BAPM Framework for Practice. London: BAPM; 2020 (updated 14 March 2025).",
+   "url": "https://www.bapm.org/resources/237-therapeutic-hypothermia-for-neonatal-encephalopathy",
+   "doi": null,
+   "verified_against": [
+    "https://www.bapm.org/resources/237-therapeutic-hypothermia-for-neonatal-encephalopathy"
+   ],
+   "verified_date": "2026-11-11"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-12",
+  "quotes_checked": 260,
+  "references_verified": 17,
+  "known_limitations": [
+   "The AAP 2026 clinical report (Zanelli2026) was readable only as its abstract; its detailed eligibility and exclusion criteria could not be checked",
+   "Troncoso2023 has a published corrigendum (doi:10.1111/apa.17053) that could not be read (publisher 403) and its abstract is internally inconsistent; it was dropped from the evidence",
+   "The manual's own references (CPQCC 2015 toolkit, California DHCS letter 06-1116) could not be retrieved",
+   "No retrieved source addresses the stated mechanism for avoiding overcooling or names known metabolic disorders as an exclusion",
+   "The manual writes base deficit as ≥-16 mEq/L while the sources give a positive base deficit of 16 or more; treated as a sign convention",
+   "The AHA 2025 neonatal resuscitation guideline page returned HTTP 403 and was not used",
+   "9 of 19 references were read as PubMed abstracts only"
+  ]
+ }
+}
