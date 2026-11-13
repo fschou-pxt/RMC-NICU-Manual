@@ -1,0 +1,1441 @@
+{
+ "chapter": "cardiovascular",
+ "section": "Persistent Pulmonary Hypertension of Newborn (PPHN) › Sedative/paralytic support, Inhaled nitric oxide (iNO), Transferring to a higher-level facility, Reference",
+ "anchor": "cardiovascular.html#sec-pphn",
+ "source": {
+  "file": "site/src/content/docs/cardiovascular.mdx",
+  "lines": "82-202",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-13",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 28,
+  "operational": 3,
+  "definition": 2,
+  "context": 12
+ },
+ "scope": {
+  "population": "Neonates with PPHN and hypoxic respiratory failure in a level III NICU (KP Riverside/Moreno Valley) that transfers to centers with pediatric cardiology and/or ECMO; the section names no gestational-age limit. PPHN is typically described in term and near-term infants, and the iNO evidence (label, Cochrane, trials) covers infants >34 weeks, so evidence for preterm infants (most sedation-dose trials, the preterm iNO recommendations) counts for the preterm part only and gaps are named in the summaries.",
+  "topic": "Sedation, analgesia and paralysis for ventilated infants with PPHN; inhaled nitric oxide indications, contraindications, initiation, methemoglobin monitoring, FiO2 and iNO weaning; and criteria for transfer to a center with 24-hour pediatric cardiology and/or ECMO.",
+  "basis": "Cardiovascular chapter, heading 'Persistent Pulmonary Hypertension of Newborn (PPHN)', subheadings 'Sedative/paralytic support' (line 82), 'Inhaled nitric oxide (iNO)' (line 117) and 'Transferring to a higher-level facility' (line 185), read with '## Population context' of evidence_sheet.md.",
+  "set_aside": [
+   {
+    "ref": "NMBAInfusion2011",
+    "population": "13 reports of 208 critically ill children receiving continuous neuromuscular blocking agent infusions",
+    "reason": "Mixed neonatal and pediatric review; the abstract does not report neonates separately; not used for c7."
+   },
+   {
+    "ref": "Ziesenitz2018",
+    "population": "Children (pharmacokinetic review of fentanyl and derivatives across pediatric ages)",
+    "reason": "Not neonatal-specific and does not address the fentanyl-to-morphine potency ratio; not used for c3."
+   },
+   {
+    "ref": "Bizzarro2014",
+    "population": "Infants and children with congenital heart disease and postoperative pulmonary hypertension (4 randomized trials, 210 participants); ages not stated in the abstract, no neonatal subgroup, no preoperative use; full text not retrieved",
+    "reason": "Postoperative pediatric CHD population without separately reported neonatal data; does not match the section's neonates, so not used for c13."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "- Opioids as the first line for sedation: - **Morphine** : - Bolus: 0.05-0.1 mg/kg/dose q2-4hr PRN. - Continuous drip: may start at 0.01-0.02 mg/kg/hr, increase by 0.01-0.02 mg/kg/hr. Typically, &gt;0.06 mg/kg/hr is considered a high dose. - Consider additional sedative when approaching the maximum dose.",
+   "verdict": "partly_concordant",
+   "summary": "Opioids such as morphine or fentanyl, often with midazolam, are the usual sedation for ventilated neonates with no PPHN-specific dose study [AJP2023Guideline; McPherson2021; Snoek2016]; a trial in preterm infants of 23 to 32 weeks used morphine infusions of 10 to 30 mcg/kg/h after a 100 mcg/kg loading dose [Bellu2021], an expert review gives 30 mcg/kg every 3 h or 10 mcg/kg/h as reasonable initial doses for postoperative pain and 200 mcg/kg/h as an arbitrary maximum [McPherson2021], and no retrieved source defines a high-dose threshold of 0.06 mg/kg/h.",
+   "note": "Current evidence suggests opioids are a usual first choice for sedation in ventilated neonates, without a PPHN-specific dose study [AJP2023Guideline; McPherson2021]. For postoperative pain in opioid-naïve neonates, an expert review gives 30 mcg/kg every 3 h or 10 mcg/kg/h as reasonable initial doses and lists 200 mcg/kg/h as an arbitrary maximum before opioid rotation, without defining a high-dose level [McPherson2021].",
+   "evidence": [
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Because no studies have specifically explored optimal medication or dose in PPHN management, no data exist to suggest a deviation from current unit standards.",
+     "location": "Comfort and sedation"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "In mechanically ventilated term neonates, there are no clear data to guide specific sedative/analgesic choices.",
+     "location": "Opioids, term neonates"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "Fentanyl or morphine in conjunction with midazolam achieve this desired outcome.",
+     "location": "Opioids, term neonates"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "Morphine 10 mcg/kg/h or 30 mcg/kg/dose every 3 h represent reasonable initial doses in opioid-naïve patients, with liberal bolus dosing provided as needed for breakthrough pain.",
+     "location": "Postoperative pain paragraph"
+    },
+    {
+     "ref": "Bellu2021",
+     "quote": "Morphine group (n = 449): loading dose 100 mcg/kg followed by infusion of 10, 20, or 30 mcg/kg/hour for infants of gestational ages 23 to 26, 27 to 29, and 30 to 32 weeks, respectively",
+     "location": "Characteristics of included studies, NEOPAIN"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "| Morphine | 200 mcg/kg/h | Hydromorphone (mcg/kg/hr) | Divide morphine dose by 7 and reduce by ~25% for cross tolerance |",
+     "location": "Table 5, arbitrary maximum dose"
+    },
+    {
+     "ref": "Snoek2016",
+     "quote": "Most centers use opioids such as morphine sulfate or fentanyl.",
+     "location": "Sedation and Analgesia (CDH)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "- **Fentanyl** : - Bolus: 0.5-1 mcg/kg/dose administered over 5 min with slow push q1-2hr PRN - Continuous drip: may start at 0.5 mcg/kg/hr, increase by 0.1-0.2 mcg/kg/hr to a maximum dose of 2 mcg/kg/hr. Consider additional sedative when approaching the maximum dose.",
+   "verdict": "partly_concordant",
+   "summary": "Fentanyl infusions of 0.5 to 2 mcg/kg/h were used in a trial in ventilated preterm infants of 26 to 34 weeks [Bellu2021], 0.5 mcg/kg/h is proposed for preterm neonates <32 weeks [McPherson2021], boluses for intubation premedication are given over at least 3 min to avoid chest wall rigidity [McPherson2021], one review lists 5 mcg/kg/h as an arbitrary maximum before opioid rotation [McPherson2021], and no retrieved source gives a 0.1-0.2 mcg/kg/h titration step or a q1-2 h bolus interval.",
+   "note": "Current evidence suggests fentanyl infusions of 0.5 to 2 mcg/kg/h, from a trial in ventilated preterm infants of 26 to 34 weeks, and bolus administration over at least 3 min, described for intubation premedication, to avoid chest wall rigidity [Bellu2021; McPherson2021]. One expert review lists 5 mcg/kg/h as the arbitrary maximum at which opioid rotation is considered and gives no titration step or bolus interval [McPherson2021].",
+   "evidence": [
+    {
+     "ref": "Bellu2021",
+     "quote": "Fentanyl group (n = 26): continuous infusion at 0.5 to 2 mcg/kg/hour adjusted to render the neonate sedated but arousable (according to the behavioural sedation score)",
+     "location": "Characteristics of included studies"
+    },
+    {
+     "ref": "Bellu2021",
+     "quote": "55 preterm infants (26 to 34 weeks) requiring mechanical ventilation for hyaline membrane disease",
+     "location": "Characteristics of included studies (Lago 1998), Participants"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "A recent, robust pharmacokinetic study of continuous infusion fentanyl suggests alternative dosing for preterm neonates born at <32 weeks gestational age (0.5 mcg/kg/h for the first 4 days of life and 0.75 mcg/kg/h from day of life 5–9) [60].",
+     "location": "Opioids, preterm"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "Intravenous administration must occur via a syringe pump over a minimum of 3 min to avoid chest wall rigidity [28].",
+     "location": "Premedication for intubation, analgesia"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "| Fentanyl | 5 mcg/kg/h | Morphine (mcg/kg/hr) | Multiply fentanyl dose by 10–20 and reduce by ~25% for cross tolerance |",
+     "location": "Table 5, arbitrary maximum dose"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "- Note: fentanyl is 50-100 times more potent than morphine.",
+   "verdict": "partly_concordant",
+   "summary": "A neonatal cohort study used a theoretical morphine:fentanyl ratio of 50:1 but found a ratio of 20:1 in NICU practice [Equipotent2025], and a neonatal opioid-rotation approach multiplies the fentanyl dose by 10 to 20 [McPherson2021]; no retrieved source gives 50 to 100.",
+   "note": "Current evidence suggests the theoretical morphine-to-fentanyl potency ratio is 50:1, while infusion doses used in neonatal intensive care corresponded to about 20:1 [Equipotent2025]. A neonatal opioid-rotation approach converts fentanyl to morphine by multiplying the dose by 10 to 20 [McPherson2021].",
+   "evidence": [
+    {
+     "ref": "Equipotent2025",
+     "quote": "After conversion to equipotent morphine doses using theoretical conversions ratios of 50:1 for morphine/fentanyl ratio and 500:1 for morphine/sufentanil ratio, prescribed mean maintenance doses of fentanyl and sufentanil were two times and five times higher than morphine doses, respectively. In this cohort, potency conversion ratios between the different opioids were 20:1 for morphine/fentanyl ratio",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "Multiply fentanyl dose by 10–20 and reduce by ~25% for cross tolerance",
+     "location": "Table 5, fentanyl to morphine rotation"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "- Be careful about rigid chest syndrome. - Antidote is naloxone (0.01mg/kg/dose, repeat q 2-3 min until the desired degree of reversal is achieved).",
+   "verdict": "partly_concordant",
+   "summary": "Fentanyl-induced chest wall rigidity occurs in preterm and term neonates, in 4% in one series even at 3-5 mcg/kg, and was reversed immediately by naloxone 20-40 mcg/kg [Fahnenstich2000; Pacifici2015; McPherson2021]; no retrieved source gives a 0.01 mg/kg dose or a q2-3 min repeat interval for this use.",
+   "note": "Current evidence suggests chest wall rigidity occurs in neonates even after low fentanyl doses [Fahnenstich2000; Pacifici2015]. In the one retrieved case series, naloxone 20 to 40 mcg/kg (0.02 to 0.04 mg/kg) reversed it immediately, and no repeat dosing interval was reported [Fahnenstich2000].",
+   "evidence": [
+    {
+     "ref": "Fahnenstich2000",
+     "quote": "We observed chest wall rigidity in 8 patients after low dosage of fentanyl (3-5 microg/kg body weight).",
+     "location": "Abstract, Measurements and main results"
+    },
+    {
+     "ref": "Fahnenstich2000",
+     "quote": "Naloxone (20-40 microg/kg body weight) reversed the laryngospasm and muscle rigidity immediately, allowing restitution within 1 min. In our patient population, we found fentanyl-induced chest wall rigidity in 4% of neonates after fentanyl administration.",
+     "location": "Abstract, Measurements and main results"
+    },
+    {
+     "ref": "Pacifici2015",
+     "quote": "Chest wall rigidity may occur in neonates and occasionally is associated with laryngospasm.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "Produces stiff chest with rapid administration",
+     "location": "Table 2, fentanyl clinical notes"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "- Benzodiazepine can be added for a synergistic effect: - **Midazolam** (Versed): - Bolus: 0.05 – 0.1mg/kg/dose q2-4hr PRN - Continuous drip: may start at 0.01-0.02 mg/kg/hr, increase by 0.01-0.02 mg/kg/hr until desired degree of sedation is reached. Typically, &gt;0.06 mg/kg/hr is considered a high dose.",
+   "verdict": "partly_concordant",
+   "summary": "An expert review describes midazolam with an opioid as a multimodal option in ventilated term neonates and a PPHN guideline unit uses fentanyl with midazolam [McPherson2021; AJP2023Guideline], trials in preterm infants used a 0.2 mg/kg loading dose and 0.02-0.06 mg/kg/h infusions by gestational age [Romantsik2025], the Cochrane review rates the evidence as very uncertain and raises concerns about midazolam in neonates [Romantsik2025], and ELSO advises minimizing benzodiazepines in neonates on ECMO [ELSO2020]; no retrieved source gives a 0.05-0.1 mg/kg q2-4 h bolus or a high-dose threshold.",
+   "note": "Current evidence suggests midazolam with an opioid is one multimodal option for ventilated neonates [McPherson2021], but a Cochrane review rates its benefits and harms as very uncertain and raises concerns about its use in neonates [Romantsik2025]. Trials in preterm infants used infusions of 0.02 to 0.06 mg/kg/h after a 0.2 mg/kg loading dose; no retrieved source gives term infusion or intermittent bolus doses [Romantsik2025].",
+   "evidence": [
+    {
+     "ref": "McPherson2021",
+     "quote": "A multimodal approach has the potential to reduce the dosage of any individual agent and mitigate the overall risk of adverse effects [69]. Fentanyl or morphine in conjunction with midazolam achieve this desired outcome.",
+     "location": "Opioids, term neonates"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Our unit routinely utilizes fentanyl and midazolam; however, dexmedetomidine is increasingly being incorporated into our sedation protocols.",
+     "location": "Comfort and sedation"
+    },
+    {
+     "ref": "Romantsik2025",
+     "quote": "Midazolam hydrochloride (LD: 0.2 mg/kg in 10% dextrose, MD: 0.02 mg/kg/h for GA 24–26 weeks, 0.04 mg/kg/h for GA 27–29 weeks, 0.06 mg/kg/h for GA 30–33 weeks)",
+     "location": "Characteristics of included studies"
+    },
+    {
+     "ref": "Romantsik2025",
+     "quote": "The evidence is very uncertain on the benefits and harms of midazolam – compared with placebo, other pharmacological interventions, and non‐pharmacological interventions – for sedation of newborn infants in neonatal intensive care units. No studies reported sedation, analgesia, or long‐term neurodevelopmental outcomes. This review raises concerns about the use of midazolam in neonates.",
+     "location": "Authors' conclusions"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "| Midazolam | – Decreased pain scores during endotracheal suction | – Increased severe IVH, PVL, or death– Hypotension– Myoclonus– Frequent delirium– Tachyphylaxis |",
+     "location": "Table 3, preterm neonates"
+    },
+    {
+     "ref": "ELSO2020",
+     "quote": "Given concern for adverse neurologic effects, benzodiazepine use should be minimized. Dexmedetomidine may be considered as a sedation adjunct.",
+     "location": "Section 4 Sedation (neonates on ECMO)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "- If administered as a drip, the dose may need to be increased q 2-3days due to tachyphylaxis effect.",
+   "verdict": "partly_concordant",
+   "summary": "Tolerance (tachyphylaxis) to midazolam and opioids occurs in neonates and raises the dosing requirement, often without improved clinical efficacy [McPherson2021]; no retrieved source gives an interval for dose increases.",
+   "note": "Current evidence suggests tolerance raises neonatal dosing requirements, often without improved clinical efficacy, and the retrieved review gives no interval at which doses are expected to rise [McPherson2021].",
+   "evidence": [
+    {
+     "ref": "McPherson2021",
+     "quote": "Drug tolerance, or tachyphylaxis, increases the neonate’s dosing requirement often without improved clinical efficacy [74]. A limited number of strategies exist to combat tachyphylaxis in neonates.",
+     "location": "Addressing tolerance"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "Tachyphylaxis",
+     "location": "Table 3, midazolam disadvantages"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "- Paralytics can be added with a goal of reducing oxygen consumption by the muscle tissue, because of decreased metabolic demand. - **Vecuronium** : - Bolus: 0.1 mg/kg/dose. - Continuous drip: 0.05-0.1 mg/kg/hr.",
+   "verdict": "discordant",
+   "summary": "PPHN guidance and reviews accept that paralysis may lower systemic oxygen demand but advise against routine use because it may cause atelectasis and ventilation-perfusion mismatch and has been associated with increased mortality, allowing short-term use for ventilator synchrony and oxygenation [AJP2023Guideline; Lakshminrusimha2015; Singh2021; Snoek2016]; a Cochrane review found no randomized data in term infants and does not recommend routine neuromuscular blockade [Cools2005]; no retrieved source gives a neonatal vecuronium dose.",
+   "note": "Current evidence suggests that, although paralysis may lower systemic oxygen demand, it is not routinely recommended in PPHN because it may cause atelectasis and ventilation-perfusion mismatch and has been associated with increased mortality, with short-term use considered only to improve ventilator synchrony and oxygenation [AJP2023Guideline; Lakshminrusimha2015; Singh2021]. There are no randomized data in term infants, and no retrieved source gives a neonatal vecuronium dose [Cools2005].",
+   "evidence": [
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "While pharmacologic paralysis may decrease systemic oxygen demand, this strategy may cause atelectasis of dependent lung regions and exacerbate ventilation-perfusion mismatch,60 and its use in the treatment of PPHN has been associated with increased mortality.2 While not routinely recommended, short-term muscle relaxation may be considered when necessary to improve ventilator synchrony and oxygenation, while escalating or transitioning to alternate therapies.",
+     "location": "Comfort and sedation"
+    },
+    {
+     "ref": "Lakshminrusimha2015",
+     "quote": "Paralysis should be avoided if possible because it has been associated with increased mortality.",
+     "location": "Management, supportive care"
+    },
+    {
+     "ref": "Singh2021",
+     "quote": "Paralysis should be avoided if possible because it has been associated with increased mortality (5).",
+     "location": "General supportive management"
+    },
+    {
+     "ref": "Snoek2016",
+     "quote": "Although there is no specific evidence in infants with CDH, neuromuscular blockade is associated with side effects such as hypoxemia – and thus should be avoided.",
+     "location": "Sedation and Analgesia (CDH)"
+    },
+    {
+     "ref": "Cools2005",
+     "quote": "No data are available from randomised controlled trials about the efficacy or adverse effects of neuromuscular paralysis in term ventilated newborn infants, or about the effects of neuromuscular blocking agents other than pancuronium.",
+     "location": "Authors' conclusions"
+    },
+    {
+     "ref": "Cools2005",
+     "quote": "The routine use of pancuronium or any other neuromuscular blocking agent in ventilated newborn infants cannot be recommended based on current evidence.",
+     "location": "Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "- Assessment of the depth of paralysis using N-PASS: Goal score: mostly -1 and occasionally 0 (too deep if -2)",
+   "verdict": "partly_concordant",
+   "summary": "The N-PASS is validated for pain/agitation and sedation in ventilated and postoperative infants of 23 weeks' gestation and above, and sedation titration to a validated scale is recommended [Hummel2008; Morgan2020; McPherson2021; Snoek2016]; no retrieved source validates it for the depth of neuromuscular paralysis or sets a target score of -1.",
+   "note": "Current evidence suggests the N-PASS is validated for pain/agitation and sedation in ventilated and postoperative infants, with no validation for the depth of neuromuscular paralysis or a target score, and that sedation is titrated to sedation-scale scores [Hummel2008; Morgan2020; McPherson2021].",
+   "evidence": [
+    {
+     "ref": "Hummel2008",
+     "quote": "This research provides beginning evidence that the N-PASS is a valid and reliable tool for assessing pain/agitation and sedation in ventilated and/or postoperative infants 0 to 100 days of age, and 23 weeks gestation and above.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Morgan2020",
+     "quote": "The Neonatal Pain, Agitation, and Sedation Scale (N-PASS) is recommended by the American Academy of Pediatrics to measure neonatal pain and sedation.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "McPherson2021",
+     "quote": "Regardless of the specific cocktail, titration should be based on sedation scale scores and the duration of therapy should be limited to the duration of acute lung disease.",
+     "location": "Opioids"
+    },
+    {
+     "ref": "Snoek2016",
+     "quote": "Infants should be sedated and be monitored using validated analgesia and sedation scoring systems (grade of recommendation = D).",
+     "location": "Recommendations, sedation (CDH)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "iNO, in conjunction with ventilatory support and other appropriate agents, is indicated for the treatment of hypoxic respiratory failure associated with clinical suspicion or echocardiographic evidence of pulmonary hypertension when FiO<sub>2</sub> &gt;&nbsp;0.8 for &gt;&nbsp;1 hour, where it improves oxygenation, reduces the need for extracorporeal membrane oxygenation (ECMO), and decreases free radical tissue toxicity. The patients must meet the following criteria:",
+   "verdict": "partly_concordant",
+   "summary": "iNO is labeled for neonates >34 weeks with hypoxic respiratory failure and clinical or echocardiographic pulmonary hypertension to improve oxygenation and reduce ECMO, and the Cochrane review confirms these effects without a mortality effect [INOmaxLabel2025; Barrington2017]; the Canadian Paediatric Society starts iNO at OI >15 to 20 or PaO2 <100 mmHg in 100% oxygen and does not recommend routine use in preterm infants [Mitra2023]; no retrieved source states that iNO decreases free radical tissue toxicity, and a PPHN guideline instead notes that nitric oxide combines with oxygen free radicals to form peroxynitrite [AJP2023Guideline].",
+   "note": "Current evidence suggests iNO improves oxygenation and reduces ECMO use in infants >34 weeks without changing mortality, and that it is started at OI >15 to 20 or PaO2 <100 mmHg in 100% oxygen [INOmaxLabel2025; Barrington2017; Mitra2023]. In preterm infants it is advised only as rescue in selected cases [Mitra2023]. No retrieved source reports reduced free radical toxicity; one guideline notes nitric oxide combines with oxygen free radicals to form peroxynitrite [AJP2023Guideline].",
+   "evidence": [
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "INOmax ® is indicated to improve oxygenation and reduce the need for extracorporeal membrane oxygenation in term and near-term (>34 weeks gestation) neonates with hypoxic respiratory failure associated with clinical or echocardiographic evidence of pulmonary hypertension in conjunction with ventilatory support and other appropriate agents.",
+     "location": "1 Indications and Usage"
+    },
+    {
+     "ref": "Barrington2017",
+     "quote": "This reduction was due to a reduction in use of ECMO (with number needed to treat for an additional beneficial outcome (NNTB) of 5.3); mortality was not affected. Oxygenation was improved in approximately 50% of infants receiving iNO.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "Recommendation: Use of iNO is recommended in late preterm or term infants with HRF (OI >15 to 20 or PaO 2 <100 mmHg in 100% oxygen) despite implementation of management strategies to optimize oxygenation and ventilation.",
+     "location": "Indications for use, Recommendation"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "Recommendation: Routine iNO use in preterm infants on respiratory support is not recommended. iNO may be considered as a rescue modality in preterm infants with early-onset refractory HRF when associated with PROM or oligohydramnios.",
+     "location": "Use in preterm infants, Recommendation"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "For neonates receiving nitric oxide (iNO) therapy, hyperoxia may be particularly problematic, as oxygen free radicals combine with nitric oxide to generate peroxynitrite, a metabolite of NO that has been implicated in pulmonary vasoconstriction and RV dysfunction.34",
+     "location": "Pre-ductal saturation targeting"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "- Diagnostic Categories: **reversible disease process** - Persistent pulmonary hypertension of the newborn (PPHN) - Sepsis or pneumonia - Non-immune hydrops - Asphyxia at birth",
+   "verdict": "concordant",
+   "summary": "PPHN secondary to pneumonia, sepsis and perinatal asphyxia/HIE is a recognized etiology group with normally developed pulmonary vasculature that is more likely to respond to vasodilators, and iNO efficacy was independent of the primary pulmonary diagnosis and of echocardiographic PPHN in trials [AJP2023Guideline; Clark2000; Barrington2017]; no retrieved source addresses non-immune hydrops.",
+   "evidence": [
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Maladaptation of normal pulmonary vasculature (normal fetal development, persistent pulmonary vasoconstriction) Pulmonary Meconium Aspiration Syndrome (MAS) Congenital/neonatal pneumonia, sepsis",
+     "location": "Table 1"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Perinatal asphyxia/HIE (and associated therapeutic hypothermia) Sepsis",
+     "location": "Table 1"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Clinically, the importance of considering the underlying etiology of PPHN is in anticipating the expected responsiveness to pulmonary hypertension therapies: a neonate with normally-developed pulmonary vasculature is more likely to respond to pulmonary vasodilator therapies than is a baby with elevated PVR associated with remodeled or maldeveloped pulmonary vasculature associated with impaired vasodilation.",
+     "location": "Background"
+    },
+    {
+     "ref": "Clark2000",
+     "quote": "The efficacy of nitric oxide was independent of the base-line oxygenation index and the primary pulmonary diagnosis.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Barrington2017",
+     "quote": "Whether infants had clear echocardiographic evidence of persistent pulmonary hypertension of the newborn (PPHN) did not appear to affect response to iNO.",
+     "location": "Abstract, Main results"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "- Congenital diaphragmatic hernia (CDH) with echocardiographic evidence of normal LV function (iNO use should be guided by a cardiologist)",
+   "verdict": "partly_concordant",
+   "summary": "In CDH, randomized trials and the Cochrane review show no improvement with iNO [Barrington2017; NINOS1997CDH], while guidance allows a trial only with supra-systemic pulmonary hypertension and adequate LV function, stopping promptly without improvement, or as a bridge to ECMO [Mitra2023; Snoek2016; Hilgendorff2016]; no retrieved source addresses cardiologist guidance.",
+   "note": "Current evidence suggests iNO has not improved outcomes in CDH in randomized trials [Barrington2017; NINOS1997CDH]. Guidance allows only a trial of iNO in CDH with supra-systemic pulmonary hypertension and adequate LV function, stopped promptly without improvement, or as a bridge to ECMO [Mitra2023; Hilgendorff2016].",
+   "evidence": [
+    {
+     "ref": "Barrington2017",
+     "quote": "Outcomes of infants with diaphragmatic hernia were not improved; outcomes were slightly, but not significantly, worse with iNO (moderate‐quality evidence).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "NINOS1997CDH",
+     "quote": "Death at <120 days of age or the need for ECMO occurred in 82% of control infants compared with 96% of INO infants (ns).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "Recommendation: In infants with CDH and HRF despite ­optimal lung recruitment and with echocardiographic evidence of supra-systemic PH and adequate LV function, a trial of iNO may be considered. In the absence of appreciable echocardiographic or clinical improvement, iNO therapy should be promptly discontinued.",
+     "location": "Use in CDH, Recommendation"
+    },
+    {
+     "ref": "Snoek2016",
+     "quote": "iNO administration for at least 1 h in a dose of 10–20 ppm should be considered if there is evidence of extrapulmonary right-to-left shunting and the oxygenation index is above 20 and/or the saturation difference is more than 10% (grade of recommendation = D).",
+     "location": "Pulmonary hypertension, Recommendations"
+    },
+    {
+     "ref": "Hilgendorff2016",
+     "quote": "In patients with CDH, iNO may be considered for bridging to ECMO (oxygenation index>20 or saturation differences >10%; oxygenation index (OI): FiO2%×MAP/pO2) although no beneﬁcial effects could be shown for this patient cohort.",
+     "location": "Pharmacological and ECMO treatment for PPHN"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "- Pulmonary hypoplasia (may not always respond to iNO, use with caution, discontinue promptly if no response)",
+   "verdict": "concordant",
+   "summary": "Maldeveloped pulmonary vasculature, as in pulmonary hypoplasia, may make vasodilator therapies ineffective [AJP2023Guideline], and iNO is discontinued if there is no clinical response after 30 minutes [Mitra2023]; one cohort in extremely preterm infants with pulmonary hypoplasia and PPHN suggested early iNO may slightly improve survival [Mitra2023].",
+   "evidence": [
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Maldevelopment of pulmonary vasculature *may result in “ fixed ” pulmonary vasoconstriction rather than “reactive” pulmonary vasculature, making vasodilator therapies ineffective Pulmonary hypoplasia Congenital diaphragmatic hernia (CDH) Potter’s Sequence",
+     "location": "Table 1"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "If after 30 minutes there is no clinical response, iNO should be discontinued.",
+     "location": "Dosing"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "A recent cohort study showed that early iNO treatment may slightly improve survival among extremely preterm neonates with pulmonary hypoplasia and PPHN (hazard ratio 0.67; 95% CI, 0.45 to 1.01) ( 25 ).",
+     "location": "Use in preterm infants"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "- Treatable congenital heart disease (iNO use should be guided by a cardiologist)",
+   "verdict": "insufficient",
+   "summary": "Retrieved neonatal sources do not address iNO as therapy for congenital heart disease: trials excluded structural heart disease, guidance requires excluding congenital heart disease with ductal-dependent systemic blood flow before starting iNO, and the label contraindicates iNO in neonates dependent on right-to-left shunting [NINOS1997; Mitra2023; INOmaxLabel2025].",
+   "evidence": [
+    {
+     "ref": "NINOS1997",
+     "quote": "Infants born after a gestation of > or =34 weeks who were 14 days old or less, had no structural heart disease, and required assisted ventilation and whose oxygenation index was 25 or higher on two measurements were eligible for the study.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "Echocardiographic confirmation of normal left ventricular function and absence of congenital heart disease characterized by ductal-dependent systemic blood flow before initiating iNO are recommended.",
+     "location": "Indications for use, Recommendation"
+    },
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "INOmax is contraindicated in neonates dependent on right-to-left shunting of blood.",
+     "location": "4 Contraindications"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "*Note: iNO should not be administered to an infant with a chronic underlying pathology that may qualify him/her for an iNO trial.*",
+   "verdict": "insufficient",
+   "summary": "No retrieved source addresses withholding iNO for chronic underlying pathology as worded; the only retrieved statement on a chronic condition allows rescue iNO in preterm infants with BPD-associated pulmonary hypertension when other strategies fail, stopped promptly without response [Mitra2023].",
+   "evidence": [
+    {
+     "ref": "Mitra2023",
+     "quote": "Recommendation: In preterm infants with HRF or severe RV failure in the context of BPD-PH, rescue therapy with iNO may be considered if other respiratory management strategies, such as optimized ventilator support or postnatal corticosteroids (or both), have failed to resolve the hypoxemic crisis or RV failure. When there is no clinical response following initiation of iNO, therapy should be promptly discontinued.",
+     "location": "Use in preterm infants with BPD-PH"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "- One of the following values: - Alveolar-arterial difference of oxygen (AaDO<sub>2</sub>) &gt;&nbsp;599 torr by two arterial blood gases (ABG) 30 minutes apart. - FiO<sub>2</sub> &gt;&nbsp;0.8 for &gt;&nbsp;1 hr while receiving invasive mechanical ventilation. - Oxygenation index (OI) &gt;&nbsp;25 may be used to guide iNO initiation, but its cut-off value should not be used as the only information for decision-making. - MAP &gt;&nbsp;15 cmH<sub>2</sub>O",
+   "verdict": "partly_concordant",
+   "summary": "Guidelines base iNO initiation on OI >25 or PaO2 <100 mmHg in FiO2 1.0 (AHA/ATS and EPPVDN, Class I) or on OI >15 to 20 (Canadian Paediatric Society) [Hilgendorff2016; AJP2023Guideline; Mitra2023], earlier initiation at OI 15-25 improved oxygenation without reducing ECMO or death [Konduri2004; Barrington2017], trials used A-aDO2 as one severity measure [Barrington2017], and no current guideline uses A-aDO2 >599 torr, FiO2 >0.8 for >1 h or MAP >15 cmH2O as start criteria; a MAP >15 cmH2O value appears only as an ECMO criterion on high-frequency oscillation [Hilgendorff2016].",
+   "note": "Current evidence suggests guidelines start iNO at OI >25 or PaO2 <100 mmHg in 100% oxygen, or at OI >15 to 20 in the Canadian statement [Hilgendorff2016; AJP2023Guideline; Mitra2023]. No current guideline uses an A-aDO2, FiO2 or mean airway pressure cut-off alone to start iNO; a mean airway pressure >15 cmH2O appears only among ECMO criteria [Hilgendorff2016].",
+   "evidence": [
+    {
+     "ref": "Hilgendorff2016",
+     "quote": "iNO is indicated for treatment of PPHN in mechanically ventilated newborns to improve oxygenation and to reduce the need for ECMO (a) if PaO2 is less than 100 mm Hg (while receiving 100% oxygen), or (b) if the oxygenation index exceeds 25",
+     "location": "Table of recommendations, class I A"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "iNO is indicated to reduce the need for ECMO for PPHN with OI >25 (Class I, LOE A)",
+     "location": "Table 4, Nitric Oxide row (consensus statements of AHA/ATS and EPPVDN)"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "Recommendation: Use of iNO is recommended in late preterm or term infants with HRF (OI >15 to 20 or PaO 2 <100 mmHg in 100% oxygen) despite implementation of management strategies to optimize oxygenation and ventilation.",
+     "location": "Indications for use, Recommendation"
+    },
+    {
+     "ref": "Konduri2004",
+     "quote": "iNO improves oxygenation but does not reduce the incidence of ECMO/mortality when initiated at an OI of 15 to 25 compared with initiation at >25 in term and near-term neonates with respiratory failure.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Barrington2017",
+     "quote": "Six trials enrolled infants with moderate severity of illness scores (oxygenation index (OI) or alveolar‐arterial oxygen difference (A‐aDO2)) and randomised them to immediate iNO treatment or iNO treatment only after deterioration to more severe criteria",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Hilgendorff2016",
+     "quote": "Preductal SpO2 <85% despite peak inspiratory pressure >28 cmH2O (or mean airway pressure >15 cmH2O with high frequency oscillation),",
+     "location": "ECMO criteria list"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "Any of the following: - iNO should not be used in the treatment of neonates known to be dependent on right-to-left shunting (present in many forms of congenital cardiac disease). - Severe left ventricular dysfunction. - Non-pulmonary terminal illness. - Elevated MET-Hgb to &gt;&nbsp;10%.",
+   "verdict": "partly_concordant",
+   "summary": "Dependence on right-to-left shunting is the labeled contraindication [INOmaxLabel2025], LV dysfunction is a labeled warning and a review-level contraindication when accompanied by raised left atrial pressure [INOmaxLabel2025; Lakshminrusimha2015; Singh2021], methemoglobin >7% prompted dose reduction or discontinuation in clinical studies [INOmaxLabel2025], and no retrieved source addresses non-pulmonary terminal illness.",
+   "note": "Current evidence suggests dependence on right-to-left shunting is the only labeled contraindication; LV dysfunction is a labeled warning and is treated as a contraindication in reviews when left atrial pressure is raised [INOmaxLabel2025; Lakshminrusimha2015; Singh2021]. In clinical studies, methemoglobin >7% prompted dose reduction or discontinuation [INOmaxLabel2025].",
+   "evidence": [
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "INOmax is contraindicated in neonates dependent on right-to-left shunting of blood.",
+     "location": "4 Contraindications"
+    },
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "Patients with left ventricular dysfunction treated with INOmax may experience pulmonary edema, increased pulmonary capillary wedge pressure, worsening of left ventricular dysfunction, systemic hypotension, bradycardia and cardiac arrest. Discontinue INOmax while providing symptomatic care.",
+     "location": "5.4 Heart Failure"
+    },
+    {
+     "ref": "Lakshminrusimha2015",
+     "quote": "For example, if left ventricular dysfunction is associated with high left atrial pressures and a left-to-right shunt at the level of the foramen ovale in the presence of a right-to-left shunt at the ductus arteriosus (Fig 4), iNO is contraindicated because it may precipitate pulmonary edema and respiratory deterioration.",
+     "location": "Management, vasodilators"
+    },
+    {
+     "ref": "Singh2021",
+     "quote": "It may be used in infants where iNO is contraindicated, such as in the presence of LV dysfunction and evidence pulmonary venous hypertension from raised left atrial pressure or in iNO non-responders (33, 36).",
+     "location": "Milrinone"
+    },
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "In clinical studies, NO2 levels >3 ppm or methemoglobin levels >7% were treated by reducing the dose of, or discontinuing, INOmax.",
+     "location": "10 Overdosage"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "- Start iNO at 20 ppm. iNO can be used in conjunction with various invasive modes of mechanical ventilation.",
+   "verdict": "concordant",
+   "summary": "20 ppm is the labeled and guideline starting dose [INOmaxLabel2025; Barrington2017; Mitra2023; Hilgendorff2016], the label does not recommend doses above 20 ppm [INOmaxLabel2025], and iNO is used with conventional ventilation and HFOV, which augments the iNO response in parenchymal lung disease [AJP2023Guideline].",
+   "evidence": [
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "The recommended dose of INOmax is 20 ppm. Maintain treatment up to 14 days or until the underlying oxygen desaturation has resolved and the neonate is ready to be weaned from INOmax therapy. Doses greater than 20 ppm are not recommended [see Warnings and Precautions (5.2)].",
+     "location": "2.1 Dosage"
+    },
+    {
+     "ref": "Barrington2017",
+     "quote": "Inhaled nitric oxide is effective at an initial concentration of 20 ppm for term and near‐term infants with hypoxic respiratory failure who do not have a diaphragmatic hernia.",
+     "location": "Authors' conclusions"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "iNO should be initiated at 20 ppm in near-term and term infants ( 2 , 9 ).",
+     "location": "Dosing"
+    },
+    {
+     "ref": "Hilgendorff2016",
+     "quote": "Usual concentrations of iNO range from 5 to 20 ppm to treat PPHN, with the typical starting dose being 20 ppm.",
+     "location": "Pharmacological treatment for PPHN"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Respiratory distress syndrome (RDS), congenital pneumonia or meconium aspiration syndrome (MAS): HFOV ventilation decreases need for ECMO and augments iNO response more effectively than does conventional ventilation19-22",
+     "location": "Ventilation"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "- A response should be seen within one hour of starting iNO and is defined as tolerating FiO<sub>2</sub> to &lt;&nbsp;0.8 with SpO<sub>2</sub> ≥&nbsp;95% with a pre- and post-ductal SpO<sub>2</sub> difference &lt;&nbsp;5. - A response may also be noted via the following: an increase in the SpO<sub>2</sub> by &gt;&nbsp;5%, pre- and post-ductal saturations approximating one another, or increasing PaO<sub>2</sub>.",
+   "verdict": "partly_concordant",
+   "summary": "The response to iNO is expected within 30 minutes, with OI falling and PaO2 rising within 30-60 minutes in trials [Mitra2023; Barrington2017], response is defined in reviews by a rise in PaO2/FiO2 of 20 mmHg or more [Lakshminrusimha2015] and in CDH by narrowing of the pre-postductal saturation difference or a PaO2 rise of 10-20% [Snoek2016], and pre-ductal SpO2 targets are 92-97% or 91-95% [AJP2023Guideline; Hilgendorff2016]; no retrieved source defines response as FiO2 <0.8 with SpO2 ≥95%.",
+   "note": "Current evidence suggests a response to iNO is expected within 30 minutes and is defined by a rise in PaO2 or PaO2/FiO2, a fall in OI, or a narrower pre-postductal difference [Mitra2023; Barrington2017; Lakshminrusimha2015; Snoek2016]. No retrieved source defines response by an FiO2 or SpO2 level, and guideline pre-ductal SpO2 targets are 92-97% or 91-95% [AJP2023Guideline; Hilgendorff2016].",
+   "evidence": [
+    {
+     "ref": "Mitra2023",
+     "quote": "The expected clinical response (improved oxygenation, cardio-respiratory stability), is rapid, occurring in <30 minutes ( 2 , 9 ).",
+     "location": "Dosing"
+    },
+    {
+     "ref": "Barrington2017",
+     "quote": "The OI was decreased by a (weighted) mean of 15.1 within 30 to 60 minutes after the start of therapy, and partial pressure of arterial oxygen (PaO2) was increased by a mean of 53 mmHg.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Lakshminrusimha2015",
+     "quote": "A complete response to iNO is defined as an increase in Pao2/FIO2 ratio of 20 mm Hg or more (20-20-20 rule for initiation of iNO).",
+     "location": "Inhaled nitric oxide"
+    },
+    {
+     "ref": "Snoek2016",
+     "quote": "iNO responders are defined as follows: a decline of 10–20% in the pre-postductal saturation difference, or an increase of 10–20% of PaO2, or improvement in hemodynamic parameters meaning a 10% increase in mean blood pressure, or a decrease in lactate levels (grade of recommendation = D).",
+     "location": "Pulmonary hypertension, Recommendations (CDH)"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Target pre-ductal saturations between 92 and 97%.",
+     "location": "Pre-ductal saturation targeting"
+    },
+    {
+     "ref": "Hilgendorff2016",
+     "quote": "For the treatment of PH in the NICU, the term or preterm newborn infant should receive oxygen, ventilatory support and/or surfactant if needed to achieve a preductal SpO2 between 91% and 95% when PH is suspected or established",
+     "location": "Table of recommendations, class I A"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "manual_text": "- If there is a failure to respond to iNO therapy, therapy should be discontinued within 1 hr of initiating to avoid developing dependence.",
+   "verdict": "partly_concordant",
+   "summary": "Guidance stops iNO in nonresponders, after 30 minutes in the Canadian statement [Mitra2023; Snoek2016], and continued use can cause dependence [Singh2021], but in a trial withdrawal from treatment failures raised OI by 42%, and the label and a transport review caution against abrupt discontinuation, which can cause severe hypoxemia before transport [Davidson1999; INOmaxLabel2025; Gien2020].",
+   "note": "Current evidence suggests iNO is stopped in nonresponders, after 30 minutes in the Canadian statement [Mitra2023; Snoek2016], and continued use may cause dependence [Singh2021]. Withdrawal can still cause marked deterioration in infants who did not respond, so abrupt discontinuation is cautioned against, especially when ECMO is not available or before transport [Davidson1999; Gien2020; INOmaxLabel2025].",
+   "evidence": [
+    {
+     "ref": "Mitra2023",
+     "quote": "If after 30 minutes there is no clinical response, iNO should be discontinued.",
+     "location": "Dosing"
+    },
+    {
+     "ref": "Singh2021",
+     "quote": "Continuing iNO in infants unresponsive to iNO or failure to wean iNO can potentially lead to prolonged dependence on iNO due to suppression of endogenous eNOS (70).",
+     "location": "Inhaled nitric oxide, weaning"
+    },
+    {
+     "ref": "Snoek2016",
+     "quote": "In nonresponders iNO should be stopped.",
+     "location": "Recommendations (CDH)"
+    },
+    {
+     "ref": "Davidson1999",
+     "quote": "For infants classified as treatment failures (mean duration of therapy = 10 hours), no change in OI occurred for the placebo group (-13 +/- 36%, OI of 31 +/- 11 after the withdrawal process); however a 42 +/- 101% increase in OI to 46 +/- 21 occurred for the pooled nitric oxide doses.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Davidson1999",
+     "quote": "For infants failing treatment, discontinuation of I-NO could pose a life-threatening reduction in oxygenation should extracorporeal membrane oxygenation not be readily available or I-NO cannot be continued on transport.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Gien2020",
+     "quote": "Abrupt discontinuation of iNO therapy before transport in patients who have had little apparent clinical benefit can be harmful because of acute deterioration with severe hypoxemia.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "Avoid abrupt discontinuation of INOmax [see Warnings and Precautions (5.1)].",
+     "location": "2.2 Weaning and Discontinuation"
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "manual_text": "- Continue iNO at 20 ppm until FiO<sub>2</sub> is at 0.4-0.6 (see weaning iNO below).",
+   "verdict": "practice_varies",
+   "summary": "Expert reviews and one trial begin weaning iNO once FiO2 is below 0.5-0.6 [Lakshminrusimha2015; Singh2021; Aly1997], the Canadian Paediatric Society weans by 50% once OI is ≤10 rather than at an FiO2 level [Mitra2023], and one trial reduced to 5 ppm after at most 24 hours [Clark2000]; the manual follows the FiO2-based option.",
+   "evidence": [
+    {
+     "ref": "Lakshminrusimha2015",
+     "quote": "If there is oxygenation response, inspired oxygen concentration is first weaned below 60%, and then iNO is weaned only if PaO2 can be maintained at 60 mm Hg or higher (or preductal oxygen saturation as measured by pulse oximetry ≥90%) for 60 minutes (60-60-60 rule of weaning iNO).",
+     "location": "Inhaled nitric oxide, weaning"
+    },
+    {
+     "ref": "Singh2021",
+     "quote": "If there is good response to iNO, weaning should start 30 minutes after initiation, if inspired oxygen concentration is below 60%, and then iNO is weaned only if PaO2 can be maintained at 60 mm Hg or higher (or preductal oxygen saturation as measured by pulse oximetry >90%) (30-60-90 rule of weaning iNO) (5).",
+     "location": "Inhaled nitric oxide, weaning"
+    },
+    {
+     "ref": "Aly1997",
+     "quote": "Weaning from inhaled nitric oxide in 5 ppm decrements was initiated once the FIO2 requirement was less than 0.5.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "After clinical response, iNO may be weaned by 50%, provided the OI remains at ≤10, pre-ductal SpO 2 does not decrease by ≥5%, and/or FiO 2 does not increase by ≥10% ( 4 , 14 ).",
+     "location": "Weaning"
+    },
+    {
+     "ref": "Clark2000",
+     "quote": "The neonates who received nitric oxide were treated with 20 ppm for a maximum of 24 hours, followed by 5 ppm for no more than 96 hours.",
+     "location": "Abstract, Methods"
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "manual_text": "- Samples for methemoglobin (MET-Hgb) will be recorded 4 hours after initiation of treatment. Repeat MET-Hgb with each arterial blood gas: - If the MET-Hgb levels are above 5% or rising with each measurement, contact the physician. - If the MET-Hgb level exceeds 10% by volume, the attending physician may discontinue iNO therapy or elect to treat with methylene blue.",
+   "verdict": "partly_concordant",
+   "summary": "The label advises a first methemoglobin level within 4-8 hours and periodically thereafter [INOmaxLabel2025], reviews check at 2 and 8 hours then daily [Lakshminrusimha2015; Singh2021], levels >7% were treated by reducing or stopping iNO in clinical studies [INOmaxLabel2025; Davidson1998], levels >2.5% may contribute to toxicity [Mitra2023], and methylene blue is for methemoglobinemia that does not resolve after dose reduction or discontinuation [INOmaxLabel2025].",
+   "note": "Current evidence suggests a first methemoglobin level within 4 to 8 hours and periodic checks thereafter [INOmaxLabel2025], or levels at 2 and 8 hours and then daily [Lakshminrusimha2015]. In clinical studies, levels >7% were managed by reducing or stopping iNO, and methylene blue is reserved for methemoglobinemia that persists after dose reduction or discontinuation [INOmaxLabel2025]. Levels >2.5% may contribute to toxicity [Mitra2023].",
+   "evidence": [
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "Measure methemoglobin within 4-8 hours after initiation of treatment with INOmax and periodically throughout treatment [see Warnings and Precautions (5.2)]",
+     "location": "2.2 Administration"
+    },
+    {
+     "ref": "Lakshminrusimha2015",
+     "quote": "Methemoglobin levels are monitored at 2 hours, 8 hours after initiation of iNO, and then once a day for the duration of iNO therapy.",
+     "location": "Inhaled nitric oxide"
+    },
+    {
+     "ref": "Singh2021",
+     "quote": "Methemoglobin levels should be monitored regularly - at 2 hours, 8 hours after initiation of iNO, and then once a day for the duration of iNO therapy (5), although with most modern blood gas analyses it is almost always available.",
+     "location": "Inhaled nitric oxide"
+    },
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "In clinical studies, NO2 levels >3 ppm or methemoglobin levels >7% were treated by reducing the dose of, or discontinuing, INOmax.",
+     "location": "10 Overdosage"
+    },
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "Methemoglobinemia that does not resolve after reduction or discontinuation of therapy can be treated with intravenous vitamin C, intravenous methylene blue, or blood transfusion, based upon the clinical situation.",
+     "location": "10 Overdosage"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "Potential toxicities include: NO 2 (causing pulmonary cytotoxicity) and methemoglobin production (levels >2.5% may contribute to toxicity), decreased platelet aggregation, increased risk of bleeding, and surfactant dysfunction ( 2 , 17 ).",
+     "location": "Safety considerations"
+    },
+    {
+     "ref": "Davidson1998",
+     "quote": "Elevated methemoglobin (>7%) and nitrogen dioxide (NO2) (>3 ppm) were observed only in the 80 ppm NO group",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "manual_text": "- While on iNO, wean FiO<sub>2</sub> by 1-5% every 1-2 hours to a minimum of 0.4-0.6 while maintaining pre-ductal saturations of ≥&nbsp;95% and post-ductal SpO<sub>2</sub> of &gt;&nbsp;90%.",
+   "verdict": "partly_concordant",
+   "summary": "Guideline pre-ductal SpO2 targets are 92-97% (a PPHN guideline) or 91-95% with avoidance of >97% (EPPVDN), with active FiO2 weaning above the range and avoidance of rapid weans [AJP2023Guideline; Hilgendorff2016], and reviews wean FiO2 below 60% before iNO [Lakshminrusimha2015]; no retrieved source gives a 1-5% every 1-2 h FiO2 step or a post-ductal SpO2 target.",
+   "note": "Current evidence suggests pre-ductal SpO2 targets of 92-97% or 91-95%, with hyperoxia above 97% avoided [AJP2023Guideline; Hilgendorff2016]. FiO2 is weaned below 60% before iNO, avoiding rapid weans, and neither source gives an FiO2 step size or a post-ductal target [Lakshminrusimha2015; AJP2023Guideline].",
+   "evidence": [
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Target pre-ductal saturations between 92 and 97%. In PPHN, equally important is avoidance of hypoxemia and hyperoxia, both of which can increase PVR.26,27",
+     "location": "Pre-ductal saturation targeting"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Therefore, care should be taken to actively wean FiO2 supplementation when preductal saturations rise above the desired range.",
+     "location": "Pre-ductal saturation targeting"
+    },
+    {
+     "ref": "Hilgendorff2016",
+     "quote": "For the treatment of PH in the NICU, the term or preterm newborn infant should receive oxygen, ventilatory support and/or surfactant if needed to achieve a preductal SpO2 between 91% and 95% when PH is suspected or established; lung hyperinflation and atelectasis, or lung collapse and intermittent desaturations below 85%, or hyperoxia with preductal SpO2 above 97% should be avoided",
+     "location": "Table of recommendations, class I A"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Finally, avoid rapid weans, which may precipitate rapid decompensation.",
+     "location": "Clinical pearls"
+    },
+    {
+     "ref": "Lakshminrusimha2015",
+     "quote": "If there is oxygenation response, inspired oxygen concentration is first weaned below 60%, and then iNO is weaned only if PaO2 can be maintained at 60 mm Hg or higher",
+     "location": "Inhaled nitric oxide, weaning"
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "manual_text": "- Unsuccessful attempt to wean – return to previous FiO<sub>2</sub> and attempt to wean FiO<sub>2</sub> after 12 hours.",
+   "verdict": "insufficient",
+   "summary": "The only retrieved statement is a general caution against rapid weans in PPHN [AJP2023Guideline]; no retrieved source addresses a 12-hour interval before re-attempting an FiO2 wean.",
+   "evidence": [
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Finally, avoid rapid weans, which may precipitate rapid decompensation.",
+     "location": "Clinical pearls"
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "manual_text": "- After successful weaning of FiO<sub>2</sub> to 0.4-0.6, wean iNO by 5ppm q 6hr until 5ppm is reached, then wean in increments of 1ppm q 6hr until off.",
+   "verdict": "partly_concordant",
+   "summary": "Stepwise weaning in 5 ppm steps to 5 ppm and then 1 ppm steps to off, reaching 1 ppm before discontinuation, is supported [Lakshminrusimha2015; Singh2021; Mitra2023; Davidson1999; Sokol2001], but intervals are 4 hours for 5 ppm steps and 2-4 hours (reviews) or 30 minutes to 2 hours (Canadian Paediatric Society) for 1 ppm steps, and the label says several hours per step [Lakshminrusimha2015; Singh2021; Mitra2023; INOmaxLabel2025].",
+   "note": "Current evidence suggests the same step sizes, with 1 ppm steps before discontinuation [Lakshminrusimha2015; Mitra2023; Sokol2001], but shorter intervals: 5 ppm every 4 hours, then 1 ppm every 2 to 4 hours in expert practice, or every 30 minutes to 2 hours in the Canadian statement [Lakshminrusimha2015; Singh2021; Mitra2023].",
+   "evidence": [
+    {
+     "ref": "Lakshminrusimha2015",
+     "quote": "Our practice is to wean iNO at a rate of 5 ppm every 4 hours. Once iNO dose is 5 ppm, gradual weaning by 1 ppm every 2 to 4 hours is performed.",
+     "location": "Inhaled nitric oxide, weaning"
+    },
+    {
+     "ref": "Singh2021",
+     "quote": "The authors practice is to wean iNO by 5 ppm every 4 hours, and once iNO dose is 5 ppm, gradual weaning by 1 ppm every 2 to 4 hours is performed.",
+     "location": "Inhaled nitric oxide, weaning"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "When a dose of 5 ppm has been reached, iNO may be decreased by steps of 1 ppm (every 30 minutes to 2 hours) until discontinuation, provided the infant remains well oxygenated at <60% FiO 2 ( 2 , 15 ).",
+     "location": "Weaning"
+    },
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "To wean INOmax, downtitrate in several steps, pausing several hours at each step to monitor for hypoxemia.",
+     "location": "2.2 Weaning and Discontinuation"
+    },
+    {
+     "ref": "Davidson1999",
+     "quote": "A reduction in I-NO to 1 ppm before discontinuation of the drug seems to minimize the decrease in PaO(2) seen.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Sokol2001",
+     "quote": "In conclusion, a graded decline in PaO(2) occurs when reducing INO. INO should be weaned to less than 1 ppm before discontinuing its use.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "manual_text": "- Unsuccessful iNO wean – pre-ductal SpO<sub>2</sub> &lt;&nbsp;92% or pre-ductal versus post-ductal difference of &gt;&nbsp;5% with FiO<sub>2</sub> &gt;&nbsp;0.6, then return to previous effective iNO concentration and attempt to wean after 12 hours. - Successful iNO wean – pre-ductal SpO<sub>2</sub> ≥&nbsp;92% AND pre-ductal versus post-ductal difference of &lt;&nbsp;5% with FiO<sub>2</sub> ≤&nbsp;0.6.",
+   "verdict": "partly_concordant",
+   "summary": "Returning to the prior iNO dose after deterioration and re-attempting weaning when the infant has improved is supported [Mitra2023; INOmaxLabel2025], but sources define wean failure as a pre-ductal SpO2 fall of ≥5% or FiO2 rise of ≥10% [Mitra2023], a preductal SpO2 below 90% or PaO2 below 60 mmHg [Lakshminrusimha2015], or a saturation fall >10% or below 85% [Aly1997]; no retrieved source uses a 92% threshold or a 12-hour retry interval.",
+   "note": "Current evidence suggests returning to the prior iNO dose after deterioration and re-attempting weaning once the infant has improved on clinical or echocardiographic grounds [Mitra2023]. Wean failure is defined by a fall in pre-ductal SpO2 of 5% or more or a rise in FiO2 of 10% or more, or a preductal SpO2 below 90% in one review [Mitra2023; Lakshminrusimha2015].",
+   "evidence": [
+    {
+     "ref": "Mitra2023",
+     "quote": "If deterioration occurs during weaning or after treatment discontinuation, the dose should be increased to the prior level or iNO therapy should be re-started. When the infant has improved, weaning should be re-attempted based on clinical or echocardiographic evaluations (or both) ( 4 ).",
+     "location": "Weaning"
+    },
+    {
+     "ref": "Mitra2023",
+     "quote": "After clinical response, iNO may be weaned by 50%, provided the OI remains at ≤10, pre-ductal SpO 2 does not decrease by ≥5%, and/or FiO 2 does not increase by ≥10% ( 4 , 14 ).",
+     "location": "Weaning"
+    },
+    {
+     "ref": "Lakshminrusimha2015",
+     "quote": "then iNO is weaned only if PaO2 can be maintained at 60 mm Hg or higher (or preductal oxygen saturation as measured by pulse oximetry ≥90%) for 60 minutes (60-60-60 rule of weaning iNO).",
+     "location": "Inhaled nitric oxide, weaning"
+    },
+    {
+     "ref": "Aly1997",
+     "quote": "If a patient showed inhaled nitric oxide dependence-that is, oxygen saturation fell by more than 10% or below 85%-inhaled nitric oxide was reinstated at 5 ppm and the patient allowed to stabilise for 30 minutes.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "INOmaxLabel2025",
+     "quote": "If Rebound Pulmonary Hypertension occurs, reinstate INOmax therapy immediately.",
+     "location": "5.1 Rebound Pulmonary Hypertension Syndrome"
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "manual_text": "- Do Not wean FiO<sub>2</sub> during iNO weaning unless instructed by the physician. - Do not make ventilator changes while performing iNO weaning trials unless ordered by physician.",
+   "verdict": "concordant",
+   "summary": "Expert reviews describe weaning FiO2 below 60% first and only then weaning iNO, in sequence, FiO2 first and then iNO [Lakshminrusimha2015; Singh2021], and one small study transiently increased FiO2 to allow iNO withdrawal in dependent infants [Aly1997]; no retrieved source tests holding ventilator settings during iNO weaning.",
+   "evidence": [
+    {
+     "ref": "Lakshminrusimha2015",
+     "quote": "If there is oxygenation response, inspired oxygen concentration is first weaned below 60%, and then iNO is weaned only if PaO2 can be maintained at 60 mm Hg or higher",
+     "location": "Inhaled nitric oxide, weaning"
+    },
+    {
+     "ref": "Singh2021",
+     "quote": "If there is good response to iNO, weaning should start 30 minutes after initiation, if inspired oxygen concentration is below 60%, and then iNO is weaned only if PaO2 can be maintained at 60 mm Hg or higher",
+     "location": "Inhaled nitric oxide, weaning"
+    },
+    {
+     "ref": "Aly1997",
+     "quote": "Infants showing inhaled nitric oxide dependency can be successfully weaned by increasing FIO2 transiently.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c27",
+   "manual_text": "- If there are 2 unsuccessful weans in a 12-hour period, hold weaning for 24 hours.",
+   "verdict": "insufficient",
+   "summary": "Guidance says only that weaning is re-attempted when the infant has improved on clinical or echocardiographic grounds [Mitra2023]; no retrieved source addresses holding weaning for 24 hours after two failed weans.",
+   "evidence": [
+    {
+     "ref": "Mitra2023",
+     "quote": "When the infant has improved, weaning should be re-attempted based on clinical or echocardiographic evaluations (or both) ( 4 ).",
+     "location": "Weaning"
+    }
+   ]
+  },
+  {
+   "id": "c28",
+   "manual_text": "Consider transfer to an outside facility with 24-hr inpatient pediatric cardiology support and/or ECMO support when: - Inability to begin weaning iNO 48 hr after initiation, and ECHO shows no improvement. - Failed iNO wean x2, and ECHO shows no improvement. - Escalation of support while on iNO.",
+   "verdict": "partly_concordant",
+   "summary": "Guidelines indicate ECMO for PPHN refractory to iNO and medical optimization, typically at OI 40 for at least 4 hours or over 20 for 24 hours, or for preductal SpO2 <85% at high pressures or circulatory failure [AJP2023Guideline; Hilgendorff2016], and advise anticipating escalation early [AJP2023Guideline]; transport evidence notes 30-40% of infants do not sustain the iNO response and need rapid transfer to an ECMO center with iNO continued in transit [Gien2020; Davidson1999]; no retrieved source uses failure to begin weaning by 48 hours or two failed weans as referral criteria.",
+   "note": "Current evidence suggests ECMO is indicated for PPHN refractory to iNO and medical optimization, typically at an OI of 40 for at least 4 hours or over 20 for 24 hours, or for circulatory failure, and that escalation should be anticipated early [AJP2023Guideline; Hilgendorff2016]. About 30% to 40% of infants do not sustain the iNO response and need rapid transfer to an ECMO center, with iNO continued during transfer [Gien2020].",
+   "evidence": [
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "ECMO is indicated for PPHN refractory to iNO and optimization of cardiorespiratory function (Class I, LOE A)",
+     "location": "Table 4, ECMO row"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "Typically, an OI threshold of 40 for at least 4 hours, or over 20 for 24 hours despite medical optimization, is utilized for ECMO therapy.16",
+     "location": "Monitoring, Oxygenation Index"
+    },
+    {
+     "ref": "Hilgendorff2016",
+     "quote": "ECMO is indicated when hypoxaemia persists in spite of optimal medical management according to the following criteria: ▸ Preductal SpO2 <85% despite peak inspiratory pressure >28 cmH2O (or mean airway pressure >15 cmH2O with high frequency oscillation), ▸ PPHN and circulatory failure resistant to adequate management, ▸ Gestational age >34 weeks, ▸ Birth weight >2 kg.",
+     "location": "Pharmacological and ECMO treatment for PPHN"
+    },
+    {
+     "ref": "AJP2023Guideline",
+     "quote": "PPHN is a challenging, dynamic, and labile process; expect minute-to-minute changes during the acute stabilization phase. Anticipate next steps and escalation of care early.",
+     "location": "Clinical pearls"
+    },
+    {
+     "ref": "Gien2020",
+     "quote": "However, in about 30% to 40% of sick newborns, these improvements in oxygenation and hemodynamics are not sustained and affected infants often require rapid transfer to an ECMO center despite the initiation of iNO.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Gien2020",
+     "quote": "Thus, continued use of iNO therapy during hospital transfer of infants with pulmonary hypertension is important.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Davidson1999",
+     "quote": "For infants failing treatment, discontinuation of I-NO could pose a life-threatening reduction in oxygenation should extracorporeal membrane oxygenation not be readily available or I-NO cannot be continued on transport.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c9",
+   "topic": "Echocardiography before starting iNO",
+   "note": "Current evidence suggests echocardiographic confirmation of normal left ventricular function and of no congenital heart disease with ductal-dependent systemic blood flow before iNO is started [Mitra2023].",
+   "evidence": [
+    {
+     "ref": "Mitra2023",
+     "quote": "Echocardiographic confirmation of normal left ventricular function and absence of congenital heart disease characterized by ductal-dependent systemic blood flow before initiating iNO are recommended.",
+     "location": "Indications for use, Recommendation"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "McPherson2021",
+   "role": "source",
+   "authors": "McPherson C, Ortinau CM, Vesoulis Z",
+   "title": "Practical approaches to sedation and analgesia in the newborn",
+   "journal": "J Perinatol",
+   "year": "2021",
+   "volume": "41",
+   "issue": "3",
+   "pages": "383-395",
+   "doi": "10.1038/s41372-020-00878-7",
+   "pmid": "33250515",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33250515/",
+    "https://api.crossref.org/works/10.1038/s41372-020-00878-7"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Bellu2021",
+   "role": "source",
+   "authors": "Bellù R, Romantsik O, Nava C, de Waal KA, Zanini R, Bruschettini M",
+   "title": "Opioids for newborn infants receiving mechanical ventilation",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2021",
+   "volume": "3",
+   "issue": "3",
+   "pages": "CD013732",
+   "doi": "10.1002/14651858.CD013732.pub2",
+   "pmid": "33729556",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33729556/",
+    "https://api.crossref.org/works/10.1002/14651858.CD013732.pub2"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Romantsik2025",
+   "role": "source",
+   "authors": "Romantsik O, Sharifan A, Fiander M, Ng E, Bruschettini M",
+   "title": "Midazolam for sedation of infants in the neonatal intensive care unit",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2025",
+   "volume": "7",
+   "issue": "7",
+   "pages": "CD002052",
+   "doi": "10.1002/14651858.CD002052.pub4",
+   "pmid": "40673402",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40673402/",
+    "https://api.crossref.org/works/10.1002/14651858.CD002052.pub4"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Equipotent2025",
+   "role": "source",
+   "authors": "Tauzin M, Cavalier I, Ortala M, Jung C, Gouyon B, Durrmeyer X",
+   "title": "Estimated equipotent conversion ratios of morphine, sufentanil and fentanyl as continuous infusion in neonatal intensive care units: a pharmacoepidemiologic cohort study",
+   "journal": "Eur J Clin Pharmacol",
+   "year": "2025",
+   "volume": "81",
+   "issue": "3",
+   "pages": "375-381",
+   "doi": "10.1007/s00228-024-03796-1",
+   "pmid": "39729106",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39729106/",
+    "https://api.crossref.org/works/10.1007/s00228-024-03796-1"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Fahnenstich2000",
+   "role": "source",
+   "authors": "Fahnenstich H, Steffan J, Kau N, Bartmann P",
+   "title": "Fentanyl-induced chest wall rigidity and laryngospasm in preterm and term infants",
+   "journal": "Crit Care Med",
+   "year": "2000",
+   "volume": "28",
+   "issue": "3",
+   "pages": "836-839",
+   "doi": "10.1097/00003246-200003000-00037",
+   "pmid": "10752838",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/10752838/",
+    "https://api.crossref.org/works/10.1097/00003246-200003000-00037"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Pacifici2015",
+   "role": "source",
+   "authors": "Pacifici GM",
+   "title": "Clinical pharmacology of fentanyl in preterm infants. A review",
+   "journal": "Pediatr Neonatol",
+   "year": "2015",
+   "volume": "56",
+   "issue": "3",
+   "pages": "143-148",
+   "doi": "10.1016/j.pedneo.2014.06.002",
+   "pmid": "25176283",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25176283/",
+    "https://api.crossref.org/works/10.1016/j.pedneo.2014.06.002"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Cools2005",
+   "role": "source",
+   "authors": "Cools F, Offringa M",
+   "title": "Neuromuscular paralysis for newborn infants receiving mechanical ventilation",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2005",
+   "volume": "2005",
+   "issue": "2",
+   "pages": "CD002773",
+   "doi": "10.1002/14651858.CD002773.pub2",
+   "pmid": "15846639",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/15846639/",
+    "https://api.crossref.org/works/10.1002/14651858.CD002773.pub2"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Hummel2008",
+   "role": "source",
+   "authors": "Hummel P, Puchalski M, Creech SD, Weiss MG",
+   "title": "Clinical reliability and validity of the N-PASS: neonatal pain, agitation and sedation scale with prolonged pain",
+   "journal": "J Perinatol",
+   "year": "2008",
+   "volume": "28",
+   "issue": "1",
+   "pages": "55-60",
+   "doi": "10.1038/sj.jp.7211861",
+   "pmid": "18165830",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18165830/",
+    "https://api.crossref.org/works/10.1038/sj.jp.7211861"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Morgan2020",
+   "role": "source",
+   "authors": "Morgan ME, Kukora S, Nemshak M, Shuman CJ",
+   "title": "Neonatal Pain, Agitation, and Sedation Scale's use, reliability, and validity: a systematic review",
+   "journal": "J Perinatol",
+   "year": "2020",
+   "volume": "40",
+   "issue": "12",
+   "pages": "1753-1763",
+   "doi": "10.1038/s41372-020-00840-7",
+   "pmid": "33009491",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33009491/",
+    "https://api.crossref.org/works/10.1038/s41372-020-00840-7"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "AJP2023Guideline",
+   "role": "source",
+   "authors": "Ball MK, Seabrook RB, Bonachea EM, et al.",
+   "title": "Evidence-Based Guidelines for Acute Stabilization and Management of Neonates with Persistent Pulmonary Hypertension of the Newborn",
+   "journal": "Am J Perinatol",
+   "year": "2023",
+   "volume": "40",
+   "issue": "14",
+   "pages": "1495-1508",
+   "doi": "10.1055/a-1711-0778",
+   "pmid": "34852367",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34852367/",
+    "https://api.crossref.org/works/10.1055/a-1711-0778"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Mitra2023",
+   "role": "source",
+   "authors": "Mitra S, Altit G",
+   "title": "Inhaled nitric oxide use in newborns",
+   "journal": "Paediatr Child Health",
+   "year": "2023",
+   "volume": "28",
+   "issue": "2",
+   "pages": "119-127",
+   "doi": "10.1093/pch/pxac107",
+   "pmid": "37151928",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37151928/",
+    "https://api.crossref.org/works/10.1093/pch/pxac107"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Hilgendorff2016",
+   "role": "source",
+   "authors": "Hilgendorff A, Apitz C, Bonnet D, Hansmann G",
+   "title": "Pulmonary hypertension associated with acute or chronic lung diseases in the preterm and term neonate and infant. The European Paediatric Pulmonary Vascular Disease Network, endorsed by ISHLT and DGPK",
+   "journal": "Heart",
+   "year": "2016",
+   "volume": "102 Suppl 2",
+   "issue": "",
+   "pages": "ii49-56",
+   "doi": "10.1136/heartjnl-2015-308591",
+   "pmid": "27053698",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27053698/",
+    "https://api.crossref.org/works/10.1136/heartjnl-2015-308591"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Singh2021",
+   "role": "source",
+   "authors": "Singh Y, Lakshminrusimha S",
+   "title": "Pathophysiology and Management of Persistent Pulmonary Hypertension of the Newborn",
+   "journal": "Clin Perinatol",
+   "year": "2021",
+   "volume": "48",
+   "issue": "3",
+   "pages": "595-618",
+   "doi": "10.1016/j.clp.2021.05.009",
+   "pmid": "34353582",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34353582/",
+    "https://api.crossref.org/works/10.1016/j.clp.2021.05.009"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Lakshminrusimha2015",
+   "role": "source",
+   "authors": "Lakshminrusimha S, Keszler M",
+   "title": "Persistent Pulmonary Hypertension of the Newborn",
+   "journal": "Neoreviews",
+   "year": "2015",
+   "volume": "16",
+   "issue": "12",
+   "pages": "e680-e692",
+   "doi": "10.1542/neo.16-12-e680",
+   "pmid": "26783388",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26783388/",
+    "https://api.crossref.org/works/10.1542/neo.16-12-e680"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Barrington2017",
+   "role": "source",
+   "authors": "Barrington KJ, Finer N, Pennaforte T, Altit G",
+   "title": "Nitric oxide for respiratory failure in infants born at or near term",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2017",
+   "volume": "1",
+   "issue": "1",
+   "pages": "CD000399",
+   "doi": "10.1002/14651858.CD000399.pub3",
+   "pmid": "28056166",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28056166/",
+    "https://api.crossref.org/works/10.1002/14651858.CD000399.pub3"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "NINOS1997",
+   "role": "source",
+   "authors": "Neonatal Inhaled Nitric Oxide Study Group",
+   "title": "Inhaled nitric oxide in full-term and nearly full-term infants with hypoxic respiratory failure",
+   "journal": "N Engl J Med",
+   "year": "1997",
+   "volume": "336",
+   "issue": "9",
+   "pages": "597-604",
+   "doi": "10.1056/NEJM199702273360901",
+   "pmid": "9036320",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/9036320/",
+    "https://api.crossref.org/works/10.1056/NEJM199702273360901"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "NINOS1997CDH",
+   "role": "source",
+   "authors": "",
+   "title": "Inhaled nitric oxide and hypoxic respiratory failure in infants with congenital diaphragmatic hernia. The Neonatal Inhaled Nitric Oxide Study Group (NINOS)",
+   "journal": "Pediatrics",
+   "year": "1997",
+   "volume": "99",
+   "issue": "6",
+   "pages": "838-845",
+   "doi": "10.1542/peds.99.6.838",
+   "pmid": "9190553",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/9190553/",
+    "https://api.crossref.org/works/10.1542/peds.99.6.838"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Clark2000",
+   "role": "source",
+   "authors": "Clark RH, Kueser TJ, Walker MW, et al.",
+   "title": "Low-dose nitric oxide therapy for persistent pulmonary hypertension of the newborn. Clinical Inhaled Nitric Oxide Research Group",
+   "journal": "N Engl J Med",
+   "year": "2000",
+   "volume": "342",
+   "issue": "7",
+   "pages": "469-474",
+   "doi": "10.1056/NEJM200002173420704",
+   "pmid": "10675427",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/10675427/",
+    "https://api.crossref.org/works/10.1056/NEJM200002173420704"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Davidson1998",
+   "role": "source",
+   "authors": "Davidson D, Barefield ES, Kattwinkel J, et al.",
+   "title": "Inhaled nitric oxide for the early treatment of persistent pulmonary hypertension of the term newborn: a randomized, double-masked, placebo-controlled, dose-response, multicenter study. The I-NO/PPHN Study Group",
+   "journal": "Pediatrics",
+   "year": "1998",
+   "volume": "101",
+   "issue": "3 Pt 1",
+   "pages": "325-334",
+   "doi": "10.1542/peds.101.3.325",
+   "pmid": "9480993",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/9480993/",
+    "https://api.crossref.org/works/10.1542/peds.101.3.325"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Davidson1999",
+   "role": "source",
+   "authors": "Davidson D, Barefield ES, Kattwinkel J, et al.",
+   "title": "Safety of withdrawing inhaled nitric oxide therapy in persistent pulmonary hypertension of the newborn",
+   "journal": "Pediatrics",
+   "year": "1999",
+   "volume": "104",
+   "issue": "2 Pt 1",
+   "pages": "231-236",
+   "doi": "10.1542/peds.104.2.231",
+   "pmid": "10429000",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/10429000/",
+    "https://api.crossref.org/works/10.1542/peds.104.2.231"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Konduri2004",
+   "role": "source",
+   "authors": "Konduri GG, Solimano A, Sokol GM, et al.",
+   "title": "A randomized trial of early versus standard inhaled nitric oxide therapy in term and near-term newborn infants with hypoxic respiratory failure",
+   "journal": "Pediatrics",
+   "year": "2004",
+   "volume": "113",
+   "issue": "3 Pt 1",
+   "pages": "559-564",
+   "doi": "10.1542/peds.113.3.559",
+   "pmid": "14993550",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/14993550/",
+    "https://api.crossref.org/works/10.1542/peds.113.3.559"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Aly1997",
+   "role": "source",
+   "authors": "Aly H, Sahni R, Wung JT",
+   "title": "Weaning strategy with inhaled nitric oxide treatment in persistent pulmonary hypertension of the newborn",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "1997",
+   "volume": "76",
+   "issue": "2",
+   "pages": "F118-122",
+   "doi": "10.1136/fn.76.2.f118",
+   "pmid": "9135291",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/9135291/",
+    "https://api.crossref.org/works/10.1136/fn.76.2.f118"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Sokol2001",
+   "role": "source",
+   "authors": "Sokol GM, Fineberg NS, Wright LL, Ehrenkranz RA",
+   "title": "Changes in arterial oxygen tension when weaning neonates from inhaled nitric oxide",
+   "journal": "Pediatr Pulmonol",
+   "year": "2001",
+   "volume": "32",
+   "issue": "1",
+   "pages": "14-19",
+   "doi": "10.1002/ppul.1083",
+   "pmid": "11416871",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/11416871/",
+    "https://api.crossref.org/works/10.1002/ppul.1083"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Snoek2016",
+   "role": "source",
+   "authors": "Snoek KG, Reiss IK, Greenough A, et al.",
+   "title": "Standardized Postnatal Management of Infants with Congenital Diaphragmatic Hernia in Europe: The CDH EURO Consortium Consensus - 2015 Update",
+   "journal": "Neonatology",
+   "year": "2016",
+   "volume": "110",
+   "issue": "1",
+   "pages": "66-74",
+   "doi": "10.1159/000444210",
+   "pmid": "27077664",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27077664/",
+    "https://api.crossref.org/works/10.1159/000444210"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "ELSO2020",
+   "role": "source",
+   "authors": "Wild KT, Rintoul N, Kattan J, Gray B",
+   "title": "Extracorporeal Life Support Organization (ELSO): Guidelines for Neonatal Respiratory Failure",
+   "journal": "ASAIO J",
+   "year": "2020",
+   "volume": "66",
+   "issue": "5",
+   "pages": "463-470",
+   "doi": "10.1097/MAT.0000000000001153",
+   "pmid": "32282347",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32282347/",
+    "https://api.crossref.org/works/10.1097/MAT.0000000000001153"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Gien2020",
+   "role": "source",
+   "authors": "Gien J, Nuxoll C, Kinsella JP",
+   "title": "Inhaled Nitric Oxide in Emergency Medical Transport of the Newborn",
+   "journal": "Neoreviews",
+   "year": "2020",
+   "volume": "21",
+   "issue": "3",
+   "pages": "e157-e164",
+   "doi": "10.1542/neo.21-3-e157",
+   "pmid": "32123120",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32123120/",
+    "https://api.crossref.org/works/10.1542/neo.21-3-e157"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "INOmaxLabel2025",
+   "role": "source",
+   "citation": "INO Therapeutics LLC. INOmax (nitric oxide) gas, for inhalation: prescribing information. DailyMed (U.S. National Library of Medicine), SPL set ID 762b51be-1893-4cd1-9511-e645fc420d3a, version 19 published December 15, 2025 (Highlights revised 4/2023).",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=762b51be-1893-4cd1-9511-e645fc420d3a",
+   "doi": null,
+   "verified_against": [
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=762b51be-1893-4cd1-9511-e645fc420d3a"
+   ],
+   "verified_date": "2026-11-13"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-13",
+  "quotes_checked": 285,
+  "references_verified": 27,
+  "known_limitations": [
+   {
+    "item": "AJP2023Guideline Table 4",
+    "note": "The extracted text has no column markers (AHA/ATS vs EPPVDN); its iNO and ECMO rows are cited as the joint consensus row without assigning a column, and EPPVDN wording is quoted from Hilgendorff2016 directly."
+   },
+   {
+    "item": "ELSO2020",
+    "note": "The indications figure is an image and could not be extracted."
+   },
+   {
+    "item": "Bizzarro2014 (Cochrane CD005055)",
+    "note": "Full text not retrieved (fetch_fulltext exit 2; PMC PDF returned a non-PDF page, not bypassed); abstract gives no ages or neonatal subgroup, so it was set aside for c13."
+   },
+   {
+    "item": "Slide download link and embedded Grand Rounds recording (lines 197-201)",
+    "note": "Not checkable."
+   }
+  ]
+ }
+}

@@ -1,0 +1,1119 @@
+{
+ "chapter": "VLBW",
+ "section": "Screening",
+ "anchor": "VLBW.html#sec-elgan-elbw-screening",
+ "source": {
+  "file": "site/src/content/docs/VLBW.mdx",
+  "lines": "79-181",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-13",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 17,
+  "operational": 3,
+  "definition": 2,
+  "context": 10
+ },
+ "scope": {
+  "population": "Preterm VLBW/ELGAN/ELBW infants in the NICU; each screen names its own group: sepsis evaluation at birth for GA <32 weeks and BW <1,500 g, and separately for GA ≥32 weeks or BW ≥1,500 g (this line covers infants from 32 weeks to term and heavier infants of any GA); thyroid rescreening for BW ≤1,500 g or monochorionic/same-sex multiples; head ultrasound for GA <31 weeks or BW <1,500 g; ROP screening for GA <31 weeks or BW ≤1,500 g, or older/larger infants with risk factors.",
+  "topic": "Screening and initial evaluation of VLBW/ELGAN/ELBW infants: early-onset sepsis blood cultures and empiric antibiotics at birth, repeat thyroid screening, routine head ultrasound, and ROP screening criteria, first-exam timing and exam medications.",
+  "basis": "Chapter \"VLBW/ELGAN/ELBW Infants\", section \"## Screening\" with subheadings \"Sepsis screening and empiric antibiotic use\" (GA <32 weeks and BW <1,500g; GA ≥32 weeks or BW ≥1,500g), \"Thyroid screening\", \"Head Ultrasound\" and \"Retinopathy of prematurity\".",
+  "set_aside": [
+   {
+    "ref": "Mermel2009",
+    "population": "Patients with intravascular catheter-related infection, mainly adults (IDSA guideline); neonates not reported separately",
+    "reason": "Not newborns at birth; addresses suspected catheter-related bloodstream infection, not early-onset sepsis evaluation at birth."
+   },
+   {
+    "ref": "Coggins2022",
+    "population": "NICU infants >72 hours old with late-onset sepsis evaluations",
+    "reason": "Late-onset sepsis in older NICU infants; newborns evaluated at birth are not reported separately."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "- Blood culture\n  - 1 blood culture if no central line\n  - 2 blood cultures if central line is in place",
+   "verdict": "partly_concordant",
+   "summary": "The Swiss national EOS guideline, which covers newborns of all gestational ages, describes a single aerobic blood culture of at least 1 ml before antibiotics as the standard procedure and makes no separate provision for infants with a central line [Stocker2024]; a Canadian survey reports no consensus guideline on neonatal blood culture collection [Hajjar2023], and no retrieved early-onset sepsis source addresses a second culture when a central line is in place at birth.",
+   "note": "Current evidence suggests a single aerobic blood culture of at least 1 ml drawn before antibiotics is the standard for suspected early-onset sepsis in newborns of all gestational ages, with no separate number given for infants with a central line [Stocker2024]. No neonatal consensus guideline on blood culture collection exists, and practice varies between NICUs [Hajjar2023].",
+   "evidence": [
+    {
+     "ref": "Stocker2024",
+     "quote": "Before the start of antibiotic therapy, blood cultures should be drawn with a minimum volume of 1 ml in a single aerobic blood culture bottle. This standard procedure allows antibiotics to be stopped after 24 to 36 h if no pathogen is detected in blood cultures.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Stocker2024",
+     "quote": "The emphasis is not limited to term and late preterm infants but extends to newborns of all gestational ages.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Hajjar2023",
+     "quote": "there are currently no consensus guidelines for blood culture collection in neonates and significant practice variation exists in Neonatal Intensive Care Units (NICUs) globally.",
+     "location": "Abstract, Background"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "- Empiric antibiotics\n  - Ampicillin and gentamicin if no other nephrotoxic medication and no signs of AKI",
+   "verdict": "concordant",
+   "summary": "Ampicillin (or amoxicillin) with an aminoglycoside is the first-line empiric regimen for suspected early-onset sepsis in the Swiss guideline for all gestational ages [Stocker2024] and, as reported by Flannery et al, in AAP guidance, which cautions that broader-spectrum therapy might be warranted for critically ill infants at highest risk [Flannery2022s]; about 8% of EOS cases were non-susceptible to both drugs, most likely among preterm, very low birth weight infants [Flannery2022s], and randomized evidence comparing regimens is too small to show differences [Korang2021].",
+   "evidence": [
+    {
+     "ref": "Flannery2022s",
+     "quote": "The American Academy of Pediatrics updated guidance on management of EOS continues to recommend the combination of ampicillin and gentamicin as empiric therapy in most instances.3,4 The AAP guidance cautions, however, that broader-spectrum empiric therapies might be warranted for critically ill infants at highest risk for EOS.3,4",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Flannery2022s",
+     "quote": "Overall, we estimated that 8% of EOS cases were caused by isolates non-susceptible to both ampicillin and gentamicin; these were most likely to occur among preterm, very-low birth weight infants.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Stocker2024",
+     "quote": "Empirical treatment should include amoxicillin in combination with an aminoglycoside, gentamicin, or amikacin.",
+     "location": "Section on pathogens and treatment"
+    },
+    {
+     "ref": "Korang2021",
+     "quote": "None of the five comparisons found any evidence of a difference when assessing all-cause mortality, serious adverse events, circulatory support, nephrotoxicity, neurological developmental impairment, or necrotising enterocolitis; however, none of the trials were near an information size that could contribute significantly to the evidence of the comparative benefits and risks of any particular antibiotic regimen.",
+     "location": "Abstract, Main results"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "- Empiric antibiotics\n  - Ampicillin and ceftazidime/cefotaxime if presence of other nephrotoxic medication or has/has had AKI",
+   "verdict": "insufficient",
+   "summary": "No retrieved guideline or trial addresses replacing gentamicin with a cephalosporin because of other nephrotoxic medication or AKI; the evidence found is indirect: aminoglycoside with another nephrotoxic medication was independently associated with severe early AKI in a cohort of 22 weeks to term [Steflik2023], empiric ampicillin plus cefotaxime was associated with higher mortality than ampicillin plus gentamicin across all gestational ages in an observational study [Clark2006], and the Swiss guideline places 3rd or 4th generation cephalosporins as an addition for suspected or proven Gram-negative meningitis or septic shock [Stocker2024].",
+   "evidence": [
+    {
+     "ref": "Steflik2023",
+     "quote": "Nephrotoxic medication excluding aminoglycoside (aHR 3.14, 95% CI 1.31-7.55) and aminoglycoside with another nephrotoxic medication (aHR 4.79, 95% CI 2.19-10.50) were independently associated with AKI and severe AKI (stage 2/3), respectively.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Steflik2023",
+     "quote": "Specific nephrotoxic medication exposure, principally aminoglycosides with another nephrotoxic medication, are independently associated with early AKI.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Clark2006",
+     "quote": "Logistic modeling showed that neonates treated with ampicillin/cefotaxime were more likely to die (adjusted odds ratio: 1.5; 95% confidence interval: 1.4-1.7) and were less likely to be discharged to home or foster care than were neonates treated with ampicillin/gentamicin. This observation was true across all estimated gestational ages.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Clark2006",
+     "quote": "For patients receiving ampicillin, the concurrent use of cefotaxime during the first 3 days after birth either is a surrogate for an unrecognized factor or is itself associated with an increased risk of death, compared with the concurrent use of gentamicin.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Stocker2024",
+     "quote": "Due to good penetration of the blood–brain barrier, cephalosporins of the 3rd and 4th generation (cefotaxime, ceftazidime, or cefepime) should be considered in addition for suspected or proven meningitis with Gram-negative pathogens or septic shock [45].",
+     "location": "Section on pathogens and treatment"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "- Blood culture: obtain 2 from different sites",
+   "verdict": "partly_concordant",
+   "summary": "The Swiss national EOS guideline, which includes late preterm and term newborns, describes a single aerobic blood culture of at least 1 ml before antibiotics as the standard procedure [Stocker2024], a Canadian survey reports no consensus guideline on neonatal blood culture collection [Hajjar2023], and no retrieved early-onset sepsis guideline recommends two cultures from different sites.",
+   "note": "Current evidence suggests a single aerobic blood culture of at least 1 ml drawn before antibiotics is the standard for suspected early-onset sepsis, including in late preterm and term newborns [Stocker2024]. No neonatal consensus guideline on blood culture collection exists, and practice varies between NICUs [Hajjar2023].",
+   "evidence": [
+    {
+     "ref": "Stocker2024",
+     "quote": "Before the start of antibiotic therapy, blood cultures should be drawn with a minimum volume of 1 ml in a single aerobic blood culture bottle. This standard procedure allows antibiotics to be stopped after 24 to 36 h if no pathogen is detected in blood cultures.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Stocker2024",
+     "quote": "Blood culture of at least 1 ml needs to be taken before the start of antibiotics.",
+     "location": "Table 1, Start of antibiotics"
+    },
+    {
+     "ref": "Stocker2024",
+     "quote": "The emphasis is not limited to term and late preterm infants but extends to newborns of all gestational ages.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Hajjar2023",
+     "quote": "there are currently no consensus guidelines for blood culture collection in neonates and significant practice variation exists in Neonatal Intensive Care Units (NICUs) globally.",
+     "location": "Abstract, Background"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "- Empiric antibiotics\n  - Ampicillin and gentamicin if no other nephrotoxic medication and no signs of AKI",
+   "verdict": "concordant",
+   "summary": "Empiric ampicillin and gentamicin is recommended for newborns at risk of early-onset sepsis [Flannery2022s], and the Swiss guideline for all gestational ages names amoxicillin with an aminoglycoside as empiric treatment [Stocker2024]; randomized evidence comparing regimens is too small to show differences [Korang2021].",
+   "evidence": [
+    {
+     "ref": "Flannery2022s",
+     "quote": "Empiric administration of ampicillin and gentamicin is recommended for newborns at risk of early-onset sepsis (EOS).",
+     "location": "Abstract, Background"
+    },
+    {
+     "ref": "Flannery2022s",
+     "quote": "The American Academy of Pediatrics updated guidance on management of EOS continues to recommend the combination of ampicillin and gentamicin as empiric therapy in most instances.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Stocker2024",
+     "quote": "Empirical treatment should include amoxicillin in combination with an aminoglycoside, gentamicin, or amikacin.",
+     "location": "Section on pathogens and treatment"
+    },
+    {
+     "ref": "Korang2021",
+     "quote": "None of the five comparisons found any evidence of a difference when assessing all-cause mortality, serious adverse events, circulatory support, nephrotoxicity, neurological developmental impairment, or necrotising enterocolitis; however, none of the trials were near an information size that could contribute significantly to the evidence of the comparative benefits and risks of any particular antibiotic regimen.",
+     "location": "Abstract, Main results"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "- Empiric antibiotics\n  - Ampicillin and ceftazidime/cefotaxime if presence of AKI",
+   "verdict": "insufficient",
+   "summary": "No retrieved guideline or trial addresses AKI as the indication for replacing gentamicin with a cephalosporin; the indirect evidence is an observational association of empiric ampicillin plus cefotaxime with higher mortality than ampicillin plus gentamicin across all gestational ages [Clark2006] and the Swiss guideline's use of 3rd or 4th generation cephalosporins as an addition for suspected or proven Gram-negative meningitis or septic shock [Stocker2024].",
+   "evidence": [
+    {
+     "ref": "Clark2006",
+     "quote": "Logistic modeling showed that neonates treated with ampicillin/cefotaxime were more likely to die (adjusted odds ratio: 1.5; 95% confidence interval: 1.4-1.7) and were less likely to be discharged to home or foster care than were neonates treated with ampicillin/gentamicin. This observation was true across all estimated gestational ages.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Clark2006",
+     "quote": "For patients receiving ampicillin, the concurrent use of cefotaxime during the first 3 days after birth either is a surrogate for an unrecognized factor or is itself associated with an increased risk of death, compared with the concurrent use of gentamicin.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Stocker2024",
+     "quote": "Due to good penetration of the blood–brain barrier, cephalosporins of the 3rd and 4th generation (cefotaxime, ceftazidime, or cefepime) should be considered in addition for suspected or proven meningitis with Gram-negative pathogens or septic shock [45].",
+     "location": "Section on pathogens and treatment"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "#### Indication\n\nAny of the following:\n\n- BW ≤ 1,500g\n- Monochorionic twins/multiples (same-sex if chorionic status not known)",
+   "verdict": "partly_concordant",
+   "summary": "The ESPE consensus suggests a postscreening strategy for preterm, low birthweight and sick infants and a second screening in same-sex twins because of fetal blood mixing [vanTrotsenburg2021], and Rose et al report that ESPE, AAP, PES and ATA recommend rescreening below 37 weeks or 1500 g [Rose2022]; the Kaiser Permanente Southern California protocol from the manual's own health system (observational, not independent evidence) screens VLBW ≤1500 g and same-sex multiples, and its authors suggest monochorionic status would be a better criterion [Cortez2021].",
+   "note": "Current evidence suggests repeat screening for preterm, low birthweight and sick infants [vanTrotsenburg2021]. For twins, the ESPE consensus names same-sex twins as the group for a second screening, with fetal blood mixing as the reason [vanTrotsenburg2021]; monochorionic status as the criterion is proposed by the authors of a local Kaiser Permanente protocol report, not by a guideline [Cortez2021].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Some groups of children, such as preterm or low birthweight and sick babies, pass their initial screening test but are at high risk for later development of mild CH. For these groups, a postscreening strategy may be considered (1/+00).",
+     "location": "Recommendations, preterm/LBW/sick infants"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "The initial screening in an affected twin may be normal; a second screening in same sex twins should be considered.",
+     "location": "Summary of recommendations"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Because of fetal blood mixing, the TSH concentration of an affected twin may be lower than expected and may escape detection in TSH-based screening (34,35). Therefore, a low threshold for repeat TSH measurement is suggested, or a second screening should be considered in same-sex twins.",
+     "location": "Text on preterm, low birthweight, sick infants and twins"
+    },
+    {
+     "ref": "Rose2022",
+     "quote": "rescreening for hypothyroidism is recommended by European Society for Pediatric Endocrinology, American Academy of Pediatrics, Pediatric Endocrine Society, and American Thyroid Association in infants born at a <37 weeks or <1500 g birthweight when they reach term corrected gestational age (CGA) or at two weeks of age2–5. However, the guidelines differ with respect to timelines and the optimal strategy for rescreening for CH.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "The screening was performed at approximately 2 weeks of life at the SCPMG Regional Reference Laboratory using the Abbott Architect TSH assay on spun serum for same-sex multiple gestation (SSM) infants, infants with congenital heart disease (CHD) admitted to the Neonatal Intensive Care Unit (NICU), and very low birthweight infants ≤ 1500 g (VLBW).",
+     "location": "Methods"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "we do believe that with advances in EMR and prenatal care, monochorionic status would be superior criteria to the same-sex designation used here.",
+     "location": "Discussion, limitations"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "#### Timing\n\n- 2, 4, 6 weeks of life",
+   "verdict": "practice_varies",
+   "summary": "Guidelines differ on rescreening timelines [Rose2022]; the ESPE consensus places the delayed TSH rise between 2 and 6 weeks of life [vanTrotsenburg2021], a single rescreen at 2 weeks missed 48% of delayed TSH elevations in infants <33 weeks [McGrath2019], and published schedules include 2, 6 and 10 weeks [Hashemipour2018], 1 month [Nolan2024], and 2, 4 and 6 weeks in the Kaiser Permanente Southern California protocol from the manual's own health system [Cortez2021].",
+   "evidence": [
+    {
+     "ref": "Rose2022",
+     "quote": "rescreening for hypothyroidism is recommended by European Society for Pediatric Endocrinology, American Academy of Pediatrics, Pediatric Endocrine Society, and American Thyroid Association in infants born at a <37 weeks or <1500 g birthweight when they reach term corrected gestational age (CGA) or at two weeks of age2–5. However, the guidelines differ with respect to timelines and the optimal strategy for rescreening for CH.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Maturation or recovery of the HPT axis with an increase in TSH occurs between the ages of 2 to 6 weeks of life, and many neonatal screening programs have revised recommendations for this group of infants (29,31).",
+     "location": "Text, preterm section"
+    },
+    {
+     "ref": "McGrath2019",
+     "quote": "If screening had been repeated only at 2 weeks of life, 13 infants (48%) with delayed TSH elevation would not have been identified.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Hashemipour2018",
+     "quote": "we recommend repeating the screening test in pre-term, LBW and very-low- birth-weight (VLBW) infants at age of two, six and ten weeks by measuring TSH and FT4 levels simultaneously and considering TSH = 10 mU/L as the cutoff level for positive and suspicious cases.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Nolan2024",
+     "quote": "We recommend repeat thyroid screening with TSH at 1 month of age in infants born VPT or infants with VLBW to identify CH that may require therapy.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "VLBW infants also received TSH screenings at 4 and 6 weeks.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Rose2022",
+     "quote": "Larger studies are needed to ascertain the ideal timing and the optimal method for assessing the risk of hypothyroidism in VLBW infants.",
+     "location": "Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "#### Labs\n\n- TSH only",
+   "verdict": "practice_varies",
+   "summary": "Rescreening protocols differ on the test: TSH alone in the Kaiser Permanente Southern California protocol from the manual's own health system [Cortez2021] and in a VLBW recommendation of repeat screening with TSH [Nolan2024], TSH with FT4 in a systematic review recommendation [Hashemipour2018], and ESPE suggests repeat TSH measurement for twins [vanTrotsenburg2021]; in one VLBW cohort, 10% had low FT4 with normal retest TSH, consistent with non-thyroidal illness or central hypothyroidism [Rose2022].",
+   "evidence": [
+    {
+     "ref": "Cortez2021",
+     "quote": "The clinical protocol relied on the relative simplicity of using TSH measurements due to:",
+     "location": "Methods"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "The targeted TSH secondary screen was developed by the Southern California Permanente Medical Group",
+     "location": "Methods"
+    },
+    {
+     "ref": "Nolan2024",
+     "quote": "We recommend repeat thyroid screening with TSH at 1 month of age in infants born VPT or infants with VLBW to identify CH that may require therapy.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Hashemipour2018",
+     "quote": "we recommend repeating the screening test in pre-term, LBW and very-low- birth-weight (VLBW) infants at age of two, six and ten weeks by measuring TSH and FT4 levels simultaneously and considering TSH = 10 mU/L as the cutoff level for positive and suspicious cases.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Because of fetal blood mixing, the TSH concentration of an affected twin may be lower than expected and may escape detection in TSH-based screening (34,35). Therefore, a low threshold for repeat TSH measurement is suggested, or a second screening should be considered in same-sex twins.",
+     "location": "Text on preterm, low birthweight, sick infants and twins"
+    },
+    {
+     "ref": "Rose2022",
+     "quote": "40 infants (10% of the entire cohort) had FT4 <1 ng/dL and Retest TSH <5 mU/L, consistent with either persisting non-thyroidal illness or central hypothyroidism",
+     "location": "Results"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "#### Indication\n\n- GA < 31 weeks or BW < 1,500 grams",
+   "verdict": "partly_concordant",
+   "summary": "The CPS recommends routine head ultrasound for all infants born at or before 31+6 weeks and not routinely from 32+0 weeks [CPS2020HUS], a protocol evaluation states that cranial ultrasound screening is recommended before 32 weeks [McLean2023], and 35% of infants born at 30 to 31+6 weeks had an abnormality identified [McLean2023]; none of the retrieved guidelines uses a birth-weight criterion, and the manual's own source (AAP 2020) could be read only as an abstract that does not state thresholds [Hand2020].",
+   "note": "Current evidence suggests routine head ultrasound for infants born at or before 31+6 weeks, including those born at 31 weeks, and not routinely from 32+0 weeks [CPS2020HUS]; a published protocol evaluation also states a cutoff of before 32 weeks [McLean2023]. The CPS statement uses gestational age only, with no birth-weight criterion [CPS2020HUS].",
+   "evidence": [
+    {
+     "ref": "CPS2020HUS",
+     "quote": "Routine head ultrasound (HUS) examinations are recommended for all infants born at or before 31 +6 weeks gestational age (GA) in the first 4 to 7 days post-birth to detect GMH-IVH and early ventricular dilatation. Repeat imaging at 4 to 6 weeks is recommended to detect white matter injury (WMI) (Grade A recommendation).",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "CPS2020HUS",
+     "quote": "For the late and moderately preterm infant (32 +0 to 36 +6 GA), HUS examination is not recommended routinely.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "McLean2023",
+     "quote": "Cranial ultrasound (cUS) screening is recommended for preterm neonates born before 32 weeks' gestational age (GA).",
+     "location": "Abstract, Objectives"
+    },
+    {
+     "ref": "McLean2023",
+     "quote": "In neonates born between 30 and 31 weeks 6 days GA, 35% had a CUA identified.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Hand2020",
+     "quote": "Evidence-based indications for each modality, optimal timing of examinations, and prognostic value are discussed.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "#### Timing\n\n- DOL7 & 30",
+   "verdict": "concordant",
+   "summary": "The CPS recommends a first head ultrasound at 4 to 7 days and a repeat at 4 to 6 weeks (Grade A) [CPS2020HUS], and the Canadian consensus places scans at day 4 to 7 and 4 to 6 weeks with a third at about 36 weeks [Mohammad2021]; single-centre data question the yield of a routine 30-day scan after a normal early scan [Khazanchi2022], and a single early scan was proposed for low-risk infants of 26 to 31+6 weeks [McLean2023].",
+   "evidence": [
+    {
+     "ref": "CPS2020HUS",
+     "quote": "Routine head ultrasound (HUS) examinations are recommended for all infants born at or before 31 +6 weeks gestational age (GA) in the first 4 to 7 days post-birth to detect GMH-IVH and early ventricular dilatation. Repeat imaging at 4 to 6 weeks is recommended to detect white matter injury (WMI) (Grade A recommendation).",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "CPS2020HUS",
+     "quote": "Brain imaging in the first 4 to 7 days post-birth is advised to detect most germinal matrix and intraventricular hemorrhages. Repeat imaging at 4 to 6 weeks of age is recommended to detect white matter injury.",
+     "location": "Summary"
+    },
+    {
+     "ref": "Mohammad2021",
+     "quote": "This approach recommends performing at least three sequential routine screening cUS studies during the neonatal period up to 36 weeks' postmenstrual age or term equivalent age (TEA), with the first cUS between day 4 to 7 after birth, second cUS between 4 and 6 weeks after birth, and third cUS at approximately 36 weeks' corrected GA (Figure 14A).",
+     "location": "Timing section"
+    },
+    {
+     "ref": "Khazanchi2022",
+     "quote": "These data suggest that in a unit with low prevalence of c-PVL, 30-day HUS may have limited clinical utility following negative screening.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "McLean2023",
+     "quote": "Low-risk preterm neonates born between 26 and 31 weeks 6 days GA, without complications, could be screened with a single early cUS examination around day 8 without missing substantial abnormality.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "#### Indication\n\nAny of the following:\n\n- GA < 31 weeks or BW ≤ 1,500 grams\n- GA ≥ 31 weeks or BW > 1,500 grams with risk factors",
+   "verdict": "practice_varies",
+   "summary": "Current guidelines differ: the UK guideline screens infants <31 weeks or <1501 g and suggests considering screening at 31+0 to 31+6 weeks [RCPCH2024ROP], the CPS screens <30+0 weeks or <1200 g plus infants of 30 to 31+6 weeks with named risk factors (poor growth, inotropes or vasopressors, ventriculomegaly) [CPS2026ROP], and cutoffs vary worldwide [Ahmad2026]; the manual's cited AAP 2013 statement was revised in 2018 [Fierson2018], and neither AAP statement's criteria could be read.",
+   "evidence": [
+    {
+     "ref": "RCPCH2024ROP",
+     "quote": "All infants less than 31 weeks’ gestational age (GA) (up to and including 30 weeks and 6 days) OR less than 1501g birth weight should be examined to screen for the presence of Retinopathy of prematurity (ROP) (one criterion to be met for inclusion).",
+     "location": "Summary of recommendations, Screening criteria"
+    },
+    {
+     "ref": "RCPCH2024ROP",
+     "quote": "In addition, infants born between 31+0 and 31+6 weeks’ gestational age should be considered for screening for the presence of ROP.",
+     "location": "Summary of recommendations, Screening criteria"
+    },
+    {
+     "ref": "CPS2026ROP",
+     "quote": "The CPS now recommends adjusting ROP screening criteria as follows: Infants with BW <1200 grams, regardless of GA",
+     "location": "Recommendations regarding screening eligibility"
+    },
+    {
+     "ref": "CPS2026ROP",
+     "quote": "Infants with GA <30 +0 weeks, regardless of BW",
+     "location": "Recommendations regarding screening eligibility"
+    },
+    {
+     "ref": "CPS2026ROP",
+     "quote": "More mature infants (30 to 31 +6 weeks at birth) at risk for ROP: Poor growth velocity at week 4 of life, defined as <20 g/day after the first week of postnatal age ([weight at day 28 – weight at day 7] / 21 days <20 g/day), independent of BW or size relative to GA,",
+     "location": "Recommendations regarding screening eligibility"
+    },
+    {
+     "ref": "CPS2026ROP",
+     "quote": "Unstable clinical course (those exposed to inotropes, vasopressors, or both),",
+     "location": "Recommendations regarding screening eligibility"
+    },
+    {
+     "ref": "CPS2026ROP",
+     "quote": "Presence of cerebral ventriculomegaly, defined as anterior horn width or ventricular index >2 standard deviations above the mean for GA",
+     "location": "Recommendations regarding screening eligibility"
+    },
+    {
+     "ref": "Ahmad2026",
+     "quote": "Screening cutoffs varied greatly for gestational age (30-37 weeks) and birth weight (1250-2500 g).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Fierson2018",
+     "quote": "This policy statement revises a previous statement on screening of preterm infants for retinopathy of prematurity (ROP) that was published in 2013.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "#### Timing\n\n| Gestational Age at Birth, wk | Postmenstrual Age at Initial Examination, wk | Chronologic Age at Initial Examination, wk |\n|----|----|----|\n| 22 (a) | 31 | 9 |\n| 23 (a) | 31 | 8 |\n| 24 | 31 | 7 |\n| 25 | 31 | 6 |\n| 26 | 31 | 5 |\n| 27 | 31 | 4 |\n| 28 | 32 | 4 |\n| 29 | 33 | 4 |\n| 30 | 34 | 4 |\n| Older gestational age, high-risk factors (b) | — | 4 |\n(b) Consider timing based on severity of comorbidities.",
+   "verdict": "concordant",
+   "summary": "The manual's rows for 22 to 30 weeks match the CPS 2026 first-exam table value for value, including 4 weeks chronological age for ≥30 weeks [CPS2026ROP], and are consistent with first examination by 31 weeks PMA or 4 weeks chronological age, whichever is later [Reynolds2002] [RCPCH2024ROP]; in one Southern California cohort of infants born <31 weeks, three developed plus disease or required treatment before 31 weeks PMA, the earliest at 27 3/7 weeks, and the authors suggest considering earlier screening particularly for infants born <24 weeks [Souverein2024], and no source addresses timing by severity of comorbidities.",
+   "evidence": [
+    {
+     "ref": "CPS2026ROP",
+     "quote": "Birth GA, weeks Age at initial examination, weeks Postmenstrual age in weeks Chronological age in weeks 22 31 9 23 31 8 24 31 7 25 31 6 26 31 5 27 31 4 28 32 4 29 33 4 ≥30 ≥34 4",
+     "location": "Table 2, Timing of first ROP screening (header and cells in reading order: birth GA, PMA, chronological age)"
+    },
+    {
+     "ref": "CPS2026ROP",
+     "quote": "Based on supporting CNN data from 2016/2022 and the absence of new evidence, the timing of initial screening remains unchanged from the 2016 CPS guidance [ 2 ] .",
+     "location": "Schedule of screening examination"
+    },
+    {
+     "ref": "Reynolds2002",
+     "quote": "The initial eye examination should be conducted by 31 weeks' postmenstrual age or 4 weeks' chronologic age, whichever is later.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "RCPCH2024ROP",
+     "quote": "For infants born before 31+0 weeks’ GA, the first ROP examination should be performed between 31+0 and 31+6 weeks’ postmenstrual age (PMA), or at 4 completed weeks’ postnatal age (PNA) (28 – 34 days), whichever is later.",
+     "location": "Summary of recommendations, Time of first examination"
+    },
+    {
+     "ref": "RCPCH2024ROP",
+     "quote": "For infants born from 31+0 weeks’ GA (irrespective of birthweight), the first ROP examination should be performed between 36+0 and 36+6 week’s PMA or at 4 completed weeks’ PNA (28 – 34 days), whichever is sooner.",
+     "location": "Summary of recommendations, Time of first examination"
+    },
+    {
+     "ref": "Souverein2024",
+     "quote": "Three infants developed plus disease or required treatment <31 weeks' PMA, the earliest at 27 and 3/7 weeks.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Souverein2024",
+     "quote": "Clinicians should consider initiating ROP screening examinations before 31 weeks' PMA, particularly for infants born <24 weeks' GA and those with lower birth weights.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "Default medications: Cyclomydril and Tetracaine.",
+   "verdict": "practice_varies",
+   "summary": "Guidelines differ on mydriatic strength: phenylephrine 1% with cyclopentolate 0.2% (Cyclomydril's concentrations [CyclomydrilLabel]) was the lowest effective combination in a systematic review [Kremer2019], the CPS notes lower-concentration drops may be preferred [CPS2026ROP], and the UK guideline uses phenylephrine 2.5% with cyclopentolate 0.5% [RCPCH2024ROP]; topical anaesthetic is recommended [CPS2026ROP], with the UK guideline naming proxymetacaine or oxybuprocaine [RCPCH2024ROP], and no retrieved trial evaluated tetracaine itself [Thirunavukarasu2022].",
+   "evidence": [
+    {
+     "ref": "CyclomydrilLabel",
+     "quote": "Each mL of CYCLOMYDRIL ® (cyclopentolate hydrochloride and phenylephrine hydrochloride ophthalmic solution) contains: Active: cyclopentolate hydrochloride 0.2%, phenylephrine hydrochloride 1%.",
+     "location": "Description"
+    },
+    {
+     "ref": "Kremer2019",
+     "quote": "The lowest effective combination regimen appears to be phenylephrine 1% and cyclopentolate 0.2% (1 drop).",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "CPS2026ROP",
+     "quote": "Topical anesthetic, mydriatic, and cycloplegic drops should be administered before ROP screening or treatment to dilate pupils and enhance comfort. Where available, lower-concentration formulations may be preferred to minimize systemic side effects [ 30 ] [ 31 ] .",
+     "location": "Recommendations for comfort during ROP screening and care"
+    },
+    {
+     "ref": "RCPCH2024ROP",
+     "quote": "Use a mydriatic combination of phenylephrine 2.5% and cyclopentolate 0.5%.",
+     "location": "Preparation of the eye"
+    },
+    {
+     "ref": "RCPCH2024ROP",
+     "quote": "Use proxymetacaine 0.5% or oxybuprocaine 0.4% as topical anaesthesia just prior to examination when an eyelid speculum is to be used.",
+     "location": "Pain relief"
+    },
+    {
+     "ref": "Thirunavukarasu2022",
+     "quote": "Recommendations for pain relief for ROP screening vary, but generally include topical anesthesia, most often proxymetacaine (proparacaine), and nonpharmaceutical measures such as pacifiers, swaddling, and oral sucrose.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Thirunavukarasu2022",
+     "quote": "All infants given tetracaine 1% eyedrops prior to examination of each eye.",
+     "location": "Table 1, Seifi et al 2013 row"
+    },
+    {
+     "ref": "Thirunavukarasu2022",
+     "quote": "Three of four studies evaluating topical anesthesia, proxymetacaine 0.5% in every case, reported lower pain scores in infants treated with topical anesthesia compared with placebo",
+     "location": "Results, Topical anesthesia"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "- Cyclomydril requires at least 30 minutes prior to exam and lasts up to 4 hours",
+   "verdict": "insufficient",
+   "summary": "The Cyclomydril label gives no onset or duration of mydriasis, and its 30-minute figure is a period for observing infants after instillation [CyclomydrilLabel]; in a small trial with the same concentrations, mydriasis was measured at 45, 90 and 120 minutes and was sustained to 120 minutes [Vicente2012], and no retrieved source reports a duration of 4 hours.",
+   "evidence": [
+    {
+     "ref": "CyclomydrilLabel",
+     "quote": "Instill one drop in each eye every five to ten minutes. To minimize systemic absorption, apply pressure over the nasolacrimal sac for two to three minutes following instillation. Observe infants closely for at least 30 minutes.",
+     "location": "Dosage and Administration"
+    },
+    {
+     "ref": "Vicente2012",
+     "quote": "Pupil size (in mm) was measured by a single examiner at 0 (baseline), 45, 90, and 120 minutes after instillation.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Vicente2012",
+     "quote": "Effective mydriasis was achieved in the test eye with 1 or 2 drops and was sustained to 120 minutes. Therefore, retinal examinations could be completed by 90 minutes in most infants with the use of 1 drop.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "- Try to target timing to be given 1–2 hours before the scheduled exam",
+   "verdict": "concordant",
+   "summary": "The UK guideline instils mydriatics one hour before examination (for its phenylephrine 2.5%/cyclopentolate 0.5% regimen) [RCPCH2024ROP], and in a small randomized trial with Cyclomydril-strength drops in infants <32 weeks, effective mydriasis was sustained to 120 minutes and most examinations could be completed by 90 minutes [Vicente2012]; no source tests administration more than 2 hours before the exam.",
+   "evidence": [
+    {
+     "ref": "RCPCH2024ROP",
+     "quote": "Instil one drop of each drug in two doses, five minutes apart, one hour prior to examination to achieve effective mydriasis in preparation for ROP screening.",
+     "location": "Preparation of the eye"
+    },
+    {
+     "ref": "Vicente2012",
+     "quote": "This pilot study enrolled preterm infants born at <32 weeks' gestational age who were scheduled for retinopathy of prematurity screening examinations.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Vicente2012",
+     "quote": "Effective mydriasis was achieved in the test eye with 1 or 2 drops and was sustained to 120 minutes. Therefore, retinal examinations could be completed by 90 minutes in most infants with the use of 1 drop.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c11",
+   "topic": "Term-equivalent head ultrasound",
+   "note": "Current evidence suggests a further head ultrasound at term-corrected age for infants born before 26 weeks, and for infants of 26+0 to 31+6 weeks with additional risk factors or earlier moderate-to-severe findings (Grade A) [CPS2020HUS].",
+   "evidence": [
+    {
+     "ref": "CPS2020HUS",
+     "quote": "For preterm infants born before 26 weeks gestation, HUS at term-corrected age is recommended. For infants born between 26 +0 and 31 +6 weeks GA, HUS at term-corrected age is recommended in the presence of additional risk factors or previous moderate-to-severe anomalies on HUS (Grade 3 or higher IVH, PHVD, or Grades 3 to 4 PVL) (Grade A recommendation).",
+     "location": "Recommendations"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c14",
+   "topic": "Non-pharmacological comfort measures for ROP exams",
+   "note": "Current evidence suggests non-pharmacological comfort measures, such as a pacifier sweetened with breast milk or sucrose, swaddling and parental presence, alongside topical anaesthetic and mydriatic drops [CPS2026ROP]; in a network meta-analysis, topical anaesthetic combined with sweet taste and an adjunct such as non-nutritive sucking had the highest probability of being optimal [Disher2018].",
+   "evidence": [
+    {
+     "ref": "CPS2026ROP",
+     "quote": "Non-pharmacological measures, including but not limited to parental presence, bundling or swaddling, a pacifier “sweetened” with breast milk or sucrose, “four-handed care”, and music therapy should also be used.",
+     "location": "Recommendations for comfort during ROP screening and care"
+    },
+    {
+     "ref": "Disher2018",
+     "quote": "Topical anesthetic (TA) combined with sweet taste and an adjunct intervention (eg, nonnutritive sucking) had the highest probability of being the optimal treatment",
+     "location": "Abstract, Results"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Korang2021",
+   "role": "source",
+   "authors": "Korang SK, Safi S, Nava C, et al.",
+   "title": "Antibiotic regimens for early-onset neonatal sepsis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2021",
+   "volume": "5",
+   "issue": "5",
+   "pages": "CD013837",
+   "doi": "10.1002/14651858.CD013837.pub2",
+   "pmid": "33998666",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33998666/",
+    "https://api.crossref.org/works/10.1002/14651858.CD013837.pub2"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Clark2006",
+   "role": "source",
+   "authors": "Clark RH, Bloom BT, Spitzer AR, Gerstmann DR",
+   "title": "Empiric use of ampicillin and cefotaxime, compared with ampicillin and gentamicin, for neonates at risk for sepsis is associated with an increased risk of neonatal death",
+   "journal": "Pediatrics",
+   "year": "2006",
+   "volume": "117",
+   "issue": "1",
+   "pages": "67-74",
+   "doi": "10.1542/peds.2005-0179",
+   "pmid": "16396862",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/16396862/",
+    "https://api.crossref.org/works/10.1542/peds.2005-0179"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Flannery2022s",
+   "role": "source",
+   "authors": "Flannery DD, Puopolo KM, Hansen NI, Gerber JS, Sánchez PJ, Stoll BJ",
+   "title": "Antimicrobial Susceptibility Profiles Among Neonatal Early-onset Sepsis Pathogens",
+   "journal": "Pediatr Infect Dis J",
+   "year": "2022",
+   "volume": "41",
+   "issue": "3",
+   "pages": "263-271",
+   "doi": "10.1097/INF.0000000000003380",
+   "pmid": "34862339",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34862339/",
+    "https://api.crossref.org/works/10.1097/INF.0000000000003380"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Stocker2024",
+   "role": "source",
+   "authors": "Stocker M, Rosa-Mangeret F, Agyeman PKA, McDougall J, Berger C, Giannoni E",
+   "title": "Management of neonates at risk of early onset sepsis: a probability-based approach and recent literature appraisal : Update of the Swiss national guideline of the Swiss Society of Neonatology and the Pediatric Infectious Disease Group Switzerland",
+   "journal": "Eur J Pediatr",
+   "year": "2024",
+   "volume": "183",
+   "issue": "12",
+   "pages": "5517-5529",
+   "doi": "10.1007/s00431-024-05811-0",
+   "pmid": "39417838",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39417838/",
+    "https://api.crossref.org/works/10.1007/s00431-024-05811-0"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Steflik2023",
+   "role": "source",
+   "authors": "Steflik HJ, Charlton JR, Briley M, et al.",
+   "title": "Neonatal nephrotoxic medication exposure and early acute kidney injury: results from the AWAKEN study",
+   "journal": "J Perinatol",
+   "year": "2023",
+   "volume": "43",
+   "issue": "8",
+   "pages": "1029-1037",
+   "doi": "10.1038/s41372-023-01684-7",
+   "pmid": "37100984",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37100984/",
+    "https://api.crossref.org/works/10.1038/s41372-023-01684-7"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Hajjar2023",
+   "role": "source",
+   "authors": "Hajjar N, Ting JY, Shah PS, et al.",
+   "title": "Blood culture collection practices in NICU; A national survey",
+   "journal": "Paediatr Child Health",
+   "year": "2023",
+   "volume": "28",
+   "issue": "3",
+   "pages": "166-171",
+   "doi": "10.1093/pch/pxac112",
+   "pmid": "37205138",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37205138/",
+    "https://api.crossref.org/works/10.1093/pch/pxac112"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "vanTrotsenburg2021",
+   "role": "source",
+   "authors": "van Trotsenburg P, Stoupa A, Léger J, et al.",
+   "title": "Congenital Hypothyroidism: A 2020-2021 Consensus Guidelines Update-An ENDO-European Reference Network Initiative Endorsed by the European Society for Pediatric Endocrinology and the European Society for Endocrinology",
+   "journal": "Thyroid",
+   "year": "2021",
+   "volume": "31",
+   "issue": "3",
+   "pages": "387-419",
+   "doi": "10.1089/thy.2020.0333",
+   "pmid": "33272083",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33272083/",
+    "https://api.crossref.org/works/10.1089/thy.2020.0333"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Cortez2021",
+   "role": "source",
+   "authors": "Cortez AB, Lin B, May JA",
+   "title": "Targeted Secondary Screening for Congenital Hypothyroidism in High-Risk Neonates: A 9 Year Review in a Large California Health Care System",
+   "journal": "Int J Neonatal Screen",
+   "year": "2021",
+   "volume": "7",
+   "issue": "4",
+   "pages": "81",
+   "doi": "10.3390/ijns7040081",
+   "pmid": "34940051",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34940051/",
+    "https://api.crossref.org/works/10.3390/ijns7040081"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "McGrath2019",
+   "role": "source",
+   "authors": "McGrath N, Hawkes CP, Mayne P, Murphy NP",
+   "title": "Optimal Timing of Repeat Newborn Screening for Congenital Hypothyroidism in Preterm Infants to Detect Delayed Thyroid-Stimulating Hormone Elevation",
+   "journal": "J Pediatr",
+   "year": "2019",
+   "volume": "205",
+   "issue": "",
+   "pages": "77-82",
+   "doi": "10.1016/j.jpeds.2018.09.044",
+   "pmid": "30529133",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30529133/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2018.09.044"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Nolan2024",
+   "role": "source",
+   "authors": "Nolan B, Uy C, Stablein L, Bany-Mohammed F",
+   "title": "Screening for Delayed Thyroid Stimulation Hormone Rise and Atypical Congenital Hypothyroidism in Infants Born Very Preterm and Infants with Very Low Birth Weight",
+   "journal": "J Pediatr",
+   "year": "2024",
+   "volume": "269",
+   "issue": "",
+   "pages": "113974",
+   "doi": "10.1016/j.jpeds.2024.113974",
+   "pmid": "38401790",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38401790/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2024.113974"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Rose2022",
+   "role": "source",
+   "authors": "Rose SR, Blunden CE, Jarrett OO, Kaplan K, Caravantes R, Akinbi HT",
+   "title": "Utility of Repeat Testing for Congenital Hypothyroidism in Infants with Very Low Birth Weight",
+   "journal": "J Pediatr",
+   "year": "2022",
+   "volume": "242",
+   "issue": "",
+   "pages": "152-158.e1",
+   "doi": "10.1016/j.jpeds.2021.11.003",
+   "pmid": "34748741",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34748741/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2021.11.003"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Hashemipour2018",
+   "role": "source",
+   "authors": "Hashemipour M, Hovsepian S, Ansari A, Keikha M, Khalighinejad P, Niknam N",
+   "title": "Screening of congenital hypothyroidism in preterm, low birth weight and very low birth weight neonates: A systematic review",
+   "journal": "Pediatr Neonatol",
+   "year": "2018",
+   "volume": "59",
+   "issue": "1",
+   "pages": "3-14",
+   "doi": "10.1016/j.pedneo.2017.04.006",
+   "pmid": "28811156",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28811156/",
+    "https://api.crossref.org/works/10.1016/j.pedneo.2017.04.006"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Hand2020",
+   "role": "source",
+   "authors": "Hand IL, Shellhaas RA, Milla SS",
+   "title": "Routine Neuroimaging of the Preterm Brain",
+   "journal": "Pediatrics",
+   "year": "2020",
+   "volume": "146",
+   "issue": "5",
+   "pages": "e2020029082",
+   "doi": "10.1542/peds.2020-029082",
+   "pmid": "33106343",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33106343/",
+    "https://api.crossref.org/works/10.1542/peds.2020-029082"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Mohammad2021",
+   "role": "source",
+   "authors": "Mohammad K, Scott JN, Leijser LM, et al.",
+   "title": "Consensus Approach for Standardizing the Screening and Classification of Preterm Brain Injury Diagnosed With Cranial Ultrasound: A Canadian Perspective",
+   "journal": "Front Pediatr",
+   "year": "2021",
+   "volume": "9",
+   "issue": "",
+   "pages": "618236",
+   "doi": "10.3389/fped.2021.618236",
+   "pmid": "33763394",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33763394/",
+    "https://api.crossref.org/works/10.3389/fped.2021.618236"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "McLean2023",
+   "role": "source",
+   "authors": "McLean G, Ditchfield M, Paul E, Malhotra A, Lombardo P",
+   "title": "Evaluation of a Cranial Ultrasound Screening Protocol for Very Preterm Infants",
+   "journal": "J Ultrasound Med",
+   "year": "2023",
+   "volume": "42",
+   "issue": "5",
+   "pages": "1081-1091",
+   "doi": "10.1002/jum.16121",
+   "pmid": "36321412",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36321412/",
+    "https://api.crossref.org/works/10.1002/jum.16121"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Khazanchi2022",
+   "role": "source",
+   "authors": "Khazanchi R, Lyden ER, Peeples ES",
+   "title": "Reevaluating 30-day head ultrasound screening for preterm infants in the era of decreasing periventricular leukomalacia",
+   "journal": "J Matern Fetal Neonatal Med",
+   "year": "2022",
+   "volume": "35",
+   "issue": "5",
+   "pages": "907-913",
+   "doi": "10.1080/14767058.2020.1733521",
+   "pmid": "32146832",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32146832/",
+    "https://api.crossref.org/works/10.1080/14767058.2020.1733521"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Fierson2018",
+   "role": "source",
+   "authors": "Fierson WM",
+   "title": "Screening Examination of Premature Infants for Retinopathy of Prematurity",
+   "journal": "Pediatrics",
+   "year": "2018",
+   "volume": "142",
+   "issue": "6",
+   "pages": "e20183061",
+   "doi": "10.1542/peds.2018-3061",
+   "pmid": "30478242",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30478242/",
+    "https://api.crossref.org/works/10.1542/peds.2018-3061"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Reynolds2002",
+   "role": "source",
+   "authors": "Reynolds JD, Dobson V, Quinn GE, et al.",
+   "title": "Evidence-based screening criteria for retinopathy of prematurity: natural history data from the CRYO-ROP and LIGHT-ROP studies",
+   "journal": "Arch Ophthalmol",
+   "year": "2002",
+   "volume": "120",
+   "issue": "11",
+   "pages": "1470-1476",
+   "doi": "10.1001/archopht.120.11.1470",
+   "pmid": "12427059",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/12427059/",
+    "https://api.crossref.org/works/10.1001/archopht.120.11.1470"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Souverein2024",
+   "role": "source",
+   "authors": "Souverein EA, Siegel BA, Siegel LM, Reid MW, Lee TC, Nallasamy S",
+   "title": "Initiation of retinopathy of prematurity screening examinations in extremely premature infants",
+   "journal": "J AAPOS",
+   "year": "2024",
+   "volume": "28",
+   "issue": "4",
+   "pages": "103956",
+   "doi": "10.1016/j.jaapos.2024.103956",
+   "pmid": "38878959",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38878959/",
+    "https://api.crossref.org/works/10.1016/j.jaapos.2024.103956"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Ahmad2026",
+   "role": "context",
+   "authors": "Ahmad N, Chaaya C, Pandiri S, et al.",
+   "title": "Retinopathy of prematurity: A global review of screening guidelines",
+   "journal": "Surv Ophthalmol",
+   "year": "2026",
+   "volume": "71",
+   "issue": "6",
+   "pages": "1531-1538",
+   "doi": "10.1016/j.survophthal.2026.05.003",
+   "pmid": "42106003",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42106003/",
+    "https://api.crossref.org/works/10.1016/j.survophthal.2026.05.003"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Kremer2019",
+   "role": "source",
+   "authors": "Kremer LJ, Reith DM, Medlicott N, Broadbent R",
+   "title": "Systematic review of mydriatics used for screening of retinopathy in premature infants",
+   "journal": "BMJ Paediatr Open",
+   "year": "2019",
+   "volume": "3",
+   "issue": "1",
+   "pages": "e000448",
+   "doi": "10.1136/bmjpo-2019-000448",
+   "pmid": "31206081",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31206081/",
+    "https://api.crossref.org/works/10.1136/bmjpo-2019-000448"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Thirunavukarasu2022",
+   "role": "source",
+   "authors": "Thirunavukarasu AJ, Hassan R, Savant SV, Hamilton DL",
+   "title": "Analgesia for retinopathy of prematurity screening: A systematic review",
+   "journal": "Pain Pract",
+   "year": "2022",
+   "volume": "22",
+   "issue": "7",
+   "pages": "642-651",
+   "doi": "10.1111/papr.13138",
+   "pmid": "35703418",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35703418/",
+    "https://api.crossref.org/works/10.1111/papr.13138"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Disher2018",
+   "role": "source",
+   "authors": "Disher T, Cameron C, Mitra S, Cathcart K, Campbell-Yeo M",
+   "title": "Pain-Relieving Interventions for Retinopathy of Prematurity: A Meta-analysis",
+   "journal": "Pediatrics",
+   "year": "2018",
+   "volume": "142",
+   "issue": "1",
+   "pages": "e20180401",
+   "doi": "10.1542/peds.2018-0401",
+   "pmid": "29858451",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29858451/",
+    "https://api.crossref.org/works/10.1542/peds.2018-0401"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Vicente2012",
+   "role": "source",
+   "authors": "Vicente GV, Bahri M, Palafoutas JJ, Wang H, Mehta N",
+   "title": "A randomized controlled trial to determine the lowest effective dose for adequate mydriasis in premature infants",
+   "journal": "J AAPOS",
+   "year": "2012",
+   "volume": "16",
+   "issue": "4",
+   "pages": "365-369",
+   "doi": "10.1016/j.jaapos.2012.02.017",
+   "pmid": "22929451",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22929451/",
+    "https://api.crossref.org/works/10.1016/j.jaapos.2012.02.017"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "CPS2026ROP",
+   "role": "source",
+   "citation": "Altit G, Beltempo M, Lamer P, Najm-Tehrani N; Canadian Paediatric Society, Fetus and Newborn Committee. Retinopathy of prematurity: Strategies to optimize screening and management. Position statement. Canadian Paediatric Society; posted October 23, 2026.",
+   "url": "https://cps.ca/en/documents/position/retinopathy-of-prematurity-screening",
+   "doi": null,
+   "verified_against": [
+    "https://cps.ca/en/documents/position/retinopathy-of-prematurity-screening"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "CPS2020HUS",
+   "role": "source",
+   "citation": "Guillot M, Chau V, Lemyre B; Canadian Paediatric Society, Fetus and Newborn Committee. Routine imaging of the preterm neonatal brain. Position statement. Canadian Paediatric Society; posted June 9, 2020, updated October 6, 2020, reaffirmed January 12, 2026.",
+   "url": "https://cps.ca/en/documents/position/routine-imaging-of-preterm-neonatal-brain",
+   "doi": null,
+   "verified_against": [
+    "https://cps.ca/en/documents/position/routine-imaging-of-preterm-neonatal-brain"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "CyclomydrilLabel",
+   "role": "source",
+   "citation": "Alcon Laboratories. CYCLOMYDRIL (cyclopentolate hydrochloride and phenylephrine hydrochloride ophthalmic solution) prescribing information. DailyMed, U.S. National Library of Medicine; revised May 2025.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8268b70f-3f10-48dd-bb24-baaeb27a1325",
+   "doi": null,
+   "verified_against": [
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8268b70f-3f10-48dd-bb24-baaeb27a1325"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "RCPCH2024ROP",
+   "role": "source",
+   "citation": "Royal College of Paediatrics and Child Health, Royal College of Ophthalmologists, British Association of Perinatal Medicine. UK screening of retinopathy of prematurity guideline: Summary of recommendations. RCPCH; published March 2022, revised October 2024.",
+   "url": "https://www.rcpch.ac.uk/resources/screening-treatment-retinopathy-prematurity-guidance",
+   "doi": null,
+   "verified_against": [
+    "https://www.rcpch.ac.uk/resources/screening-treatment-retinopathy-prematurity-guidance"
+   ],
+   "verified_date": "2026-11-13"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-13",
+  "quotes_checked": 210,
+  "references_verified": 28,
+  "known_limitations": [
+   {
+    "item": "AAP statements (early-onset sepsis, congenital hypothyroidism, neuroimaging, ROP 2013 and 2018)",
+    "note": "Full text refused (HTTP 403 at publications.aap.org); read as abstract only, so no AAP threshold or regimen is quoted. Retry on the next re-check."
+   },
+   {
+    "item": "NICE NG195",
+    "note": "HTTP 403; not read."
+   },
+   {
+    "item": "Cortez2021",
+    "note": "Describes the Kaiser Permanente Southern California thyroid secondary-screening protocol (the same health system as this manual); cited but not used as independent support."
+   },
+   {
+    "item": "Souverein2024",
+    "note": "refs.json entry was rebuilt with refs.py after a PubMed rate-limit during the first build and swapped in; verify OK."
+   },
+   {
+    "item": "Order-set name and image (lines 166, 172-179)",
+    "note": "Not checkable."
+   }
+  ]
+ }
+}

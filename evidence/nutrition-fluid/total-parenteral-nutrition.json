@@ -1,0 +1,475 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Total Parenteral Nutrition (TPN)",
+ "anchor": "nutrition-fluid.html#total-parenteral-nutrition-tpn",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "74-89",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-13",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 4,
+  "operational": 1,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "Neonates in the NICU receiving parenteral nutrition, preterm and term; the section states no gestational-age or weight limit.",
+  "topic": "Default (\"standard\") sodium, potassium, calcium, phosphate and magnesium concentrations of peripheral and central parenteral nutrition, goal serum ranges for these electrolytes, and laboratory monitoring while on parenteral nutrition.",
+  "basis": "Chapter Nutrition and Fluids, heading \"Total Parenteral Nutrition (TPN)\", with subheadings \"“Standard” concentration\" (Peripheral, Central and Goal serum range rows) and \"Monitoring\"; no line names a gestational-age or weight group.",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "| **Peripheral** | 30mEq/L | 20mEq/L | 9mEq/L | 9mmol/L | 4mEq/L |",
+   "verdict": "partly_concordant",
+   "summary": "A published peripheral preterm formulation for infants with no central line contains Na 34, K 22, Ca 3.5, Mg 1.5 and P 3 mmol per litre, with reduced mineral content for short periods through a peripheral cannula [Bolisetty2020], and NICE sets a calcium to phosphate ratio of 0.75:1 to 1:1 (units not stated; read here in mmol, as NICE gives calcium and phosphate doses in mmol/kg/day) for preterm and term babies on parenteral nutrition, which the row's calcium 9 mEq/L (4.5 mmol/L) with phosphate 9 mmol/L, a molar ratio of 0.5:1, falls below [NICE2020]; the per-litre comparison rests on one consensus formulation for preterm infants [Bolisetty2020].",
+   "note": "Current evidence suggests a calcium to phosphate ratio between 0.75:1 and 1:1 for preterm and term babies on parenteral nutrition [NICE2020]. A published peripheral preterm formulation lowers both minerals, to 3.5 mmol calcium and 3 mmol phosphate per litre, for short-term use through a peripheral cannula [Bolisetty2020].",
+   "evidence": [
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| Indication | Birth to 24–48 h | After 24–48 h | Hyponatraemic Preterm | Hyperglycaemic Preterm | No central line | After 24–48 h |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| Na, mmol | 20 | 34 | 60 | 34 | 34 | 25 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| K, mmol | 0 | 22 | 22 | 22 | 22 | 20 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| Ca, mmol | 17 | 17 | 17 | 17 | 3.5 | 7 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| Mg, mmol | 1.5 | 1.5 | 1.5 | 1.5 | 1.5 | 1.5 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| P, mmol | 10 | 13 | 13 | 13 | 3 | 4 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "The group has developed a peripheral preterm PN solution (see below) with reduced mineral content that can be used to run through the peripheral cannula for short periods of time, although there is limited evidence for the role of minerals in the development of tissue injury.",
+     "location": "Route of administration, Peripheral cannula"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "In view of the dearth of evidence, the group agreed to continue the peripheral PN formulation in case of concerns regarding the amount of calcium infused through peripheral veins.",
+     "location": "Osmolality"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "Use a calcium to phosphate ratio of between 0.75:1 and 1:1 for preterm and term babies on neonatal parenteral nutrition.",
+     "location": "Recommendation 1.5.13"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "increase to a maintenance range of 1.5 to 2 mmol/kg/day after 48 hours.",
+     "location": "Recommendation 1.5.10 (calcium, preterm and term babies)"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "increase to a maintenance dosage of 2 mmol/kg/day after 48 hours.",
+     "location": "Recommendation 1.5.11 (phosphate, preterm and term babies)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "| **Central** | 30mEq/L | 20mEq/L | 25mEq/L | 12.5mmol/L | 4mEq/L |",
+   "verdict": "practice_varies",
+   "summary": "The row's calcium 25 mEq/L (12.5 mmol/L) with phosphate 12.5 mmol/L gives a 1:1 molar ratio, within NICE's 0.75:1 to 1:1 (units not stated; read here in mmol, as NICE gives calcium and phosphate doses in mmol/kg/day) [NICE2020] and the 0.8 to 1/1 molar ratio for the first postnatal days reported from current preterm PN guidance [Spath2022], whereas the Australasian standard preterm formulation for use after 24–48 h contains Na 34, K 22, Ca 17, Mg 1.5 and P 13 mmol per litre, a higher calcium content, and that consensus cites an ESPGHAN 2005 optimal Ca:P ratio of 1.3–1.7 [Bolisetty2020]; the per-kg intakes these concentrations give depend on infusion volume, which the row does not state [Bolisetty2020].",
+   "evidence": [
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| Indication | Birth to 24–48 h | After 24–48 h | Hyponatraemic Preterm | Hyperglycaemic Preterm | No central line | After 24–48 h |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| Na, mmol | 20 | 34 | 60 | 34 | 34 | 25 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| K, mmol | 0 | 22 | 22 | 22 | 22 | 20 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| Ca, mmol | 17 | 17 | 17 | 17 | 3.5 | 7 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| Mg, mmol | 1.5 | 1.5 | 1.5 | 1.5 | 1.5 | 1.5 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "| P, mmol | 10 | 13 | 13 | 13 | 3 | 4 |",
+     "location": "Table 2, Concentration per litre (columns: Starter, Standard Preterm, High Sodium, 7.5% Glucose Preterm, Peripheral preterm, 34 weeks to Term)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "American Academy of Pediatrics 2014 recommends 1.5–2.0 mmol/kg/day of Ca and 1.5–1.9 mmol/kg/day of phosphorus whereas ESPGHAN 2005 recommends 1.3–3 mmol/kg/day of Ca and 1.0–2.3 mmol/kg/day of P, with optimal Ca:P ratio between 1.3–1.7",
+     "location": "Calcium, phosphorus and magnesium"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "Due to a paucity of studies on the safety of maximum parenteral RDIs for Ca and P and the availability of organic phosphate with improved physicochemical stability, the 2017 consensus increased the parenteral Ca and P intakes to a maximum of 2.3 mmol/kg/day and 1.8 mmol/kg/day respectively.",
+     "location": "Calcium, phosphorus and magnesium"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "Nutrient intake when infused at 135 ml/kg/day",
+     "location": "Table 2, header of the per-kg intake rows"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "Use a calcium to phosphate ratio of between 0.75:1 and 1:1 for preterm and term babies on neonatal parenteral nutrition.",
+     "location": "Recommendation 1.5.13"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "increase to a maintenance range of 1.5 to 2 mmol/kg/day after 48 hours.",
+     "location": "Recommendation 1.5.10 (calcium, preterm and term babies)"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "increase to a maintenance dosage of 2 mmol/kg/day after 48 hours.",
+     "location": "Recommendation 1.5.11 (phosphate, preterm and term babies)"
+    },
+    {
+     "ref": "Spath2022",
+     "quote": "For phosphorus, an intake of 1 to 2 mmol/kg/d and a molar calcium/phosphorus ratio of 0.8 to 1/1 during the first postnatal days is recommended (9).",
+     "location": "Discussion (secondary report of the 2018 ESPGHAN/ESPEN/ESPR/CSPEN guideline)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "| **Goal serum range** | 135-145mEq/L | 3-6mEq/L | 8.5-11 mg/dL | 5-8 mg/dL | 1.7-2.8mg/dL |",
+   "verdict": "partly_concordant",
+   "summary": "In very low birth weight infants on PN, definitions based on ESPGHAN and the literature, applied to the first postnatal week, set hypernatremia at >145 mmol/L, hypokalemia at <3.5 mmol/L (severe <3.0 mmol/L), hyperkalemia at >6.0 mmol/L and hypophosphatemia at <1.4 mmol/L [Spath2022]; a Cochrane review used hyponatraemia < 130 mmol/L and hypernatraemia ≥ 150 mmol/L as outcomes [Diller2023]; a neonatal PN cohort defined hypocalcemia as serum calcium ≤ 8 mg/dL (≤ 7 mg/dL below 1500 g), hypercalcemia ≥ 11.6 mg/dL, hypophosphatemia ≤ 4.3 mg/dL, hyperphosphatemia ≥ 9.3 mg/dL, hypomagnesemia ≤ 1.5 mg/dL and hypermagnesemia ≥ 2.8 mg/dL [Notarbartolo2025]; serum phosphate <5.6 mg/dl has been associated with radiological rickets in preterm infants [Faienza2019]; these are study definitions of abnormal values, not goal ranges [Spath2022][Notarbartolo2025].",
+   "note": "Current evidence suggests hypokalemia is defined as potassium below 3.5 mmol/L, with below 3.0 mmol/L as severe, in definitions based on ESPGHAN and the literature, applied to very low birth weight infants on parenteral nutrition in the first postnatal week [Spath2022]. For calcium, phosphate and magnesium, the retrieved evidence gives study definitions of abnormal values rather than goal ranges [Notarbartolo2025].",
+   "evidence": [
+    {
+     "ref": "Spath2022",
+     "quote": "Hypernatremia, >145 mmol/L",
+     "location": "Table 3"
+    },
+    {
+     "ref": "Spath2022",
+     "quote": "Hypokalemia, <3.5 mmol/L",
+     "location": "Table 3"
+    },
+    {
+     "ref": "Spath2022",
+     "quote": "Severe hypokalemia, <3.0 mmol/L",
+     "location": "Table 3"
+    },
+    {
+     "ref": "Spath2022",
+     "quote": "Hyperkalemia, >6.0 mmol/L",
+     "location": "Table 3"
+    },
+    {
+     "ref": "Spath2022",
+     "quote": "Hypophosphatemia, <1.4 mmol/L",
+     "location": "Table 3"
+    },
+    {
+     "ref": "Spath2022",
+     "quote": "Defined according to the definitions used by the European Society for Paediatric Gastroenterology, Hepatology and Nutrition (ESPGHAN) (8) and according to the scientific literature (4,13–16), if occurring at least once during postnatal days 0 to 7.",
+     "location": "Table 3, footnote"
+    },
+    {
+     "ref": "Diller2023",
+     "quote": "hyponatraemia < 130 mmol/L",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Diller2023",
+     "quote": "hypernatraemia ≥ 150 mmol/L",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Notarbartolo2025",
+     "quote": "Hypocalcemia: in the newborn with a birth weight ≥ 1500 g, a serum calcium value ≤ 8 mg/dL; in newborns with birth weight < 1500 g, a serum calcium value ≤ 7 mg/dL [27].",
+     "location": "Methods, definitions"
+    },
+    {
+     "ref": "Notarbartolo2025",
+     "quote": "Hypercalcemia: for serum calcium values ≥ 11.6 mg/dL [27].",
+     "location": "Methods, definitions"
+    },
+    {
+     "ref": "Notarbartolo2025",
+     "quote": "Hypophosphatemia: for serum phosphorus values ≤ 4.3 mg/dL [26].",
+     "location": "Methods, definitions"
+    },
+    {
+     "ref": "Notarbartolo2025",
+     "quote": "Hyperphosphatemia: for serum phosphorus values ≥ 9.3 mg/dL [26].",
+     "location": "Methods, definitions"
+    },
+    {
+     "ref": "Notarbartolo2025",
+     "quote": "Hypomagnesemia: for serum magnesium values ≤ 1.5 mg/dL (also acceptable ≤ 1.34 mg/dL in the first 7 days of life) [28,29].",
+     "location": "Methods, definitions"
+    },
+    {
+     "ref": "Notarbartolo2025",
+     "quote": "Hypermagnesemia: for serum magnesium values ≥ 2.8 mg/dL (also acceptable ≥ 3.06 mg/dL in the first 7 days of life) [28,29].",
+     "location": "Methods, definitions"
+    },
+    {
+     "ref": "Faienza2019",
+     "quote": "Serum phosphate levels <5.6 mg/dl (<1.8 mmol/L) have been strongly associated with the presence of radiological evident rickets in preterm infants with a mean gestational age of 30.3 weeks",
+     "location": "Diagnosis, biochemical markers"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Consider frequent monitoring electrolytes, Ca, Phos, and Mg while on TPN for > 50% of total fluid.",
+   "verdict": "discordant",
+   "summary": "For preterm and term babies on PN, NICE recommends measuring blood pH, potassium, chloride and calcium daily when starting and increasing PN and twice weekly at maintenance, more often after abnormal values, dose changes or clinical concern, and phosphate daily while increasing and weekly at maintenance [NICE2020]; an Australasian consensus suggests electrolytes daily or as needed for the first 3-7 days, then once or twice a week, and Ca, PO4 and Mg as needed, then once a week [Bolisetty2020]; both set monitoring by the phase or duration of PN [NICE2020][Bolisetty2020].",
+   "note": "Current evidence suggests monitoring frequency is set by the phase of parenteral nutrition rather than its share of total fluid: potassium, chloride and calcium daily while starting or increasing PN and twice weekly at maintenance, and phosphate daily while increasing and weekly at maintenance [NICE2020]. An Australasian consensus suggests electrolytes daily or as needed for the first 3-7 days, then once or twice a week, and Ca, PO4 and Mg as needed for the first 3-7 days, then once a week [Bolisetty2020].",
+   "evidence": [
+    {
+     "ref": "NICE2020",
+     "quote": "Measure the blood pH, potassium, chloride and calcium levels:",
+     "location": "Recommendation 1.7.4"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "daily when starting and increasing parenteral nutrition",
+     "location": "Recommendation 1.7.4"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "twice weekly after reaching a maintenance parenteral nutrition.",
+     "location": "Recommendation 1.7.4"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "Measure blood pH, potassium, chloride or calcium more frequently if:",
+     "location": "Recommendation 1.7.5"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "the preterm or term baby has previously had levels of these components outside the normal range",
+     "location": "Recommendation 1.7.5"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "the dosages of intravenous potassium, chloride or calcium have been changed",
+     "location": "Recommendation 1.7.5"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "there are clinical reasons for concern, for example, in critically ill babies.",
+     "location": "Recommendation 1.7.5"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "Measure the serum or plasma phosphate level:",
+     "location": "Recommendation 1.7.9"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "daily while increasing the parenteral nutrition phosphate dosage",
+     "location": "Recommendation 1.7.9"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "weekly after reaching a maintenance intravenous phosphate dosage.",
+     "location": "Recommendation 1.7.9"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "PN administration requires careful clinical and laboratory monitoring.",
+     "location": "Biochemical monitoring on PN"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "Table S3. Suggested routine PN biochemistry orders",
+     "location": "Additional file 1, Table S3 (columns: Test, First 3-7 days, Thereafter)"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "Electrolytes, BUN, HCO3, Creatinine Daily or as needed Once or twice a week",
+     "location": "Additional file 1, Table S3, row 1"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "Ca, PO4, Mg, bilirubin, albumin As needed Once a week",
+     "location": "Additional file 1, Table S3, row 2"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c1",
+   "topic": "Short-term use of peripheral PN",
+   "note": "Current evidence suggests a central venous catheter for neonatal parenteral nutrition, with peripheral access considered only in set situations such as anticipated short-term use, for example less than 5 days [NICE2020]. A published reduced-mineral peripheral formulation is intended for short periods of time [Bolisetty2020].",
+   "evidence": [
+    {
+     "ref": "NICE2020",
+     "quote": "Use a central venous catheter to give neonatal parenteral nutrition. Only consider using peripheral venous access to give neonatal parenteral nutrition if:",
+     "location": "Recommendation 1.2.1"
+    },
+    {
+     "ref": "NICE2020",
+     "quote": "short-term use of peripheral venous access is anticipated, for example, less than 5 days",
+     "location": "Recommendation 1.2.1"
+    },
+    {
+     "ref": "Bolisetty2020",
+     "quote": "The group has developed a peripheral preterm PN solution (see below) with reduced mineral content that can be used to run through the peripheral cannula for short periods of time, although there is limited evidence for the role of minerals in the development of tissue injury.",
+     "location": "Route of administration, Peripheral cannula"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Bolisetty2020",
+   "role": "source",
+   "authors": "Bolisetty S, Osborn D, Schindler T, et al.",
+   "title": "Standardised neonatal parenteral nutrition formulations - Australasian neonatal parenteral nutrition consensus update 2017",
+   "journal": "BMC Pediatr",
+   "year": "2020",
+   "volume": "20",
+   "issue": "1",
+   "pages": "59",
+   "doi": "10.1186/s12887-020-1958-9",
+   "pmid": "32035481",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32035481/",
+    "https://api.crossref.org/works/10.1186/s12887-020-1958-9"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Diller2023",
+   "role": "source",
+   "authors": "Diller N, Osborn DA, Birch P",
+   "title": "Higher versus lower sodium intake for preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2023",
+   "volume": "10",
+   "issue": "10",
+   "pages": "CD012642",
+   "doi": "10.1002/14651858.CD012642.pub2",
+   "pmid": "37824273",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37824273/",
+    "https://api.crossref.org/works/10.1002/14651858.CD012642.pub2"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Spath2022",
+   "role": "source",
+   "authors": "Späth C, Sjöström ES, Domellöf M",
+   "title": "Higher Parenteral Electrolyte Intakes in Preterm Infants During First Week of Life: Effects on Electrolyte Imbalances",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2022",
+   "volume": "75",
+   "issue": "3",
+   "pages": "e53-e59",
+   "doi": "10.1097/MPG.0000000000003532",
+   "pmid": "35726971",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35726971/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003532"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Notarbartolo2025",
+   "role": "source",
+   "authors": "Notarbartolo V, Carta M, Badiane BA, Puccio G, Corsello G, Giuffrè M",
+   "title": "\"Calcium-Phosphorus-Magnesium Axis\" and the Metabolic Issue of Newborns Undergoing Parenteral Nutrition: Is It Time to Change Our Perspectives?",
+   "journal": "Nutrients",
+   "year": "2025",
+   "volume": "17",
+   "issue": "5",
+   "pages": "775",
+   "doi": "10.3390/nu17050775",
+   "pmid": "40077645",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40077645/",
+    "https://api.crossref.org/works/10.3390/nu17050775"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Faienza2019",
+   "role": "source",
+   "authors": "Faienza MF, D'Amato E, Natale MP, et al.",
+   "title": "Metabolic Bone Disease of Prematurity: Diagnosis and Management",
+   "journal": "Front Pediatr",
+   "year": "2019",
+   "volume": "7",
+   "issue": "",
+   "pages": "143",
+   "doi": "10.3389/fped.2019.00143",
+   "pmid": "31032241",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31032241/",
+    "https://api.crossref.org/works/10.3389/fped.2019.00143"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "NICE2020",
+   "role": "context",
+   "citation": "National Institute for Health and Care Excellence. Neonatal parenteral nutrition. NICE guideline NG154. Published 26 February 2020.",
+   "url": "https://www.nice.org.uk/guidance/ng154/chapter/Recommendations",
+   "doi": null,
+   "verified_against": [
+    "https://www.nice.org.uk/guidance/ng154/chapter/Recommendations"
+   ],
+   "verified_date": "2026-11-13"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-13",
+  "quotes_checked": 138,
+  "references_verified": 6,
+  "known_limitations": [
+   {
+    "item": "NICE2020 (NICE NG154)",
+    "note": "The NICE site returned HTTP 403 on 2026-11-13; the citation and all quotes were confirmed against the copy saved in sources/ on 2026-11-02. refs.json records verified_date 2026-11-13 because refs.py add-manual cannot record a saved-copy check."
+   },
+   {
+    "item": "ESPGHAN 2018 parenteral nutrition chapters",
+    "note": "Publisher 403 or not open access, and no PubMed abstract text; ESPGHAN values are cited only as reported secondhand by Spath2022."
+   },
+   {
+    "item": "Robinson2023, Diller2023, Bhatt2026",
+    "note": "Read as abstract only."
+   }
+  ]
+ }
+}

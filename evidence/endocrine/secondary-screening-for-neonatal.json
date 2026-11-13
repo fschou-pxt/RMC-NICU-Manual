@@ -1,0 +1,840 @@
+{
+ "chapter": "endocrine",
+ "section": "Secondary Screening for Neonatal Thyroid Conditions",
+ "anchor": "endocrine.html#secondary-screening-for-neonatal-thyroid-conditions",
+ "source": {
+  "file": "site/src/content/docs/endocrine.mdx",
+  "lines": "136-222",
+  "manual_commit": "f112cde"
+ },
+ "checked": "2026-11-13",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 15,
+  "operational": 3,
+  "definition": 0,
+  "context": 6
+ },
+ "scope": {
+  "population": "Newborn infants in the NICU, term and preterm, who meet one of the listed indications (same-sex or monochorionic multiples, congenital heart disease hospitalized to at least day 14, very low birth weight ≤1500 g, Down syndrome, maternal thyroid disease, signs of primary or central hypothyroidism); interpretation values cover infants 0-60 days old (some lines ≤3 or ≤14 days).",
+  "topic": "Which NICU infants need thyroid testing beyond the routine newborn screen, when and with which test, and how to interpret neonatal TSH and free T4 results.",
+  "basis": "Headings \"Secondary Screening for Neonatal Thyroid Conditions\", \"Indications and Screening\", \"Guide for interpretation of thyroid function studies\" and \"Asymptomatic screening (0-60 days old)\" in the endocrine chapter.",
+  "set_aside": [
+   {
+    "ref": "Purdy2014",
+    "population": "Infants with Down syndrome tested for thyroid function before 4 months of age",
+    "reason": "It does not address the timing of a secondary neonatal thyroid screen in Down syndrome, which is what the manual line specifies."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Monochorionic twins/Multiple (Same-sex if chorionic status not known) | TSH at 2 weeks of age",
+   "verdict": "partly_concordant",
+   "summary": "A consensus guideline suggests a second screening be considered in same-sex twins [vanTrotsenburg2021], and a two-centre twin study concluded that a second sample at 14 days should be considered for all same-sex twins, having found discordant dizygotic as well as monozygotic pairs [Perry2002]; no retrieved source addresses chorionicity or higher-order multiples specifically.",
+   "note": "Current evidence suggests a second screen be considered for all same-sex twins, at about 14 days in one study, rather than only for twins known to be monochorionic [vanTrotsenburg2021][Perry2002]. In that study, twin pairs discordant for congenital hypothyroidism included dizygotic as well as monozygotic pairs [Perry2002].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "The initial screening in an affected twin may be normal; a second screening in same sex twins should be considered. The nonaffected sibling of twins should be followed up for possible TSH elevation later in life (2/+00).",
+     "location": "Summary 1.3"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Because of fetal blood mixing, the TSH concentration of an affected twin may be lower than expected and may escape detection in TSH-based screening (34,35). Therefore, a low threshold for repeat TSH measurement is suggested, or a second screening should be considered in same-sex twins.",
+     "location": "Section 1.3 Evidence"
+    },
+    {
+     "ref": "Perry2002",
+     "quote": "We therefore conclude that 1) a second sample for congenital hypothyroidism screening at 14 d of age should be considered for all same-sex twins",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Perry2002",
+     "quote": "In Quebec, 10 pairs of twins were identified, all discordant for congenital hypothyroidism due to thyroid dysgenesis (4 monozygotic and 4 dizygotic pairs) and dyshormonogenesis (2 dizygotic pairs).",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "ANY congenital heart disease diagnosis (exclude PDA) with infant hospitalized to at least day 14 | TSH at 2 weeks of age",
+   "verdict": "concordant",
+   "summary": "No retrieved guideline names congenital heart disease, but a consensus guideline suggests a second specimen at about 10 to 14 days may be considered for sick babies [vanTrotsenburg2021]; in the Kaiser Permanente Southern California protocol cohort (the same health system as this manual, so not independent) CHD was among the highest-risk subgroups [Cortez2021], and in iodine-exposed neonates with CHD at one cardiac centre hypothyroidism was diagnosed in 25% [Thaker2017].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Some groups of children may have a false-negative neonatal screening result or have a high risk of mild CH not detected by neonatal screening, for instance premature, low birthweight, and sick babies; for these groups a postscreening strategy including collection of a second specimen ∼10 to 14 days of age may be considered (1/+00).",
+     "location": "Summary 1.3"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "CHD and VLBW <1000 g emerged as the highest-risk subgroups.",
+     "location": "Conclusions"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "Infants with VLBW or CHD were 33 times more likely (190 times more likely for CHD with Down Syndrome) to receive treatment for CH than random infants diagnosed by primary screening (p < 0.001), and 92% of these infants were not found by primary newborn screening.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Thaker2017",
+     "quote": "Hypothyroidism was diagnosed incidentally in 46 of 183 infants (25%) with CHD after iodine exposure.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Very low birth weight (≤ 1500 grams) | TSH at 2, 4, and 6 weeks of age if still hospitalized",
+   "verdict": "practice_varies",
+   "summary": "Repeat testing in preterm and very low birth weight infants is supported, but schedules differ: a consensus guideline suggests a second specimen at about 10 to 14 days and notes TSH rises between 2 and 6 weeks [vanTrotsenburg2021], a preterm cohort found a single 2-week repeat missed 48% of delayed TSH elevations [McGrath2019], others propose testing at 1 month [Nolan2024] or 36 weeks corrected age [Rose2022] or at 2, 6 and 10 weeks [Hashemipour2018], and the AAP notes the area remains controversial [Rose2023]; the 2, 4 and 6 week schedule is that of the Kaiser Permanente protocol cohort [Cortez2021].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "for these groups a postscreening strategy including collection of a second specimen ∼10 to 14 days of age may be considered (1/+00).",
+     "location": "Summary 1.3"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Maturation or recovery of the HPT axis with an increase in TSH occurs between the ages of 2 to 6 weeks of life, and many neonatal screening programs have revised recommendations for this group of infants (29,31).",
+     "location": "Section 1.3 Evidence"
+    },
+    {
+     "ref": "McGrath2019",
+     "quote": "If screening had been repeated only at 2 weeks of life, 13 infants (48%) with delayed TSH elevation would not have been identified.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Nolan2024",
+     "quote": "We recommend repeat thyroid screening with TSH at 1 month of age in infants born VPT or infants with VLBW to identify CH that may require therapy.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Rose2022",
+     "quote": "Retesting for hypothyroidism at 36 weeks of corrected gestational age in infants with VLBL and normal NBS could identify infants who require ongoing surveillance until thyroid function has been definitively ascertained.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Hashemipour2018",
+     "quote": "After reviewing available data, we recommend repeating the screening test in pre-term, LBW and very-low- birth-weight (VLBW) infants at age of two, six and ten weeks by measuring TSH and FT4 levels simultaneously and considering TSH = 10 mU/L as the cutoff level for positive and suspicious cases.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Rose2023",
+     "quote": "Controversy remains regarding the detection of thyroid dysfunction and optimal management of special populations, including preterm or low-birth-weight infants and infants with transient or mild CH, trisomy 21, or central hypothyroidism.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "In VLBW infants, the relatively even distribution by screening time (2, 4, or 6 weeks) of abnormal TSH levels leading to treatment suggests virtue in multiple secondary screens.",
+     "location": "Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Down syndrome | TSH at 2 weeks",
+   "verdict": "partly_concordant",
+   "summary": "A consensus guideline recommends measuring TSH at the end of the neonatal period in Down syndrome and suggests TSH and fT4 at about 3 to 4 weeks be considered [vanTrotsenburg2021], the AAP notes management in trisomy 21 remains controversial [Rose2023], and a 2-week screen is suggested only by the Kaiser Permanente protocol cohort [Cortez2021]; the AAP 2022 Down syndrome guidance could not be read for this check.",
+   "note": "Current evidence suggests repeat thyroid testing in Down syndrome, with a consensus guideline recommending TSH at the end of the neonatal period and suggesting TSH with fT4 at about 3 to 4 weeks [vanTrotsenburg2021]. A 2-week screen was proposed by the Kaiser Permanente protocol cohort [Cortez2021].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "In patients with Down's syndrome, we recommend measuring TSH at the end of the neonatal period (1/++0).",
+     "location": "Summary 1.3"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Because many neonates with Down's syndrome have nonthyroidal illness due to (surgery for) cardiac or intestinal disease (44), TSH generation may be impaired resulting in a false-negative neonatal screening result (in TSH-based screening programs). Therefore, additional measurement of TSH and fT4 around the age of 3 to 4 weeks should be considered.",
+     "location": "Section 1.3 Evidence"
+    },
+    {
+     "ref": "Rose2023",
+     "quote": "Controversy remains regarding the detection of thyroid dysfunction and optimal management of special populations, including preterm or low-birth-weight infants and infants with transient or mild CH, trisomy 21, or central hypothyroidism.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "We also found an extraordinary number of CH cases with Down syndrome, suggesting routine secondary screening of infants with Down syndrome at 2 weeks may be an appropriate recommendation to consider.",
+     "location": "Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Signs or symptoms of hypothyroidism (e.g., unexplained lethargy, bradycardia, jaundice, or constipation; abnormal neck imaging) | TSH and Free T4 as soon as symptoms are recognized",
+   "verdict": "concordant",
+   "summary": "The AAP states that serum TSH and free thyroxine are indicated when signs of hypothyroidism are present regardless of newborn screen results [Rose2023], and a consensus guideline says clinical suspicion should prompt further evaluation despite a normal screen [vanTrotsenburg2021]; bradycardia and abnormal neck imaging are not among the AAP's listed examples.",
+   "evidence": [
+    {
+     "ref": "Rose2023",
+     "quote": "Physicians need to consider hypothyroidism in the face of clinical symptoms, even if NBS thyroid test results are normal. When clinical symptoms and signs of hypothyroidism are present (such as large posterior fontanelle, large tongue, umbilical hernia, prolonged jaundice, constipation, lethargy, and/or hypothermia), measurement of serum thyroid-stimulating hormone and free thyroxine is indicated, regardless of NBS results.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Clinical suspicion of hypothyroidism, despite normal TSH in TSH-based screening programs, should prompt further evaluation for primary (rare cases of false-negative neonatal screening results) and central CH, particularly in children with a family history of central CH (2/+00).",
+     "location": "Summary 1.3"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Signs or symptoms of central hypothyroidism or hypopituitarism (e.g., craniofacial/midline defects, certain genetic syndromes, recurrent hypoglycemia, recalcitrant hypotension, micropenis) | TSH and free T4 along with other pituitary tests when signs or symptoms are recognized",
+   "verdict": "concordant",
+   "summary": "A consensus guideline recommends endocrine testing in neonates with signs of congenital hypopituitarism (examples include micropenis with undescended testes and hypoglycemia), notes that only fT4 contributes to the diagnosis of central CH, and advises starting LT4 only after a normal adrenal function test or after glucocorticoid treatment has begun [vanTrotsenburg2021]; a review notes that central CH as part of multiple pituitary hormone deficiency can co-occur with ACTH and growth hormone deficiency, causing severe neonatal hypoglycemia and adrenal crisis, and links pituitary malformations to the spectrum of midline defects [Garrelfs2025]; hypotension is not named among the examples in the retrieved text.",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Central CH should be considered in neonates with clinical manifestations of CH or congenital hypopituitarism, but a low, normal, or slightly elevated TSH concentration (25,45,46). In addition, we recommend endocrine testing in all neonates with a familial history of central CH, or signs or symptoms of congenital hypopituitarism, for example, micropenis with undescended testes, hypoglycemia, prolonged jaundice, or unexplained failure to thrive.",
+     "location": "Section 1.3 Evidence"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "In central CH, TSH is usually normal, but can be lower than normal or mildly elevated; only fT4 will contribute to the diagnosis (25,45).",
+     "location": "Section 1.3 Evidence"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "In case of untreated adrenal insufficiency, LT4 treatment may cause an adrenal crisis. Therefore, LT4 treatment should be started only after a normal adrenal function test result or after glucocorticoid treatment has been started (45).",
+     "location": "Section 2.1 Evidence"
+    },
+    {
+     "ref": "Garrelfs2025",
+     "quote": "Central CH as a part of MPHD or ‘congenital hypopituitarism’ is a potentially life-threatening condition due to the possible co-occurrence of adrenocorticotropin hormone (ACTH) deficiency and/or growth hormone deficiency (GHD) that can result in severe neonatal hypoglycemia and adrenal crisis (9).",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Garrelfs2025",
+     "quote": "MPHD is often associated with pituitary malformations, of which the pituitary stalk interruption syndrome (PSIS) is the most frequent and belongs to the spectrum of midline defects (6, 10, 11).",
+     "location": "Introduction"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Mother with hypothyroidism or Hashimoto thyroiditis and no history of Graves disease | Routine newborn screen only",
+   "verdict": "concordant",
+   "summary": "Cohorts of infants born to mothers with hypothyroidism or autoimmune thyroiditis found that routine thyroid testing beyond the newborn screen added no benefit or seemed redundant [Perez2023][BenZeev2022] and that these mothers did not seem to deliver infants at risk of overt hypothyroidism [Righi2025]; the largest of these studied term infants only, preterm infants were not studied separately, and no guideline statement specific to maternal Hashimoto thyroiditis was retrieved.",
+   "evidence": [
+    {
+     "ref": "Perez2023",
+     "quote": "Infants born to women with hypothyroidism (including autoimmune hypothyroidism) had normal thyroid function in the early neonatal period. A small proportion of infants may develop TSH levels > 10 mU/L that normalizes by 4 weeks of age. The practice of routine thyroid function testing for this cohort in addition to newborn screening test offers no additional benefit.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "BenZeev2022",
+     "quote": "Thyroid function testing for all newborns of mothers with thyroid dysfunction seems redundant.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Righi2025",
+     "quote": "Mothers with AT do not seem to deliver newborns at risk of overt hypothyroidism.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "Screening TSH ≥10 mIU/L is abnormal: immediately repeat TSH adding free T4 as well and discuss results once available with endocrinology promptly.",
+   "verdict": "practice_varies",
+   "summary": "A consensus guideline recommends that an abnormal screen be followed by confirmatory serum fT4 and TSH and referral to an expert centre [vanTrotsenburg2021], and a systematic review of preterm and low birth weight screening recommends a TSH cutoff of 10 mU/L [Hashemipour2018], as does the Kaiser Permanente protocol [Cortez2021], while recent very low birth weight cohorts used lower follow-up thresholds of >5 μIU/mL [Nolan2024] and ≥5 mU/L [Rose2022], and one derived cutoffs of 6.1 to 7.2 μIU/mL [Nolan2024].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "An abnormal screening result should be followed by confirmatory testing consisting of measurement of serum fT4 and TSH (1/++0).",
+     "location": "Summary 2.1"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "A newborn with an abnormal neonatal screening result should be referred to an expert center (1/++0).",
+     "location": "Summary 2.1"
+    },
+    {
+     "ref": "Hashemipour2018",
+     "quote": "considering TSH = 10 mU/L as the cutoff level for positive and suspicious cases.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "Infants with TSH values ≥10 mIU/L on secondary screens were considered abnormal (CH cases) if confirmed on follow-up testing. A pediatric endocrinologist was consulted on every positive case prior to instituting treatment.",
+     "location": "Methods, para 2"
+    },
+    {
+     "ref": "Nolan2024",
+     "quote": "Infants with thyroid-stimulating hormone (TSH) >5 μIU/mL or free thyroxine <0.8 ng/dL underwent follow-up testing and endocrinology consultation.",
+     "location": "Abstract, Study design"
+    },
+    {
+     "ref": "Nolan2024",
+     "quote": "The 90th percentile TSH for infants with extremely low birth weight (<1000 g) was 7.2 μIU/mL, and the 95th percentile for those with birth weight of 1000-1500 g was 6.1 μIU/mL; using these cutoff values identified all infants diagnosed with atypical CH with 100% sensitivity and 90%-95% specificity.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Rose2022",
+     "quote": "We analyzed serum thyroid-stimulating hormone (TSH) obtained at 36 weeks of corrected gestational age or at hospital discharge if earlier (retest TSH) in infants with VLBW in the neonatal intensive care unit to determine the prevalence and factors associated with retest TSH ≥5 mU/L, a concentration requiring close follow-up for hypothyroidism.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "Consider TSH only in premature infants (without reflex free T4).",
+   "verdict": "practice_varies",
+   "summary": "A consensus guideline states TSH is the most sensitive test for primary CH and that low fT4 with a low, normal or slightly elevated TSH can also be caused by premature birth or nonthyroidal illness [vanTrotsenburg2021], and the Kaiser Permanente protocol found reflex thyroxine did not influence decisions with TSH > 10 mIU/L screens [Cortez2021], whereas a systematic review recommends measuring TSH and FT4 together in preterm and low birth weight infants [Hashemipour2018]; TSH alone does not detect central CH, in which TSH is usually normal [vanTrotsenburg2021].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "the most sensitive test for detecting primary CH is measurement of thyrotropin (TSH) (1/+++).",
+     "location": "Summary 1.2"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Central hypothyroidism is characterized by a low serum fT4 on combination with a low, normal, or slightly elevated TSH concentration. Other causes of this fT4–TSH combination are nonthyroidal illness, premature birth (with a correlation between severity and GA/birthweight), and certain forms of reduced sensitivity to TH (25).",
+     "location": "Section 2.1 Evidence"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "In central CH, TSH is usually normal, but can be lower than normal or mildly elevated; only fT4 will contribute to the diagnosis (25,45).",
+     "location": "Section 1.3 Evidence"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "Thyroxine levels were performed on any TSH result > 6 mIU/L by reflex testing through the clinical laboratory, but we found no evidence in manual chart reviews these levels influenced decision-making with TSH > 10 mIU/L screens.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Hashemipour2018",
+     "quote": "After reviewing available data, we recommend repeating the screening test in pre-term, LBW and very-low- birth-weight (VLBW) infants at age of two, six and ten weeks by measuring TSH and FT4 levels simultaneously and considering TSH = 10 mU/L as the cutoff level for positive and suspicious cases.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "Free T4 levels may be less in NICU due to illness unrelated to thyroid disease.",
+   "verdict": "concordant",
+   "summary": "A consensus guideline lists nonthyroidal illness and premature birth as causes of low fT4 without raised TSH and describes transient hypothyroxinemia of the preterm neonate aggravated by illness [vanTrotsenburg2021], and in a very low birth weight cohort 10% with normal retest TSH had fT4 below the assay reference range [Rose2022].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Other causes of this fT4–TSH combination are nonthyroidal illness, premature birth (with a correlation between severity and GA/birthweight), and certain forms of reduced sensitivity to TH (25).",
+     "location": "Section 2"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Transient hypothyroxinemia of the preterm neonate is a frequent finding, often aggravated by general illness of the preterm neonate and it is due to an immature HPT function.",
+     "location": "Section 1.3 Evidence"
+    },
+    {
+     "ref": "Rose2022",
+     "quote": "In addition, 10% of infants with TSH <5 mU/L had FT4 concentration below the lower limit of the reference range for the assay, suggesting persistence of non-thyroidal illness",
+     "location": "Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "Significant topical iodine exposure may transiently alter thyroid function tests. Interpret with caution.",
+   "verdict": "concordant",
+   "summary": "A consensus guideline states topical iodine exposure may cause transient neonatal hypo- or hyperthyroidism [vanTrotsenburg2021], preterm infants exposed to iodine antiseptics had higher TSH (15.4 vs 7.8 mIU/L) [Linder1997], and neonates with CHD are routinely exposed to excess iodine from contrast and antiseptics [Thaker2017].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "Thus, the use of iodine-containing disinfectants is contraindicated in preterm babies, since exposure to topical iodine may cause transient neonatal hypo- or hyperthyroidism as summarized in a systematic review (33).",
+     "location": "Section 1.3 Evidence"
+    },
+    {
+     "ref": "Linder1997",
+     "quote": "The mean thyrotropin levels were elevated in preterm babies exposed to iodine (15.4 vs 7.8 mIU/L, p < 0.01).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Linder1997",
+     "quote": "This study suggests that iodine absorption from topical iodine-containing antiseptics may cause disturbances in thyroid function test results in premature infants.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Thaker2017",
+     "quote": "Infants exposed to excess iodine are at risk of developing hypothyroidism, especially those with congenital heart disease (CHD), because they are routinely exposed to excess iodine from intravenous iodinated contrast media and topical antiseptics.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "Hypothyroidism screening: < 10mIU/L",
+   "verdict": "practice_varies",
+   "summary": "A TSH cutoff of 10 mU/L is recommended by a systematic review of preterm and low birth weight screening [Hashemipour2018] and used by the Kaiser Permanente protocol [Cortez2021], whereas a consensus guideline treats a confirmatory serum TSH of 6–20 mU/L beyond 21 days of age in a healthy neonate with fT4 within the age-specific reference interval as a grey zone, suggesting either immediate LT4 with later off-treatment retesting or retesting 1 to 2 weeks later [vanTrotsenburg2021]; a very low birth weight cohort found 90th to 95th percentile values at 1 month of 6.1 to 7.2 μIU/mL [Nolan2024], another used 5 mU/L as a follow-up threshold [Rose2022], and term reference intervals had upper limits of 8.4 to 8.6 mU/L in the first two weeks [Naafs2020].",
+   "evidence": [
+    {
+     "ref": "Hashemipour2018",
+     "quote": "considering TSH = 10 mU/L as the cutoff level for positive and suspicious cases.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Cortez2021",
+     "quote": "Infants with TSH values ≥10 mIU/L on secondary screens were considered abnormal (CH cases) if confirmed on follow-up testing.",
+     "location": "Methods, para 2"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "If the serum TSH concentration is 6–20 mU/L beyond the age of 21 days in a healthy neonate with an fT4 concentration within the age-specific reference interval, we suggest to either start LT4 treatment immediately and retest, off-treatment, at a later stage, or to withhold treatment but retest 1 to 2 weeks later and to re-evaluate the need for treatment",
+     "location": "Summary 2.1"
+    },
+    {
+     "ref": "Nolan2024",
+     "quote": "The 90th percentile TSH for infants with extremely low birth weight (<1000 g) was 7.2 μIU/mL, and the 95th percentile for those with birth weight of 1000-1500 g was 6.1 μIU/mL; using these cutoff values identified all infants diagnosed with atypical CH with 100% sensitivity and 90%-95% specificity.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Rose2022",
+     "quote": "We analyzed serum thyroid-stimulating hormone (TSH) obtained at 36 weeks of corrected gestational age or at hospital discharge if earlier (retest TSH) in infants with VLBW in the neonatal intensive care unit to determine the prevalence and factors associated with retest TSH ≥5 mU/L, a concentration requiring close follow-up for hypothyroidism.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Naafs2020",
+     "quote": "Ninety-five percent RIs for TSH were 1.0-8.4 mU/L (day 3-7) and 1.4-8.6 mU/L (day 13-15).",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "maternal Graves/hyperthyroidism: use lab-provided reference / Free T4: Use lab-provided reference",
+   "verdict": "concordant",
+   "summary": "A meta-analysis of healthy term neonates strongly recommends local, laboratory-specific fT4 reference intervals [Lauffer2024], a term cohort study recommends assays with an established neonatal reference interval that take the child's age in days into account [Naafs2020], and a consensus guideline frames its diagnostic criteria for starting treatment against age-specific reference intervals [vanTrotsenburg2021], since adult reference intervals can lead to a missed diagnosis of central CH [Garrelfs2025]; no retrieved source addresses reference intervals for infants of mothers with Graves disease specifically.",
+   "evidence": [
+    {
+     "ref": "Lauffer2024",
+     "quote": "These findings have significant implications for patient care, since relying on RIs from literature may result in erroneous interpretation of results. Therefore, we strongly recommend to establish local RIs for accurate interpretation of serum fT4 concentrations in neonates.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "If the serum fT4 concentration is below and TSH clearly above the age-specific reference interval, then levothyroxine (LT4) treatment should be started immediately (1/+++).",
+     "location": "Summary 2.1"
+    },
+    {
+     "ref": "Naafs2020",
+     "quote": "In case CH is suspected, we recommend measuring fT4 and TSH using an assay with an established neonatal RI, taking into account the child's age in days.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Garrelfs2025",
+     "quote": "Using an incorrect (adult) RI can result in wrongly dismissing the diagnosis central CH, especially in mild (or masked, see below) cases.",
+     "location": "Section on confirmatory testing"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "TSH: Newborn ≤ 3 days old: 1-20 mIU/L; Newborn > 3 days old: use lab-provided reference",
+   "verdict": "partly_concordant",
+   "summary": "In a hospital laboratory cohort of neonates under 7 days, TSH reference intervals (2.5th-97.5th) were 4.1-40.2 mIU/L at ≤24 h, 3.2-29.6 at 25-48 h and 2.6-17.3 at 49-72 h, falling rapidly over the first week [Jayasuriya2018], and a consensus guideline frames its diagnostic criteria for starting treatment against age-specific reference intervals [vanTrotsenburg2021]; these intervals are single-laboratory and assay-specific, and preterm infants were not reported separately.",
+   "note": "Current evidence suggests neonatal TSH falls rapidly over the first 72 hours, so reference intervals are hour-specific: in one laboratory cohort they were 4.1-40.2 mIU/L at ≤24 h, 3.2-29.6 mIU/L at 25-48 h and 2.6-17.3 mIU/L at 49-72 h [Jayasuriya2018]. A consensus guideline frames its diagnostic criteria for starting treatment against age-specific reference intervals [vanTrotsenburg2021].",
+   "evidence": [
+    {
+     "ref": "Jayasuriya2018",
+     "quote": "For age ≤24 h, 25-48 h, 49-72 h, 73-96 h, 97-120 h, 121-144 h and 145-168 h of life, the TSH RIs (2.5th-97.5th) (mIU/L) were 4.1-40.2, 3.2-29.6, 2.6-17.3, 2.2-14.7, 1.8-14.2, 1.4-12.7 and 1.0-8.3, respectively",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Jayasuriya2018",
+     "quote": "TSH and FT4 were substantially high in the first 24 h after birth followed by a rapid decline over the subsequent 168 h. Use of hour-based RIs in newborns allows for more accurate identification of neonates who are at risk of hypothyroidism.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "If the serum fT4 concentration is below and TSH clearly above the age-specific reference interval, then levothyroxine (LT4) treatment should be started immediately (1/+++).",
+     "location": "Summary 2.1"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "Free T4: Newborn ≤ 14 days old: 1.4-2.8 ng/dL; Newborn > 14 days old: use lab-provided reference",
+   "verdict": "partly_concordant",
+   "summary": "Neonatal fT4 reference intervals fall over the first two weeks (20.5-37.1 pmol/L at day 3-7 and 15.3-26.5 pmol/L at day 13-15 in healthy term neonates on one assay) [Naafs2020], and a meta-analysis could not normalize fT4 results across assays and recommends local, laboratory-specific intervals [Lauffer2024]; the retrieved intervals are in pmol/L and no retrieved source gives a conversion factor, so the manual's ng/dL values were not compared numerically.",
+   "note": "Current evidence suggests neonatal fT4 reference intervals change over the first two weeks, from 20.5-37.1 pmol/L at day 3-7 to 15.3-26.5 pmol/L at day 13-15 in one term cohort [Naafs2020]. Because results could not be normalized across assays, a meta-analysis recommends local, laboratory-specific neonatal intervals rather than fixed literature values [Lauffer2024].",
+   "evidence": [
+    {
+     "ref": "Naafs2020",
+     "quote": "Ninety-five percent RIs for fT4 were 20.5-37.1 pmol/L (day 3-7) and 15.3-26.5 pmol/L (day 13-15).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Jayasuriya2018",
+     "quote": "the FT4 RIs (mean ± 2 standard deviation [SD]) (pmol/L) were 15.3-43.6, 14.7-53.2, 16.5-45.5, 17.8-39.4, 15.3-32.1, 14.5-32.6 and 13.9-30.9, respectively",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Lauffer2024",
+     "quote": "We conclude that our attempts at normalizing fT4 assay results were unsuccessful.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Lauffer2024",
+     "quote": "Therefore, we strongly recommend to establish local RIs for accurate interpretation of serum fT4 concentrations in neonates.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Lauffer2024",
+     "quote": "These findings have significant implications for patient care, since relying on RIs from literature may result in erroneous interpretation of results.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c7",
+   "topic": "Family history of congenital hypothyroidism",
+   "note": "Current evidence suggests fT4 and TSH measurement for babies born into families affected with primary or central congenital hypothyroidism, even when TSH-based newborn screening is normal [vanTrotsenburg2021]. A cohort of infants of mothers with thyroid disease likewise recommended thyroid function testing in addition to newborn screening when a sibling has congenital hypothyroidism [BenZeev2022].",
+   "evidence": [
+    {
+     "ref": "vanTrotsenburg2021",
+     "quote": "In babies born into families affected with primary or central CH, fT4 and TSH measurements are advised, even if TSH was normal in TSH-based screening programs.",
+     "location": "Section 1.3 Evidence"
+    },
+    {
+     "ref": "BenZeev2022",
+     "quote": "However, in cases of congenital hypothyroidism in siblings, thyroid function test, in addition to newborn thyroid screening, is recommended, and more careful follow-up is indicated.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Rose2023",
+   "role": "source",
+   "authors": "Rose SR, Wassner AJ, Wintergerst KA, et al.",
+   "title": "Congenital Hypothyroidism: Screening and Management",
+   "journal": "Pediatrics",
+   "year": "2023",
+   "volume": "151",
+   "issue": "1",
+   "pages": "e2022060419",
+   "doi": "10.1542/peds.2022-060419",
+   "pmid": "36827523",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36827523/",
+    "https://api.crossref.org/works/10.1542/peds.2022-060419"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "vanTrotsenburg2021",
+   "role": "source",
+   "authors": "van Trotsenburg P, Stoupa A, Léger J, et al.",
+   "title": "Congenital Hypothyroidism: A 2020-2021 Consensus Guidelines Update-An ENDO-European Reference Network Initiative Endorsed by the European Society for Pediatric Endocrinology and the European Society for Endocrinology",
+   "journal": "Thyroid",
+   "year": "2021",
+   "volume": "31",
+   "issue": "3",
+   "pages": "387-419",
+   "doi": "10.1089/thy.2020.0333",
+   "pmid": "33272083",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33272083/",
+    "https://api.crossref.org/works/10.1089/thy.2020.0333"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Nolan2024",
+   "role": "source",
+   "authors": "Nolan B, Uy C, Stablein L, Bany-Mohammed F",
+   "title": "Screening for Delayed Thyroid Stimulation Hormone Rise and Atypical Congenital Hypothyroidism in Infants Born Very Preterm and Infants with Very Low Birth Weight",
+   "journal": "J Pediatr",
+   "year": "2024",
+   "volume": "269",
+   "issue": "",
+   "pages": "113974",
+   "doi": "10.1016/j.jpeds.2024.113974",
+   "pmid": "38401790",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38401790/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2024.113974"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Rose2022",
+   "role": "source",
+   "authors": "Rose SR, Blunden CE, Jarrett OO, Kaplan K, Caravantes R, Akinbi HT",
+   "title": "Utility of Repeat Testing for Congenital Hypothyroidism in Infants with Very Low Birth Weight",
+   "journal": "J Pediatr",
+   "year": "2022",
+   "volume": "242",
+   "issue": "",
+   "pages": "152-158.e1",
+   "doi": "10.1016/j.jpeds.2021.11.003",
+   "pmid": "34748741",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34748741/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2021.11.003"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Cortez2021",
+   "role": "source",
+   "authors": "Cortez AB, Lin B, May JA",
+   "title": "Targeted Secondary Screening for Congenital Hypothyroidism in High-Risk Neonates: A 9 Year Review in a Large California Health Care System",
+   "journal": "Int J Neonatal Screen",
+   "year": "2021",
+   "volume": "7",
+   "issue": "4",
+   "pages": "81",
+   "doi": "10.3390/ijns7040081",
+   "pmid": "34940051",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34940051/",
+    "https://api.crossref.org/works/10.3390/ijns7040081"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "McGrath2019",
+   "role": "source",
+   "authors": "McGrath N, Hawkes CP, Mayne P, Murphy NP",
+   "title": "Optimal Timing of Repeat Newborn Screening for Congenital Hypothyroidism in Preterm Infants to Detect Delayed Thyroid-Stimulating Hormone Elevation",
+   "journal": "J Pediatr",
+   "year": "2019",
+   "volume": "205",
+   "issue": "",
+   "pages": "77-82",
+   "doi": "10.1016/j.jpeds.2018.09.044",
+   "pmid": "30529133",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30529133/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2018.09.044"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Hashemipour2018",
+   "role": "source",
+   "authors": "Hashemipour M, Hovsepian S, Ansari A, Keikha M, Khalighinejad P, Niknam N",
+   "title": "Screening of congenital hypothyroidism in preterm, low birth weight and very low birth weight neonates: A systematic review",
+   "journal": "Pediatr Neonatol",
+   "year": "2018",
+   "volume": "59",
+   "issue": "1",
+   "pages": "3-14",
+   "doi": "10.1016/j.pedneo.2017.04.006",
+   "pmid": "28811156",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28811156/",
+    "https://api.crossref.org/works/10.1016/j.pedneo.2017.04.006"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Perry2002",
+   "role": "source",
+   "authors": "Perry R, Heinrichs C, Bourdoux P, et al.",
+   "title": "Discordance of monozygotic twins for thyroid dysgenesis: implications for screening and for molecular pathophysiology",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2002",
+   "volume": "87",
+   "issue": "9",
+   "pages": "4072-4077",
+   "doi": "10.1210/jc.2001-011995",
+   "pmid": "12213848",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/12213848/",
+    "https://api.crossref.org/works/10.1210/jc.2001-011995"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Thaker2017",
+   "role": "source",
+   "authors": "Thaker VV, Galler MF, Marshall AC, et al.",
+   "title": "Hypothyroidism in Infants With Congenital Heart Disease Exposed to Excess Iodine",
+   "journal": "J Endocr Soc",
+   "year": "2017",
+   "volume": "1",
+   "issue": "8",
+   "pages": "1067-1078",
+   "doi": "10.1210/js.2017-00174",
+   "pmid": "29264559",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29264559/",
+    "https://api.crossref.org/works/10.1210/js.2017-00174"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Garrelfs2025",
+   "role": "source",
+   "authors": "Garrelfs MR, Mooij CF, Boelen A, van Trotsenburg ASP, Zwaveling-Soonawala N",
+   "title": "Newborn screening for central congenital hypothyroidism: past, present and future",
+   "journal": "Eur Thyroid J",
+   "year": "2025",
+   "volume": "14",
+   "issue": "1",
+   "pages": "e240329",
+   "doi": "10.1530/ETJ-24-0329",
+   "pmid": "39913280",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39913280/",
+    "https://api.crossref.org/works/10.1530/ETJ-24-0329"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "BenZeev2022",
+   "role": "source",
+   "authors": "Ben-Zeev ZS, Peniakov M, Felszer C, et al.",
+   "title": "Usefulness of thyroid function assessment in infants born to mothers with thyroid dysfunction during pregnancy",
+   "journal": "Eur Thyroid J",
+   "year": "2022",
+   "volume": "11",
+   "issue": "4",
+   "pages": "",
+   "doi": "10.1530/ETJ-22-0055",
+   "pmid": "35613337",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35613337/",
+    "https://api.crossref.org/works/10.1530/ETJ-22-0055"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Perez2023",
+   "role": "source",
+   "authors": "Perez DB, Jani P, Maheshwari R, Shah D",
+   "title": "Thyroid function in infants born to women with hypothyroidism: An observational study at an Australian tertiary perinatal centre",
+   "journal": "Clin Endocrinol (Oxf)",
+   "year": "2023",
+   "volume": "98",
+   "issue": "4",
+   "pages": "543-547",
+   "doi": "10.1111/cen.14878",
+   "pmid": "36617488",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36617488/",
+    "https://api.crossref.org/works/10.1111/cen.14878"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Righi2025",
+   "role": "source",
+   "authors": "Righi B, Melli N, Cassio A, et al.",
+   "title": "An analysis of real-life data of infants born to mothers with autoimmune thyroiditis: do they need to be followed-up?",
+   "journal": "Ital J Pediatr",
+   "year": "2025",
+   "volume": "51",
+   "issue": "1",
+   "pages": "97",
+   "doi": "10.1186/s13052-025-01915-x",
+   "pmid": "40128881",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40128881/",
+    "https://api.crossref.org/works/10.1186/s13052-025-01915-x"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Lauffer2024",
+   "role": "source",
+   "authors": "Lauffer P, Heinen CA, Goorsenberg AWM, et al.",
+   "title": "Analysis of Serum Free Thyroxine Concentrations in Healthy Term Neonates Underlines Need for Local and Laboratory-Specific Reference Interval: A Systematic Review and Meta-Analysis of Individual Participant Data",
+   "journal": "Thyroid",
+   "year": "2024",
+   "volume": "34",
+   "issue": "5",
+   "pages": "559-565",
+   "doi": "10.1089/thy.2023.0562",
+   "pmid": "38563802",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38563802/",
+    "https://api.crossref.org/works/10.1089/thy.2023.0562"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Naafs2020",
+   "role": "source",
+   "authors": "Naafs JC, Heinen CA, Zwaveling-Soonawala N, et al.",
+   "title": "Age-Specific Reference Intervals for Plasma Free Thyroxine and Thyrotropin in Term Neonates During the First Two Weeks of Life",
+   "journal": "Thyroid",
+   "year": "2020",
+   "volume": "30",
+   "issue": "8",
+   "pages": "1106-1111",
+   "doi": "10.1089/thy.2019.0779",
+   "pmid": "32126889",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32126889/",
+    "https://api.crossref.org/works/10.1089/thy.2019.0779"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Jayasuriya2018",
+   "role": "source",
+   "authors": "Jayasuriya MS, Choy KW, Chin LK, et al.",
+   "title": "Reference intervals for neonatal thyroid function tests in the first 7 days of life",
+   "journal": "J Pediatr Endocrinol Metab",
+   "year": "2018",
+   "volume": "31",
+   "issue": "10",
+   "pages": "1113-1116",
+   "doi": "10.1515/jpem-2018-0007",
+   "pmid": "30063468",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30063468/",
+    "https://api.crossref.org/works/10.1515/jpem-2018-0007"
+   ],
+   "verified_date": "2026-11-13"
+  },
+  {
+   "key": "Linder1997",
+   "role": "source",
+   "authors": "Linder N, Davidovitch N, Reichman B, et al.",
+   "title": "Topical iodine-containing antiseptics and subclinical hypothyroidism in preterm infants",
+   "journal": "J Pediatr",
+   "year": "1997",
+   "volume": "131",
+   "issue": "3",
+   "pages": "434-439",
+   "doi": "10.1016/s0022-3476(97)80071-6",
+   "pmid": "9329422",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/9329422/",
+    "https://api.crossref.org/works/10.1016/s0022-3476(97)80071-6"
+   ],
+   "verified_date": "2026-11-13"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-13",
+  "quotes_checked": 165,
+  "references_verified": 17,
+  "known_limitations": [
+   {
+    "item": "Bull2022 (AAP 2022 Down syndrome health supervision)",
+    "note": "No PubMed abstract and no open-access text; not read or quoted, so c4 was not checked against current AAP Down syndrome guidance. Retry on the next re-check."
+   },
+   {
+    "item": "Rose2023 (AAP 2023 congenital hypothyroidism)",
+    "note": "Read as abstract only."
+   },
+   {
+    "item": "Cortez2021",
+    "note": "Describes the Kaiser Permanente Southern California secondary-screening protocol (the same health system as this manual); cited but not used as independent support."
+   }
+  ]
+ }
+}
