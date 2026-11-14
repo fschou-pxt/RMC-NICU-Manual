@@ -1,0 +1,635 @@
+{
+ "chapter": "DR",
+ "section": "Thermoregulation and Heat Loss Prevention",
+ "anchor": "DR.html#thermoregulation-and-heat-loss-prevention",
+ "source": {
+  "file": "site/src/content/docs/DR.mdx",
+  "lines": "55-76",
+  "manual_commit": "f112cde"
+ },
+ "checked": "2026-11-14",
+ "generated_with": "claude-opus-5-5 (Researcher, Comparer, Reviewer)",
+ "triage": {
+  "clinical": 12,
+  "operational": 0,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "Newborn infants at birth in Labor & Delivery or the OR, term and preterm with no gestational-age limit (current guidelines split thermal care at 32 or 34 weeks, so the broad lines are judged for both groups); the plastic-wrap line covers infants <28 weeks and/or <1,000 g, and the cord-clamping line covers infants who emerge with active tone",
+  "topic": "Delivery-room thermal care (ambient temperature, radiant warmer, drying, covering, temperature monitoring and target) and delayed cord clamping with its exceptions",
+  "basis": "Chapter \"Delivery Room Management\"; headings \"Thermoregulation and Heat Loss Prevention\", \"Labor & Delivery / OR\" and \"Delayed Cord Clamping\"",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Maintain L&D/OR temperature at 70-74℉",
+   "verdict": "discordant",
+   "summary": "ILCOR suggests a room temperature of 23 °C or more rather than 20 °C at birth for both term and preterm infants [Liley2025], ERC/RCUK advises 23-25 °C for infants >28 weeks and >25 °C for infants ≤28 weeks [RCUK2025], and a cesarean-delivery cluster RCT found that 24 °C versus 20 °C reduced neonatal hypothermia without a significant change in morbidity [Ambia2024]; 70-74 °F corresponds to about 21.1-23.3 °C.",
+   "note": "Current evidence suggests a delivery-room or OR temperature of at least 23 °C (about 73.4 °F) for term and preterm infants [Liley2025]. ERC/RCUK advises 23-25 °C for infants >28 weeks and above 25 °C for infants ≤28 weeks [RCUK2025].",
+   "evidence": [
+    {
+     "ref": "Liley2025",
+     "quote": "In late preterm and term newborn infants (≥34 weeks’ gestation), we suggest the use of room temperatures of 23 ºC compared to 20 ºC at birth in order to maintain normal temperature (weak recommendation, very low–certainty evidence).",
+     "location": "NLS 5100, Treatment Recommendations (2022), p. 21"
+    },
+    {
+     "ref": "Liley2025",
+     "quote": "In preterm infants (<34 weeks’ gestation), as for late preterm and term infants (≥34 weeks’ gestation), we suggest the use of room temperatures of ≥23 °C compared with 20 °C at birth in order to maintain normal temperature (weak recommendation, very low–certainty evidence).",
+     "location": "NLS 5101, Treatment Recommendations (2023), p. 22"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "In infants > 28 weeks, keep the delivery area at 23-25°C. In infants ≤ 28 weeks, keep the delivery area at > 25°C.",
+     "location": "Thermal control, Environment, p. 6"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "Room temperature (≥23°C), plastic bags, or occlusive wrapping under radiant warmers and humidified gas should be used during stabilisation for babies <32 weeks of gestation to reduce the risk of hypothermia.",
+     "location": "Delivery room stabilisation, Recommendations, item 6"
+    },
+    {
+     "ref": "Ambia2024",
+     "quote": "An 8°F increase in operating room temperature was significantly associated with a reduced rate of neonatal hypothermia, although this decrease was not associated with a significant improvement in neonatal morbidity.",
+     "location": "Abstract, Conclusion (cesarean deliveries, 24 °C vs 20 °C)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Preheat the radiant warmer before birth and set on servo-control mode",
+   "verdict": "partly_concordant",
+   "summary": "Guidelines include a preheated radiant warmer for infants needing support at birth [RCUK2025] [Sweet2025], but for preterm infants <34 weeks ILCOR finds insufficient evidence for servo versus manual mode [Liley2025], its systematic review found servo mode lowered mean body temperature and suggested manual mode [Ramaswamy2023], and an RCT in very low birth weight infants found no benefit and more mild hypothermia with servo control [Cavallin2021]; no retrieved evidence compares modes in term infants.",
+   "note": "Current evidence suggests preheating the radiant warmer [RCUK2025] [Sweet2025], but does not favor servo-control mode in preterm infants: ILCOR finds insufficient evidence for or against servo versus manual mode for infants <34 weeks [Liley2025], its systematic review found servo mode lowered body temperature and suggested manual mode [Ramaswamy2023], and an RCT in very low birth weight infants found more mild hypothermia with servo control [Cavallin2021].",
+   "evidence": [
+    {
+     "ref": "RCUK2025",
+     "quote": "Place the infant on a warm surface using a preheated warmer, if support of transition or resuscitation is required.",
+     "location": "Thermal control, Newborn infants ≥ 32 weeks, p. 6"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Use a preheated heat source (e.g. radiant warmer).",
+     "location": "Thermal control, Newborn infants < 32 weeks, p. 7"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "preterm babies ≤32 weeks should be stabilised inside plastic bags under pre-heated radiant warmers in warm delivery rooms (≥23°C)",
+     "location": "Delivery room stabilisation, thermal paragraph"
+    },
+    {
+     "ref": "Liley2025",
+     "quote": "In preterm infants (<34 weeks’ gestation) immediately after birth, there is insufficient published evidence to suggest for or against the use of a radiant warmer in servo-controlled mode compared with manual mode for maintaining normal temperature.",
+     "location": "NLS 5101, Treatment Recommendations (2023), p. 23"
+    },
+    {
+     "ref": "Ramaswamy2023",
+     "quote": "radiant warmer in servo mode compared to manual mode decreased mean body temperature (MBT) (moderate certainty)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Ramaswamy2023",
+     "quote": "DR temperature of ≥23 °C, radiant warmer in manual mode, use of a PBW and a head covering is suggested for preterm newborn infants <34 weeks' gestation.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Cavallin2021",
+     "quote": "In very low birthweight infants, thermal management with the servo-controlled system conferred no advantage in maintaining normothermia at NICU admission, while it was associated with increased mild hypothermia.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Use prewarmed blanket to dry the newborn during delayed cord clamping",
+   "verdict": "partly_concordant",
+   "summary": "ERC/RCUK advises drying infants ≥32 weeks immediately after birth and performing thermal care during delayed cord clamping, but for infants <32 weeks advises drying only the head and placing the body in a plastic bag without drying, with warm blankets as an additional measure [RCUK2025]; an RCT in very preterm infants found no benefit from drying with a prewarmed towel before plastic wrapping, with higher unadjusted in-hospital mortality in dried infants (14.7% vs 5.6%; risk ratio 2.60, 95% CI 1.29-5.23) that the authors related to the infants' compromised profile, finding no pathophysiological explanation in the trial interventions [Cavallin2026].",
+   "note": "Current evidence suggests drying during delayed cord clamping for infants ≥32 weeks [RCUK2025]. For infants <32 weeks, ERC/RCUK advises placing the body in a plastic bag or wrap without drying [RCUK2025], and an RCT in very preterm infants found no benefit from drying before wrapping [Cavallin2026].",
+   "evidence": [
+    {
+     "ref": "RCUK2025",
+     "quote": "Dry the infant immediately after birth and remove wet towels. Cover the head with a hat, and the body with dry towels. Assess the baby with the umbilical cord intact, aim to provide ≥ 60 s delayed cord clamping.",
+     "location": "Thermal control, Newborn infants ≥ 32 weeks, p. 6"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Perform thermal management, stimulation and initial assessment during delayed cord clamping whilst ensuring an open airway.",
+     "location": "Management of the umbilical cord, p. 7"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Dry the infant’s head and cover with a hat. Put the infant’s body in a plastic (polyethene) bag or wrap without drying.",
+     "location": "Thermal control, Newborn infants < 32 weeks, p. 6"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Consider the use of additional measures during delayed cord clamping to ensure thermal stability (e.g. increasing room temperature, warm blankets, and a thermal mattress).",
+     "location": "Thermal control, Newborn infants < 32 weeks, p. 6"
+    },
+    {
+     "ref": "Cavallin2026",
+     "quote": "In this multicenter randomized clinical trial, drying before plastic wrapping provided no benefit to very preterm infants in maintaining normothermia at NICU admission.",
+     "location": "Abstract, Conclusions and Relevance (birth weight <1500 g and/or GA ≤30+6 weeks)"
+    },
+    {
+     "ref": "Cavallin2026",
+     "quote": "In-hospital mortality included 26 of 177 dried neonates (14.7%) and 10 of 177 undried neonates (5.6%) (unadjusted risk ratio, 2.60; 95% CI, 1.29-5.23).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Cavallin2026",
+     "quote": "Most deaths could be expected due to the compromised profile of the neonates, with no pathophysiological explanation related to the trial interventions.",
+     "location": "Abstract, Conclusions and Relevance"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "use prewarmed blanket to receive the newborn and dry under the warmer",
+   "verdict": "partly_concordant",
+   "summary": "ERC/RCUK advises drying infants ≥32 weeks and placing them on a warm surface under a preheated warmer when support is needed, but for infants <32 weeks advises placing the body in a plastic bag or wrap without drying [RCUK2025]; an RCT in very preterm infants found no benefit from drying with a prewarmed towel before wrapping [Cavallin2026].",
+   "note": "Current evidence suggests drying under a preheated warmer for infants ≥32 weeks [RCUK2025]. For infants <32 weeks, ERC/RCUK advises a plastic bag or wrap without drying the body [RCUK2025], and an RCT in very preterm infants found no benefit from drying before wrapping [Cavallin2026].",
+   "evidence": [
+    {
+     "ref": "RCUK2025",
+     "quote": "Dry the infant immediately after birth and remove wet towels.",
+     "location": "Thermal control, Newborn infants ≥ 32 weeks, p. 6"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Place the infant on a warm surface using a preheated warmer, if support of transition or resuscitation is required.",
+     "location": "Thermal control, Newborn infants ≥ 32 weeks, p. 6"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Put the infant’s body in a plastic (polyethene) bag or wrap without drying.",
+     "location": "Thermal control, Newborn infants < 32 weeks, p. 6"
+    },
+    {
+     "ref": "Cavallin2026",
+     "quote": "In this multicenter randomized clinical trial, drying before plastic wrapping provided no benefit to very preterm infants in maintaining normothermia at NICU admission.",
+     "location": "Abstract, Conclusions and Relevance (birth weight <1500 g and/or GA ≤30+6 weeks)"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Place temperature probe as soon as baby is under the warmer",
+   "verdict": "insufficient",
+   "summary": "ERC/RCUK advises monitoring temperature regularly or continuously after birth [RCUK2025], and an RCT in infants <32 weeks compared temperature probe sites rather than timing [Jani2024]; no retrieved guideline or trial addresses when the probe should be placed.",
+   "evidence": [
+    {
+     "ref": "RCUK2025",
+     "quote": "Monitor the infant’s temperature regularly or continuously after birth.",
+     "location": "Thermal control, p. 6"
+    },
+    {
+     "ref": "Jani2024",
+     "quote": "In very preterm infants, upper back site was equally effective as the axilla in maintaining normothermia, with no increase in adverse events.",
+     "location": "Abstract, Conclusions (infants <32 weeks)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Monitor temperature frequently (every 5-10 minutes) prior to transfer to the NICU",
+   "verdict": "insufficient",
+   "summary": "Guidelines call for regular, frequent or continuous temperature monitoring after birth and after resuscitation [RCUK2025] and careful monitoring to prevent hyperthermia in preterm infants [Liley2025], but no retrieved guideline or trial specifies a 5-10 minute interval.",
+   "evidence": [
+    {
+     "ref": "RCUK2025",
+     "quote": "Monitor the infant’s temperature regularly or continuously after birth. Record the admission temperature as a prognostic and quality indicator.",
+     "location": "Thermal control, p. 6"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Monitor the infant’s temperature frequently or continuously after resuscitation.",
+     "location": "Post-resuscitation care, Thermal care, p. 17"
+    },
+    {
+     "ref": "Liley2025",
+     "quote": "Temperature should be carefully monitored and managed to prevent hyperthermia (good practice statement).",
+     "location": "NLS 5101, Treatment Recommendations (2023), p. 23 (preterm <34 weeks)"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Maintain axillary temperature between 36.5℃ - 37.5℃",
+   "verdict": "concordant",
+   "summary": "Guidelines set a newborn temperature target of 36.5-37.5 °C [RCUK2025] [Sweet2025], and an RCT in very low birth weight infants defined normothermia as an axillary temperature of 36.5-37.5 °C [Cavallin2021]; the guidelines do not name a measurement site.",
+   "evidence": [
+    {
+     "ref": "RCUK2025",
+     "quote": "Maintain the temperature of newborn infants between 36.5°C and 37.5°C.",
+     "location": "Thermal control, p. 6"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "Core temperature should be maintained between 36.5°C and 37.5°C at all times (C1).",
+     "location": "Supportive care, Recommendations, item 1"
+    },
+    {
+     "ref": "Cavallin2021",
+     "quote": "Proportion of normothermia at NICU admission (axillary temperature 36.5°C-37.5°C).",
+     "location": "Abstract, Primary outcome"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "Place a thermal mattress under the blanket on the radiant warmer",
+   "verdict": "practice_varies",
+   "summary": "For preterm infants, ILCOR makes a thermal mattress a conditional option where admission hypothermia is a problem, with a risk of hyperthermia [Liley2025], whereas the European RDS guideline lists it among the measures taken during delayed cord clamping for infants <32 weeks [Sweet2025]; trials in infants ≤1500 g or <31 weeks found warmer temperatures with a thermal mattress and more hyperthermia when it was added to plastic bags [McCall2018], and no retrieved evidence addresses routine use in term infants.",
+   "evidence": [
+    {
+     "ref": "Liley2025",
+     "quote": "In preterm infants (<34 weeks’ gestation) immediately after birth, where hypothermia on admission is identified as a problem, it is reasonable to consider the addition of a thermal mattress, but there is a risk of hyperthermia (conditional recommendation, low-certainty evidence).",
+     "location": "NLS 5101, Treatment Recommendations (2023), p. 22"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "Additional measures during delayed cord clamping to ensure thermal stability (e.g., thermal mattress) are taken. Hyperthermia should also be avoided (A1).",
+     "location": "Delivery room stabilisation, Recommendations, item 6"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Be aware of the risk of hyperthermia when multiple heat-preservation interventions are used simultaneously, especially while using a thermal mattress in hospital.",
+     "location": "Thermal control, Newborn infants < 32 weeks, p. 7"
+    },
+    {
+     "ref": "McCall2018",
+     "quote": "Thermal (transwarmer) mattress significantly kept infants ≤ 1500 grams warmer (MD 0.65°C, 95% CI 0.36 to 0.94) and reduced the incidence of hypothermia on admission to the NICU, with no significant difference in hyperthermia risk.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "McCall2018",
+     "quote": "Meta-analysis of these two studies showed improvement in core body temperature on admission to the NICU or up to two hours after birth, but an increase in hyperthermia.",
+     "location": "Abstract, Main results (plastic bags plus thermal mattress vs plastic bags alone, <31 weeks)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "Wrap the baby in a polyethylene plastic bag or wrap (<28 weeks and/or < 1,000 grams)",
+   "verdict": "discordant",
+   "summary": "ILCOR strongly recommends a plastic bag or wrap for all preterm infants <34 weeks [Liley2025], and ERC/RCUK and the European RDS guideline apply it below 32 weeks [RCUK2025] [Sweet2025]; no retrieved guideline uses a <28 weeks or <1,000 g threshold.",
+   "note": "Current evidence suggests a plastic bag or wrap at birth for preterm infants below 32-34 weeks' gestation: ILCOR makes a strong recommendation for infants <34 weeks [Liley2025], and ERC/RCUK and the European RDS guideline apply it below 32 weeks [RCUK2025] [Sweet2025].",
+   "evidence": [
+    {
+     "ref": "Liley2025",
+     "quote": "In preterm infants (<34 weeks’ gestation) immediately after birth, we recommend the use of a plastic bag or wrap to maintain normal temperature (strong recommendation, moderate-certainty evidence).",
+     "location": "NLS 5101, Treatment Recommendations (2023), p. 23"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Put the infant’s body in a plastic (polyethene) bag or wrap without drying.",
+     "location": "Thermal control, Newborn infants < 32 weeks, p. 6"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "Room temperature (≥23°C), plastic bags, or occlusive wrapping under radiant warmers and humidified gas should be used during stabilisation for babies <32 weeks of gestation to reduce the risk of hypothermia.",
+     "location": "Delivery room stabilisation, Recommendations, item 6"
+    },
+    {
+     "ref": "McCall2018",
+     "quote": "Evidence of moderate quality shows that use of plastic wraps or bags compared with routine care led to higher temperatures on admission to NICUs with less hypothermia, particularly for extremely preterm infants.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "Place a prewarmed hat on the baby’s head (as soon as possible)",
+   "verdict": "concordant",
+   "summary": "Guidelines advise a hat immediately after birth [Sweet2025] [RCUK2025], and ILCOR recommends a head covering for preterm infants <34 weeks [Liley2025]; no retrieved source addresses prewarming the hat.",
+   "evidence": [
+    {
+     "ref": "Sweet2025",
+     "quote": "A hat should be placed immediately after birth",
+     "location": "Delivery room stabilisation, thermal paragraph"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Cover the head with a hat, and the body with dry towels.",
+     "location": "Thermal control, Newborn infants ≥ 32 weeks, p. 6"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Dry the infant’s head and cover with a hat.",
+     "location": "Thermal control, Newborn infants < 32 weeks, p. 6"
+    },
+    {
+     "ref": "Liley2025",
+     "quote": "In preterm infants (<34 weeks’ gestation) immediately after birth, we suggest the use of a head covering to maintain normal temperature (strong recommendation, moderate-certainty evidence).",
+     "location": "NLS 5101, Treatment Recommendations (2023), p. 23"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "Keep the newborn fully covered during resuscitation and stabilization",
+   "verdict": "concordant",
+   "summary": "ERC/RCUK advises covering the head with a hat and the body with dry towels for infants ≥32 weeks and placing the body in a plastic bag or wrap for infants <32 weeks [RCUK2025], and the European RDS guideline advises stabilising infants ≤32 weeks inside plastic bags [Sweet2025]; this rests on guideline consensus rather than a trial of full covering.",
+   "evidence": [
+    {
+     "ref": "RCUK2025",
+     "quote": "Cover the head with a hat, and the body with dry towels.",
+     "location": "Thermal control, Newborn infants ≥ 32 weeks, p. 6"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Put the infant’s body in a plastic (polyethene) bag or wrap without drying.",
+     "location": "Thermal control, Newborn infants < 32 weeks, p. 6"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "preterm babies ≤32 weeks should be stabilised inside plastic bags under pre-heated radiant warmers in warm delivery rooms (≥23°C) to maintain a normal body temperature",
+     "location": "Delivery room stabilisation, thermal paragraph"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "All infants who emerged with active tone should receive delayed cord clamping for up to 60 sec unless: Mono/di twins with TTTS or significant fetal weight discrepancy; Mono/mono twins; Need immediate evaluation and/or resuscitation (e.g., placental abruption)",
+   "verdict": "discordant",
+   "summary": "ILCOR and AHA/AAP advise deferring cord clamping for at least 60 seconds in term and preterm infants not needing immediate resuscitation [Liley2025] [Lee2025], ERC/RCUK and the European RDS guideline prefer longer deferral when stabilisation with an intact cord is safe, especially below 34 weeks [RCUK2025] [Sweet2025], and ERC/RCUK advises clamping within 30 s if needed when resuscitation is required [RCUK2025]; for monochorionic twins ILCOR suggests individualized decisions [Liley2025], with one single-centre cohort linking delayed clamping to acute peripartum TTTS [Rondagh2026] and a multicentre cohort of MCDA twins <32 weeks finding no increase in death or severe brain injury [Villeneuve2026], and no retrieved source addresses monoamniotic twins, intertwin weight discordance or placental abruption specifically.",
+   "note": "Current evidence suggests deferring cord clamping for at least 60 seconds in term and preterm infants who do not need immediate resuscitation [Liley2025] [Lee2025]. ERC/RCUK and the European RDS guideline prefer longer deferral when stabilisation with an intact cord is safe, especially below 34 weeks [RCUK2025] [Sweet2025].",
+   "evidence": [
+    {
+     "ref": "Liley2025",
+     "quote": "For term and late preterm infants born at ≥34 weeks’ gestation who are vigorous or deemed not to require immediate resuscitation at birth, we suggest later (delayed) clamping of the cord at ≥60 seconds (weak recommendation, very low–certainty evidence).",
+     "location": "NLS 5050(b), Treatment Recommendation (2021), p. 18"
+    },
+    {
+     "ref": "Liley2025",
+     "quote": "In preterm infants born at <37 weeks’ gestation who are deemed not to require immediate resuscitation at birth, we recommend deferring clamping of the umbilical cord for at least 60 seconds (strong recommendation, moderate-certainty evidence).",
+     "location": "NLS 5051, Treatment Recommendations (2024), p. 19"
+    },
+    {
+     "ref": "Lee2025",
+     "quote": "Newborn infants who are proceeding to normal transition can benefit from deferred cord clamping for at least 60 seconds in most instances",
+     "location": "Abstract"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Newborn infants without need for support: facilitate at least 60 s of delayed cord clamping; longer may be beneficial.",
+     "location": "Management of the umbilical cord, p. 7"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "If stabilisation with an intact cord can be safely undertaken, longer delayed cord clamping is preferred, especially in infants < 34 weeks.",
+     "location": "Management of the umbilical cord, p. 7"
+    },
+    {
+     "ref": "RCUK2025",
+     "quote": "Newborn infants in need of resuscitation: minimise any delay to necessary interventions and, if necessary, clamp the cord < 30 s.",
+     "location": "Management of the umbilical cord, p. 7"
+    },
+    {
+     "ref": "Sweet2025",
+     "quote": "If clinical condition allows, defer clamping the umbilical cord for 60 s or longer (A1). If stabilisation with intact cord (PBCC) can be safely undertaken, longer deferred cord clamping is preferable, especially in infants <34 weeks (A1).",
+     "location": "Delivery room stabilisation, Recommendations, item 1"
+    },
+    {
+     "ref": "Liley2025",
+     "quote": "There is insufficient evidence to make recommendations on cord management for maternal, fetal, or placental conditions that were considered exclusion criteria in many studies (monochorionic multiple fetuses, congenital anomalies, placental abnormalities, alloimmunization and/or fetal anemia, fetal compromise, and maternal illness). In these situations, we suggest individualized decisions based on severity of the condition and assessment of maternal and neonatal risk (weak recommendation, very low–certainty evidence).",
+     "location": "NLS 5051, Treatment Recommendations (2024), p. 19"
+    },
+    {
+     "ref": "Rondagh2026",
+     "quote": "DCC in MC twin pregnancies may be associated with a higher prevalence of acute peripartum TTTS and severe brain injury and is therefore not recommended.",
+     "location": "Abstract, Conclusion (PDF full text; single-centre retrospective cohort of vaginally born MC twins)"
+    },
+    {
+     "ref": "Villeneuve2026",
+     "quote": "Among MCDA twins born at < 32 gestational weeks, DCC did not impact the risk of death and/or severe brain injury compared to ECC but it was associated with decreased need for transfusions.",
+     "location": "Abstract, Conclusions (multicentre retrospective cohort)"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Liley2025",
+   "role": "source",
+   "authors": "Liley HG, Weiner GM, Wyckoff MH, et al.",
+   "title": "Neonatal Life Support: 2025 International Liaison Committee on Resuscitation Consensus on Science With Treatment Recommendations",
+   "journal": "Circulation",
+   "year": "2025",
+   "volume": "152",
+   "issue": "16_suppl_1",
+   "pages": "S165-S204",
+   "doi": "10.1161/CIR.0000000000001363",
+   "pmid": "41122846",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41122846/",
+    "https://api.crossref.org/works/10.1161/CIR.0000000000001363"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Lee2025",
+   "role": "source",
+   "authors": "Lee HC, Strand ML, Finan E, et al.",
+   "title": "Part 5: Neonatal Resuscitation: 2025 American Heart Association and American Academy of Pediatrics Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+   "journal": "Circulation",
+   "year": "2025",
+   "volume": "152",
+   "issue": "16_suppl_2",
+   "pages": "S385-S423",
+   "doi": "10.1161/CIR.0000000000001367",
+   "pmid": "41122887",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41122887/",
+    "https://api.crossref.org/works/10.1161/CIR.0000000000001367"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Ramaswamy2023",
+   "role": "source",
+   "authors": "Ramaswamy VV, Dawson JA, de Almeida MF, et al.",
+   "title": "Maintaining normothermia immediately after birth in preterm infants <34 weeks' gestation: A systematic review and meta-analysis",
+   "journal": "Resuscitation",
+   "year": "2023",
+   "volume": "191",
+   "issue": "",
+   "pages": "109934",
+   "doi": "10.1016/j.resuscitation.2023.109934",
+   "pmid": "37597649",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37597649/",
+    "https://api.crossref.org/works/10.1016/j.resuscitation.2023.109934"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "McCall2018",
+   "role": "source",
+   "authors": "McCall EM, Alderdice F, Halliday HL, Vohra S, Johnston L",
+   "title": "Interventions to prevent hypothermia at birth in preterm and/or low birth weight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2018",
+   "volume": "2",
+   "issue": "2",
+   "pages": "CD004210",
+   "doi": "10.1002/14651858.CD004210.pub5",
+   "pmid": "29431872",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29431872/",
+    "https://api.crossref.org/works/10.1002/14651858.CD004210.pub5"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Ambia2024",
+   "role": "source",
+   "authors": "Ambia AM, Duryea EL, Wyckoff MH, et al.",
+   "title": "A Randomized Trial of the Effects of Ambient Operating Room Temperature on Neonatal Morbidity",
+   "journal": "Am J Perinatol",
+   "year": "2024",
+   "volume": "41",
+   "issue": "S 01",
+   "pages": "e1553-e1559",
+   "doi": "10.1055/a-2053-7242",
+   "pmid": "36918157",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36918157/",
+    "https://api.crossref.org/works/10.1055/a-2053-7242"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Cavallin2021",
+   "role": "source",
+   "authors": "Cavallin F, Doglioni N, Allodi A, et al.",
+   "title": "Thermal management with and without servo-controlled system in preterm infants immediately after birth: a multicentre, randomised controlled study",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2021",
+   "volume": "106",
+   "issue": "6",
+   "pages": "572-577",
+   "doi": "10.1136/archdischild-2020-320567",
+   "pmid": "33597230",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33597230/",
+    "https://api.crossref.org/works/10.1136/archdischild-2020-320567"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Jani2024",
+   "role": "source",
+   "authors": "Jani PR, Maheshwari R, Skelton H, et al.",
+   "title": "Temperature probe placement in very preterm infants during delivery room stabilization: an open-label randomized trial",
+   "journal": "Pediatr Res",
+   "year": "2024",
+   "volume": "96",
+   "issue": "1",
+   "pages": "190-198",
+   "doi": "10.1038/s41390-024-03115-5",
+   "pmid": "38443526",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38443526/",
+    "https://api.crossref.org/works/10.1038/s41390-024-03115-5"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Cavallin2026",
+   "role": "source",
+   "authors": "Cavallin F, Doglioni N, Risso FM, et al.",
+   "title": "Drying Very Preterm Infants Before Plastic Wrapping at Birth: A Randomized Clinical Trial",
+   "journal": "JAMA Netw Open",
+   "year": "2026",
+   "volume": "9",
+   "issue": "3",
+   "pages": "e2556902",
+   "doi": "10.1001/jamanetworkopen.2025.56902",
+   "pmid": "41774445",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41774445/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2025.56902"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Rondagh2026",
+   "role": "source",
+   "authors": "Rondagh M, Steggerda SJ, de Vos MS, et al.",
+   "title": "Delayed cord clamping and acute twin-to-twin transfusion syndrome in vaginally born monochorionic twins: a single-centre retrospective cohort study",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2026",
+   "volume": "111",
+   "issue": "6",
+   "pages": "F502-F508",
+   "doi": "10.1136/archdischild-2025-329451",
+   "pmid": "41266137",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41266137/",
+    "https://api.crossref.org/works/10.1136/archdischild-2025-329451"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "RCUK2025",
+   "role": "context",
+   "citation": "Fawke J, Monnelly V, Madar J, et al. Newborn resuscitation and support of transition of infants at birth Guidelines. Resuscitation Council UK; published 27 October 2025 (based on the European Resuscitation Council Guidelines 2025).",
+   "url": "https://www.resus.org.uk/node/36506",
+   "doi": null,
+   "verified_against": [
+    "https://www.resus.org.uk/node/36506"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Sweet2025",
+   "role": "source",
+   "authors": "Sweet DG, Carnielli VP, Greisen G, et al.",
+   "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "1-26",
+   "doi": "10.1159/000551062",
+   "pmid": null,
+   "verified_against": [
+    "https://api.crossref.org/works/10.1159/000551062"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Villeneuve2026",
+   "role": "source",
+   "authors": "Villeneuve A, St-Pierre Lanthier M, Audibert F, et al.",
+   "title": "Deferred cord clamping in very and extremely preterm monochorionic twins: A retrospective cohort study",
+   "journal": "Pediatr Neonatol",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1016/j.pedneo.2026.03.012",
+   "pmid": "42580916",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42580916/",
+    "https://api.crossref.org/works/10.1016/j.pedneo.2026.03.012"
+   ],
+   "verified_date": "2026-11-14"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-14",
+  "quotes_checked": 156,
+  "references_verified": 12,
+  "known_limitations": [
+   "The checked text is the DR.mdx working copy, which has an uncommitted edit at line 73 (\"for up to 60 sec\"; the committed f112cde text reads \"for at least 30 sec\"). The c12 discordant verdict rests on the working-copy wording; manual_commit f112cde does not contain it.",
+   "The AHA/AAP 2025 neonatal resuscitation guideline and ACOG 2025 cord-clamping update were read as PubMed abstracts only (ahajournals.org and cpr.heart.org returned 403; cprguidelines.eu needs a terms click-through and was not opened)."
+  ]
+ }
+}

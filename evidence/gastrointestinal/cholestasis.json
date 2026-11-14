@@ -1,0 +1,931 @@
+{
+ "chapter": "gastrointestinal",
+ "section": "Cholestasis",
+ "anchor": "gastrointestinal.html#cholestasis",
+ "source": {
+  "file": "site/src/content/docs/gastrointestinal.mdx",
+  "lines": "6-37",
+  "manual_commit": "f112cde"
+ },
+ "checked": "2026-11-14",
+ "generated_with": "claude-opus-5-5 (Researcher, Comparer, Reviewer)",
+ "triage": {
+  "clinical": 19,
+  "operational": 0,
+  "definition": 0,
+  "context": 5
+ },
+ "scope": {
+  "population": "Neonates and young infants in the NICU with cholestasis, term and preterm (including parenteral-nutrition-exposed preterm infants); no gestational-age or weight limit stated. Guidelines on infants with cholestasis generally apply, with preterm infants evaluated on a modified, sequential schedule [Feldman2021] [Italian2015] and diagnostic effort in the NICU tailored to the clinical appearance and course of cholestasis [SIGENP2022].",
+  "topic": "Diagnostic work-up of infant cholestasis (imaging and laboratory tests) and its initial medical treatment (ursodiol dosing and fat-soluble vitamin supplementation).",
+  "basis": "Chapter Gastroenterology, heading \"## Cholestasis\" with subheadings \"### Workup\" (\"#### Imaging\", \"#### Labs\") and \"#### Treatment\"; the section names no gestational-age or weight limit.",
+  "set_aside": [
+   {
+    "ref": "UDCA2023MA",
+    "population": "Adults with primary sclerosing cholangitis (high-dose UDCA trial cited in the Discussion)",
+    "reason": "Adult evidence; only this statement is set aside. The meta-analysis' own pooled results (trials in infants) are used for c16."
+   },
+   {
+    "ref": "PALFViral2014",
+    "population": "Infants and children with pediatric acute liver failure (PALF Study Group)",
+    "reason": "Acute liver failure, not cholestasis; its HSV testing recommendation is for that presentation and is not used for c14."
+   },
+   {
+    "ref": "NeoALF2024",
+    "population": "Neonates (28 days or younger) with acute liver failure referred for transplantation",
+    "reason": "Acute liver failure outcomes; does not address HSV testing in infants with cholestasis."
+   },
+   {
+    "ref": "AAPHSV2013",
+    "population": "Asymptomatic neonates born to women with active genital herpes lesions (management algorithm)",
+    "reason": "Only the algorithm for exposed asymptomatic neonates is set aside; the report's general section on diagnosis of neonatal HSV disease is used for c14."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "- Abdominal US",
+   "verdict": "concordant",
+   "summary": "Guidelines recommend abdominal ultrasound, after a fast of at least 4 hours, as the first-line imaging study in all infants with cholestasis to exclude obstructive and anatomic causes, noting that a normal scan does not rule out biliary atresia [SIGENP2022] [Feldman2021] [SEGHNP2025] [Italian2015].",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "Infants with cholestasis should undergo liver ultrasound to exclude biliary obstructive conditions other than biliary atresia, such as choledochal malformations or gallstone disease (GRADE 1A, 100% agree).",
+     "location": "Section 9.1, Recommendation"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "A 4-hour fasting abdominal ultrasound is the first-line diagnostic imaging technique to assess several hepatic sonographic parameters",
+     "location": "Section 9.1 (PDF text; a running header inserted mid-sentence by extraction is omitted)"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "However, clinicians should remember that a normal ultrasonography, does not rule out non-syndromic BA.",
+     "location": "Section 9.1"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "All infants with cholestasis should undergo abdominal ultrasonography as part of their initial evaluation",
+     "location": "Imaging"
+    },
+    {
+     "ref": "SEGHNP2025",
+     "quote": "Abdominal sonography (following a fast of at least 4 h) is a simple, noninvasive technique that is useful as a first step to rule out obstructive causes, lesions of the biliary tree or choledochal cysts.",
+     "location": "Evaluation of pediatric patients with cholestasis (PDF text, line breaks normalized)"
+    },
+    {
+     "ref": "Italian2015",
+     "quote": "Abdominal ultrasound is an important tool in the diagnostic work-up of neonatal cholestasis and is the most useful initial imaging study in the evaluation of neonatal cholestasis",
+     "location": "Ultrasonography"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "- Spine x-ray for butterfly vertebrae (50-80% thoracic or lumbar spine in Alagille syndrome)",
+   "verdict": "partly_concordant",
+   "summary": "Dedicated vertebral radiography is recommended when Alagille syndrome is suspected and skeletal X-ray is listed in an infant cholestasis work-up for spinal abnormalities such as butterfly vertebrae [Ayoub2020] [SIGENP2022]; reported frequencies in Alagille syndrome are 33–87% for butterfly vertebrae in one review, 39% in another review and 51% in a 92-patient cohort, with any vertebral anomaly in 66% of 50 patients, most often at D6–9 (thoracic) [Ayoub2020] [Feldman2021] [Emerick1999] [Sanderson2002], and no retrieved source reports a lumbar figure.",
+   "note": "Current evidence suggests spine radiographs are part of the evaluation when Alagille syndrome is suspected [Ayoub2020] [SIGENP2022]. Reported frequencies of butterfly vertebrae range from 33–87% in one review, with 39% in another review and 51% in a 92-patient cohort [Ayoub2020] [Feldman2021] [Emerick1999]. In a series of 50 patients, vertebral anomalies occurred in 66%, most often at D6–9 (thoracic), and 54% had been misreported [Sanderson2002].",
+   "evidence": [
+    {
+     "ref": "Ayoub2020",
+     "quote": "Lastly, in any patient where ALGS is suspected, formal echocardiography, dedicated vertebral radiography, slit-lamp examination of the eyes, and renal ultrasonography with doppler should be performed.",
+     "location": "4. Diagnostic Testing"
+    },
+    {
+     "ref": "Ayoub2020",
+     "quote": "The most commonly reported anomaly is butterfly vertebrae seen in 33–87%, formed by incomplete fusion of the anterior arch",
+     "location": "2.5 Skeletal Features"
+    },
+    {
+     "ref": "Emerick1999",
+     "quote": "Cholestasis was seen in 96%, cardiac murmur in 97%, butterfly vertebrae in 51%, posterior embryotoxon in 78%, and characteristic facies in 96% of patients.",
+     "location": "Abstract (92 patients with Alagille syndrome)"
+    },
+    {
+     "ref": "Sanderson2002",
+     "quote": "Vertebral anomalies were found in 66% of patients with Alagille syndrome and 9.7% of cholestatic control subjects ( P<0.0005). In the patients with Alagille syndrome, incomplete fusion of the anterior arch, most frequently at the D6-9 level, accounted for 123 of 126 anomalies.",
+     "location": "Abstract, Results (50 consecutive patients with Alagille syndrome)"
+    },
+    {
+     "ref": "Sanderson2002",
+     "quote": "Vertebral anomalies were misreported in 54% of cases of Alagille syndrome.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "Butterfly vertebrae (39%)",
+     "location": "Alagille Syndrome, list of phenotypic features"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Spinal abnormalities (such as butterfly vertebrae Alagille), bone dysplasia (lysosomal storage disorders), punctate calcification (Zellweger and peroxisomal disorders), signs of congenital infections, arthrogryposis (ARC syndrome)",
+     "location": "Table 3, comment for the \"Skeletal X-ray\" row (row text verbatim; its Tier 2 placement was reconstructed from interleaved PDF text and is not quoted)"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "In cholestatic infants, alpha1-antitrypsin deficiency, Alagille syndrome, and cystic fibrosis must be ruled out by specific tests before any invasive diagnostic procedure, since these diseases may mimic biliary atresia (GRADE 1 B, 100% agree).",
+     "location": "Section 8.4, Recommendation"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "- HIDA scan (5 days of phenobarbital 5mg/kg/day bid)",
+   "verdict": "partly_concordant",
+   "summary": "A 2010 nuclear medicine guideline describes optional phenobarbital premedication, 5 mg/kg/d in 2 divided doses for a minimum of 3–5 days, with ursodeoxycholic acid as an alternative [SNM2010], but a 2025 systematic review found phenobarbital did not improve HIDA specificity and delayed diagnosis [Phenobarb2025SR], a position paper no longer includes hepatobiliary scintigraphy in the standard work-up [SIGENP2022], a review reserves it for selected preterm infants [Feldman2021], and a neonatal guideline delays it in preterm infants until beyond term corrected age and over 2 kg [Italian2015].",
+   "note": "Current evidence suggests hepatobiliary scintigraphy is no longer part of the standard work-up because of its low specificity [SIGENP2022], and one review reserves it for preterm infants with low suspicion of biliary atresia or high biopsy risk [Feldman2021]. A 2010 nuclear medicine guideline describes optional phenobarbital premedication, 5 mg/kg/d in 2 divided doses for a minimum of 3–5 days, or ursodeoxycholic acid as an alternative [SNM2010]. A 2025 systematic review found phenobarbital did not improve specificity [Phenobarb2025SR].",
+   "evidence": [
+    {
+     "ref": "SNM2010",
+     "quote": "In jaundiced infants in whom biliary atresia is suspected, pretreatment with phenobarbital, 5 mg/kg/d, may be given orally in 2 divided doses daily for a minimum of 3–5 d before the hepatobiliary imaging study to enhance biliary excretion of the radiotracer and increase the specificity of the test",
+     "location": "Procedure, E. Interventions, item 5 (PDF p.4)"
+    },
+    {
+     "ref": "SNM2010",
+     "quote": "In jaundiced infants in whom biliary atresia is suspected, pretreatment with ursodeoxycholic acid is an alternative",
+     "location": "Procedure, E. Interventions, item 6"
+    },
+    {
+     "ref": "Phenobarb2025SR",
+     "quote": "Moderate certainty evidence demonstrated that premedication with Phenobarbital did not improve the specificity of HIDA scan in the diagnosis of obstructive jaundice of infancy.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Phenobarb2025SR",
+     "quote": "The use of Phenobarbital before 99mTc-DISIDA scan also cause a delay in diagnosis and surgical therapy of biliary atresia.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Used in the past to assess biliary tract patency, the hepatobiliary scintigraphy (HBS) is not anymore part of standard work-up, because of its low specificity and positive predictive value",
+     "location": "Section 9.2.1"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Hepatobiliary scintigraphy and magnetic resonance cholangiopancreatography should not be used as a single test in the diagnosis of BA due to their scarce specificity (GRADE 1B, 100% agree).",
+     "location": "Section 9.2.2, Recommendations"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "We recommend reserving the HIDA scan for preterm infants with cholestasis in whom the suspicion of BA is low (ie, an infant with pigmented stool who is receiving PN) and in those for whom liver biopsy would be high risk.",
+     "location": "Imaging"
+    },
+    {
+     "ref": "Italian2015",
+     "quote": "Hepatobiliary scintigraphy and liver biopsy should be delayed until the infant's corrected gestational age is more than one term and his/her weight is more than 2 kg unless there is biliary dilation.",
+     "location": "Cholestasis in preterm infants"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "- Total/direct bilirubin",
+   "verdict": "concordant",
+   "summary": "Guidelines recommend measuring total and direct (conjugated) serum bilirubin to evaluate infants with persisting jaundice for cholestasis [Fawaz2017] [SIGENP2022] [SEGHNP2025].",
+   "evidence": [
+    {
+     "ref": "Fawaz2017",
+     "quote": "The committee recommends that any infant noted to be jaundiced after 2 weeks of age be evaluated for cholestasis with measurement of total and direct serum bilirubin",
+     "location": "Abstract"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Infants with jaundice persisting after 2 weeks of age should be evaluated for cholestasis by measurements of serum total and direct-reacting (conjugated) bilirubin (GRADE 1A, 97% agree).",
+     "location": "Section 8.3, Recommendation"
+    },
+    {
+     "ref": "SEGHNP2025",
+     "quote": "Rule out cholestasis by measuring total and conjugated bilirubin levels in any infant with jaundice persisting beyond 15 days post birth in formula-fed infants or 3 weeks post birth in breastfed infants without warning signs.",
+     "location": "Assessment of neonatal jaundice, Recommendation 1"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "- liver function tests (AST/ALT, GGT, ALP, INR, PTT)",
+   "verdict": "concordant",
+   "summary": "Guidelines list ALT, AST, GGT, alkaline phosphatase and coagulation tests in the initial evaluation of infant cholestasis, together with albumin and, in some, glucose [SIGENP2022] [SEGHNP2025] [Italian2015], and a review notes that GGT can be low, normal or elevated in cholestatic infants [Feldman2021].",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "Total and conjugated bilirubin, ALT and AST, alkaline phosphatase, GGT, total protein and albumin, INR/PT and aPTT",
+     "location": "Table 3, row text (verbatim; its Tier 1 placement was reconstructed from interleaved PDF text and is not quoted)"
+    },
+    {
+     "ref": "SEGHNP2025",
+     "quote": "All patients with cholestasis should undergo an initial diagnostic evaluation including a full liver function panel (alanine aminotransferase, aspartate aminotransferase, GGT, AP, total/conjugated bilirubin, glucose, albumin, coagulation).",
+     "location": "Evaluation of pediatric patients with cholestasis (PDF text, line breaks normalized)"
+    },
+    {
+     "ref": "Italian2015",
+     "quote": "Neonates with prolonged jaundice (>14 days) must be assessed for cholestasis by measuring fractioned serum bilirubin level, AST, ALT, alkaline phosphatase, GGT, serum albumin, coagulation tests.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "γ-glutamyl transpeptidase (GGT) can be inappropriately low, normal, or elevated in cholestatic infants.",
+     "location": "Evaluation of Neonatal Cholestasis"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "- TSH",
+   "verdict": "concordant",
+   "summary": "An infant cholestasis work-up table lists TSH together with T4 to screen for congenital hypothyroidism [SIGENP2022], and a review lists hypothyroidism among treatable causes to evaluate by newborn-screen review or specific testing [Feldman2021].",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "TSH and T4 values, ACTH, cortisol",
+     "location": "Table 3, row text (verbatim; comment \"Screen for congenital hypothyroidism, adrenal insufficiency and hypopituitarism\" is verbatim, but its pairing with this row and the Tier 1 placement were reconstructed from interleaved PDF text and are not quoted)"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "The newborn screen should be reviewed or specific testing ordered to evaluate for hypothyroidism, tyrosinemia, or galactosemia, which are all treatable conditions.",
+     "location": "Evaluation of Neonatal Cholestasis"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "- Urine organic acids\n- Plasma amino acids\n- Acylcarnitine profile",
+   "verdict": "partly_concordant",
+   "summary": "A position paper places plasma amino acids, acylcarnitine and urine organic acids in a selected metabolic work-up driven by first-line clinical and laboratory evaluation [SIGENP2022], and a review describes the simultaneous single-test metabolic approach as replaced at many institutions by targeted genetic panels or exome/genome sequencing [Feldman2021].",
+   "note": "Current evidence suggests these metabolic tests are second-level analyses, chosen when first-level clinical and laboratory evaluation raises suspicion of a specific inborn error of metabolism [SIGENP2022]. One review describes the simultaneous metabolic test panel as replaced at many institutions by next-generation sequencing panels or exome or genome sequencing [Feldman2021].",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "A careful clinical evaluation, combined with first-level laboratory testing, may arise the suspicion of specific IEM, indicating second level laboratory analyses for confirmatory diagnosis (GRADE 1 C, 100% agree).",
+     "location": "Section 8.5, Recommendation"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Selected metabolic work-up (driven by first line clinical and laboratory evaluation)",
+     "location": "Table 3, row text, followed by the list \"Amino acids (P), acylcarnitine (DBS, P), organic acids (U), ...\" (verbatim; Tier 2 placement reconstructed from interleaved PDF text and not quoted)"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "Serum amino acids and urine organic and amino acids to assess for citrin deficiency, fatty acid oxidation defects, and other metabolic diseases",
+     "location": "Evaluation of Neonatal Cholestasis, list of tests used \"In the past\""
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "However, this single-test, single-result approach was timely and expensive. The paradigm for evaluating cholestasis has now changed at many institutions where next-generation sequencing (NGS)–targeted genetic panels, whole-exome sequencing (WES), and/or whole-genome sequencing (WGS) are clinically available in a relatively rapid, cost-effective manner.",
+     "location": "Evaluation of Neonatal Cholestasis"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "- AM Cortisol",
+   "verdict": "concordant",
+   "summary": "An infant cholestasis work-up table lists cortisol with ACTH to screen for adrenal insufficiency and hypopituitarism, and its table of causes lists ACTH and a cortisol stimulating test for adrenal insufficiency [SIGENP2022]; no retrieved source addresses morning timing of the cortisol sample in neonates.",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "TSH and T4 values, ACTH, cortisol",
+     "location": "Table 3, row text (verbatim; Tier 1 placement reconstructed from interleaved PDF text and not quoted)"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Screen for congenital hypothyroidism, adrenal insufficiency and hypopituitarism",
+     "location": "Table 3, comment column (verbatim; its pairing with the TSH/T4/ACTH/cortisol row follows the reconstructed row order)"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "ACTH, cortisol stimulating test",
+     "location": "Table 1 (continued), Endocrinologic diseases, test column (verbatim; its pairing with the \"Adrenal insufficiency\" row follows the row order in interleaved PDF text and was reconstructed)"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "- Alpha-1-antitrypsin",
+   "verdict": "concordant",
+   "summary": "Guidelines and a review recommend testing all cholestatic infants for alpha-1-antitrypsin deficiency with a serum level and phenotype or genotype before any invasive procedure, because it can mimic biliary atresia [Feldman2021] [SIGENP2022] [Italian2015].",
+   "evidence": [
+    {
+     "ref": "Feldman2021",
+     "quote": "As displayed in Fig 1, all infants with cholestasis should initially undergo testing for A1AT deficiency (a common cause of cholestasis) with an A1AT serum level and/or electrophoresis/genotype testing (a level of <50 mg/dL [9.2 μmol/L] or a ZZ/SZ genotype suggests disease).",
+     "location": "Evaluation of Neonatal Cholestasis"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "In cholestatic infants, alpha1-antitrypsin deficiency, Alagille syndrome, and cystic fibrosis must be ruled out by specific tests before any invasive diagnostic procedure, since these diseases may mimic biliary atresia (GRADE 1 B, 100% agree).",
+     "location": "Section 8.4, Recommendation"
+    },
+    {
+     "ref": "Italian2015",
+     "quote": "α1-Antitrypsin deficiency has similar presentation as biliary atresia and should be ruled out before laparotomy",
+     "location": "Biliary Atresia"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "- bile acids",
+   "verdict": "concordant",
+   "summary": "A position paper lists serum bile acids in its infant cholestasis work-up as a very sensitive biomarker that is usually elevated in cholestasis and may be low or normal in bile acid synthesis defects, with slight elevations possibly physiologic under 6 months of age [SIGENP2022].",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "Elevated (above 7 μmol/L) total serum bile acids can be considered a very sensitive biomarker of cholestasis. However, slight elevations may reflect physiologic bilirubin metabolism immaturity in infants under 6 months of age, while their concentration may be low/normal in bile acid synthesis defects",
+     "location": "Section 8.4"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Serum bile acids",
+     "location": "Table 3, row text (verbatim; Tier 1 placement reconstructed from interleaved PDF text and not quoted)"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "- urine/blood CMV",
+   "verdict": "partly_concordant",
+   "summary": "Cytomegalovirus is listed among infectious causes of neonatal cholestasis [SIGENP2022] [Italian2015] and tests for infection are selected by age and suspected diagnosis [SEGHNP2025]; a 2024 European consensus recommends CMV PCR on urine or saliva, with saliva-positive results confirmed on urine, on a sample collected in the first 3 weeks of life, dried-blood-spot PCR for retrospective diagnosis and no neonatal IgM testing [ECCI2024], a 2025 college paper gives urine or saliva within 21 days [RCOG2025CMV], and no retrieved source names blood as the primary neonatal diagnostic specimen or specifies the CMV specimen within a cholestasis work-up.",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "Cytomegalovirus, Herpes virus type 1–2–6; toxoplasma; rubella; parvovirus B19; enterovirus (including coxsackievirus, echovirus), adenovirus, syphilis, HIV, listeria monocitogenes, congenital tubercuolosis",
+     "location": "Table 1 (continued), Infectious disorders"
+    },
+    {
+     "ref": "Italian2015",
+     "quote": "Viral: Cytomegalovirus",
+     "location": "Table 2, Differential diagnosis of neonatal cholestasis"
+    },
+    {
+     "ref": "SEGHNP2025",
+     "quote": "When cholestasis is suspected, we recommend a full liver function panel and imaging by means of sonography, with subsequent tests selected based on patient age and the suspected diagnosis (tests for infection, metabolic study, imaging, genetic testing, liver biopsy).",
+     "location": "Evaluation of pediatric patients with cholestasis, Recommendation 1 (PDF text; line breaks and stray spaces before commas normalized)"
+    },
+    {
+     "ref": "ECCI2024",
+     "quote": "We recommend using CMV PCR on urine or saliva for the diagnosis of cCMV in neonates. A positive CMV PCR on saliva should be confirmed by a CMV PCR on a urine sample. Grade B",
+     "location": "Table 3, Recommendations for neonatal diagnosis"
+    },
+    {
+     "ref": "ECCI2024",
+     "quote": "We recommend performing a CMV PCR on a sample collected in the first three weeks of life to confirm a diagnosis of cCMV. Grade D",
+     "location": "Table 3, Recommendations for neonatal diagnosis"
+    },
+    {
+     "ref": "ECCI2024",
+     "quote": "We recommend performing CMV PCR on DBS for retrospective diagnosis of cCMV infection, keeping in mind that the negative predictive value of this test depends on the sensitivity of the assay. Grade A",
+     "location": "Table 3, Recommendations for neonatal diagnosis"
+    },
+    {
+     "ref": "ECCI2024",
+     "quote": "We recommend not performing IgM CMV testing in the neonate for cCMV diagnosis. Grade B",
+     "location": "Table 3, Recommendations for neonatal diagnosis"
+    },
+    {
+     "ref": "ECCI2024",
+     "quote": "We recommend testing for CMV in infants with unexplained symptoms, laboratory abnormalities and/or image findings consistent with cCMV. Grade D",
+     "location": "Table 3, Recommendations for neonatal diagnosis"
+    },
+    {
+     "ref": "ECCI2024",
+     "quote": "In order to distinguish congenital from postnatal infection, PCR should be performed on a sample collected within 3 weeks of birth, ideally as soon as possible after birth (Table 3).",
+     "location": "Neonatal diagnosis, Timing of neonatal diagnosis"
+    },
+    {
+     "ref": "ECCI2024",
+     "quote": "The sensitivity of DBS testing for diagnosis of cCMV is debated because CMV viral load in the blood of neonates is significantly lower than that in saliva or urine and may even be undetectable",
+     "location": "Neonatal diagnosis, Dried blood spots"
+    },
+    {
+     "ref": "RCOG2025CMV",
+     "quote": "All babies born to women with confirmed or suspected CMV infection should be tested for CMV with a urine or saliva sample within the first 21 days of life.",
+     "location": "Abstract (Royal College of Obstetricians and Gynaecologists Scientific Impact Paper; full text not open access)"
+    },
+    {
+     "ref": "CMVPretermChol2021",
+     "quote": "Of the cholestatic infants, 31/45 (69%) were CMV positive vs. 3/24 (13%) of the non-cholestatic infants (p < 0.001).",
+     "location": "Abstract, Results (preterm infants; CMV DNA tested in blood cells, plasma and urine)"
+    },
+    {
+     "ref": "CMVPretermChol2021",
+     "quote": "We cannot conclude whether the CMV detected in the infants was transmitted congenitally or postnatally, even though we assume that the great majority of our cohort was postnatally exposed.",
+     "location": "Discussion"
+    }
+   ],
+   "note": "Current evidence suggests cytomegalovirus is a recognized cause of neonatal cholestasis [SIGENP2022], and a 2024 European consensus recommends CMV PCR on urine or saliva, with a positive saliva result confirmed on urine, on a sample collected in the first 3 weeks of life [ECCI2024]. The same consensus uses dried-blood-spot PCR for retrospective diagnosis, noting lower viral load in neonatal blood than in saliva or urine [ECCI2024]. A sample within 3 weeks of birth separates congenital from postnatal infection [ECCI2024], and postnatal CMV was presumed common in cholestatic preterm infants [CMVPretermChol2021]."
+  },
+  {
+   "id": "c12",
+   "manual_text": "- urine reducing substance",
+   "verdict": "partly_concordant",
+   "summary": "A review advises newborn-screen review or specific testing for galactosemia and lists urinary reducing substances or red-cell GALT activity among single tests used in the past [Feldman2021], and a position paper lists positive urinary reducing substances among laboratory hallmarks of classic galactosemia while its work-up table names blood galactose and GALT activity [SIGENP2022]; no retrieved current source recommends urinary reducing substances as the test.",
+   "evidence": [
+    {
+     "ref": "Feldman2021",
+     "quote": "In the past, multiple individual blood and urine tests were used simultaneously to evaluate for various genetic/metabolic causes of cholestasis after A1AT deficiency and BA were excluded; these tests included:",
+     "location": "Evaluation of Neonatal Cholestasis"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "Urinary reducing substances or red blood cell galactose-1-phosphate uridyl transferase to assess for galactosemia",
+     "location": "Evaluation of Neonatal Cholestasis, list of tests used \"In the past\""
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "The newborn screen should be reviewed or specific testing ordered to evaluate for hypothyroidism, tyrosinemia, or galactosemia, which are all treatable conditions.",
+     "location": "Evaluation of Neonatal Cholestasis"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Elevated galactose (dry blood spot, erythrocytes); reduced GALT activity in erythrocytes; coagulopathy; hypoglycemia; renal tubulopathy; neonatal E. Coli sepsis; positive urinary reducing substances",
+     "location": "Table 1 (continued), classic galactosemia row, column \"Laboratory hallmarks and biomarkers\""
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "galactose (DBS), VLCFA (P), ... GALT activity (DBS/RBC)",
+     "location": "Table 3, list under the row \"Selected metabolic work-up (driven by first line clinical and laboratory evaluation)\" (verbatim; Tier 2 placement reconstructed from interleaved PDF text and not quoted)"
+    }
+   ],
+   "note": "Current evidence suggests galactosemia is evaluated by newborn-screen review or specific testing [Feldman2021], with blood galactose and GALT activity listed in a current metabolic work-up [SIGENP2022]. Positive urinary reducing substances appear as a laboratory hallmark of classic galactosemia [SIGENP2022], and one review lists the test among single tests used in the past [Feldman2021]."
+  },
+  {
+   "id": "c13",
+   "manual_text": "- immunoreactive trypsinogen",
+   "verdict": "concordant",
+   "summary": "Cystic fibrosis must be ruled out in cholestatic infants before invasive procedures [SIGENP2022]; a current work-up table lists sweat chloride analysis with trypsinogen level and CFTR genetic testing where newborn screening is not available [SIGENP2022], and one review lists newborn-screen immunoreactive trypsinogen or a sweat test among single tests used in the past [Feldman2021].",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "In cholestatic infants, alpha1-antitrypsin deficiency, Alagille syndrome, and cystic fibrosis must be ruled out by specific tests before any invasive diagnostic procedure, since these diseases may mimic biliary atresia (GRADE 1 B, 100% agree).",
+     "location": "Section 8.4, Recommendation"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "In the past, multiple individual blood and urine tests were used simultaneously to evaluate for various genetic/metabolic causes of cholestasis after A1AT deficiency and BA were excluded; these tests included:",
+     "location": "Evaluation of Neonatal Cholestasis"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "Immunoreactive trypsinogen on the newborn screen or sweat test to assess for CF",
+     "location": "Evaluation of Neonatal Cholestasis, list of tests used \"In the past\""
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Sweat chloride analysis (trypsinogen level and CFTR genetic testing if appropriate)",
+     "location": "Table 3, row text (verbatim; comment \"To diagnose CF where newborn screening is not available\" is verbatim, but its pairing with this row and the Tier 1 placement were reconstructed from interleaved PDF text and are not quoted)"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "- HSV PCR",
+   "verdict": "partly_concordant",
+   "summary": "Herpes simplex virus is listed among infectious causes of neonatal cholestasis [SIGENP2022] [Italian2015], tests for infection are selected by age and suspected diagnosis with pathogen PCR listed as a separate infective work-up item [SEGHNP2025] [SIGENP2022], and HSV-specific sources name unexplained hepatitis among presentations that should raise suspicion of HSV and include blood PCR in the evaluation of neonatal HSV disease [SCORTCH2021] [AAPHSV2013]; no retrieved source states when HSV PCR is indicated in an infant with cholestasis.",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "Cytomegalovirus, Herpes virus type 1–2–6; toxoplasma; rubella; parvovirus B19",
+     "location": "Table 1 (continued), Infectious disorders"
+    },
+    {
+     "ref": "SIGENP2022",
+     "quote": "Infective work-up (specific direct nucleic acid testing via PCR)",
+     "location": "Table 3, row text (verbatim; its tier and its comment pairing were reconstructed from interleaved PDF text and are not relied on)"
+    },
+    {
+     "ref": "Italian2015",
+     "quote": "Herpes simplex",
+     "location": "Table 2, Differential diagnosis of neonatal cholestasis (Infections column)"
+    },
+    {
+     "ref": "SEGHNP2025",
+     "quote": "When cholestasis is suspected, we recommend a full liver function panel and imaging by means of sonography, with subsequent tests selected based on patient age and the suspected diagnosis (tests for infection, metabolic study, imaging, genetic testing, liver biopsy).",
+     "location": "Evaluation of pediatric patients with cholestasis, Recommendation 1 (PDF text; line breaks and stray spaces before commas normalized)"
+    },
+    {
+     "ref": "SCORTCH2021",
+     "quote": "Seizures, skin/mucous membrane lesions, unexplained hepatitis, pneumonitis and/or or a sepsis -like cli nical presentation must raise the clinician’s suspicion of HSV infection.",
+     "location": "Section \"(i) H - Herpes Simplex Virus\" (accepted manuscript PDF; the spaces in \"sepsis -like cli nical\" are PDF text-extraction artifacts)"
+    },
+    {
+     "ref": "SCORTCH2021",
+     "quote": "We emphasise the importance of direct diagnostic testing for HSV inclusive of: skin, eye and mucous membrane swabs and lumbar puncture for HSV PCR, with neurological imaging where applicable.",
+     "location": "Section \"(i) H - Herpes Simplex Virus\""
+    },
+    {
+     "ref": "AAPHSV2013",
+     "quote": "Application of PCR testing to blood specimens from infants with suspected HSV disease appears promising,37–42 and, in the 2012 Red Book,6 PCR assay of blood has been added to the laboratory evaluation for neonatal HSV disease.",
+     "location": "Diagnosis of Neonatal HSV Disease (AAP clinical report)"
+    },
+    {
+     "ref": "AAPHSV2013",
+     "quote": "However, PCR assay of CSF should only be performed in conjunction with HSV surface cultures, given that up to 40% of infants with disseminated disease will not have CNS involvement",
+     "location": "Diagnosis of Neonatal HSV Disease"
+    },
+    {
+     "ref": "AAPHSV2013",
+     "quote": "(1) disease involving multiple visceral organs, including lung, liver, adrenal glands, skin, eye, and/or brain (disseminated disease)",
+     "location": "Clinical Manifestations of Neonatal HSV Disease"
+    }
+   ],
+   "note": "Current evidence suggests herpes simplex virus is a recognized cause of neonatal cholestasis [SIGENP2022] [Italian2015], with tests for infection selected by patient age and the suspected diagnosis [SEGHNP2025]. Unexplained hepatitis, skin or mucous membrane lesions, seizures or a sepsis-like presentation raise suspicion of neonatal HSV [SCORTCH2021], and blood PCR has been added to its laboratory evaluation alongside surface and cerebrospinal fluid testing [AAPHSV2013] [SCORTCH2021]."
+  },
+  {
+   "id": "c15",
+   "manual_text": "- UA and urine culture",
+   "verdict": "concordant",
+   "summary": "An infant cholestasis work-up table lists urinalysis and urine culture to rule out infection [SIGENP2022], a review advises blood, urine and/or spinal fluid cultures when there is fever, an abnormal urinalysis or other signs of infection [Feldman2021], and a neonatal guideline names urinary tract infection among treatable causes to recognize first [Italian2015].",
+   "evidence": [
+    {
+     "ref": "SIGENP2022",
+     "quote": "Urine: urine analysis, culture",
+     "location": "Table 3, row text (verbatim; comment \"To rule out infection\" is verbatim, but its pairing with this row and the Tier 1 placement were reconstructed from interleaved PDF text and are not quoted)"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "If the infant has a fever, abnormal urinalysis findings, or other clinical signs of infection, appropriate blood, urine, and/or spinal fluid cultures should be performed.",
+     "location": "Evaluation of Neonatal Cholestasis"
+    },
+    {
+     "ref": "Italian2015",
+     "quote": "The first objective in the management of infants with cholestasis is the recognition of diseases amenable to specific medical therapy (i.e.: congenital toxoplasmosis, urinary tract infection, galactosemia, tyrosinemia, hypothyroidism)",
+     "location": "Management of cholestasis"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "- Actigall (ursodiol): 20-30mg/kg/day",
+   "verdict": "practice_varies",
+   "summary": "A 2015 neonatal cholestasis guideline gives ursodeoxycholic acid 20–30 mg/kg/d in three divided doses and notes no evidence of efficacy in preterm infants [Italian2015], a 2021 review gives 10 mg/kg per dose twice a day [Feldman2021], and the authors of a 2023 meta-analysis of trials in infants advise starting at a low dose of 10 mg/kg/d, although its dose-band comparison up to 20 mg/kg/d showed no significant difference in efficacy (P = 0.27) [UDCA2023MA].",
+   "evidence": [
+    {
+     "ref": "Italian2015",
+     "quote": "The dosage is 20–30 mg/kg/d in three divided doses [24]. The only common side-effect is diarrhea which usually responds to dose reduction. UDCA can be discontinued when cholestasis has resolved.",
+     "location": "Management of cholestasis"
+    },
+    {
+     "ref": "Italian2015",
+     "quote": "Treatment with UDCA (see the section Management of cholestasis) may be given although there is no evidence of its efficacy in this specific pathology.",
+     "location": "Cholestasis in preterm infants"
+    },
+    {
+     "ref": "Feldman2021",
+     "quote": "To promote bile flow, provide hepatic protection, and help improve the severity of cholestasis-induced pruritus, UDCA can be given at 10 mg/kg per dose twice a day.",
+     "location": "Treatment of Neonatal Cholestasis"
+    },
+    {
+     "ref": "UDCA2023MA",
+     "quote": "Moreover, there also was no significant difference in efficacy of different UDCA doses [UDCA≤10mg/kg/d: RR = 1.30, 95% CI (1.21, 1.40); 10~20mg/kg/d: RR = 1.21, 95% CI (1.13, 1.29); 20mg/kg/d: RR = 1.20, 95% CI (1.11, 1.31); P = 0.27]",
+     "location": "Results, Subgroup analysis (32 RCTs; included trials enrolled infants with infantile hepatitis syndrome, PNAC, CMV hepatitis or infantile cholestasis, Table 1)"
+    },
+    {
+     "ref": "UDCA2023MA",
+     "quote": "The available short-term evidence showed that UDCA was effective and safe for children with cholestasis, but clinicians still should be cautious and start with a low dose (10 mg/kg/d) when using it in children.",
+     "location": "Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "- ADEK vitamins",
+   "verdict": "concordant",
+   "summary": "Guidelines and a review recommend fat-soluble vitamin (A, D, E, K) supplementation in cholestatic infants with level monitoring and individual vitamin dosing, except in infants already receiving adequate amounts through parenteral nutrition [Feldman2021] [Italian2015] [SEGHNP2025].",
+   "evidence": [
+    {
+     "ref": "Feldman2021",
+     "quote": "Basic fat-soluble vitamin supplementation should be given to all infants with cholestasis (except those receiving adequate amounts through PN solutions) and when vitamin levels are low, fat-soluble vitamin supplementation should be increased with frequent monitoring to ensure correction of any deficiency.",
+     "location": "Treatment of Neonatal Cholestasis"
+    },
+    {
+     "ref": "Italian2015",
+     "quote": "The intestinal absorption of fat-soluble vitamins (A, D, E and K) requires the presence of bile acids. Doses of at least two to four times the recommended daily allowance are given.",
+     "location": "Nutritional management of cholestatic infants"
+    },
+    {
+     "ref": "SEGHNP2025",
+     "quote": "Patients with cholestasis require supplementation with fat-soluble vitamins, and the need of calcium supplementation should be considered given the risk of decreased bone mineral density.",
+     "location": "Nutritional support (PDF text, line breaks normalized)"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c4",
+   "topic": "Direct bilirubin threshold for referral",
+   "note": "Current evidence suggests that a direct bilirubin above 1.0 mg/dL (17 μmol/L) warrants timely consideration of evaluation and referral to a pediatric gastroenterologist or hepatologist [Fawaz2017].",
+   "evidence": [
+    {
+     "ref": "Fawaz2017",
+     "quote": "an elevated serum direct bilirubin level (direct bilirubin levels >1.0 mg/dL or >17 μmol/L) warrants timely consideration for evaluation and referral to a pediatric gastroenterologist or hepatologist.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Fawaz2017",
+   "role": "source",
+   "authors": "Fawaz R, Baumann U, Ekong U, et al.",
+   "title": "Guideline for the Evaluation of Cholestatic Jaundice in Infants: Joint Recommendations of the North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition and the European Society for Pediatric Gastroenterology, Hepatology, and Nutrition",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2017",
+   "volume": "64",
+   "issue": "1",
+   "pages": "154-168",
+   "doi": "10.1097/MPG.0000000000001334",
+   "pmid": "27429428",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27429428/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000001334"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "SEGHNP2025",
+   "role": "source",
+   "authors": "Mercadal-Hally M, Loverdos I, Reyes-Andrade J, et al.",
+   "title": "Assessment and Management of Cholestasis: Consensus Document of the Spanish Society of Pediatric Gastroenterology, Hepatology and Nutrition (SEGHNP), the Spanish Association of Primary Care Pediatrics (AEPap) and the Spanish Society of Primary Care Pediatrics (SEPEAP)",
+   "journal": "An Pediatr (Engl Ed)",
+   "year": "2025",
+   "volume": "103",
+   "issue": "6",
+   "pages": "504034",
+   "doi": "10.1016/j.anpede.2025.504034",
+   "pmid": "41350188",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41350188/",
+    "https://api.crossref.org/works/10.1016/j.anpede.2025.504034"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "SIGENP2022",
+   "role": "source",
+   "authors": "Ranucci G, Della Corte C, Alberti D, et al.",
+   "title": "Diagnostic approach to neonatal and infantile cholestasis: A position paper by the SIGENP liver disease working group",
+   "journal": "Dig Liver Dis",
+   "year": "2022",
+   "volume": "54",
+   "issue": "1",
+   "pages": "40-53",
+   "doi": "10.1016/j.dld.2021.09.011",
+   "pmid": "34688573",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34688573/",
+    "https://api.crossref.org/works/10.1016/j.dld.2021.09.011"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Italian2015",
+   "role": "source",
+   "authors": "Dani C, Pratesi S, Raimondi F, Romagnoli C",
+   "title": "Italian guidelines for the management and treatment of neonatal cholestasis",
+   "journal": "Ital J Pediatr",
+   "year": "2015",
+   "volume": "41",
+   "issue": "",
+   "pages": "69",
+   "doi": "10.1186/s13052-015-0178-7",
+   "pmid": "26428285",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26428285/",
+    "https://api.crossref.org/works/10.1186/s13052-015-0178-7"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Feldman2021",
+   "role": "source",
+   "authors": "Feldman AG, Sokol RJ",
+   "title": "Neonatal Cholestasis: Updates on Diagnostics, Therapeutics, and Prevention",
+   "journal": "Neoreviews",
+   "year": "2021",
+   "volume": "22",
+   "issue": "12",
+   "pages": "e819-e836",
+   "doi": "10.1542/neo.22-12-e819",
+   "pmid": "34850148",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34850148/",
+    "https://api.crossref.org/works/10.1542/neo.22-12-e819"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "SNM2010",
+   "role": "source",
+   "authors": "Tulchinsky M, Ciak BW, Delbeke D, et al.",
+   "title": "SNM practice guideline for hepatobiliary scintigraphy 4.0",
+   "journal": "J Nucl Med Technol",
+   "year": "2010",
+   "volume": "38",
+   "issue": "4",
+   "pages": "210-218",
+   "doi": "10.2967/jnmt.110.082289",
+   "pmid": "21078782",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21078782/",
+    "https://api.crossref.org/works/10.2967/jnmt.110.082289"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Phenobarb2025SR",
+   "role": "source",
+   "authors": "Gregorio GEV, Rey KLR, Tan-Lim CSC",
+   "title": "Efficacy, Effectiveness, and Safety of Phenobarbital in the Treatment of Cholestasis and as a Premedication to Improve Diagnostic Accuracy of Hepatobiliary Scintigraphy: A Systematic Review",
+   "journal": "Acta Med Philipp",
+   "year": "2025",
+   "volume": "59",
+   "issue": "10",
+   "pages": "95-109",
+   "doi": "10.47895/amp.vi0.10948",
+   "pmid": "40894347",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40894347/",
+    "https://api.crossref.org/works/10.47895/amp.vi0.10948"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Emerick1999",
+   "role": "source",
+   "authors": "Emerick KM, Rand EB, Goldmuntz E, Krantz ID, Spinner NB, Piccoli DA",
+   "title": "Features of Alagille syndrome in 92 patients: frequency and relation to prognosis",
+   "journal": "Hepatology",
+   "year": "1999",
+   "volume": "29",
+   "issue": "3",
+   "pages": "822-829",
+   "doi": "10.1002/hep.510290331",
+   "pmid": "10051485",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/10051485/",
+    "https://api.crossref.org/works/10.1002/hep.510290331"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Ayoub2020",
+   "role": "source",
+   "authors": "Ayoub MD, Kamath BM",
+   "title": "Alagille Syndrome: Diagnostic Challenges and Advances in Management",
+   "journal": "Diagnostics (Basel)",
+   "year": "2020",
+   "volume": "10",
+   "issue": "11",
+   "pages": "907",
+   "doi": "10.3390/diagnostics10110907",
+   "pmid": "33172025",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33172025/",
+    "https://api.crossref.org/works/10.3390/diagnostics10110907"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "UDCA2023MA",
+   "role": "source",
+   "authors": "Huang L, Li S, Chen J, et al.",
+   "title": "Efficacy and safety of ursodeoxycholic acid in children with cholestasis: A systematic review and meta-analysis",
+   "journal": "PLoS One",
+   "year": "2023",
+   "volume": "18",
+   "issue": "1",
+   "pages": "e0280691",
+   "doi": "10.1371/journal.pone.0280691",
+   "pmid": "36719881",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36719881/",
+    "https://api.crossref.org/works/10.1371/journal.pone.0280691"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Sanderson2002",
+   "role": "source",
+   "authors": "Sanderson E, Newman V, Haigh SF, Baker A, Sidhu PS",
+   "title": "Vertebral anomalies in children with Alagille syndrome: an analysis of 50 consecutive patients",
+   "journal": "Pediatr Radiol",
+   "year": "2002",
+   "volume": "32",
+   "issue": "2",
+   "pages": "114-119",
+   "doi": "10.1007/s00247-001-0599-x",
+   "pmid": "11819079",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/11819079/",
+    "https://api.crossref.org/works/10.1007/s00247-001-0599-x"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "ECCI2024",
+   "role": "source",
+   "authors": "Leruez-Ville M, Chatzakis C, Lilleri D, et al.",
+   "title": "Consensus recommendation for prenatal, neonatal and postnatal management of congenital cytomegalovirus infection from the European congenital infection initiative (ECCI)",
+   "journal": "Lancet Reg Health Eur",
+   "year": "2024",
+   "volume": "40",
+   "issue": "",
+   "pages": "100892",
+   "doi": "10.1016/j.lanepe.2024.100892",
+   "pmid": "38590940",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38590940/",
+    "https://api.crossref.org/works/10.1016/j.lanepe.2024.100892"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "RCOG2025CMV",
+   "role": "source",
+   "authors": "Khalil A, Heath PT, Jones CE, Soe A, Ville YG",
+   "title": "Congenital Cytomegalovirus Infection: Update on Screening, Diagnosis and Treatment: Scientific Impact Paper No. 56",
+   "journal": "BJOG",
+   "year": "2025",
+   "volume": "132",
+   "issue": "2",
+   "pages": "e42-e52",
+   "doi": "10.1111/1471-0528.17966",
+   "pmid": "39434207",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39434207/",
+    "https://api.crossref.org/works/10.1111/1471-0528.17966"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "SCORTCH2021",
+   "role": "source",
+   "authors": "Penner J, Hernstadt H, Burns JE, Randell P, Lyall H",
+   "title": "Stop, think SCORTCH: rethinking the traditional 'TORCH' screen in an era of re-emerging syphilis",
+   "journal": "Arch Dis Child",
+   "year": "2021",
+   "volume": "106",
+   "issue": "2",
+   "pages": "117-124",
+   "doi": "10.1136/archdischild-2020-318841",
+   "pmid": "32586930",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32586930/",
+    "https://api.crossref.org/works/10.1136/archdischild-2020-318841"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "CMVPretermChol2021",
+   "role": "source",
+   "authors": "Teng J, Elwin A, Omarsdottir S, et al.",
+   "title": "High Rate of Cytomegalovirus Detection in Cholestatic Preterm Infants",
+   "journal": "Front Pediatr",
+   "year": "2021",
+   "volume": "9",
+   "issue": "",
+   "pages": "754941",
+   "doi": "10.3389/fped.2021.754941",
+   "pmid": "34900864",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34900864/",
+    "https://api.crossref.org/works/10.3389/fped.2021.754941"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "AAPHSV2013",
+   "role": "source",
+   "authors": "Kimberlin DW, Baley J",
+   "title": "Guidance on management of asymptomatic neonates born to women with active genital herpes lesions",
+   "journal": "Pediatrics",
+   "year": "2013",
+   "volume": "131",
+   "issue": "2",
+   "pages": "e635-646",
+   "doi": "10.1542/peds.2012-3216",
+   "pmid": "23359576",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23359576/",
+    "https://api.crossref.org/works/10.1542/peds.2012-3216"
+   ],
+   "verified_date": "2026-11-14"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-14",
+  "quotes_checked": 261,
+  "references_verified": 16,
+  "known_limitations": [
+   "Fawaz2017 (NASPGHAN/ESPGHAN cholestatic jaundice guideline; publisher returned 403) and FISPGHAN2025 were read as abstracts only.",
+   "SIGENP2022 Table 3 tier placement and some row-comment pairings were reconstructed from interleaved PDF text; they are never quoted as verbatim, and the locations say so.",
+   "The AAP Red Book 2024-2027 could not be read (HTTP 403, subscription); the AAP HSV clinical report used for c14 dates from 2013."
+  ]
+ }
+}

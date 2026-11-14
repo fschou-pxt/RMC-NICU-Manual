@@ -1,0 +1,340 @@
+{
+ "chapter": "renal-urology",
+ "section": "Cryptorchidism",
+ "anchor": "renal-urology.html#cryptorchidism",
+ "source": {
+  "file": "site/src/content/docs/renal-urology.mdx",
+  "lines": "48-53",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-14",
+ "generated_with": "claude-opus-5-5 (Researcher, Comparer, Reviewer)",
+ "triage": {
+  "clinical": 4,
+  "operational": 0,
+  "definition": 0,
+  "context": 0
+ },
+ "scope": {
+  "population": "Newborn boys (term and preterm) with undescended testes identified in the NICU, followed after discharge through 6-18 months of age",
+  "topic": "Natural history, outpatient monitoring, referral timing and orchiopexy timing for congenital cryptorchidism",
+  "basis": "Heading \"## Cryptorchidism\" in the Nephrology & Urology chapter of the NICU manual (lines 48-53); brief population context",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Undescended testes can spontaneously descend in many patients by 6 months of age.",
+   "verdict": "concordant",
+   "summary": "Spontaneous descent occurred in 35-43% of newborn boys with congenital cryptorchidism in longitudinal cohorts, usually before 3 months, and in 72.1% of a neonatal cohort by 6 months, with preterm and low-birth-weight infants more likely to descend [AUA2025] [Jeong2026]; descent is unlikely after six months corrected for gestational age, and re-ascent was reported in 22% [AUA2025] [Kollin2013].",
+   "evidence": [
+    {
+     "ref": "AUA2025",
+     "quote": "Spontaneous descent of congenitally cryptorchid testes occurred in 35-43% of newborn boys followed longitudinally, usually prior to 3 months of age, 9, 11, 12 but re-ascent (recurrent cryptorchidism) may occur, and was reported in 22% of boys in a recent prospective study. 13",
+     "location": "Background"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "Testes that remain undescended by six months (corrected for gestational age) are unlikely to descend spontaneously.",
+     "location": "Guideline Statement 3 discussion"
+    },
+    {
+     "ref": "Jeong2026",
+     "quote": "Among infants with UDT, 72.1% showed spontaneous descent by 6 months. Urogenital anomalies were associated with a lower likelihood of spontaneous descent (OR 0.32, p=0.028), whereas prematurity, low birth weight, and maternal estrogen exposure increased the likelihood of descent.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Kollin2013",
+     "quote": "Eighty-two percent of spontaneous descent occurred before 2 months of age. Twenty-two percent of these descended testes were later again found in a retained position.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "EAU2026",
+     "quote": "Treatment should be started at the age of six months, since after that age, undescended testes rarely descend [91].",
+     "location": "4.4 Management"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Advise normal physical examinations at well child visits until 6 months of age.",
+   "verdict": "partly_concordant",
+   "summary": "The AUA guideline recommends palpating the testes at each recommended well-child visit with no upper age limit, because testes that descended can re-ascend (22% in one cohort) and acquired cryptorchidism after six months corrected age warrants referral [AUA2025] [Kollin2013]; the CUA guideline recommends regular monitoring until referral at or before six months corrected age [Braga2017].",
+   "note": "Current evidence suggests testicular examination continues at every scheduled well-child visit beyond 6 months, because testes that descend spontaneously can later re-ascend and acquired cryptorchidism is identified on routine examination [AUA2025] [Kollin2013]. Guidelines also express the 6-month point as corrected for gestational age [AUA2025] [Braga2017].",
+   "evidence": [
+    {
+     "ref": "AUA2025",
+     "quote": "2. Primary care providers should palpate testes for quality and position at each recommended well-child visit. (Standard; Evidence Strength: Grade B)",
+     "location": "Guideline Statement 2"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "Documentation of testes in the dependent scrotum in the first few years of life should not preclude continued examination of the genitals at every scheduled clinic visit. Systematic genital examination will allow identification and referral of boys with acquired cryptorchidism (see Guideline Statement 4).",
+     "location": "Guideline Statement 2 discussion"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "4. Providers should refer boys with the possibility of newly diagnosed (acquired) cryptorchidism after six months (corrected for gestational age) to an appropriate surgical specialist. (Standard; Evidence Strength: Grade B)",
+     "location": "Guideline Statement 4"
+    },
+    {
+     "ref": "Kollin2013",
+     "quote": "Twenty-two percent of these descended testes were later again found in a retained position.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "If cryptorchidism is documented on newborn exam, regular monitoring is warranted to assess for spontaneous descent, and appropriate referral for specialized evaluation should be secured at or before six months of corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "The recommended timing of orchiopexy, if needed, is 6-18 months of age.",
+   "verdict": "partly_concordant",
+   "summary": "The CUA guideline recommends orchidopexy between six and 18 months of age, the AUA guideline recommends surgery within the year after six months corrected for gestational age, and the EAU guideline recommends orchidopexy before 12 months and by 18 months at the latest, counting the 6-month point as corrected for gestational age [Braga2017] [AUA2025] [EAU2026]; an RCT found better testicular growth to age 16 years with surgery at 9 months than at 3 years [Kollin2024], while a low-quality meta-analysis found no significant difference in testicular atrophy or complications with orchidopexy before versus after 12 months [Kaushal2025].",
+   "note": "Current evidence suggests the 6-month starting point for orchidopexy is counted as age corrected for gestational age [AUA2025] [EAU2026] [Braga2017], because descent is probable in premature boys during the first months of life but unlikely after six months of corrected age [AUA2025].",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "These findings, as well as the fact that testicular descent is unlikely to occur in full-term babies after six months of age,4 support our current recommendation of performing orchidopexy between six and 18 months of age (Level 2 evidence, Grade B recommendation).",
+     "location": "Surgical exploration, Timing (p. E255)"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "11. In the absence of spontaneous testicular descent by six months (corrected for gestational age), specialists should perform surgery within the next year. (Standard; Evidence Strength: Grade B)",
+     "location": "Guideline Statement 11"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "Orchidopexy in the first 18 months of life is recommended to preserve available fertility potential.",
+     "location": "Guideline Statement 11 discussion"
+    },
+    {
+     "ref": "EAU2026",
+     "quote": "Perform surgical orchidofunicolysis and orchidopexy before the age of 12 months, and by 18 months at the latest. Strong",
+     "location": "4.7 Recommendations"
+    },
+    {
+     "ref": "Kollin2024",
+     "quote": "Our data at 16 years show that orchidopexy at 9 months results in better testicular growth compared to 3 years but did not reach the corresponding volumes of their scrotal counterparts. This indicates that earlier surgery is beneficial to testicular growth.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "EAU2026",
+     "quote": "If a testis has not concluded its descent at the age of six months (corrected for gestational age), and because spontaneous testicular descent is unlikely to occur after that age, surgery should be performed within the subsequent year [93].",
+     "location": "4.4.2 Surgical therapy"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "Descent of the testes into the scrotum is probable in premature boys during the first months of life, but is unlikely after six months of corrected age.",
+     "location": "Guideline Statement 1 discussion"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Unless the child has important comorbidities or high anesthetic risk, there is no role for conservative (i.e., expectant) management in children diagnosed with cryptorchidism past six months corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Kaushal2025",
+     "quote": "Available data of low quality suggest that orchidopexy before 12 months does not significantly reduce testicular atrophy or postoperative complications compared with later surgery.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "If at 6 months of age the testis or testes are still felt to be undescended, then recommend referral to pediatric urology at that time.",
+   "verdict": "partly_concordant",
+   "summary": "The AUA and CUA guidelines recommend referral to a surgical specialist when testes remain undescended by, or at or before, six months corrected for gestational age [AUA2025] [Braga2017], and the EAU guideline states that the 6-month point is corrected for gestational age [EAU2026].",
+   "note": "Current evidence suggests the 6-month referral point is measured as age corrected for gestational age, since descent is probable in premature boys in the first months of life but unlikely after six months corrected age [AUA2025] [Braga2017]. This matters for preterm infants, who have higher rates of cryptorchidism [AUA2025].",
+   "evidence": [
+    {
+     "ref": "AUA2025",
+     "quote": "3. Providers should refer infants with a history of cryptorchidism (detected at birth) who do not have spontaneous testicular descent by six months (corrected for gestational age) to an appropriate surgical specialist for timely evaluation. (Standard; Evidence Strength: Grade B)",
+     "location": "Guideline Statement 3"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "Descent of the testes into the scrotum is probable in premature boys during the first months of life, but is unlikely after six months of corrected age.",
+     "location": "Guideline Statement 1 discussion"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "the prevalence of cryptorchidism is higher in premature boys in the first months of life (1-3% in full-term and 15-30% in premature male infants)",
+     "location": "Guideline Statement 1 discussion"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "If cryptorchidism is documented on newborn exam, regular monitoring is warranted to assess for spontaneous descent, and appropriate referral for specialized evaluation should be secured at or before six months of corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "EAU2026",
+     "quote": "If a testis has not concluded its descent at the age of six months (corrected for gestational age), and because spontaneous testicular descent is unlikely to occur after that age, surgery should be performed within the subsequent year [93].",
+     "location": "4.4.2 Surgical therapy"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c4",
+   "topic": "Newborn evaluation for bilateral nonpalpable testes or DSD signs",
+   "note": "Current evidence suggests that newborns with bilateral nonpalpable testes have immediate specialist consultation and endocrine evaluation for a possible disorder of sex development [AUA2025] [EAU2026], with workup before discharge to rule out salt-wasting congenital adrenal hyperplasia [Braga2017]. Endocrine and genetic evaluation is also described for undescended testes on both sides with signs of a disorder of sex development such as hypospadias [EAU2026], and assessment for a disorder of sex development when cryptorchidism occurs with increasing severity of hypospadias [AUA2025].",
+   "evidence": [
+    {
+     "ref": "EAU2026",
+     "quote": "Perform an endocrinological workup in the setting of bilateral nonpalpable testes. Strong",
+     "location": "4.7 Recommendations"
+    },
+    {
+     "ref": "EAU2026",
+     "quote": "In newborn cases with nonpalpable or undescended testes on both sides and any sign of disorders of sex development (DSDs), such as concomitant hypospadias, endocrinological and genetic evaluation is required to assess for any form of DSD",
+     "location": "4.1 Background"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Phenotypic males with bilateral non-palpable gonads should raise the index of suspicion of congenital adrenal hyperplasia with a 46XX karyotype (along with other disorders of sexual development), and appropriate workup should be conducted prior to discharge to rule out a salt-wasting condition",
+     "location": "Appendix 1"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "5. Providers must immediately consult an appropriate specialist for all phenotypic male newborns with bilateral, nonpalpable testes for evaluation of a possible disorder of sex development (DSD). (Standard; Evidence Strength: Grade A)",
+     "location": "Guideline Statement 5"
+    },
+    {
+     "ref": "AUA2025",
+     "quote": "7. Providers should assess the possibility of a disorder of sex development (DSD) when there is increasing severity of hypospadias with cryptorchidism. (Recommendation; Evidence Strength: Grade C)",
+     "location": "Guideline Statement 7"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Braga2017",
+   "role": "source",
+   "authors": "Braga LH, Lorenzo AJ, Romao RLP",
+   "title": "Canadian Urological Association-Pediatric Urologists of Canada (CUA-PUC) guideline for the diagnosis, management, and followup of cryptorchidism",
+   "journal": "Can Urol Assoc J",
+   "year": "2017",
+   "volume": "11",
+   "issue": "7",
+   "pages": "E251-E260",
+   "doi": "10.5489/cuaj.4585",
+   "pmid": "28761584",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28761584/",
+    "https://api.crossref.org/works/10.5489/cuaj.4585"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Kollin2013",
+   "role": "source",
+   "authors": "Kollin C, Granholm T, Nordenskjöld A, Ritzén EM",
+   "title": "Growth of spontaneously descended and surgically treated testes during early childhood",
+   "journal": "Pediatrics",
+   "year": "2013",
+   "volume": "131",
+   "issue": "4",
+   "pages": "e1174-1180",
+   "doi": "10.1542/peds.2012-2902",
+   "pmid": "23530172",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23530172/",
+    "https://api.crossref.org/works/10.1542/peds.2012-2902"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Jeong2026",
+   "role": "source",
+   "authors": "Jeong Y, Lim DG, Yu SH, Chung HS, Kim SO",
+   "title": "Can we predict which cryptorchidism will descend? A cohort study in 976 Korean neonates",
+   "journal": "Investig Clin Urol",
+   "year": "2026",
+   "volume": "67",
+   "issue": "5",
+   "pages": "496-501",
+   "doi": "10.4111/icu.20250660",
+   "pmid": "42683862",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42683862/",
+    "https://api.crossref.org/works/10.4111/icu.20250660"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Kollin2024",
+   "role": "source",
+   "authors": "Kollin C, Nordenskjöld A, Ritzén M",
+   "title": "Testicular volume at puberty in boys with congenital cryptorchidism randomised to treatment at different ages",
+   "journal": "Acta Paediatr",
+   "year": "2024",
+   "volume": "113",
+   "issue": "8",
+   "pages": "1949-1956",
+   "doi": "10.1111/apa.17270",
+   "pmid": "38733138",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38733138/",
+    "https://api.crossref.org/works/10.1111/apa.17270"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Kaushal2025",
+   "role": "source",
+   "authors": "Kaushal S, Varvaris KL, Khondker A, et al.",
+   "title": "Timing of orchidopexy and effect on surrogate outcomes for fertility: a systematic review and meta-analysis",
+   "journal": "Pediatr Surg Int",
+   "year": "2025",
+   "volume": "42",
+   "issue": "1",
+   "pages": "40",
+   "doi": "10.1007/s00383-025-06268-4",
+   "pmid": "41396320",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41396320/",
+    "https://api.crossref.org/works/10.1007/s00383-025-06268-4"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "AUA2025",
+   "role": "context",
+   "citation": "Kolon TF, Herndon CDA, Baker LA, et al. Evaluation and Treatment of Cryptorchidism. American Urological Association guideline; published 2014, reviewed and validity confirmed 2025.",
+   "url": "https://www.auanet.org/guidelines-and-quality/guidelines/cryptorchidism-guideline",
+   "doi": null,
+   "verified_against": [
+    "https://www.auanet.org/guidelines-and-quality/guidelines/cryptorchidism-guideline"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "EAU2026",
+   "role": "context",
+   "citation": "Radmayr C, Bogaert G, Bujons A, et al. EAU Guidelines on Paediatric Urology. Limited update March 2026. Arnhem: European Association of Urology; 2026. Chapter 4, Management of undescended testes.",
+   "url": "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Paediatric-Urology-2026.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://d56bochluxqnz.cloudfront.net/documents/full-guideline/EAU-Guidelines-on-Paediatric-Urology-2026.pdf"
+   ],
+   "verified_date": "2026-11-14"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-14",
+  "quotes_checked": 89,
+  "references_verified": 7,
+  "known_limitations": [
+   "Nine of 14 references (including the AUA 2014 guideline's journal version, the Nordic consensus, the Kollin trials and the meta-analyses) were read as PubMed abstracts only; the AUA guideline itself was read in full from its web page (reviewed and validity confirmed 2025)."
+  ]
+ }
+}

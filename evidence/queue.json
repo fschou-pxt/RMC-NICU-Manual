@@ -452,7 +452,10 @@
     "finished": "2026-11-02T00:36:53-08:00",
     "result": "APPROVED after 2 reviews (1 revision). 12 claims: 4 concordant, 7 partly_concordant, 1 insufficient; 0 discordant; 1 omission. 68 quotes checked, 16 references published."
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-14T00:14:52-08:00",
+   "finished": "2026-11-14T00:43:11-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 12 claims: 3 concordant, 3 partly_concordant, 3 discordant, 1 practice_varies, 2 insufficient; 0 omissions. 156 quotes checked, 12 references published."
   },
   {
    "n": 25,
@@ -468,7 +471,10 @@
     "finished": "2026-11-03T00:40:04-08:00",
     "result": "APPROVED after 3 reviews (2 revisions). 3 claims: 1 concordant, 2 partly_concordant; 0 discordant; 1 omission. 60 quotes checked, 7 references published."
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-14T00:14:52-08:00",
+   "finished": "2026-11-14T00:29:48-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 1 claims: 1 concordant; 0 discordant; 0 omissions. 44 quotes checked, 5 references published."
   },
   {
    "n": 26,
@@ -484,7 +490,10 @@
     "finished": "2026-11-03T00:40:30-08:00",
     "result": "APPROVED after 3 reviews (2 revisions). 19 claims: 9 concordant, 10 partly_concordant; 0 discordant; 1 omission. 152 quotes checked, 14 references published."
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-14T00:14:52-08:00",
+   "finished": "2026-11-14T01:00:50-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 17 claims: 10 concordant, 6 partly_concordant, 1 practice_varies; 0 discordant; 1 omission. 261 quotes checked, 16 references published."
   },
   {
    "n": 27,
@@ -500,7 +509,10 @@
     "finished": "2026-11-03T00:27:45-08:00",
     "result": "APPROVED after 2 reviews (1 revision). 4 claims: 1 concordant, 3 partly_concordant; 0 discordant; 1 omission. 71 quotes checked, 8 references published."
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-14T00:14:52-08:00",
+   "finished": "2026-11-14T00:32:28-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 4 claims: 1 concordant, 3 partly_concordant; 0 discordant; 1 omission. 89 quotes checked, 7 references published."
   },
   {
    "n": 28,

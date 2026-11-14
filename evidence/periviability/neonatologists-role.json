@@ -1,0 +1,175 @@
+{
+ "chapter": "periviability",
+ "section": "Neonatologists’ Role",
+ "anchor": "periviability.html#sec-neo-role",
+ "source": {
+  "file": "site/src/content/docs/periviability.mdx",
+  "lines": "55-71",
+  "manual_commit": "f112cde"
+ },
+ "checked": "2026-11-14",
+ "generated_with": "claude-opus-5-5 (Researcher, Comparer, Reviewer)",
+ "triage": {
+  "clinical": 1,
+  "operational": 2,
+  "definition": 1,
+  "context": 1
+ },
+ "scope": {
+  "population": "Periviable births at deliveries the unit attends: newborns <22 0/7 weeks GA (in practice 20 0/7–21 6/7 weeks and earlier) and newborns >=22 0/7 weeks GA born with a heartbeat for whom comfort care is planned, or born without a heartbeat.",
+  "topic": "Whether the neonatologist is involved, whether to resuscitate, and who completes documentation for periviable births by gestational-age band.",
+  "basis": "Chapter \"Periviability\"; heading \"Neonatologists’ Role\" with subheadings \"< 22 0/7 weeks’ GA (≤ 21 6/7 weeks)\" and \"≥ 22 0/7 weeks’ GA\".",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Do NOT resuscitate any newborn with a GA of < 22 0/7 weeks.",
+   "verdict": "concordant",
+   "summary": "ACOG/SMFM (reaffirmed 2025) grades neonatal assessment for resuscitation at 20 0/7–21 6/7 weeks as not recommended (1A), the Canadian Paediatric Society states palliative care is the usual approach at ≤21 weeks, and BAPM 2026 states survival-focused care is not in the baby's best interests below 22+0 weeks when gestational age is certain [ACOG2017] [Lemyre2017] [BAPM2026]; BAPM advises stabilisation unless the baby is clearly <22+0 weeks when dating is uncertain, and single-center series report survival after selective resuscitation at 21 weeks without establishing a role for routine resuscitation [BAPM2026] [Hyland2025] [Dolma2026].",
+   "evidence": [
+    {
+     "ref": "ACOG2017",
+     "quote": "Neonatal assessment Not recommended Consider for resuscitation* 1A 2B",
+     "location": "Table 3, columns 20 0/7 to 21 6/7 weeks and 22 0/7 to 22 6/7 weeks (extracted PDF row)"
+    },
+    {
+     "ref": "ACOG2017",
+     "quote": "A decision not to undertake resuscitation of a liveborn infant should not be seen as a decision to provide no care, but rather a decision to redirect care to comfort measures.",
+     "location": "Considerations preceding Table 3 (PDF line-break hyphenation \"live-/born\" joined as \"liveborn\", the document's spelling elsewhere)"
+    },
+    {
+     "ref": "ACOG2017",
+     "quote": "REAFFIRMED 2025",
+     "location": "ACOG web page header"
+    },
+    {
+     "ref": "Lemyre2017",
+     "quote": "Nationally, palliative care is accepted as the usual approach when an infant is born ≤21 weeks GA.",
+     "location": "Introduction / scope"
+    },
+    {
+     "ref": "Lemyre2017",
+     "quote": "Survival at <22 weeks GA is extremely rare, with four reported survivors at <22 weeks GA within the stated time frame",
+     "location": "Outcomes section"
+    },
+    {
+     "ref": "BAPM2026",
+     "quote": "Where gestational age is certain and is below 22+0 weeks, it would not be considered in the best interests of the baby, to offer survival focused care.",
+     "location": "Appendix 3, S7 Threatened birth before 22+0 weeks of gestation"
+    },
+    {
+     "ref": "BAPM2026",
+     "quote": "Unless the baby is clearly < 22+0 weeks of gestation, and/or estimated (or weighed) at < 350 g, stabilisation and supported transition with lung inflation, using an appropriately sized facemask, should begin, usually after one minute of deferred cord management.",
+     "location": "Appendix 3, S1 Uncertain gestational age"
+    },
+    {
+     "ref": "Hyland2025",
+     "quote": "Resuscitation was attempted in 17 (77%) of the infants born alive; of these, 6 (35%) survived to discharge from the NICU",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Dolma2026",
+     "quote": "Survival at 21 weeks’ gestation is limited to highly selected cases. These data add to the limited evidence base and may inform individualized counseling at this gestational age, where the role of routine neonatal resuscitation is not established.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "ACOG2017",
+   "role": "source",
+   "authors": "American College of Obstetricians and Gynecologists, Society for Maternal-Fetal Medicine",
+   "title": "Obstetric Care consensus No. 6: Periviable Birth",
+   "journal": "Obstet Gynecol",
+   "year": "2017",
+   "volume": "130",
+   "issue": "4",
+   "pages": "e187-e199",
+   "doi": "10.1097/AOG.0000000000002352",
+   "pmid": "28937572",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28937572/",
+    "https://api.crossref.org/works/10.1097/AOG.0000000000002352"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Lemyre2017",
+   "role": "source",
+   "authors": "Lemyre B, Moore G",
+   "title": "Counselling and management for anticipated extremely preterm birth",
+   "journal": "Paediatr Child Health",
+   "year": "2017",
+   "volume": "22",
+   "issue": "6",
+   "pages": "334-341",
+   "doi": "10.1093/pch/pxx058",
+   "pmid": "29485138",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29485138/",
+    "https://api.crossref.org/works/10.1093/pch/pxx058"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Hyland2025",
+   "role": "source",
+   "authors": "Hyland RM, Mat HD, Boly TJ, et al.",
+   "title": "Outcomes of Infants Born at 21 Weeks' Gestational Age",
+   "journal": "JAMA Netw Open",
+   "year": "2025",
+   "volume": "8",
+   "issue": "12",
+   "pages": "e2548211",
+   "doi": "10.1001/jamanetworkopen.2025.48211",
+   "pmid": "41385227",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41385227/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2025.48211"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "Dolma2026",
+   "role": "source",
+   "authors": "Dolma K, Eyal F, Shrestha D, et al.",
+   "title": "Outcomes at 21 weeks' gestation: a case series with neurodevelopmental follow-up",
+   "journal": "J Perinatol",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1038/s41372-026-02866-9",
+   "pmid": "42595872",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42595872/",
+    "https://api.crossref.org/works/10.1038/s41372-026-02866-9"
+   ],
+   "verified_date": "2026-11-14"
+  },
+  {
+   "key": "BAPM2026",
+   "role": "source",
+   "citation": "Bartle D, Bates S, Battersby C, et al. Perinatal management of extreme preterm birth before 27 weeks of gestation (2026): a BAPM Framework for Practice. British Association of Perinatal Medicine; 9 February 2026.",
+   "url": "https://www.bapm.org/resources/perinatal-management-of-extreme-preterm-birth-before-27-weeks-of-gestation",
+   "doi": null,
+   "verified_against": [
+    "https://www.bapm.org/resources/perinatal-management-of-extreme-preterm-birth-before-27-weeks-of-gestation"
+   ],
+   "verified_date": "2026-11-14"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-14",
+  "quotes_checked": 44,
+  "references_verified": 5,
+  "known_limitations": [
+   "The AHA/AAP 2025 neonatal resuscitation guideline (Part 5) could not be read: the publisher and cpr.heart.org returned HTTP 403, and its PubMed abstract does not address gestational-age thresholds, so it is not cited."
+  ]
+ }
+}
