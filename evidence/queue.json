@@ -534,14 +534,17 @@
     "finished": "2026-11-03T00:31:07-08:00",
     "result": "APPROVED after 3 reviews (2 revisions). 2 claims: 1 partly_concordant, 1 practice_varies; 0 discordant; 1 omission. 58 quotes checked, 5 references published."
    },
-   "status": "pending"
+   "status": "no_clinical",
+   "started": "2026-11-15T00:14:19-08:00",
+   "finished": "2026-11-15T00:15:54-08:00",
+   "result": "No clinical claims (triage: 0 clinical, 10 operational, 0 definition, 2 context). Product weights listed for subtraction are operational; the products are checked where recommended (DR thermoregulation). No Comparer or Reviewer. The old-rule note evidence/admission/birth-size-measurements.json (2 claims) was left in place."
   },
   {
    "n": 29,
    "chapter": "discharge",
    "section": "Discharge Diet",
    "anchor": "discharge.html#discharge-diet",
-   "lines": "26-110",
+   "lines": "26-111",
    "file": "site/src/content/docs/discharge.mdx",
    "slug": "discharge-diet",
    "previous": {
@@ -550,14 +553,17 @@
     "finished": "2026-11-04T01:35:01-08:00",
     "result": "17 claims: 4 concordant, 10 partly_concordant, 1 practice_varies, 2 insufficient; 1 omissions; 3 reviews"
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-15T00:14:19-08:00",
+   "finished": "2026-11-15T00:48:42-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 21 claims: 10 concordant, 8 partly_concordant, 1 practice_varies, 2 insufficient; 0 discordant; 1 omission. 269 quotes checked, 33 references published."
   },
   {
    "n": 30,
    "chapter": "respiratory",
    "section": "High-Frequency Jet Ventilator (HFJV)",
    "anchor": "respiratory.html#high-frequency-jet-ventilator-hfjv",
-   "lines": "151-259",
+   "lines": "151-260",
    "file": "site/src/content/docs/respiratory.mdx",
    "slug": "high-frequency-jet-ventilator",
    "previous": {
@@ -566,14 +572,17 @@
     "finished": "2026-11-04T01:27:47-08:00",
     "result": "35 claims: 11 concordant, 16 partly_concordant, 1 discordant, 3 practice_varies, 4 insufficient; 3 omissions; 3 reviews"
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-15T00:14:19-08:00",
+   "finished": "2026-11-15T00:55:22-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 19 claims: 4 concordant, 10 partly_concordant, 1 discordant, 2 practice_varies, 2 insufficient; 0 omissions. 403 quotes checked, 21 references published."
   },
   {
    "n": 31,
    "chapter": "neurology",
    "section": "Neonatal Abstinence Syndrome - Eat, Sleep, Console",
    "anchor": "neurology.html#sec-nas-esc",
-   "lines": "6-203",
+   "lines": "6-204",
    "file": "site/src/content/docs/neurology.mdx",
    "slug": "neonatal-abstinence-syndrome-eat-sleep",
    "previous": {
@@ -582,7 +591,10 @@
     "finished": "2026-11-04T01:12:58-08:00",
     "result": "38 claims: 10 concordant, 19 partly_concordant, 5 practice_varies, 4 insufficient; 2 omissions; 2 reviews"
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-15T00:14:19-08:00",
+   "finished": "2026-11-15T00:57:59-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 36 claims: 16 concordant, 16 partly_concordant, 1 practice_varies, 3 insufficient; 0 discordant; 2 omissions. 342 quotes checked, 20 references published."
   },
   {
    "n": 32,

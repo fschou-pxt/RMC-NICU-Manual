@@ -1,0 +1,1279 @@
+{
+ "chapter": "discharge",
+ "section": "Discharge Diet",
+ "anchor": "discharge.html#discharge-diet",
+ "source": {
+  "file": "site/src/content/docs/discharge.mdx",
+  "lines": "26-111",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-15",
+ "generated_with": "Researcher, Comparer: claude-opus-5-5",
+ "triage": {
+  "clinical": 21,
+  "operational": 6,
+  "definition": 0,
+  "context": 4
+ },
+ "scope": {
+  "population": "Preterm infants being discharged home from the NICU, in two birth-weight groups (1,800-2,500 g with a 22 kcal/oz target; <1,800 g with a 24 kcal/oz target), followed by their primary care provider after discharge; plus term NICU infants for the final line only.",
+  "topic": "Choice, caloric density, recipes, pre-discharge testing and weaning of the home diet (fortified breast milk, post-discharge formula, preterm formula) for NICU graduates.",
+  "basis": "Chapter \"Discharge\" (discharge.mdx), section \"## Discharge Diet\" with \"### Weight-based diet for discharge\", subheadings \"22kcal for BW 1,800g - 2,500g\" (line 50) and \"24kcal for BW < 1,800g\" (line 68), \"### Instruction for PCP\" (line 85) and \"### Term infants\" (line 108).",
+  "set_aside": [
+   {
+    "ref": "Chinnappan2021",
+    "population": "Preterm neonates ≤32 weeks fortified in hospital",
+    "reason": "In-hospital fortification with preterm formula powder before discharge, not a post-discharge diet or the post-discharge formulas named in the manual"
+   },
+   {
+    "ref": "Strysko2020",
+    "population": "Infants with invasive Cronobacter infection in the first year, 1961-2018 (case review)",
+    "reason": "Infection case review, not a study of discharge diets; the powder-sterility point is taken from the NeoSure label instead"
+   },
+   {
+    "ref": "Embleton2023",
+    "population": "Preterm infants <1,800 g during the in-hospital period",
+    "reason": "Addresses in-hospital enteral nutrition, not the diet after discharge; used only for the population cut-off"
+   },
+   {
+    "ref": "Fernandes2019",
+    "population": "Very preterm infants",
+    "reason": "Matches only smaller infants; not needed for any verdict"
+   },
+   {
+    "ref": "Haribalakrishna2025",
+    "population": "VLBW infants, fortification stopped at 1.8 kg",
+    "reason": "Nonrandomized; matches only the <1,800 g group and not needed for any verdict"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "1.  Breast Milk with Human Milk Fortifier (HMF): - Fortified breast milk with HMF should be prioritized as the primary source of nutrition whenever possible to support optimal growth and development.",
+   "verdict": "partly_concordant",
+   "summary": "ESPGHAN papers and a regional guideline put breast milk first after discharge and reserve human milk fortifier mainly for infants who need catch-up growth or have a subnormal weight for postconceptional age at discharge [Haiden2025; ESPGHAN2006; Lapillonne2019; AHS2014], while a Cochrane review of 2 trials (246 infants), the larger of which found no growth difference at 12 months corrected age, found no growth benefit of routine post-discharge fortification [Young2013; Zachariassen2011] and an observational study found that HMF at home kept more infants on human milk than formula-based strategies, without a growth difference [Lamport2024].",
+   "note": "Current evidence suggests that breast milk is the preferred feed after discharge and that fortifier is advised mainly for infants who need catch-up growth or are discharged with a subnormal weight for postconceptional age [Haiden2025; ESPGHAN2006]. A Cochrane review of two trials, including the larger randomized trial, did not show that routine post-discharge fortification of breast milk changes growth [Young2013; Zachariassen2011].",
+   "evidence": [
+    {
+     "ref": "Haiden2025",
+     "quote": "Breastfeeding is highly recommended for all infants when feasible. Infants needing to catch up in growth should be given supplements, such as HMF",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "ESPGHAN2006",
+     "quote": "Infants discharged with a subnormal weight for postconceptional age are at increased risk of long-term growth failure, and the human milk they consume should be supplemented, for example, with a human milk fortifier to provide an adequate nutrient supply.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Lapillonne2019",
+     "quote": "The ESPGHAN CoN strongly endorses breast milk as the preferred method of feeding LMPT infants",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AHS2014",
+     "quote": "Breastmilk is the optimal milk for preterm infants.",
+     "location": "Recommendations, p. 3.2.1"
+    },
+    {
+     "ref": "Young2013",
+     "quote": "The limited available data do not provide convincing evidence that feeding preterm infants with multinutrient fortified breast milk compared with unfortified breast milk following hospital discharge affects important outcomes including growth rates during infancy.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Zachariassen2011",
+     "quote": "Fortification of mother's milk after hospital discharge while breastfeeding very preterm infants was possible without influencing breastfeeding duration but did not significantly influence growth parameters at 1 year of age compared with unfortified mother's milk.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Lamport2024",
+     "quote": "Continuing EHM fortification with HMF after NICU discharge, rather than enriching or supplementing with postdischarge infant formula, increases rates of feeding EHM for ≥3 mo but does not affect growth.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "2.  Fortified Feeds: - If exclusive breastfeeding is not feasible, the discharge diet may include: - Similac Neosure or Enfamil Enfacare (available in retail stores) - Specialty Formulas: SSC24 or SSC30 (not available in retail stores)",
+   "verdict": "practice_varies",
+   "summary": "ESPGHAN 2006 advises post-discharge formula for formula-fed infants discharged with a subnormal weight for postconceptional age and regular formula for those with an appropriate weight, a regional guideline recommends post-discharge formula over term formula, and a randomized trial in moderate-to-late preterm infants found modest growth gains with it [ESPGHAN2006; AHS2014; vandeLagemaat2024], whereas a Cochrane review found no consistent growth effect of post-discharge formula and limited evidence of benefit from preterm formula after discharge [Young2016]; the SSC30 label allows post-discharge use as directed by a doctor [AbbottSSC30], and no retrieved source addressed SSC24.",
+   "evidence": [
+    {
+     "ref": "ESPGHAN2006",
+     "quote": "Infants with an appropriate weight for postconceptional age at discharge should be breast-fed when possible. When formula-fed, such infants should be fed regular infant formula with provision of long-chain polyunsaturated fatty acids.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "ESPGHAN2006",
+     "quote": "If formula-fed, such infants should receive special postdischarge formula with high contents of protein, minerals and trace elements as well as an long-chain polyunsaturated fatty acid supply, at least until a postconceptional age of 40 weeks, but possibly until about 52 weeks postconceptional age.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AHS2014",
+     "quote": "PDPF is recommended over term infant formulas because it is a specially formulated product to meet the needs of preterm infants.",
+     "location": "Recommendations, p. 3.2.1"
+    },
+    {
+     "ref": "vandeLagemaat2024",
+     "quote": "Infants born moderate-to-late preterm demonstrated modest increases in length, head circumference, LM, and bone mineral content when fed PDF compared to STF for 6 mo after TEA.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Young2016",
+     "quote": "Trials (N = 11) that compared feeding infants with 'postdischarge formula' (energy density about 74 kcal/100 mL) versus standard term formula (about 67 kcal/100 mL) did not find consistent evidence of effects on growth parameters up to 12 to 18 months post term.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Young2016",
+     "quote": "Recommendations to prescribe 'postdischarge formula' for preterm infants after hospital discharge are not supported by available evidence. Limited evidence suggests that feeding 'preterm formula' (which is generally available only for in-hospital use) to preterm infants after hospital discharge may increase growth rates up to 18 months post term.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "AbbottSSC30",
+     "quote": "SIMILAC SPECIAL CARE 30 is a 30 Cal/fl oz, iron-fortified feeding for growing, low-birth-weight infants and premature infants. It can also be used post-discharge as directed by a doctor.",
+     "location": "Product claims"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "- The discharge diet plan will be individualized based on the infant’s growth trajectory, feeding tolerance, medical history, and nutritional requirements.",
+   "verdict": "concordant",
+   "summary": "ESPGHAN papers, the AAP discharge statement and a 2026 review call for growth monitoring and individualized post-discharge nutrition plans [Haiden2025; Lapillonne2019; ESPGHAN2006; AAP2008; Buck2026], and one hospital consensus statement uses growth, intake, intolerance and parenteral nutrition history to select infants for enriched discharge feeds [CHOP2023].",
+   "evidence": [
+    {
+     "ref": "Haiden2025",
+     "quote": "For preterm infants, close monitoring of growth after discharge and nutritional assessment is essential to identify those at high risk for GF or undernutrition and to provide individualized nutritional support when needed.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Lapillonne2019",
+     "quote": "Individualized feeding plans should be promoted.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "ESPGHAN2006",
+     "quote": "Continued growth monitoring is required to adapt feeding choices to the needs of individual infants and to avoid underfeeding or overfeeding.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AAP2008",
+     "quote": "The need for individualized planning and physician judgment is emphasized.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Buck2026",
+     "quote": "The current standard of care approach to post-hospitalization nutrition includes an individualized approach to nutritional supplementation with human milk fortification and/or nutrient enriched formulas",
+     "location": "Abstract"
+    },
+    {
+     "ref": "CHOP2023",
+     "quote": "Nutritional: Total parenteral nutrition ≥4 weeks; total volume intake <130 mL/kg per day; history of intolerance or use of low nutrient density nutrition",
+     "location": "Discharge Feeding Algorithm criteria"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "- Adjustments will be finalized 24 hours prior to discharge to ensure sufficient time to test the discharge regimen in the NICU for tolerance.",
+   "verdict": "insufficient",
+   "summary": "The Canadian discharge statement asks teams to plan the post-discharge feeding regimen with parents and prepare feeds with them before discharge, and a quality improvement project had parents mix the recipe 3 times before discharge [Anderson2022; Vollrath2019], but no retrieved source states how long before discharge the regimen should be fixed or tested for tolerance; the SSC30 label advises raising caloric density slowly, by 2- to 4-Cal/fl oz steps [AbbottSSC30].",
+   "evidence": [
+    {
+     "ref": "Anderson2022",
+     "quote": "Ensure appropriate weight gain and maintenance, and plan a post-discharge feeding regimen with parents.",
+     "location": "Discharge checklist table"
+    },
+    {
+     "ref": "Vollrath2019",
+     "quote": "Education included mixing demonstration and written instructions. Parents were expected to correctly mix the recipe 3 times before discharge.",
+     "location": "Abstract, Methods/Interventions"
+    },
+    {
+     "ref": "AbbottSSC30",
+     "quote": "Use this product only after feedings of lower caloric density are well-established. For improved tolerance, it is best to increase caloric density slowly, by 2- to 4-Cal/fl oz increments.",
+     "location": "Product claims"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "#### <u>22kcal for BW 1,800g - 2,500g</u> ##### *Parents may consider one of the following feeding options:* ##### <u>Option 1</u>: Exclusively Breast Milk Feeding: Provide 4 breast milk feeds fortified with Human Milk Fortifier (HMF) to 22kcal/oz per day. The remaining feeds can be either direct nursing or expressed breast milk (EBM).",
+   "verdict": "partly_concordant",
+   "summary": "ESPGHAN papers base post-discharge enrichment of human milk on weight for postconceptional age at discharge or catch-up need rather than birth weight [ESPGHAN2006; Haiden2025], a regional guideline advises that infants >1,500 g growing appropriately may not need fortification and that those >1,800 g growing poorly may benefit from fortification with term formula [AHS2014], ESPGHAN calls for research on the benefits and risks of nutrient enrichment in late and moderately preterm infants [Lapillonne2019], and no retrieved source sets routine fortification to 22 kcal/oz for 4 feeds a day in infants born at 1,800-2,500 g.",
+   "note": "Current evidence suggests that the need for post-discharge fortification of human milk is judged by growth status at discharge rather than by birth weight [ESPGHAN2006; Haiden2025]. A regional guideline states that infants >1,500 g growing appropriately may not need fortification, and that infants >1,800 g growing poorly may benefit from fortification with term formula [AHS2014]. ESPGHAN notes that the benefits and risks of enrichment in late and moderately preterm infants still need study [Lapillonne2019].",
+   "evidence": [
+    {
+     "ref": "ESPGHAN2006",
+     "quote": "Infants with an appropriate weight for postconceptional age at discharge should be breast-fed when possible.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "ESPGHAN2006",
+     "quote": "Infants discharged with a subnormal weight for postconceptional age are at increased risk of long-term growth failure, and the human milk they consume should be supplemented, for example, with a human milk fortifier to provide an adequate nutrient supply.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Haiden2025",
+     "quote": "Infants needing to catch up in growth should be given supplements, such as HMF",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "AHS2014",
+     "quote": "Preterm infants born with a birth weight >1500 grams demonstrating appropriate growth may not need fortification of breastmilk.",
+     "location": "Recommendations, p. 3.2.1"
+    },
+    {
+     "ref": "AHS2014",
+     "quote": "Preterm infants born with a birth weight of >1800 grams demonstrating suboptimal growth may also benefit from some fortification of breastmilk using term infant formula with iron and long chain polyunsaturated fatty acids (DHA and ARA), until normal growth is achieved.",
+     "location": "Recommendations, p. 3.2.1"
+    },
+    {
+     "ref": "Lapillonne2019",
+     "quote": "Further research is needed to assess the benefits (improved nutrient intakes) versus risks (interruption of breast-feeding) of providing nutrient-enrichment to the LMPT infant.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Add 1 packet of HMF to every 50 ml of breast milk to make 22 kcal.",
+   "verdict": "concordant",
+   "summary": "Similac and Enfamil labels for 5-mL liquid fortifier packets give 1 packet per 50 mL of human milk for 2 additional Calories/fl oz, which gives 22 kcal/oz when the milk is about 20 kcal/oz [AbbottHMFCL; MJNHMFSP].",
+   "evidence": [
+    {
+     "ref": "AbbottHMFCL",
+     "quote": "2 Calories/fl oz | 50 mL | 1 packet | 55 mL",
+     "location": "Instructions for use table"
+    },
+    {
+     "ref": "AbbottHMFCL",
+     "quote": "Similac Human Milk Fortifier Concentrated Liquid / 0.17 fl oz (5 mL) Packet",
+     "location": "Product description"
+    },
+    {
+     "ref": "MJNHMFSP",
+     "quote": "Fortified Preterm Human Milk Prepared to 22 or 24 Cal/fl oz",
+     "location": "Recipe table"
+    },
+    {
+     "ref": "MJNHMFSP",
+     "quote": "50 mL + 5 mL",
+     "location": "Recipe table, 22 Cal/fl oz column"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "- Once the HMF is depleted, switch to Neosure powder or Enfacare powder to fortify breast milk to 22 kcal, at the discretion of the primary care provider.",
+   "verdict": "partly_concordant",
+   "summary": "A regional guideline and a hospital education sheet describe adding post-discharge formula powder to breast milk [AHS2014; ChildrensMNBreastMilk], but for infants born >1,800 g the same guideline advises fortification only with suboptimal growth and with term formula rather than post-discharge formula [AHS2014], and the NeoSure label states that powdered formula is not sterile and should be given to premature infants only under a doctor's direction [AbbottNeoSure].",
+   "note": "Current evidence suggests that post-discharge formula powder is one way to fortify breast milk at home [AHS2014; ChildrensMNBreastMilk]. For infants born >1,800 g, a regional guideline reserves fortification for those growing poorly and names term formula, not post-discharge formula, as the fortifying product [AHS2014].",
+   "evidence": [
+    {
+     "ref": "AHS2014",
+     "quote": "The PDPF may be added to breastmilk intermittently or the formula may be used alone for a prescribed number of feeds.",
+     "location": "Key questions, p. 3.2.2"
+    },
+    {
+     "ref": "ChildrensMNBreastMilk",
+     "quote": "NeoSure ® or Enfacare® formula powder can be added to your breast milk to increase the amount of calories and nutrients your baby receives.",
+     "location": "p. 1"
+    },
+    {
+     "ref": "AHS2014",
+     "quote": "Preterm infants born with a birth weight of >1800 grams demonstrating suboptimal growth may also benefit from some fortification of breastmilk with term infant formula with iron and long chain polyunsaturated fatty acids (DHA and ARA) concentrated until normal growth is achieved, not with PDPF.",
+     "location": "Key questions, p. 3.2.2"
+    },
+    {
+     "ref": "AbbottNeoSure",
+     "quote": "Powdered infant formulas are not sterile and should not be fed to premature infants or infants who might have immune problems unless directed and supervised by your baby's doctor.",
+     "location": "Product claims"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "##### <u>Option 2</u>: Mix of Formula and Breast Milk Feeding: Give 3 feeds of Neosure 22kcal daily. The remaining feeds can be either direct nursing, expressed breast milk, or additional Neosure/Enfacare, depending on the mother’s milk supply.",
+   "verdict": "partly_concordant",
+   "summary": "A randomized trial in moderate-to-late preterm infants (mean birth weight 2,175 g) found modest gains in length, head circumference, lean mass and bone mineral content with post-discharge formula compared with term formula [vandeLagemaat2024], but a Cochrane review found no consistent growth effect of post-discharge formula [Young2016], ESPGHAN 2006 advises regular formula for infants with an appropriate weight at discharge [ESPGHAN2006], a regional guideline advises term formula rather than post-discharge formula for infants born >1,800 g who grow poorly [AHS2014], and no retrieved source sets 3 bottle feeds a day.",
+   "note": "Current evidence suggests that post-discharge formula gives modest growth gains in moderate-to-late preterm infants in one trial, while a Cochrane review found no consistent growth effect [vandeLagemaat2024; Young2016]. Guidelines choose enriched formula by growth status at discharge, and one regional guideline names term formula rather than post-discharge formula for infants born >1,800 g who grow poorly [ESPGHAN2006; AHS2014].",
+   "evidence": [
+    {
+     "ref": "vandeLagemaat2024",
+     "quote": "Infants born moderate-to-late preterm demonstrated modest increases in length, head circumference, LM, and bone mineral content when fed PDF compared to STF for 6 mo after TEA.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "vandeLagemaat2024",
+     "quote": "birthweight (mean ± standard deviation [SD]: 2175 ± 412 g)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Young2016",
+     "quote": "Trials (N = 11) that compared feeding infants with 'postdischarge formula' (energy density about 74 kcal/100 mL) versus standard term formula (about 67 kcal/100 mL) did not find consistent evidence of effects on growth parameters up to 12 to 18 months post term.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "ESPGHAN2006",
+     "quote": "Infants with an appropriate weight for postconceptional age at discharge should be breast-fed when possible. When formula-fed, such infants should be fed regular infant formula with provision of long-chain polyunsaturated fatty acids.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AHS2014",
+     "quote": "Preterm infants born with a birth weight of >1800 grams demonstrating suboptimal growth may also benefit from some fortification of breastmilk with term infant formula with iron and long chain polyunsaturated fatty acids (DHA and ARA) concentrated until normal growth is achieved, not with PDPF.",
+     "location": "Key questions, p. 3.2.2"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "#### <u>24kcal for BW &lt;&nbsp;1,800g</u> ##### *Parents may choose one of the following feeding options*: ##### <u>Option 1</u>: Exclusively Breast Milk Feeding: Provide **4-6** breast milk feeds fortified with Human Milk Fortifier (HMF) to 24kcal/oz per day. The remaining feeds can be either direct nursing or expressed breast milk (EBM).",
+   "verdict": "partly_concordant",
+   "summary": "In infants born at or below 1,800 g, a quality improvement project gave 4 or 6 fortifier doses a day chosen by growth trajectory, as small concentrated boluses rather than fortified whole feeds [Marino2019], and a trial that fortified about half the day's milk to about 80 kcal/100 mL found longer infants, and larger head circumference in those born ≤1,250 g [OConnor2008], a 2026 systematic review (4 studies, 548 infants) found greater weight gain in two studies and greater head circumference in one in the fortified groups at 6 months corrected age, with no length difference and comparable or greater human milk intake [Rebele2026], but a Cochrane review of 2 trials, the larger of which found no growth difference at 12 months corrected age, found no effect of post-discharge fortification on growth [Young2013; Zachariassen2011], and ESPGHAN advises fortifier for infants who need catch-up growth or have a subnormal weight for age at discharge [Haiden2025; ESPGHAN2006].",
+   "note": "Current evidence suggests that post-discharge fortification in infants ≤1,800 g has been given as 4 or 6 doses a day chosen by growth trajectory, or by fortifying about half the day's milk, with mixed effects on growth: a 2026 systematic review found greater weight gain in two of four studies and greater head circumference in one, with no length difference, while a Cochrane review of two trials found no growth effect [Marino2019; OConnor2008; Rebele2026; Young2013; Zachariassen2011]. ESPGHAN advises fortifier mainly for infants who need catch-up growth or are discharged with a subnormal weight for age [Haiden2025; ESPGHAN2006].",
+   "evidence": [
+    {
+     "ref": "Marino2019",
+     "quote": "Four or six fortifier doses per day were recommended for up to 44 or 48 weeks' gestational age, depending on an infant's current growth trajectory.",
+     "location": "Results, PDSA cycle 1"
+    },
+    {
+     "ref": "Marino2019",
+     "quote": "four sachets to be used in a 24-hour time period, made up once to a volume of 40 mL and administered as a slow 5 mL bolus up to eight times per day",
+     "location": "Results, PDSA cycle 4 (final)"
+    },
+    {
+     "ref": "OConnor2008",
+     "quote": "Nutrient enrichment of human milk in the intervention group was achieved by mixing approximately one half of the human milk provided each day with a powdered multinutrient human milk fortifier for 12 weeks after discharge. Milk with added nutrients was estimated to contain approximately 80 kcal (336 kJ) and 2.2 g protein/100 mL plus other nutrients.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "OConnor2008",
+     "quote": "Infants in the intervention group were longer during the study period, and those born < or = 1250 g had larger head circumferences than infants in the control group.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Rebele2026",
+     "quote": "Two studies showed significantly greater weight gain, and one showed significantly greater head circumference in the fortified groups at 6 months CA compared to the unfortified groups. Length differences were not significant.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Rebele2026",
+     "quote": "Three studies reporting HM intake found comparable or greater HM intake in the fortified groups.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Young2013",
+     "quote": "These did not provide evidence that multinutrient fortification of breast milk for three to four months after hospital discharge affected rates of growth during infancy.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Zachariassen2011",
+     "quote": "Weight, length, and head circumference were not significantly different between groups A and B at 12 months' CA.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Haiden2025",
+     "quote": "Infants needing to catch up in growth should be given supplements, such as HMF",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "ESPGHAN2006",
+     "quote": "Infants discharged with a subnormal weight for postconceptional age are at increased risk of long-term growth failure, and the human milk they consume should be supplemented, for example, with a human milk fortifier to provide an adequate nutrient supply.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "Add 2 packets of HMF to every 50 ml of breast milk to make 24 kcal.",
+   "verdict": "concordant",
+   "summary": "Similac and Enfamil labels for 5-mL liquid fortifier packets give 1 packet per 25 mL of human milk for 4 additional Calories/fl oz (24 kcal/oz from milk at about 20 kcal/oz), and a hospital sheet gives 50 mL of breast milk plus 2 packets for 24 calories per ounce [AbbottHMFCL; MJNHMFSP; ChildrensCOHMF].",
+   "evidence": [
+    {
+     "ref": "AbbottHMFCL",
+     "quote": "4 Calories/fl oz | 25 mL | 1 packet | 30 mL",
+     "location": "Instructions for use table"
+    },
+    {
+     "ref": "MJNHMFSP",
+     "quote": "25 mL + 5 mL",
+     "location": "Recipe table, 24 Cal/fl oz column"
+    },
+    {
+     "ref": "ChildrensCOHMF",
+     "quote": "25 ml breast milk +1 packet of Similac Human Milk Fortifier Or 50 ml breast milk + 2 packets of Similac Human Milk Fortifier",
+     "location": "p. 1"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "- After the HMF is depleted, switch to Neosure powder or Enfacare powder to fortify breast milk to 24 kcal, at the discretion of the primary care provider.",
+   "verdict": "concordant",
+   "summary": "A regional guideline describes fortifying breast milk with post-discharge formula after discharge for infants born ≤1,500 g until normal growth is achieved (and at 1,500-1,800 g for those growing poorly) [AHS2014], an observational study of very preterm or very low birth weight infants found that breast milk fortified with formula powder at discharge was associated with longer breast milk feeding without poor growth at 4 months corrected age compared with formula bottle supplements [Gehl2020], a second observational study found longer breast milk feeding but lower head circumference and weight-for-length z-scores, more moderate malnutrition and less overweight/obesity at 18-28 months corrected age [Gehl2024], a hospital consensus statement raises caloric concentration when weight gain is suboptimal [CHOP2023], and the NeoSure label states that powder is not sterile and should be used in premature infants only under a doctor's direction [AbbottNeoSure].",
+   "evidence": [
+    {
+     "ref": "AHS2014",
+     "quote": "Preterm infants born with a birth weight of ≤1500 grams may benefit from some fortification of breastmilk with PDPF initiated in hospital and continuing after discharge until normal growth is achieved, around 3 months corrected age.",
+     "location": "Recommendations, p. 3.2.1"
+    },
+    {
+     "ref": "AHS2014",
+     "quote": "Preterm infants born with a birth weight of 1500 to 1800 grams demonstrating suboptimal growth may also benefit from some fortification of breastmilk with PDPF, until normal growth is achieved.",
+     "location": "Recommendations, p. 3.2.1"
+    },
+    {
+     "ref": "Gehl2020",
+     "quote": "In this observational study, preterm infants receiving BM fortified with formula powder additives at discharge from the NICU had better BM feeding outcomes without poor growth at 4 months CA relative to those infants receiving BM supplemented with infant formula feeds.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Gehl2024",
+     "quote": "infants discharged on BM-F were more likely to continue receiving BM at 8-12 months CA, and had lower head circumference, weight-for-length z scores, and higher incidence of moderate malnutrition (p ≤ 0.01)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Gehl2024",
+     "quote": "This retrospective study suggests that VLBW/VP infants discharged on BM-F received BM longer, had lower growth parameter and were less likely to be overweight/obese at 18-28 months CA.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "CHOP2023",
+     "quote": "If weight gain is suboptimal (declining weight percentile or Z score), increase caloric concentration",
+     "location": "Algorithm notes"
+    },
+    {
+     "ref": "AbbottNeoSure",
+     "quote": "Powdered infant formulas are not sterile and should not be fed to premature infants or infants who might have immune problems unless directed and supervised by your baby's doctor.",
+     "location": "Product claims"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "##### <u>Option 2</u>: Mix of Formula and Breast Milk Feeding: Give 3 feeds of SSC30 daily. The remaining feeds can be either direct nursing, expressed breast milk, or Neosure/Enfacare depending on the mother’s milk supply (caloric density range 23.7- 25kcal).",
+   "verdict": "partly_concordant",
+   "summary": "The SSC30 label allows post-discharge use as directed by a doctor and use with human milk as a fortifier or extender, but advises using it only after lower-density feeds are established and raising density in 2- to 4-Cal/fl oz steps [AbbottSSC30]; a Cochrane review found that preterm formula of about 80 kcal/100 mL after discharge may increase growth [Young2016], and a nonrandomized comparison within a trial found faster early weight and length gain with preterm formula than with breast milk [Zachariassen2011], but no retrieved source tested 3 undiluted 30 kcal/oz feeds a day with breast milk; the stated 23.7-25 kcal/oz mixed-day range matches the arithmetic for 8 equal feeds (3 × 30 with 5 × 20 or 5 × 22 kcal/oz).",
+   "note": "Current evidence suggests that preterm formula of about 24 kcal/oz after discharge may increase growth in preterm infants [Young2016]. The SSC30 label allows post-discharge use under a doctor's direction and mixing with human milk, and advises raising caloric density slowly, by 2- to 4-Cal/fl oz steps, after lower-density feeds are established [AbbottSSC30]; no retrieved study gave whole 30 kcal/oz feeds alongside breast milk.",
+   "evidence": [
+    {
+     "ref": "AbbottSSC30",
+     "quote": "SIMILAC SPECIAL CARE 30 is a 30 Cal/fl oz, iron-fortified feeding for growing, low-birth-weight infants and premature infants. It can also be used post-discharge as directed by a doctor.",
+     "location": "Product claims"
+    },
+    {
+     "ref": "AbbottSSC30",
+     "quote": "Can be used as a breast milk extender for mothers whose milk supply is low.",
+     "location": "Product claims"
+    },
+    {
+     "ref": "AbbottSSC30",
+     "quote": "Can be mixed with human milk to a variety of caloric densities.",
+     "location": "Product claims"
+    },
+    {
+     "ref": "AbbottSSC30",
+     "quote": "Use this product only after feedings of lower caloric density are well-established. For improved tolerance, it is best to increase caloric density slowly, by 2- to 4-Cal/fl oz increments.",
+     "location": "Product claims"
+    },
+    {
+     "ref": "Young2016",
+     "quote": "Trials (N = 5) that compared feeding with 'preterm formula' (about 80 kcal/100 mL) versus term formula found evidence of higher rates of growth throughout infancy (weighted mean differences at 12 to 18 months post term: about 500 g in weight, 5 to 10 mm in length, 5 mm in head circumference).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Zachariassen2011",
+     "quote": "Compared with groups A and B, infants in group C had a higher increase in weight z score until term and in length z score until 6 months' CA.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "If an infant continues to require 24kcal after depleting SSC30 or HMF (at the discretion of the PCP), fortify with Neosure or Enfacare powder to maintain 24kcal.",
+   "verdict": "concordant",
+   "summary": "A regional guideline continues fortification of breast milk with post-discharge formula up to 6-12 months corrected age when infants are not maintaining normal growth [AHS2014], a hospital consensus statement raises caloric concentration when weight gain is suboptimal [CHOP2023], and Abbott's discharge form gives a 24 Cal/fl oz NeoSure recipe while noting that data on calorically dense feeds are limited and that they should be used under professional direction [AbbottNeoSureDischarge2023].",
+   "evidence": [
+    {
+     "ref": "AHS2014",
+     "quote": "When infants are not maintaining normal growth at 3 months of age, the fortification of breastmilk with PDPF may continue until 6 months and up to 12 months corrected age as needed.",
+     "location": "How long, p. 3.2.3"
+    },
+    {
+     "ref": "CHOP2023",
+     "quote": "If weight gain is suboptimal (declining weight percentile or Z score), increase caloric concentration",
+     "location": "Algorithm notes"
+    },
+    {
+     "ref": "AbbottNeoSureDischarge2023",
+     "quote": "24 Cal/fl oz | 5.5 | 3 | 6",
+     "location": "Mixing instructions, p. 2"
+    },
+    {
+     "ref": "AbbottNeoSureDischarge2023",
+     "quote": "Abbott Nutrition data on calorically dense feedings is limited. Hypocaloric and hypercaloric formulas should be used under the direction of a healthcare professional",
+     "location": "p. 2"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "If 24kcal is no longer necessary, begin weaning to 22kcal for 1-2 months, then reduce to 20kcal once the baby’s actual weight reaches 3500 gm or at the 25<sup>th</sup> percentile for weight, length, and head circumference.",
+   "verdict": "partly_concordant",
+   "summary": "Guidance ends post-discharge enrichment when growth is normal or by about 40-52 weeks postconceptional age, or continues it up to 12 months corrected age if growth is not maintained [AHS2014; ESPGHAN2006; Arslanoglu2019; CHOP2023], a regional guideline warns against growing preterm infants too quickly [AHS2014], ESPGHAN adds weight-for-length to growth assessment after term-equivalent age [Haiden2025], the only retrieved weight limit is the 3,600 g label limit for fortifier and SSC30 [AbbottHMFCL; AbbottSSC30], and no retrieved source sets a 3,500 g or 25th-percentile stop or a stepped 24-22-20 kcal/oz wean over 1-2 months.",
+   "note": "Current evidence suggests that post-discharge enrichment is stopped by growth, with normal growth or about 40-52 weeks postconceptional age as the usual end points, and that weight-for-length is added to growth assessment after term-equivalent age to avoid disproportionate growth [AHS2014; ESPGHAN2006; Haiden2025]. The retrieved guidance ties the end of enrichment to normal growth or postconceptional age rather than to a set weight or percentile [AHS2014; ESPGHAN2006; Arslanoglu2019].",
+   "evidence": [
+    {
+     "ref": "AHS2014",
+     "quote": "Fortification of breastmilk may be discontinued when infants are demonstrating normal growth.",
+     "location": "How long, p. 3.2.3"
+    },
+    {
+     "ref": "AHS2014",
+     "quote": "Caution should be exercised not to grow children too quickly.",
+     "location": "How long, p. 3.2.3"
+    },
+    {
+     "ref": "ESPGHAN2006",
+     "quote": "If formula-fed, such infants should receive special postdischarge formula with high contents of protein, minerals and trace elements as well as an long-chain polyunsaturated fatty acid supply, at least until a postconceptional age of 40 weeks, but possibly until about 52 weeks postconceptional age.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Arslanoglu2019",
+     "quote": "In accordance with this there have been recommendations that fortifier is continued in preterm breast fed babies either to term or around 52 weeks post conceptional according to their growth trajectory",
+     "location": "Section \"Post Discharge Fortification\""
+    },
+    {
+     "ref": "CHOP2023",
+     "quote": "Consider continuing until at least ~52 wk corrected GA and up to 1 year for neonates born <32 wk GA, or at the discretion of your pediatrician",
+     "location": "Algorithm notes"
+    },
+    {
+     "ref": "Haiden2025",
+     "quote": "To prevent disproportionate growth, weight-for-length z-scores should be included in the assessment when term equivalent age is reached.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "AbbottHMFCL",
+     "quote": "Unless directed by a physician, this formula is not intended for feeding low-birth-weight infants after achieving a body weight of 3600 g (approximately 8 lbs)",
+     "location": "Product claims"
+    },
+    {
+     "ref": "AbbottSSC30",
+     "quote": "Unless directed by a physician, this formula is not intended for feeding low-birth-weight infants after achieving a body weight of 3600 g (approximately 8 lbs)",
+     "location": "Product claims"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "**22kcal feeds using Neosure or Enfacare powder:** - Add 1 teaspoon unpacked, level of Neosure or Enfacare powder to 5 oz of breast milk to make 22kcal.",
+   "verdict": "concordant",
+   "summary": "One hospital sheet gives 2 teaspoons of NeoSure or EnfaCare powder to 10 ounces of breast milk for 22 calories per ounce, the same ratio, and other hospital sheets give between 1 teaspoon per about 4⅓ ounces and 1 teaspoon per 6 ounces [ChildrensMNBreastMilk; AuroraBM; LegacyMixing2023]; no manufacturer recipe for adding these powders to breast milk was retrieved.",
+   "evidence": [
+    {
+     "ref": "ChildrensMNBreastMilk",
+     "quote": "10 ounces (1¼ cups) 2 teaspoons",
+     "location": "Recipe chart, 22 calories per ounce, p. 2"
+    },
+    {
+     "ref": "ChildrensMNBreastMilk",
+     "quote": "3 ounces ½ teaspoon",
+     "location": "Recipe chart, 22 calories per ounce, p. 2"
+    },
+    {
+     "ref": "AuroraBM",
+     "quote": "To make 22 calorie/ounce breast milk: Add 1 teaspoon of level, unpacked Neosure powder to 130 ml or 4 1/3 ounces of breast milk.",
+     "location": "Patient sheet"
+    },
+    {
+     "ref": "LegacyMixing2023",
+     "quote": "22 90 mL (3 oz) ½ tsp",
+     "location": "Transitional formula, Fortified Breastmilk, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "- Add 1 unpacked, level scoop of Neosure or Enfacare powder to 2 oz of water to make 22kcal.",
+   "verdict": "concordant",
+   "summary": "Both manufacturers give 1 unpacked level scoop to 2 fl oz of water for 22 Cal/fl oz [AbbottNeoSureDischarge2023; AbbottNeoSureMix; MJNEnfaCare].",
+   "evidence": [
+    {
+     "ref": "AbbottNeoSureDischarge2023",
+     "quote": "22 Cal/fl oz (standard) | 2 | 1 | 2",
+     "location": "Mixing instructions, p. 2 (water fl oz | scoops | yield fl oz)"
+    },
+    {
+     "ref": "AbbottNeoSureMix",
+     "quote": "22 Cal/fl oz (standard) 2 1 2",
+     "location": "Mixing table"
+    },
+    {
+     "ref": "MJNEnfaCare",
+     "quote": "22 0.74 58 2.0 66 2.2",
+     "location": "Dilutions per 1 scoop (Cal/fl oz, per mL, water mL, water fl oz, yield mL, yield fl oz)"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "**24kcal feeds using Neosure or Enfacare powder:** - Add 2 teaspoons unpacked, level of Neosure or Enfacare powder to 5 oz of breast milk to make 24kcal.",
+   "verdict": "concordant",
+   "summary": "Hospital sheets give 1¼ teaspoons per 3 ounces and 1 Tablespoon (3 teaspoons) per 8 ounces of breast milk [ChildrensMNBreastMilk], 1 teaspoon per 2⅓ ounces [AuroraBM] and 1 teaspoon per 3 ounces [LegacyMixing2023] for 24 calories per ounce, a range that includes the manual's ratio of 1 teaspoon per 2½ ounces; no manufacturer recipe for adding these powders to breast milk was retrieved.",
+   "evidence": [
+    {
+     "ref": "ChildrensMNBreastMilk",
+     "quote": "3 ounces 1 teaspoon + 1/4 teaspoon",
+     "location": "Recipe chart, 24 calories per ounce, p. 2"
+    },
+    {
+     "ref": "ChildrensMNBreastMilk",
+     "quote": "8 ounces (1 cup) 1 Tablespoon",
+     "location": "Recipe chart, 24 calories per ounce, p. 2"
+    },
+    {
+     "ref": "AuroraBM",
+     "quote": "To make 24 calorie/ounce breast milk: Add 1 teaspoon of level, unpacked Neosure powder to 70 ml or 2 1/3 ounces of breast milk.",
+     "location": "Patient sheet"
+    },
+    {
+     "ref": "LegacyMixing2023",
+     "quote": "24 90 mL (3 oz) 1 tsp",
+     "location": "Transitional formula, Fortified Breastmilk, p. 1"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "- Add 5 unpacked, level scoop of Neosure or Enfacare powder to 9 oz of water to make 24kcal.",
+   "verdict": "concordant",
+   "summary": "The EnfaCare dilution table gives 1 scoop per 1.8 fl oz of water for 24 Cal/fl oz (5 scoops per 9 fl oz) [MJNEnfaCare], a hospital NeoSure chart gives 9 ounces of water with 5 scoops for 24 calories per ounce [ChildrensMNFormula], and Abbott gives 3 scoops to 5.5 fl oz for 24 Cal/fl oz, about the same ratio (Abbott's 27 Cal/fl oz row uses 5 scoops with 8 fl oz) [AbbottNeoSureDischarge2023; AbbottNeoSureMix].",
+   "evidence": [
+    {
+     "ref": "MJNEnfaCare",
+     "quote": "24 0.81 53 1.8 60 2.0",
+     "location": "Dilutions per 1 scoop"
+    },
+    {
+     "ref": "ChildrensMNFormula",
+     "quote": "9 ounces 5 scoops 10 ounces",
+     "location": "NeoSure recipe chart, 24 calories per ounce, p. 2"
+    },
+    {
+     "ref": "AbbottNeoSureDischarge2023",
+     "quote": "24 Cal/fl oz | 5.5 | 3 | 6",
+     "location": "Mixing instructions, p. 2"
+    },
+    {
+     "ref": "AbbottNeoSureMix",
+     "quote": "27 Cal/fl oz 8 5 9",
+     "location": "Mixing table"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "manual_text": "- Add 1/2 teaspoon of Neosure or Enfacare powder to 3 oz of ready-to-feed Neosure/Enfacare to make 24kcal.",
+   "verdict": "partly_concordant",
+   "summary": "One hospital sheet gives ½ teaspoon of powder to 3 oz of 22 kcal/oz ready-to-feed transitional formula for 24 kcal/oz but limits this recipe to EnfaCare [LegacyMixing2023], and no manufacturer or hospital recipe for NeoSure ready-to-feed plus powder was retrieved.",
+   "note": "Current evidence suggests that the same ratio appears in a hospital mixing guide for EnfaCare ready-to-feed formula, which labels the recipe as EnfaCare only [LegacyMixing2023]. No retrieved recipe adds powder to NeoSure ready-to-feed formula.",
+   "evidence": [
+    {
+     "ref": "LegacyMixing2023",
+     "quote": "Ready to Feed Formula + Powder (EnfaCare only)",
+     "location": "Transitional formula recipes, p. 1"
+    },
+    {
+     "ref": "LegacyMixing2023",
+     "quote": "24 90 mL (3 oz) ½ tsp",
+     "location": "Transitional formula, Ready to Feed + Powder, p. 1"
+    },
+    {
+     "ref": "LegacyMixing2023",
+     "quote": "*Standard concentration of transitional ready to feed is 22 kcal/oz",
+     "location": "p. 1"
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "manual_text": "Enfamil Enfacare formula 22kcal is comparable to Neosure 22kcal formula.",
+   "verdict": "concordant",
+   "summary": "Both manufacturers label their products as 22 Cal/fl oz post-discharge formulas with more protein, vitamins and minerals than term formula [MJNEnfaCareHCP; AbbottNeoSure], a regional guideline names both as post-discharge preterm formulas [AHS2014], and a hospital guide groups them as one transitional formula [LegacyMixing2023]; a nutrient-by-nutrient comparison was not retrieved.",
+   "evidence": [
+    {
+     "ref": "MJNEnfaCareHCP",
+     "quote": "Enfamil NeuroPro EnfaCare is a milk-based, 22 Cal/fl oz, iron-fortified, post-discharge formula that has enriched nutrition for infants who were born prematurely or with low birth weight",
+     "location": "Product page"
+    },
+    {
+     "ref": "AbbottNeoSure",
+     "quote": "SIMILAC NEOSURE is a 22 Cal/fl oz formula and has enriched nutrition for babies who were born prematurely. Designed to be used as a preterm post-discharge formula.",
+     "location": "Product description"
+    },
+    {
+     "ref": "AHS2014",
+     "quote": "Enfamil Enfacare A+® and Similac Advanced Neosure® are 2 examples of PDPFs.",
+     "location": "p. 3.2.3"
+    },
+    {
+     "ref": "LegacyMixing2023",
+     "quote": "Transitional formula with extra protein (milk-based), vitamins and minerals",
+     "location": "Formula descriptions, p. 2"
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "manual_text": "Do not need to test infants on regular infant formula unless clinically indicated (e.g., specialized formula) prior to discharge from the NICU.",
+   "verdict": "insufficient",
+   "summary": "No retrieved source addresses a pre-discharge trial of regular infant formula in term NICU infants; the AAP discharge statement leaves discharge planning to individualized physician judgment [AAP2008].",
+   "evidence": [
+    {
+     "ref": "AAP2008",
+     "quote": "The need for individualized planning and physician judgment is emphasized.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c4",
+   "topic": "Caregivers preparing feeds before discharge",
+   "note": "Current evidence suggests that when human milk additives or formula feeds are needed, caregivers are taught and given chances to prepare the feeds before NICU discharge, because inaccurate mixing is common and can cause electrolyte disturbance and poor growth [Anderson2022]. In one quality improvement project, 50% of discharge recipes were mixed inaccurately at the first clinic visit and 2 infants were readmitted with life-threatening hypernatremia before parents were required to mix the recipe correctly 3 times before discharge [Vollrath2019].",
+   "evidence": [
+    {
+     "ref": "Anderson2022",
+     "quote": "For infants requiring additives to human milk or formula feeding, caregivers should be taught and given opportunities to prepare feeds before NICU discharge",
+     "location": "Physiological maturity, Feeding and weight gain"
+    },
+    {
+     "ref": "Anderson2022",
+     "quote": "Inaccurate mixing of feeds is a common mistake and can lead to electrolyte disturbance and poor growth.",
+     "location": "Physiological maturity, Feeding and weight gain"
+    },
+    {
+     "ref": "Vollrath2019",
+     "quote": "At the initial Children's Hospital Colorado follow-up visit, baseline data revealed a 50% rate of mixing inaccuracy of discharge feeding recipes and identified the readmission of 2 infants with life-threatening hypernatremia.",
+     "location": "Abstract, Background"
+    },
+    {
+     "ref": "Vollrath2019",
+     "quote": "Education included mixing demonstration and written instructions. Parents were expected to correctly mix the recipe 3 times before discharge.",
+     "location": "Abstract, Methods/Interventions"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Haiden2025",
+   "role": "source",
+   "authors": "Haiden N, Luque V, Domellöf M, et al.",
+   "title": "Assessment of growth status and nutritional management of prematurely born infants after hospital discharge: A position paper of the ESPGHAN Nutrition Committee",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2025",
+   "volume": "81",
+   "issue": "2",
+   "pages": "421-441",
+   "doi": "10.1002/jpn3.70054",
+   "pmid": "40341618",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40341618/",
+    "https://api.crossref.org/works/10.1002/jpn3.70054"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "ESPGHAN2006",
+   "role": "source",
+   "authors": "ESPGHAN Committee on Nutrition; Aggett PJ, Agostoni C, Axelsson I, et al.",
+   "title": "Feeding preterm infants after hospital discharge: a commentary by the ESPGHAN Committee on Nutrition",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2006",
+   "volume": "42",
+   "issue": "5",
+   "pages": "596-603",
+   "doi": "10.1097/01.mpg.0000221915.73264.c7",
+   "pmid": "16707992",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/16707992/",
+    "https://api.crossref.org/works/10.1097/01.mpg.0000221915.73264.c7"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Lapillonne2019",
+   "role": "source",
+   "authors": "Lapillonne A, Bronsky J, Campoy C, et al.",
+   "title": "Feeding the Late and Moderately Preterm Infant: A Position Paper of the European Society for Paediatric Gastroenterology, Hepatology and Nutrition Committee on Nutrition",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2019",
+   "volume": "69",
+   "issue": "2",
+   "pages": "259-270",
+   "doi": "10.1097/MPG.0000000000002397",
+   "pmid": "31095091",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31095091/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000002397"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Anderson2022",
+   "role": "source",
+   "authors": "Anderson N, Narvey M",
+   "title": "Discharge planning of the preterm infant",
+   "journal": "Paediatr Child Health",
+   "year": "2022",
+   "volume": "27",
+   "issue": "2",
+   "pages": "129-130",
+   "doi": "10.1093/pch/pxac001",
+   "pmid": "35599674",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35599674/",
+    "https://api.crossref.org/works/10.1093/pch/pxac001"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "AAP2008",
+   "role": "source",
+   "authors": "American Academy of Pediatrics Committee on Fetus and Newborn",
+   "title": "Hospital discharge of the high-risk neonate",
+   "journal": "Pediatrics",
+   "year": "2008",
+   "volume": "122",
+   "issue": "5",
+   "pages": "1119-1126",
+   "doi": "10.1542/peds.2008-2174",
+   "pmid": "18977994",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18977994/",
+    "https://api.crossref.org/works/10.1542/peds.2008-2174"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Young2013",
+   "role": "source",
+   "authors": "Young L, Embleton ND, McCormick FM, McGuire W",
+   "title": "Multinutrient fortification of human breast milk for preterm infants following hospital discharge",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2013",
+   "volume": "2013",
+   "issue": "2",
+   "pages": "CD004866",
+   "doi": "10.1002/14651858.CD004866.pub4",
+   "pmid": "23450556",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23450556/",
+    "https://api.crossref.org/works/10.1002/14651858.CD004866.pub4"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Young2016",
+   "role": "source",
+   "authors": "Young L, Embleton ND, McGuire W",
+   "title": "Nutrient-enriched formula versus standard formula for preterm infants following hospital discharge",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2016",
+   "volume": "12",
+   "issue": "12",
+   "pages": "CD004696",
+   "doi": "10.1002/14651858.CD004696.pub5",
+   "pmid": "27958643",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27958643/",
+    "https://api.crossref.org/works/10.1002/14651858.CD004696.pub5"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Rebele2026",
+   "role": "source",
+   "authors": "Rebele T, Gomes A, Newkirk M, Ghajar M, Byham-Gray L, Ziegler J",
+   "title": "Growth and human milk intake outcomes from postdischarge feedings among very-low-birth-weight preterm infants: A systematic review",
+   "journal": "Nutr Clin Pract",
+   "year": "2026",
+   "volume": "41",
+   "issue": "5",
+   "pages": "1334-1348",
+   "doi": "10.1002/ncp.70127",
+   "pmid": "42051106",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42051106/",
+    "https://api.crossref.org/works/10.1002/ncp.70127"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Arslanoglu2019",
+   "role": "source",
+   "authors": "Arslanoglu S, Boquien CY, King C, et al.",
+   "title": "Fortification of Human Milk for Preterm Infants: Update and Recommendations of the European Milk Bank Association (EMBA) Working Group on Human Milk Fortification",
+   "journal": "Front Pediatr",
+   "year": "2019",
+   "volume": "7",
+   "issue": "",
+   "pages": "76",
+   "doi": "10.3389/fped.2019.00076",
+   "pmid": "30968003",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30968003/",
+    "https://api.crossref.org/works/10.3389/fped.2019.00076"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Buck2026",
+   "role": "source",
+   "authors": "Buck CO, Ong ML",
+   "title": "Nutrition beyond the neonatal intensive care unit: Best practices and optimal outcome measures",
+   "journal": "Semin Perinatol",
+   "year": "2026",
+   "volume": "50",
+   "issue": "5",
+   "pages": "152272",
+   "doi": "10.1016/j.semperi.2026.152272",
+   "pmid": "42321114",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42321114/",
+    "https://api.crossref.org/works/10.1016/j.semperi.2026.152272"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "OConnor2008",
+   "role": "source",
+   "authors": "O'Connor DL, Khan S, Weishuhn K, et al.",
+   "title": "Growth and nutrient intakes of human milk-fed preterm infants provided with extra energy and nutrients after hospital discharge",
+   "journal": "Pediatrics",
+   "year": "2008",
+   "volume": "121",
+   "issue": "4",
+   "pages": "766-776",
+   "doi": "10.1542/peds.2007-0054",
+   "pmid": "18381542",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18381542/",
+    "https://api.crossref.org/works/10.1542/peds.2007-0054"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Zachariassen2011",
+   "role": "source",
+   "authors": "Zachariassen G, Faerk J, Grytter C, et al.",
+   "title": "Nutrient enrichment of mother's milk and growth of very preterm infants after hospital discharge",
+   "journal": "Pediatrics",
+   "year": "2011",
+   "volume": "127",
+   "issue": "4",
+   "pages": "e995-e1003",
+   "doi": "10.1542/peds.2010-0723",
+   "pmid": "21402642",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21402642/",
+    "https://api.crossref.org/works/10.1542/peds.2010-0723"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Lamport2024",
+   "role": "source",
+   "authors": "Lamport L, Weinberger B, Maffei D",
+   "title": "Human Milk Fortifier After Neonatal Intensive Care Unit Discharge Improves Human Milk Usage Rates for Preterm Infants",
+   "journal": "J Nutr",
+   "year": "2024",
+   "volume": "154",
+   "issue": "2",
+   "pages": "610-616",
+   "doi": "10.1016/j.tjnut.2023.12.003",
+   "pmid": "38072151",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38072151/",
+    "https://api.crossref.org/works/10.1016/j.tjnut.2023.12.003"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Marino2019",
+   "role": "source",
+   "authors": "Marino LV, Fudge C, Pearson F, Johnson MJ",
+   "title": "Home use of breast milk fortifier to promote postdischarge growth and breast feeding in preterm infants: a quality improvement project",
+   "journal": "Arch Dis Child",
+   "year": "2019",
+   "volume": "104",
+   "issue": "10",
+   "pages": "1007-1012",
+   "doi": "10.1136/archdischild-2018-315951",
+   "pmid": "30552093",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30552093/",
+    "https://api.crossref.org/works/10.1136/archdischild-2018-315951"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Gehl2020",
+   "role": "source",
+   "authors": "Gehl B, Brownell E, Power K, et al.",
+   "title": "Comparison of Types of Breast Milk Fortification at Discharge from the Neonatal Intensive Care Unit and Breast Milk Feeding Rates and Growth at 4 Months Corrected Age",
+   "journal": "Breastfeed Med",
+   "year": "2020",
+   "volume": "15",
+   "issue": "10",
+   "pages": "655-661",
+   "doi": "10.1089/bfm.2020.0022",
+   "pmid": "32865432",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32865432/",
+    "https://api.crossref.org/works/10.1089/bfm.2020.0022"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Gehl2024",
+   "role": "source",
+   "authors": "Gehl B, Feinn R, Haines K, Hussain N, Lainwala S",
+   "title": "Growth at 2 years corrected age in preterm infants discharged on two different breast milk enhancements: An observational study",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2024",
+   "volume": "79",
+   "issue": "5",
+   "pages": "1047-1055",
+   "doi": "10.1002/jpn3.12341",
+   "pmid": "39166799",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39166799/",
+    "https://api.crossref.org/works/10.1002/jpn3.12341"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "vandeLagemaat2024",
+   "role": "source",
+   "authors": "van de Lagemaat M, Ruys CA, Muts J, et al.",
+   "title": "Growth and body composition of infants born moderate-to-late preterm fed a protein- and mineral-enriched postdischarge formula compared with a standard term formula until 6 months corrected age, a randomized controlled trial",
+   "journal": "Am J Clin Nutr",
+   "year": "2024",
+   "volume": "120",
+   "issue": "1",
+   "pages": "111-120",
+   "doi": "10.1016/j.ajcnut.2024.04.035",
+   "pmid": "38719093",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38719093/",
+    "https://api.crossref.org/works/10.1016/j.ajcnut.2024.04.035"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Vollrath2019",
+   "role": "source",
+   "authors": "Vollrath K, Rosenberg A, Gabrielski L, et al.",
+   "title": "NICU Discharge Feeding Bundle Improves Accuracy of Postdischarge Feeding Preparation and Potentially Prevents Readmission",
+   "journal": "Adv Neonatal Care",
+   "year": "2019",
+   "volume": "19",
+   "issue": "2",
+   "pages": "90-96",
+   "doi": "10.1097/ANC.0000000000000571",
+   "pmid": "30325750",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30325750/",
+    "https://api.crossref.org/works/10.1097/ANC.0000000000000571"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "CHOP2023",
+   "role": "source",
+   "citation": "Children's Hospital of Philadelphia Division of Neonatology. Preterm Nutrition Discharge Consensus Statement (2023). Date of initial publication October 2023. Accessed 2026-11-15.",
+   "url": "https://www.chop.edu/centers-programs/division-neonatology/preterm-nutrition-discharge-consensus-statement-2023",
+   "doi": null,
+   "verified_against": [
+    "https://www.chop.edu/centers-programs/division-neonatology/preterm-nutrition-discharge-consensus-statement-2023"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "AHS2014",
+   "role": "source",
+   "citation": "Alberta Health Services. Nutrition Guideline, Healthy Infants and Young Children: Post-discharge Preterm Formula. April 2014. Accessed 2026-11-04.",
+   "url": "https://www.ahs.ca/assets/info/nutrition/if-nfs-ng-healthy-infants-infant-formula-post-discharge-preterm-formula.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.ahs.ca/assets/info/nutrition/if-nfs-ng-healthy-infants-infant-formula-post-discharge-preterm-formula.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "AbbottNeoSure",
+   "role": "source",
+   "citation": "Abbott Nutrition. Similac NeoSure (product information page, manufacturer labeling). Accessed 2026-11-04.",
+   "url": "https://www.abbottnutrition.com/our-products/similac-neosure",
+   "doi": null,
+   "verified_against": [
+    "https://www.abbottnutrition.com/our-products/similac-neosure"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "AbbottSSC30",
+   "role": "source",
+   "citation": "Abbott Nutrition. Similac Special Care 30 (product information page, manufacturer labeling). Accessed 2026-11-04.",
+   "url": "https://www.abbottnutrition.com/our-products/similac-special-care-30",
+   "doi": null,
+   "verified_against": [
+    "https://www.abbottnutrition.com/our-products/similac-special-care-30"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "AbbottHMFCL",
+   "role": "source",
+   "citation": "Abbott Nutrition. Similac Human Milk Fortifier Concentrated Liquid (product information page, manufacturer labeling). Accessed 2026-11-04.",
+   "url": "https://www.abbottnutrition.com/our-products/similac-human-milk-fortifier-concentrated-liquid",
+   "doi": null,
+   "verified_against": [
+    "https://www.abbottnutrition.com/our-products/similac-human-milk-fortifier-concentrated-liquid"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "AbbottNeoSureDischarge2023",
+   "role": "source",
+   "citation": "Abbott. Similac NeoSure Discharge Instructions for Patient's Pediatrician (healthcare professional form with mixing instructions, 202212812, January 2023). Accessed 2026-11-15.",
+   "url": "https://www.pediatricproconnect.com/content/dam/an/hcpsampling/en/patient-resources/prematurity---growth-malnutrition---infant-/22-1113805-SIM_HCP-C_Print-Phase%202-NeoSure%20Discharge%20Recommendation.pdf.coredownload.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.pediatricproconnect.com/content/dam/an/hcpsampling/en/patient-resources/prematurity---growth-malnutrition---infant-/22-1113805-SIM_HCP-C_Print-Phase%202-NeoSure%20Discharge%20Recommendation.pdf.coredownload.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "AbbottNeoSureMix",
+   "role": "source",
+   "citation": "Abbott Laboratories. Similac NeoSure Mixing Instructions (health care professional feeding recommendation sheet, 171504a, November 2017). Archived copy of 2024-06-30, accessed 2026-11-04.",
+   "url": "https://web.archive.org/web/20240630081810/http://static.abbottnutrition.com/cms-prod/abbottnutrition-2016.com/img/similac%20neosure%20mixing%20instructions_tcm1226-99943.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://web.archive.org/web/20240630081810/http://static.abbottnutrition.com/cms-prod/abbottnutrition-2016.com/img/similac%20neosure%20mixing%20instructions_tcm1226-99943.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "MJNEnfaCare",
+   "role": "source",
+   "citation": "Mead Johnson Nutrition. Enfamil NeuroPro EnfaCare Infant Formula Powder: Dilutions Per 1 Scoop (Table 187, Rev. 9/2018). Archived copy of 2025-02-14, accessed 2026-11-04.",
+   "url": "https://web.archive.org/web/20250214172354/https://hcp.meadjohnson.com/file-asset/hcpm_res_enfamil_neuropro_enfacare",
+   "doi": null,
+   "verified_against": [
+    "https://web.archive.org/web/20250214172354/https://hcp.meadjohnson.com/file-asset/hcpm_res_enfamil_neuropro_enfacare"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "MJNEnfaCareHCP",
+   "role": "source",
+   "citation": "Mead Johnson Nutrition. Enfamil NeuroPro EnfaCare Formula (healthcare professional product page, manufacturer labeling). Accessed 2026-11-15.",
+   "url": "https://hcp.meadjohnson.com/products/enfamil-neuropro-enfacare",
+   "doi": null,
+   "verified_against": [
+    "https://hcp.meadjohnson.com/products/enfamil-neuropro-enfacare"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "MJNHMFSP",
+   "role": "source",
+   "citation": "Mead Johnson Nutrition. Enfamil Liquid Human Milk Fortifier Standard Protein, 5mL Sachet (healthcare professional product page, manufacturer labeling). Accessed 2026-11-04.",
+   "url": "https://hcp.meadjohnson.com/products/enfamil-liquid-human-milk-fortifier-standard-protein-5ml-sachet",
+   "doi": null,
+   "verified_against": [
+    "https://hcp.meadjohnson.com/products/enfamil-liquid-human-milk-fortifier-standard-protein-5ml-sachet"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "ChildrensMNFormula",
+   "role": "source",
+   "citation": "Children's Minnesota. Formula Adjustment (NeoSure). Patient & Family Education, revised 6/22. Accessed 2026-11-04.",
+   "url": "https://www.childrensmn.org/REFERENCES/PFS/nutr/formula-adjustment-(neosure).pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.childrensmn.org/REFERENCES/PFS/nutr/formula-adjustment-(neosure).pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "ChildrensMNBreastMilk",
+   "role": "source",
+   "citation": "Children's Minnesota. Breast milk: Fortified (Using NeoSure or Enfacare formula). Patient & Family Education, revised 8/23. Accessed 2026-11-04.",
+   "url": "https://www.childrensmn.org/REFERENCES/PFS/nutr/breast-milk-fortified-(using-neosure-or-enfacare-formula).pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.childrensmn.org/REFERENCES/PFS/nutr/breast-milk-fortified-(using-neosure-or-enfacare-formula).pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "AuroraBM",
+   "role": "source",
+   "citation": "Aurora Health Care. Preparation of High Calorie Breast Milk made with Neosure powder formula (patient education sheet X23040, 02/2019). Accessed 2026-11-04.",
+   "url": "https://ahc.aurorahealthcare.org/fywb/baycare/x23040bc.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://ahc.aurorahealthcare.org/fywb/baycare/x23040bc.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "ChildrensCOHMF",
+   "role": "source",
+   "citation": "Children's Hospital Colorado Clinical Nutrition. Breast Milk Fortified with Similac Human Milk Fortifier, 24 calories per ounce (patient education sheet, valid through 2019). Accessed 2026-11-04.",
+   "url": "https://www.coloradowic.gov/sites/default/files/media/document/Guideline_HumanMilkFortifier2018_Breast-Milk-Fortified-with-HMF-24(cal).pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.coloradowic.gov/sites/default/files/media/document/Guideline_HumanMilkFortifier2018_Breast-Milk-Fortified-with-HMF-24(cal).pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "LegacyMixing2023",
+   "role": "source",
+   "citation": "Legacy Health, Randall Children's Newborn Services and Dietitians. Infant nutrition mixing instructions and formula descriptions (CHC-4356-0523, May 2023). Accessed 2026-11-15.",
+   "url": "https://www.legacyhealth.org/-/media/Files/PDF/Health-Professionals/ReferAPatient/RCH-Co-Mgmt-GLs/CHC-4356-0523-CoMgt-Guideline-Preterm-Infant-Nutrition-Mixing---F.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.legacyhealth.org/-/media/Files/PDF/Health-Professionals/ReferAPatient/RCH-Co-Mgmt-GLs/CHC-4356-0523-CoMgt-Guideline-Preterm-Infant-Nutrition-Mixing---F.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-15",
+  "quotes_checked": 269,
+  "references_verified": 33,
+  "known_limitations": [
+   "Haiden2025 (ESPGHAN 2025 position paper) could be read only as an abstract, so ESPGHAN2006 supplies the specific targets; Young2013, Young2016, Lapillonne2019, Lamport2024, Buck2026, Gehl2020, Gehl2024 and several trials are quoted from PubMed abstracts only.",
+   "Many local numbers (4 or 4-6 fortified feeds, 3 bottle feeds, the 24-hour test window, the 3,500 g / 25th-percentile stop and the 24-22-20 kcal wean) have no direct published source; the nearest evidence is cited and each gap is named in the summaries.",
+   "Mixing recipes rest on manufacturer labels and hospital recipe sheets, which show labeling, not clinical benefit; the sheets differ from each other, and no source gives grams of powder per teaspoon. The SSC24 product page was not retrieved.",
+   "The CHOP 2023 line on starting discharge feeds days to weeks before discharge comes from its literature-summary table and was not used as a recommendation.",
+   "refs.py verify reports two ESPGHAN2006 author MISMATCH lines; both are tool artifacts of the corporate first author (ESPGHAN Committee on Nutrition), and the citation was confirmed against the PubMed and CrossRef records.",
+   "Rebele2026's first author declares a Mead Johnson speaker role."
+  ]
+ }
+}

@@ -1,0 +1,1254 @@
+{
+ "chapter": "respiratory",
+ "section": "High-Frequency Jet Ventilator (HFJV)",
+ "anchor": "respiratory.html#high-frequency-jet-ventilator-hfjv",
+ "source": {
+  "file": "site/src/content/docs/respiratory.mdx",
+  "lines": "151-260",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-15",
+ "generated_with": "Researcher: Claude Opus 5.5 (claude-opus-5-5); Comparer: Claude Opus 5.5 (claude-opus-5-5); Reviewer: Claude Opus 5.5 (claude-opus-5-5)",
+ "triage": {
+  "clinical": 19,
+  "operational": 2,
+  "definition": 0,
+  "context": 9
+ },
+ "scope": {
+  "population": "Ventilated newborns in the NICU on high-frequency jet ventilation (Bunnell LifePulse with a tandem conventional ventilator), preterm and term, with no gestational-age or weight limit except where a line names one: 'extremely preterm' (lines 164, 186) and 'extremely immature infants' (line 162) are read as <28 weeks (WHO), 'non-extremely preterm or term infants' (line 185) as ≥28 weeks, and 'term infants' (line 238) as term. HFJV protocols split rates at 24 and 27 weeks (or 600 and 1000 g), and a narrative review uses <25 weeks for developmentally immature lungs.",
+  "topic": "Indications, initial jet, sigh and backup settings, oxygenation and CO2 titration, weaning, disease-specific strategies (BPD, PIE/air leak, MAS) and troubleshooting for HFJV.",
+  "basis": "Heading 'High-Frequency Jet Ventilator (HFJV)' in the respiratory chapter, with subheadings 'Indications', 'Initial Settings', 'Management and Titration', 'Disease-Specific Strategies' and 'Troubleshooting'; line 155 'HFJV is indicated for neonates'.",
+  "set_aside": [
+   {
+    "ref": "Musk2011",
+    "population": "Preterm lambs",
+    "reason": "Animal study; not used for c4 or c10."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "HFJV is indicated for neonates with any of the following conditions requiring gentle, high-frequency support: - Pulmonary interstitial emphysema (PIE) - Respiratory distress syndrome complicated by pneumothorax - Meconium aspiration syndrome - Atelectatic pulmonary disease due to secretions or intrapulmonary inflammatory processes - Respiratory failure (RF) with hemodynamic compromise while on HFOV - Evolving bronchopulmonary dysplasia (BPD) in extremely immature infants",
+   "verdict": "partly_concordant",
+   "summary": "Device labeling covers PIE and RDS with air leak in infants failing conventional ventilation and a 1991 randomized trial supports HFJV in PIE, a narrative review and unit guidelines add evolving BPD, MAS and pneumonia, the hemodynamic indication is supported only indirectly by a review's observation of improved cardiac function, one Cochrane review found no support for rescue HFJV in preterm infants and another found no trials comparing HFJV with HFOV [Bunnell204UM; Keszler1991; Tingay2026; CAHS2026; Plavka2006; RojasReyes2015; Ethawi2016].",
+   "note": "Current evidence suggests the labeled indications are PIE and RDS with air leak in infants failing conventional ventilation, and a 1991 trial found HFJV more effective than rapid-rate conventional ventilation in PIE [Bunnell204UM; Keszler1991]. Evolving BPD, MAS and pneumonia are named in a narrative review and a unit guideline, though the review also lists MAS where HFJV is unlikely to outperform HFOV [Tingay2026; CAHS2026]. One Cochrane review found no support for rescue HFJV in preterm infants and another found no trials comparing HFJV with HFOV [RojasReyes2015; Ethawi2016].",
+   "evidence": [
+    {
+     "ref": "Bunnell204UM",
+     "quote": "The Bunnell LifePulse High Frequency Ventilator (HFV) is indicated for use in ventilating critically ill infants with pulmonary interstitial emphysema (PIE) .",
+     "location": "Prologue, Indications for Use"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "The Bunnell LifePulse High Frequency Ventilator is also indicated for use in ventilating critically ill infants with respiratory distress syndrome (RDS) complicated by pulmonary air leaks who are, in the opinion of their physicians, failing on conventional ventilation .",
+     "location": "Prologue, Indications for Use"
+    },
+    {
+     "ref": "Keszler1991",
+     "quote": "We conclude that HFJV, as used in this study, is safe and is more effective than rapid-rate CV in the treatment of newborn infants with pulmonary interstitial emphysema.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Heterogenous lung conditions, such as evolving BPD, meconium aspiration syndrome and pneumonia are ideally suited to HFJV but few detailed reports exist.",
+     "location": "Section 'Heterogenous lung disease'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "HFJV is unlikely to offer any benefit over HFOV in conditions of isolated homogenous atelectasis, such as severe RDS, neonatal acute respiratory distress syndrome and MAS.",
+     "location": "Section 'When not to use HFJV'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Active airleak such as pneumothorax is ideally suited to HFJV but conventional inflations should be avoided to minimise conventional bulk gas flow entering the pleural cavity.",
+     "location": "Section 'Pulmonary interstitial emphysema and airleak'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "This benefit may explain the clinical observation of improved cardiac function in states of high pulmonary vascular resistance or impaired ventricular function, such as congenital cardiac conditions, CDH and hypotension.",
+     "location": "Section 'Lung volume and oxygenation'"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "HFJV may provide benefit in established non-homogeneous lung disease (e.g. pulmonary interstitial emphysema, pneumonia, meconium aspiration syndrome and evolving BPD), by resolution of air trapping and over-distension.",
+     "location": "p. 3"
+    },
+    {
+     "ref": "Plavka2006",
+     "quote": "Compared with conventional ventilation or high-frequency oscillatory ventilation, HFJV used with OLVS appears to improve gas exchange and may facilitate weaning from mechanical ventilation (MV) in extremely immature infants with evolving CLD.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "RojasReyes2015",
+     "quote": "Existing evidence does not support the use of high-frequency jet ventilation as rescue therapy in preterm infants.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Ethawi2016",
+     "quote": "We found no studies that met our inclusion criteria.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Ethawi2016",
+     "quote": "We found no evidence to support the superiority of HFJV or HFOV as elective or rescue therapy.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "**Note:** At the initial roll-out stage, HFJV will **not** be used as a primary-intention mode of ventilation for extremely preterm infants unless a heterogeneous disease process is evident since birth.",
+   "verdict": "practice_varies",
+   "summary": "No guideline addresses first-intention HFJV: the only systematic review (Cochrane, three pre-2000 trials, current version edited 2010) found less chronic lung disease at 36 weeks with elective HFJV in preterm RDS but significantly more PVL in the one trial using a low-volume strategy, which itself reported more adverse outcomes with HFJV, and the current review abstract makes no recommendation for or against (an earlier abstract version said HFJV could not be recommended) [Bhuta2000; Wiswell1996]; a 2022 review found no randomized trial of first-intention HFJV in the preceding 25 years, a narrative review notes some centres use HFJV electively but most as rescue and reserves its use in preterm RDS for sites with longstanding expertise, one center uses first-intention HFJV in infants ≤750 g, and a retrospective cohort linked it to less BPD only in infants ≤26 weeks with OI >5 [Elgin2022; Tingay2026; Elgin2024; Rallis2024]; no retrieved source addresses a heterogeneity-since-birth criterion.",
+   "evidence": [
+    {
+     "ref": "Bhuta2000",
+     "quote": "Overall analysis of the three trials showed that HFJV is associated with a reduction in CLD at 36 weeks postmenstrual age in survivors [RR 0.58 (0.34, 0.98), RD -0.138 (-0.268, -0.007), NNT 7 (4, 90)].",
+     "location": "Abstract, Main results (current Cochrane version, edited 2010; review of three pre-2000 trials)"
+    },
+    {
+     "ref": "Bhuta2000",
+     "quote": "Subgroup analyses shows a significant increase in risk of PVL in the trial by Wiswell 1996 [RR 5.0 (1.19, 21.04), RD 0.250 (0.069, 0.431), NNH 4.0 (2.3,14.5)] where a 'low volume strategy' was the standard protocol for HFJV. In the other trial by Keszler 1997, where the intention was to use a 'high volume strategy', there was no significant difference in the incidence of PVL, RR 0.42 (0.14, 1.30).",
+     "location": "Abstract, Main results (current Cochrane version)"
+    },
+    {
+     "ref": "Bhuta2000",
+     "quote": "The overall analysis shows a benefit in pulmonary outcomes in the group electively ventilated with HFJV. Of concern is the significant increase in acute brain injury in one trial which used lower mean airway pressures when ventilating with HFJV. There are as yet no long term pulmonary or neurodevelopmental outcomes from any of the trials.",
+     "location": "Abstract, Authors' conclusions (current Cochrane Library version: Edited, no change to conclusions, Issue 1, 2010; cochrane.org evidence page)"
+    },
+    {
+     "ref": "Bhuta2000",
+     "quote": "Until further studies ascertain the most appropriate strategy to routinely ventilate premature infants with HFJV safely, ventilation with HFJV cannot be recommended for preterm infants with RDS.",
+     "location": "PubMed abstract (PMID 10796194; earlier version, search 1980-1997), Reviewer's conclusions; this sentence is not in the current 2010-edited Cochrane abstract"
+    },
+    {
+     "ref": "Wiswell1996",
+     "quote": "With the HFJV treatment strategy that we used, use of the high-frequency jet ventilator in the early management of premature infants with respiratory distress syndrome resulted in significantly more adverse outcomes than in those treated with conventional mechanical ventilation.",
+     "location": "Abstract, Conclusions (RCT, preterm <33 weeks with RDS)"
+    },
+    {
+     "ref": "Elgin2022",
+     "quote": "A paucity of recent trials exists, with no randomized control trials assessing the use of first intention HFJV performed in the last 25 years.",
+     "location": "Abstract, Recent findings"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "These reports have focused on specific complex lung conditions with some centres adopting HFJV as an elective invasive ventilation mode,2 but most as rescue.",
+     "location": "Section 'Clinical application of HFJV' (ligature and PDF extraction spacing normalized; '2' is a superscript reference)"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "HFJV is generally only used for preterm RDS in sites with longstanding expertise.",
+     "location": "Section 'Respiratory Distress Syndrome (RDS)'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Rather, the role of HFJV as first, or early, intention invasive respiratory support in preterm infants born < 25 weeks' gestation or term infants born with CDH should be the priority for any large clinical trials.",
+     "location": "Section 'Future priorities'"
+    },
+    {
+     "ref": "Elgin2024",
+     "quote": "The initial respiratory approach for extremely premature infants with birthweights of ≤750 g that need invasive ventilation at the University of Iowa is to provide first intention high frequency jet ventilation using the Bunnell Life Pulse high frequency jet ventilator",
+     "location": "Methods"
+    },
+    {
+     "ref": "Rallis2024",
+     "quote": "In extremely preterm neonates ≤26 weeks of GA with OI >5, first-intention HFJV, in comparison to VTV, is associated with lower rates of BPD.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Rallis2024",
+     "quote": "Despite these differences, there were no statistically significant differences in rates of BPD, survival, or other adverse outcomes between the two groups.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "HFJV operates in tandem with a conventional mechanical ventilator (CMV), which provides PEEP, sigh breaths for recruitment, and bias flow for spontaneous breathing. Use the LifePort ETT adapter for delivery of tiny tidal volumes (<1–2 mL/kg). Start with gentle pressures to avoid injury.",
+   "verdict": "concordant",
+   "summary": "The manufacturer requires a tandem conventional ventilator for spontaneous-breathing gas, PEEP and sigh breaths and a LifePort adapter and describes less pressure with much smaller tidal volumes, one unit guideline gives HFJV tidal volume as about 1 mL/kg and a unit protocol describes below-dead-space tidal volumes, all from manufacturer and unit-protocol sources [Bunnell204UM; Iowa2021; NCCC2023].",
+   "evidence": [
+    {
+     "ref": "Bunnell204UM",
+     "quote": "WARNING: Always use a conventional ventilator in tandem with the LifePulse . The conventional ventilator is essential for providing gas for the patient's spontaneous breathing, PEEP, and periodic sigh breaths .",
+     "location": "Chapter 3"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Use a LifePort adapter that is either the same size or one size bigger than the endotracheal (ET) tube .",
+     "location": "Chapter 3, Connecting a Patient"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "A conventional ventilator is always run in tandem with the jet to generate the PEEP and sigh breaths.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "which allows ventilation to occur even with below dead space tidal volumes.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "NCCC2023",
+     "quote": "Tidal volumes are extremely small (Vt ~1 mL/kg)",
+     "location": "HFJV, PIP and PEEP"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "The main difference with the LifePulse is you will be using less pressure and much smaller tidal volumes to meet your clinical objectives .",
+     "location": "Chapter 4, Objectives"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "**PEEP**: Typically 6–10 cmH₂O, or +1 cmH₂O above prior CMV settings; adjust to maintain MAP and oxygenation.",
+   "verdict": "practice_varies",
+   "summary": "Sources agree that PEEP on HFJV is set at or above the conventional level and titrated to MAP and oxygenation, but ranges differ (5–14 cmH2O by pathophysiology in a narrative review, 7–12 cmH2O for neonates in a manufacturer handout, 5 cmH2O for first-intention use below 27 weeks or 1000 g at Iowa) and conversion rules range from +1 cmH2O steps (Iowa; the optimal-PEEP definition in a 1997 trial) to +1–2 cmH2O then matching prior MAP [Tingay2026; BunnellPM; Iowa2021; Keszler1997; CAHS2026; Bunnell204UM].",
+   "evidence": [
+    {
+     "ref": "Tingay2026",
+     "quote": "Thus PEEP during HFJV is generally set higher than CMV, usually between 5-14 cmH 2O depending on the pathophysiology, but lower than HFOV P AW for the same infant.",
+     "location": "Section 'Lung volume and oxygenation'"
+    },
+    {
+     "ref": "BunnellPM",
+     "quote": "PEEP 7 – 12 cm H2O (Neonates)",
+     "location": "Patient Management During HFJV table, initial settings"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "Use a PEEP of 5 cm and then titrate, up or down based, on chest radiograph findings (9-ribs) and the ability to oxygenate.",
+     "location": "I.C.1, first-intention use"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "then increase PEEP by 1 cm while decreasing both conventional rate by 5 bpm and PIP by 2 cm H2O on the conventional ventilator in order to keep MAP constant during the conversion.",
+     "location": "I.D.3, conversion from CMV"
+    },
+    {
+     "ref": "Keszler1997",
+     "quote": "HF-OPT was defined as increase in positive end-expiratory pressure (PEEP) by >/=1 cm H2O from pre-HFJV baseline and/or use of PEEP of >/=7 cm H2O.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "Turn CV PEEP up by 1-2 cmH2O initially.",
+     "location": "Commencing HFJV from CV"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "Increase PEEP to meet the mean airway pressure noted on CV prior to switch to HFJV.",
+     "location": "Commencing HFJV from CV"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "The CV PEEP is the primary control of MAP during HFJV . The PEEP may need to be increased to match the MAP monitored from the CV prior to start-up .",
+     "location": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "**PIP**: Typically starting at 22–24 cmH₂O, may reach high 30’s to low 40’s in immature/sick lungs. PIP controls tidal volume and thus PaCO₂. Due to pressure attenuation in small airways, the lungs only see a small percentage of the set pressure.",
+   "verdict": "partly_concordant",
+   "summary": "A 22–24 cmH2O start is the Iowa first-intention setting (20–24 cmH2O in one first-intention cohort), whereas conversion guidance starts at about the conventional PIP and a narrative review suggests ≤20 cmH2O below 25 weeks; PIP above 30 up to 40 cmH2O is described, ΔP as the main determinant of PaCO2 and pressure attenuation are supported, and no source quantifies the fraction reaching the lung [Iowa2021; Rallis2024; Bunnell204UM; Tingay2026; Wisconsin2022; CAHS2026; BunnellPM].",
+   "note": "Current evidence suggests 22–24 cmH2O is a first-intention starting PIP, while infants converted from conventional ventilation start at a jet PIP matching the conventional PIP [Iowa2021; Rallis2024; Bunnell204UM]. A narrative review suggests an initial PIP of ≤20 cmH2O below 25 weeks, and one unit guideline caps jet PIP at 40 cmH2O [Tingay2026; CAHS2026].",
+   "evidence": [
+    {
+     "ref": "Iowa2021",
+     "quote": "For First Intention HFJV, set the Jet PIP at 22-24 cm H2O or high enough to demonstrate good chest wall shake and then adjust based on PaCO2.",
+     "location": "I.B.2.a"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "If electively converting from conventional ventilation, set PIP on the HFJV to a value = to the PIP on the conventional ventilator and titrate.",
+     "location": "I.B.2.b"
+    },
+    {
+     "ref": "Rallis2024",
+     "quote": "the initial settings were rate: 300–360/min, inspiratory time: 0.02 s, peak inspiratory pressure: 20–24 cmH2O, PEEP: 6 cmH2O, with no backup rate.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Select a starting HFJV PIP that matches the measured CV PIP.",
+     "location": "Chapter 3, 7 Steps to Begin HFJV"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "CO2 clearance can usually be achieved with HFJV rates 300– 360 bpm, Ti 0.02 s and initial PIP ≤ 20 cmH 2O.",
+     "location": "Section 'Developmentally immature lungs'"
+    },
+    {
+     "ref": "Wisconsin2022",
+     "quote": "Infants with severe PIE may require rates of 240-280 and a PIP often > 30 to maintain appropriate pCO₂ values.",
+     "location": "Jet PIP, 3"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "If HFJVPIP increases above 30 cmH2O, subsequent HFJV adjustments to achieve adequate ventilation and CO2 removal should alternate stepwise increases in HFJVPIP with stepwise increases in inspiratory time, up to a maximum inspiratory time of 0.034 s and a maximum HFJVPIP of 40 cmH2O.",
+     "location": "Adjust HFJV to target desired PaCO2"
+    },
+    {
+     "ref": "BunnellPM",
+     "quote": "HFJV ΔP (PIP - PEEP) is the primary determinant of PaCO2. HFJV I-time and Rate are secondary.",
+     "location": "General rules"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Like HFOV it delivers tidal ventilation at rates > 2 Hz (240 inflations per minute) at low alveolar tidal volumes (V T) due to the large attenuation of positive inflation pressure (PIP) and thus change in pressure above positive end-expiratory pressure (PEEP; ΔP).",
+     "location": "Section 'What is HFJV?'"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "**Rate (bpm) and I:E Ratio:** | 420 | 1:6 | 360 | 1:7 | 300 | 1:9 | 240 | 1:12 | - **RR**: 240–660 bpm - 420 bpm for non-extremely preterm or term infants - 300–360 bpm for extremely preterm infants - 240 bpm for PIE/air leak - Rate is chosen based on pathophysiology to optimize I:E ratio and minimize air trapping. - *Note:* In HFJV, rate does **not** affect tidal volume, but may influence minute ventilation and MAP.",
+   "verdict": "partly_concordant",
+   "summary": "The rate–I:E pairs and the 240–660 bpm range match published values for Ti 0.02 s, 420 bpm is the manufacturer default, rate does not change tidal volume, and low rates for air leak are supported, but Iowa-derived protocols give 420 bpm from 27 weeks or 1000 g (some extremely preterm infants) and a narrative review notes faster rates may be needed for PIE in less mature infants [Tingay2026; Bunnell204UM; BunnellITime; Iowa2021; Wisconsin2022; IowaELBW].",
+   "note": "Current evidence suggests Iowa-derived protocols use 300 bpm below 24 weeks or 600 g, 360 bpm at 24–26 weeks or 600–1000 g and 420 bpm from 27 weeks or 1000 g, and a narrative review uses 300–360 bpm below 25 weeks [Iowa2021; Wisconsin2022; Tingay2026]. For PIE, the review aims for the minimum rate (for example 240 bpm) but notes faster rates may be needed in less mature infants, and Iowa finds most ELBW infants with PIE improve at 300 bpm [Tingay2026; IowaELBW].",
+   "evidence": [
+    {
+     "ref": "Tingay2026",
+     "quote": "240 1:12 300 1:9 360 1:7 420 1:6 480 1:5 540 1:4.5 600 1:4 660 1:3.5",
+     "location": "Fig. 2, rate and I:E at Ti 0.02 s"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "HFJV can deliver rates of 240– 660 bpm allowing for I:E ratio of 1:12– 1:3.5.",
+     "location": "Section 'HFJV Rate'"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Use the default HFJV Rate of 420 bpm; alternatively, for larger patients or patients prone to or exhibiting gas trapping, lower the Rate in increments of 60 bpm (to 360, 300, 240 bpm) to avoid hyperinflation .",
+     "location": "Chapter 3, step 2"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "< 24 weeks GA or < 600 grams: 300 BPM (I:E of 1:9)",
+     "location": "I.A.1, initial jet rate for first-intention use"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "24-26 weeks GA or 600-1000 grams: 360 BPM (I:E of 1:7)",
+     "location": "I.A.1"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "≥ 27 weeks GA or ≥ 1000 grams: 420 BPM (I:E of 1:6)",
+     "location": "I.A.1"
+    },
+    {
+     "ref": "Wisconsin2022",
+     "quote": "≥ 27 weeks GA or ≥ 1000 grams: 420 bpm (I:E of 1:6)",
+     "location": "Jet rate"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "Decreased Frequencies (4 - 6 Hz) (240-360 BPM) are used: a. To treat air leaks: PIE, pneumothorax.",
+     "location": "I.A.4"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "The minimum HFJV rates (for example 240 bpm) and PIP to support CO 2 clearance should be a priority.",
+     "location": "Section 'Pulmonary interstitial emphysema and airleak'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Faster HFJV rates maybe needed in less mature infants.",
+     "location": "Section 'Pulmonary interstitial emphysema and airleak'"
+    },
+    {
+     "ref": "IowaELBW",
+     "quote": "If PIE develops, decrease the Jet rate further and turn off the Sigh Breaths. Most infants improve on a rate of 300.",
+     "location": "Jet Rate, 1a"
+    },
+    {
+     "ref": "BunnellITime",
+     "quote": "Changing Rate during HFJV does not change inspiratory time nor tidal volume; I-time is a set value, not a percentage of the I:E cycle.",
+     "location": "Rationale"
+    },
+    {
+     "ref": "IowaELBW",
+     "quote": "Increasing the Jet rate will also increase mean airway pressure by decreasing expiratory time",
+     "location": "Jet Rate, 6b"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "**i-Time**: 0.02 sec (affects tidal volume). Do not change unless maxed out on PIP and RR and CO₂ remains elevated. Increase by 0.002 sec if necessary to a maximum of 0.03 sec (caution: dramatically affects CO₂ and may cause lung injury).",
+   "verdict": "partly_concordant",
+   "summary": "The 0.02 s default is common to all sources, but the device allows up to 0.034 s in 0.002 s steps, manufacturer and narrative-review guidance raise it in 0.002–0.006 s steps once higher PIP is ineffective or in heterogenous or high-resistance states, Iowa and Wisconsin advise against exceeding 0.02 s, and no source requires a maximal rate first [Tingay2026; Bunnell204UM; BunnellITime; Iowa2021; Wisconsin2022].",
+   "note": "Current evidence suggests the device maximum is 0.034 s, and manufacturer guidance considers a longer I-time once PIP above 35 cmH2O is ineffective, in 0.004–0.006 s steps, while a narrative review uses 0.002–0.004 s steps in heterogenous or high-resistance states [Bunnell204UM; BunnellITime; Tingay2026]. Iowa says I-time should never exceed 0.02 s, and Wisconsin not without neonatal staff approval [Iowa2021; Wisconsin2022].",
+   "evidence": [
+    {
+     "ref": "Tingay2026",
+     "quote": "HFJV delivers very fast rates with the default Ti being 0.02 s (maximum 0.034 s).",
+     "location": "Section 'Tidal volume'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "In such conditions, if oxygenation and/or CO 2 clearance is impaired (despite otherwise appropriate settings), Ti can be slowly increased in increments of 0.002 – 0.004 s titrated to response.",
+     "location": "Section 'Tidal volume'"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "I-Time 0.020 to 0.034 sec, 0.002 sec increments",
+     "location": "Appendix, control ranges"
+    },
+    {
+     "ref": "BunnellITime",
+     "quote": "Longer HFJV I-time can be considered once you have established that increasing HFJV PIP (>35 cm H2O) is ineffective for controlling PaCO2 and all other settings have been optimized.",
+     "location": "Application"
+    },
+    {
+     "ref": "BunnellITime",
+     "quote": "Raise On-time in increments of 0.004 to 0.006",
+     "location": "Clinical considerations"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "The JET I.T. should never be increased above 20 milliseconds (0.02 sec). Any increase in I.T. will greatly increase the risk of air trapping and pneumothorax and should be avoided.",
+     "location": "I.A.2"
+    },
+    {
+     "ref": "Wisconsin2022",
+     "quote": "The I.T. should never be increased above 0.02 seconds without Neonatal staff approval.",
+     "location": "Jet Inspiratory Time"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "#### Sigh Breath Settings (For Lung Recruitment; Contraindicated in Active Air Leaks) - **PIP**: Use low ΔP <5–10 cmH₂O above PEEP for gentle recruitment. - **RR**: Typically 0–6 bpm; temporary use only (no more than 30 min if ≥4 bpm) to avoid overdistension. Set to 0 if air leaks are present. - **I-Time**: Typically 0.4–0.6 sec; extend for recruitment if needed.",
+   "verdict": "partly_concordant",
+   "summary": "Turning sighs off in air leak is consistent across sources, unit protocols set sigh PIP 6–10 cmH2O above PEEP with Ti 0.4–0.5 s, and rate guidance ranges from up to 5 bpm used for 10–30 minutes (manufacturer handout) to sighs kept until extubation once started (Iowa), with a device warning against conventional rates above 10 bpm [Iowa2021; Wisconsin2022; NCCC2023; BunnellPM; IowaELBW; Bunnell204UM; Tingay2026].",
+   "note": "Current evidence suggests, from unit protocols and manufacturer documents, that sigh PIP is set 6–10 cmH2O above PEEP with visible chest excursion and Ti is 0.35–0.5 s, while a narrative review reports Ti of 0.5–1.0 s [Iowa2021; Wisconsin2022; NCCC2023; BunnellPM; Tingay2026]. Duration differs: a manufacturer handout uses up to 5 bpm for 10–30 minutes, while Iowa keeps sighs until extubation once they are needed [BunnellPM; IowaELBW].",
+   "evidence": [
+    {
+     "ref": "Iowa2021",
+     "quote": "Usual settings: PIP set 6 to 10 cm above the PEEP (need to see some visible chest wall excursion). IT = 0.4/0.5 seconds. Rates 4 to 12 BPM",
+     "location": "I.C.2.d"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "If PIE or pneumothorax develops, turn off sigh breaths.",
+     "location": "I.C.2.g"
+    },
+    {
+     "ref": "Wisconsin2022",
+     "quote": "Initial Sigh Breaths Settings Rate: 4 Conventional PIP set: 6-10 cmH20 above the PEEP I.T: 0.4",
+     "location": "Sigh Breaths, 3"
+    },
+    {
+     "ref": "NCCC2023",
+     "quote": "use sigh breaths at a PIP 6-8 above PEEP and I-time between 0.4-0.5 seconds.",
+     "location": "Initial settings, 5"
+    },
+    {
+     "ref": "BunnellPM",
+     "quote": "To overcome atelectasis, IMV rates up to 5 bpm can be used for 10 – 30 minutes. Thereafter, IMV rate should be dropped back to as close to 0 as possible.",
+     "location": "General rules"
+    },
+    {
+     "ref": "BunnellPM",
+     "quote": "In general, keep CV I-time = 0.35 – 0.5 sec.",
+     "location": "General rules"
+    },
+    {
+     "ref": "IowaELBW",
+     "quote": "Once infants require sigh breaths, most should remain on the sighs until extubation due to wandering atelectasis from changes in positioning leading to atelectasis from overly compliant chest walls.",
+     "location": "Sigh breaths, 5"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "WARNING: The conventional ventilator rate should not exceed 10 breaths per minute when running in tandem with the LifePulse ventilator .",
+     "location": "Chapter 4"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Conventional inflations between 1 and 5 bpm have been reported and Ti is usually set between 0.5 and 1.0 s.",
+     "location": "Section 'Lung volume and oxygenation'"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "#### Backup SIMV + PS Support Mode (During HFJV Alarm/Malfunction) Switch to this CMV mode temporarily if HFJV fails: - **PEEP**: Match the same setting while on HFJV - **PIP**: Typically matching or 2 cmH₂O below HFJV PIP - **RR**: 20–40 bpm based on patient needs - **I-Time**: 0.3–0.4 sec based on RR - **Pressure Support**: 10–12 cmH₂O for 2.5 ETT",
+   "verdict": "insufficient",
+   "summary": "No retrieved source gives backup SIMV + PS settings; the manufacturer states only that the patient is supported with the tandem conventional ventilator or other available ventilation if there is concern about jet function [Bunnell204UM].",
+   "evidence": [
+    {
+     "ref": "Bunnell204UM",
+     "quote": "WARNING: Place the LifePulse in Standby mode if there is any concern about the ventilator functionality or safety. Support the patient using the tandem conventional ventilator or other available ventilation options.",
+     "location": "Chapter 5, Alarms overview"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "- Titrate FiO₂ (on both CMV and Jet ventilator) to maintain target SpO₂. - Consider increasing PEEP/MAP or performing recruitment maneuvers to improve lung volume.",
+   "verdict": "concordant",
+   "summary": "The manufacturer and a unit guideline adjust FiO2 on both the jet blender and the conventional ventilator and raise PEEP first for oxygenation, a narrative review names PEEP as the main determinant of lung volume and oxygenation, and the unit guideline adds a formal PEEP recruitment maneuver, with the manufacturer noting that overexpanded lungs must deflate before oxygenation improves [CAHS2026; Bunnell204UM; Tingay2026].",
+   "evidence": [
+    {
+     "ref": "CAHS2026",
+     "quote": "Always adjust FiO2 on HFJV blender and conventional ventilator simultaneously.",
+     "location": "Optimise oxygenation"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Remember to adjust both blenders so the settings remain equal on the CV and the LifePulse .",
+     "location": "Weaning the Patient"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Always optimize PEEP before increasing CV Rate, PIP, or I-Time .",
+     "location": "Chapter 4, Oxygenation"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "During HFJV this is predominantly determined by PEEP,19 and then conventional inflations and HFJV settings (all contribute to P AW).",
+     "location": "Section 'Lung volume and oxygenation'"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "Consider formal lung volume recruitment manoeuvre, using stepwise incremental/decremental PEEP over 15 min, until FiO 2 stabilises.",
+     "location": "Optimise oxygenation"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "If you observe overexpansion on X-ray, you will need to allow the lungs to deflate considerably before any improvements in oxygenation will result .",
+     "location": "Chapter 4, Oxygenation"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "- Ensure servo pressure stabilizes at 1.5–4.0 psi (auto-adjusts flow to maintain PIP). - Monitor changes in lung dynamics via servo pressure trends.",
+   "verdict": "partly_concordant",
+   "summary": "The manufacturer describes servo as set automatically by the ventilator, higher in larger and lower in smaller patients and judged against a baseline established once PCO2 is acceptable, and both the manufacturer and a narrative review use servo trends to track compliance and resistance, but no retrieved source gives a fixed 1.5–4.0 psi range [BunnellServo; Bunnell204UM; Tingay2026].",
+   "note": "Current evidence suggests servo is read against each infant's own baseline rather than a fixed range, because it runs higher in larger and lower in smaller patients, and changes greater than 1.0 psi from that baseline are troubleshot [BunnellServo; Bunnell204UM].",
+   "evidence": [
+    {
+     "ref": "BunnellServo",
+     "quote": "Servo is not set by the clinician, rather it is automatically determined and adjusted by the ventilator.",
+     "location": "What is Servo?"
+    },
+    {
+     "ref": "BunnellServo",
+     "quote": "After initiation of HFJV, when the PCO2 value is acceptable, a baseline Servo range can be determined.",
+     "location": "Baseline Servo"
+    },
+    {
+     "ref": "BunnellServo",
+     "quote": "Trending Servo is useful in detecting changes in lung compliance and resistance when no adjustments have been made to either ventilator.",
+     "location": "How Does Servo Become Useful?"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Servo tends to be higher for larger patients and lower for smaller patients .",
+     "location": "Chapter 3"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "WARNING: Always troubleshoot a change in Servo that is greater than 1.0 psi (6.89 kPa) from the previously established baseline, especially if the LifePulse control settings have not been changed .",
+     "location": "Warnings"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "As such it is a proxy of the inter-relationship between delivered pressure and C RS. Trends can indicate improving (increasing servo pressure) or worsening (decreasing) lung disease.",
+     "location": "Section 'Servo pressure'"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "- Perform **“Rule of 5’s” Recruitment Maneuver** if indicated (e.g., for atelectasis): 5 breaths at PIP 5 cmH₂O above PEEP, i-Time 0.5 sec, every 5 minutes. Consider q-shift for ongoing recruitment (avoid in active air leaks).",
+   "verdict": "insufficient",
+   "summary": "No retrieved source describes a Rule of 5's maneuver; recruitment with conventional breaths is described in other forms, such as rates up to 5 bpm for 10–30 minutes in a manufacturer handout or increases of 2–3 bpm for 5–10 minutes after suction in a narrative review, which also advises avoiding conventional inflations in active air leak [BunnellPM; Tingay2026].",
+   "evidence": [
+    {
+     "ref": "BunnellPM",
+     "quote": "To overcome atelectasis, IMV rates up to 5 bpm can be used for 10 – 30 minutes.",
+     "location": "General rules"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "In the authors' experience, transient increases in conventional inflations by 2 – 3 bpm for 5 – 10 min can be useful when post-suction hypoxia persists.",
+     "location": "Section 'HFJV is a program and not a modality' (spacing corrected from the PDF extraction)"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Active airleak such as pneumothorax is ideally suited to HFJV but conventional inflations should be avoided to minimise conventional bulk gas flow entering the pleural cavity.",
+     "location": "Section 'Pulmonary interstitial emphysema and airleak'"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "Adjust settings based on blood gases, chest X-ray, and clinical status. **Primary goals:** - Control CO₂ with Jet PIP/RR - Maintain oxygenation/lung volume with PEEP/MAP - Minimize sigh breaths in air leak-prone conditions #### General Titration Guidelines - **CO₂ Management**: Increase Jet PIP by 1–2 cmH₂O if PaCO₂ is high; decrease if low. If PIP is maxed, consider lowering RR for air trapping. - **Oxygenation**: Adjust PEEP by 1–2 cmH₂O. Use sigh breaths sparingly for recruitment.",
+   "verdict": "concordant",
+   "summary": "The manufacturer raises jet PIP by 1–2 cmH2O at a time for high PaCO2 and notes that a lower rate may lower PaCO2 when hyperinflation is present, unit protocols step PEEP by 1–2 cmH2O for oxygenation, and a manufacturer handout keeps conventional breaths at very low rates unless used for recruitment; Iowa and a narrative review scale the PIP step to the size of the PaCO2 deviation [Bunnell204UM; CAHS2026; Iowa2021; BunnellPM; Tingay2026].",
+   "evidence": [
+    {
+     "ref": "Bunnell204UM",
+     "quote": "1 . Increase HFJV PIP by 1 to 2 cm H2O at a time if the patient's PaO2 is acceptable but PaCO2 is too high .",
+     "location": "Chapter 4, Ventilation"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Reducing the HFJV Rate will also increase PaCO2, but it may have the opposite effect if hyperinflation is present; it may lower PaCO2 by lengthening the exhalation time .",
+     "location": "Chapter 4, Ventilation"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "a. To change PaCO2 ± 2 - 4 mm Hg adjust PIP by 1-2 cm H2O b. To change PaCO 2 ± 5 - 9 mm Hg adjust PIP by 3-4 cm H2O",
+     "location": "I.B.3"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Whilst changes in increment of 2 cm H 2O are often advocated in guidelines, a more appropriate approach is to consider how much CO 2 deviates from the desirable CO 2 range.",
+     "location": "Section 'Tidal volume'"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "increase PEEP by 1-2 cmH2O. Repeat as required until SpO2 stabilises.",
+     "location": "Optimise oxygenation"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "If below optimal lung volume and if FiO 2 0.6 - 0.7, increase PEEP by 1 - 2 cm H2O.",
+     "location": "I.E.1"
+    },
+    {
+     "ref": "BunnellPM",
+     "quote": "Minimize IMV at all times, using very low rates (typically 0 – 5 bpm), unless IMV is being used to recruit lung volume or stabilize FRC.",
+     "location": "General rules"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "- **Weaning**: Decrease PIP as CO₂ improves; reduce PEEP/FiO₂ as oxygenation stabilizes. Transition back to HFOV when heterogeneous lung pathology is resolved, or to CMV (invasive NAVA) when ready for extubation (to bubble CPAP or non-invasive NAVA).",
+   "verdict": "partly_concordant",
+   "summary": "Lowering PIP to wean ventilation is supported, but the manufacturer holds PEEP until FiO2 is below 0.40, one unit guideline weans rate before PIP, sources describe extubation directly from HFJV as well as conversion to low-rate conventional ventilation, and no retrieved source addresses a return to HFOV or invasive NAVA before extubation [Bunnell204UM; CAHS2026; Iowa2021; Wisconsin2022].",
+   "note": "Current evidence suggests, from manufacturer and unit documents, that FiO2 is weaned before PEEP, with PEEP held until FiO2 is below 0.40, and one unit guideline lowers the jet rate before PIP [Bunnell204UM; CAHS2026]. That guideline states there is no need to change from HFJV to a conventional mode before extubation, and others describe extubation from HFJV to CPAP or noninvasive ventilation [CAHS2026; Bunnell204UM; Iowa2021; Wisconsin2022].",
+   "evidence": [
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Decrease minute ventilation slowly by lowering PIP on the LifePulse and the CV .",
+     "location": "Weaning the Patient"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Don't wean PEEP until FiO2 <0.40.",
+     "location": "Weaning the Patient"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "When the patient is stable and receiving “extubatable” settings as determined by a physician, extubate to an NIV level near the level of the last recorded MAP.",
+     "location": "Weaning the Patient"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "Initially prioritise decrease in HFJV rate, followed by PIP.",
+     "location": "General approach to weaning HFJV"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "Note: There is no need to change from HFJV to a CV mode before extubation.",
+     "location": "General approach to weaning HFJV"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "At this point one can convert to CMV at low rates (15 - 20 BPM and pressures for central apnea), remain on HFJV while the patient matures and grows (anti-apnea settings), or extubate to Nasal CPAP or Non- invasive ventilation if ready demonstrating a sustainable respiratory drive.",
+     "location": "III.A.4"
+    },
+    {
+     "ref": "Wisconsin2022",
+     "quote": "Extubate to NIPPV or Bubble CPAP with PEEP equivalent to Jet MAP",
+     "location": "Extubation criteria"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "- **Monitoring**: Trend servo pressure (falls with decreased compliance/obstruction; rises with leaks/improved compliance). Check ETT position and suction as needed. Obtain ABG 15–30 min after changes.",
+   "verdict": "concordant",
+   "summary": "Manufacturer and Iowa documents give the same directions of servo change with compliance, leak and obstruction, the manufacturer advises more frequent suction in the first hours and a narrative review stresses ETT position, and blood gases are checked 15–20 minutes after a significant PIP change at Iowa (30–45 minutes after start-up in the manufacturer manual) [BunnellServo; Iowa2021; Bunnell204UM; Tingay2026].",
+   "evidence": [
+    {
+     "ref": "BunnellServo",
+     "quote": "Possible Causes of Increased Servo • Improved Compliance • Less Airway Resistance • Increased ETT Leak",
+     "location": "Increased Servo"
+    },
+    {
+     "ref": "BunnellServo",
+     "quote": "Possible Causes of Decreased Servo • Worsening Compliance • Increased Airway Resistance • Kinked or Obstructed ETT",
+     "location": "Decreased Servo"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "Decrease in servo pressure – Causes: Plugged or obstructed tube, pneumothorax, right main stem intubation, or worsening lung disease.",
+     "location": "V.A, Alarms"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Suctioning may need to be performed more frequently in the first 4 to 6 hours after starting HFJV .",
+     "location": "Chapter 4"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "The tube must be well away from the carina, and the position and angle of the bevel may result in preferential ventilation of one lung or gas trapping.",
+     "location": "Section 'What is HFJV?'"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "Check a blood gas 15-20 minutes after any significant change in PIP.",
+     "location": "I.B.3.d"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "Wait 30-45 minutes to get a blood gas and evaluate HFJV effectiveness .",
+     "location": "Chapter 3"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "- **BPD or evolving BPD**: Minimize air trapping/hyperinflation. Use low Jet PIP/RR (e.g., 240–300 bpm), low PEEP, minimal sigh breaths (low ΔP <5 cmH₂O, short i-Time). Consider q-shift Rule of 5’s.",
+   "verdict": "partly_concordant",
+   "summary": "A narrative review and a unit guideline support a low jet rate (ideally 240 bpm, or 240–360) and limited conventional breaths in BPD, but they set moderate-to-high PEEP (8 cmH2O weaned to 5–6, or 8–12) with higher PEEP for airway malacia, a pilot used high PEEP in evolving lung disease, the review uses longer rather than short Ti for needed conventional breaths, Iowa raises rate and sighs in early BPD with patchy atelectasis, and no source describes a Rule of 5's [Tingay2026; CAHS2026; Plavka2006; Iowa2021].",
+   "note": "Current evidence suggests, from a narrative review and unit guidelines (no trial of settings), that PEEP in BPD is moderate to high (8 cmH2O weaned to 5–6, or 8–12) and lower only when overdistension predominates, and that needed conventional breaths use longer Ti (>0.5 s) at 1–2 bpm [Tingay2026; CAHS2026]. Iowa raises the sigh rate and Ti in early BPD with patchy atelectasis but cautions against high jet rates in hyperexpanded cystic BPD [Iowa2021; IowaELBW].",
+   "evidence": [
+    {
+     "ref": "Tingay2026",
+     "quote": "Common to all conditions is the need to 1) encourage spontaneous breathing (for comfort and to support variable regional time constants), 2) use a very low HFJV rate to optimise expiratory time (ideally 240 bpm), 3) titrate PEEP to balance prominent pathophysiological processes and impact on work of breathing and 4) limit conventional inflations but when necessary use longer Ti (e.g., > 0.5 s) and rates of 1 – 2 bpm.",
+     "location": "Section 'Heterogenous lung disease'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Commencing at a moderate PEEP (such as 8 cmH 2O) and weaning to 5 – 6 cmH2O once stabilisation and appropriate oxygenation is achieved is often practical. Airway collapse or malacia is often present in established BPD and will require higher PEEP levels to support airway stability, as will dense atelectasis related to pneumonia and secretion-related collapse. If the prominent process is overdistension, then a lower PEEP is required.",
+     "location": "Section 'Heterogenous lung disease' (spacing corrected from the PDF extraction)"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "Use lower HFJVrate (240-360 breaths/min) to avoid gas trapping. • Use higher PEEP (8-12 cmH2O) to splint airways and allow meconium/secretions to evacuate in the swirling HFJV expiratory flow. • Avoid using “sigh” breaths to prevent gas trapping.",
+     "location": "Non-Homogeneous Lung Disease: BPD, MAS and focal pneumonia"
+    },
+    {
+     "ref": "Plavka2006",
+     "quote": "High-frequency jet ventilation (HFJV) with high end-expiratory pressure (optimal lung volume strategy [OLVS]) may improve airway patency, lead to better gas distribution, improve gas exchange, and facilitate extubation.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "Increase sigh breath rate from 4 to 8 and increase conventional IT from 0.4 to 0.5 seconds to improve alveolar recruitment in the presence of heterogenous lung disease with patchy atelectasis",
+     "location": "II.C, Early BPD"
+    },
+    {
+     "ref": "IowaELBW",
+     "quote": "In older infants with severe cystic BPD with hyperexpanded lungs, increasing the Jet rate beyond 420 to 480/540/600 may result in air trapping because it decreases the expiratory time, so this population may not always benefit from the use of a higher Jet rate.",
+     "location": "Jet Rate, 8"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "- **PIE or Air Leaks**: Promote healing. Initiate early; use low Jet RR (240 bpm) for extended expiratory time; optimize PEEP for MAP; avoid sigh breaths.",
+   "verdict": "partly_concordant",
+   "summary": "A 1991 randomized trial found HFJV better than rapid-rate conventional ventilation for PIE (its jet ran at 400–450 cycles/min), and a narrative review, unit protocols and the manufacturer support the lowest effective jet rate and avoiding conventional breaths, but faster rates may be needed in less mature infants, PEEP advice diverges, and early initiation is not directly tested [Keszler1991; Tingay2026; IowaELBW; CAHS2026; BunnellPM; Bunnell204UM; Iowa2021].",
+   "note": "Current evidence suggests the lowest effective rate (for example 240 bpm) is the aim in PIE, though faster rates may be needed in less mature infants, and Iowa finds most ELBW infants with PIE improve at 300 bpm [Tingay2026; IowaELBW]. PEEP advice diverges: the manufacturer advises against lowering PEEP in most cases, a narrative review and a unit guideline prefer low-to-moderate PEEP (6–8 cmH2O), and Iowa lowers PIP and PEEP for severe PIE [Bunnell204UM; Tingay2026; CAHS2026; Iowa2021].",
+   "evidence": [
+    {
+     "ref": "Keszler1991",
+     "quote": "Therapy with HFJV resulted in improved ventilation at lower peak and mean airway pressures, as well as more rapid radiographic improvement of pulmonary interstitial emphysema, in comparison with rapid-rate CV.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Keszler1991",
+     "quote": "For this study the Life Pulse jet ventilator was initially set at 400 to 450 cycles/rain with an inspiratory time of 0.02 second.",
+     "location": "Methods ('rain' is OCR for 'min')"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "The minimum HFJV rates (for example 240 bpm) and PIP to support CO 2 clearance should be a priority.",
+     "location": "Section 'Pulmonary interstitial emphysema and airleak'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Faster HFJV rates maybe needed in less mature infants.",
+     "location": "Section 'Pulmonary interstitial emphysema and airleak'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Low to moderate PEEP values are preferable.",
+     "location": "Section 'Pulmonary interstitial emphysema and airleak'"
+    },
+    {
+     "ref": "IowaELBW",
+     "quote": "If PIE develops, decrease the Jet rate further and turn off the Sigh Breaths. Most infants improve on a rate of 300.",
+     "location": "Jet Rate, 1a"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "Choose an initial CV Rate of 0 breaths/min (i.e. CPAP mode), • Maintain alveolar inflation using a PEEP of 6-8 cmH2O depending upon the severity of the disease.",
+     "location": "Air leak"
+    },
+    {
+     "ref": "BunnellPM",
+     "quote": "Special Air Leak Considerations: 1. Minimize IMV by using HFJV and adequate CPAP .",
+     "location": "Special Air Leak Considerations"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "In most cases, DO NOT DECREASE PEEP. Overexpanded lungs are usually a result of gas trapping, not excessive PEEP.",
+     "location": "Chapter 4"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "4. Decrease MAP by decreasing delta P by decreasing both PIP and PEEP. Transiently tolerate increased FiO2 requirements (0.5 - 0.75) to heal severe PIE or recalcitrant pneumothoraces.",
+     "location": "II.B, Airleaks"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "- **MAS**: Promote airway clearance via sweeping exhalation. Use low RR; may consider increasing i-Time for term infants; consider sigh breaths.",
+   "verdict": "partly_concordant",
+   "summary": "A narrative review groups MAS with heterogenous diseases suited to a very low jet rate and, when needed, longer Ti, and a unit guideline describes secretion clearance in the HFJV expiratory flow, but that guideline avoids sigh breaths in MAS, the review limits conventional breaths to 1–2 bpm and also lists MAS where HFJV is unlikely to outperform HFOV, and no human MAS trial of HFJV settings was found [Tingay2026; CAHS2026].",
+   "note": "Current evidence suggests, from a narrative review and one unit guideline, that conventional breaths in MAS are avoided, or kept to 1–2 bpm with longer Ti when needed, and the guideline pairs a lower jet rate with higher PEEP (8–12 cmH2O) [CAHS2026; Tingay2026]. The same review lists MAS both among conditions suited to HFJV and among those where HFJV is unlikely to offer benefit over HFOV [Tingay2026].",
+   "evidence": [
+    {
+     "ref": "Tingay2026",
+     "quote": "Heterogenous lung conditions, such as evolving BPD, meconium aspiration syndrome and pneumonia are ideally suited to HFJV but few detailed reports exist.",
+     "location": "Section 'Heterogenous lung disease'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "Common to all conditions is the need to 1) encourage spontaneous breathing (for comfort and to support variable regional time constants), 2) use a very low HFJV rate to optimise expiratory time (ideally 240 bpm), 3) titrate PEEP to balance prominent pathophysiological processes and impact on work of breathing and 4) limit conventional inflations but when necessary use longer Ti (e.g., > 0.5 s) and rates of 1 – 2 bpm.",
+     "location": "Section 'Heterogenous lung disease'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "When the airway deadspace is increased, lung disease is heterogenous and/or there is increased resistance (R RS) or normal C RS, there is a linear relationship between Ti and V T such that longer Ti may be needed to facilitate gas exchange.",
+     "location": "Section 'Tidal volume'"
+    },
+    {
+     "ref": "Tingay2026",
+     "quote": "HFJV is unlikely to offer any benefit over HFOV in conditions of isolated homogenous atelectasis, such as severe RDS, neonatal acute respiratory distress syndrome and MAS.",
+     "location": "Section 'When not to use HFJV'"
+    },
+    {
+     "ref": "CAHS2026",
+     "quote": "Use lower HFJVrate (240-360 breaths/min) to avoid gas trapping. • Use higher PEEP (8-12 cmH2O) to splint airways and allow meconium/secretions to evacuate in the swirling HFJV expiratory flow. • Avoid using “sigh” breaths to prevent gas trapping.",
+     "location": "Non-Homogeneous Lung Disease: BPD, MAS and focal pneumonia"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "manual_text": "### Troubleshooting Use servo pressure trends and alarms to identify issues. | Issue | Possible Causes | Actions | | Low Servo Pressure (<1.5 psi) | Decreased lung compliance, ETT obstruction/kink, secretions, worsening disease | Suction ETT, check tube position, reassess (X-ray/ABG), decrease PIP if overventilating | | High Servo Pressure (>4.0 psi) | Improved compliance, air leak, tube malposition, disconnect | Check connections/ETT seal, increase PIP if underventilating, notify MD for potential ETT upsizing | | High PaCO₂ (Hypercapnia) | Inadequate ventilation, air trapping | Increase Jet PIP by 1–2 cmH₂O; if maxed, decrease RR or increase i-Time (caution); ensure adequate expiratory time | | Low PaCO₂ (Hypocapnia) | Overventilation | Decrease Jet PIP; increase RR if needed | | Hypoxemia (High FiO₂) | Atelectasis, low MAP | Increase PEEP by 1 cmH₂O; perform recruitment maneuver (if no air leaks); optimize position | | Alarms (High/Low Pressure) | Circuit disconnect, obstruction, patient agitation | Inspect circuit/patient box; reset ventilator; switch to backup SIMV+PS if persistent | | No Improvement/Failure | Wrong rate for pathophysiology, active air leaks | Reassess diagnosis; consider switch to HFOV; notify MD |",
+   "verdict": "discordant",
+   "summary": "Servo cause lists, raising jet PIP first for high PaCO2, PEEP-first management of hypoxemia and moving to conventional support when the jet is in doubt match manufacturer and Iowa documents, but for low PaCO2 these sources lower rather than raise the jet rate after lowering PIP, the manufacturer reads servo against a baseline and links falling servo to a lower delivered tidal volume that may need more PIP and rising servo to a chance to wean PIP, and tension pneumothorax and right mainstem intubation lower servo [BunnellPocket; Bunnell204UM; BunnellServo; Iowa2021; Wisconsin2022; Elgin2024].",
+   "note": "Current evidence suggests that after jet PIP is lowered for low PaCO2, manufacturer and Iowa-derived documents lower, not raise, the jet rate, since a higher rate increases minute ventilation [BunnellPocket; Iowa2021; Wisconsin2022]. The manufacturer links falling servo to a lower delivered tidal volume that may need more PIP and rising servo to a chance to wean PIP, and lists tension pneumothorax and right mainstem intubation as causes of falling servo [BunnellServo; Bunnell204UM].",
+   "evidence": [
+    {
+     "ref": "BunnellPocket",
+     "quote": "To Raise PaCO2 try the following in order: • Decrease HFJV PIP • Decrease HFJV Rate",
+     "location": "Hypocarbia flowchart"
+    },
+    {
+     "ref": "BunnellPocket",
+     "quote": "*Increasing HFJV Rate increases minute ventilation. However, if lungs are hyperinflated, decreasing HFJV rate may lower PaCO2 by increasing exhalation time.",
+     "location": "Hypercarbia flowchart"
+    },
+    {
+     "ref": "BunnellPocket",
+     "quote": "To Lower PaCO2 try the following in order: • Increase HFJV PIP • Increase HFJV I-time • Increase HFJV Rate*",
+     "location": "Hypercarbia flowchart"
+    },
+    {
+     "ref": "BunnellPocket",
+     "quote": "To Raise PaO2 try the following in order: • Increase CV PEEP",
+     "location": "Hypoxemia with underinflation or atelectasis flowchart"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "b. To avoid hypocarbia from excessive ventilation when at minimum delta P (PIP-PEEP), which is a PIP of 5-6 cm above the PEEP.",
+     "location": "I.A.4, uses of decreased frequencies"
+    },
+    {
+     "ref": "Iowa2021",
+     "quote": "If PaCO2 is still too low (< 35 mm Hg) on minimal PIP and minimal delta P (5 cm), and the infant is not ready for extubation, decrease frequency to 5 Hz (300 bpm) and then to 4 Hz (240 bpm) to decrease alveolar ventilation.",
+     "location": "III.B.2, Weaning: Ventilation"
+    },
+    {
+     "ref": "Wisconsin2022",
+     "quote": "Lower rates can also be used to decrease alveolar ventilation to avoid hypocarbia.",
+     "location": "Jet rate, 1a"
+    },
+    {
+     "ref": "Elgin2024",
+     "quote": "Conversely, HFJV rate may be decreased for persistent hypocarbia despite weaning the Jet PIP.",
+     "location": "Methods"
+    },
+    {
+     "ref": "BunnellServo",
+     "quote": "An elevated Servo may indicate improved compliance, or less resistance leading to an increase in delivered Vt and may be an opportunity to wean set PIP.",
+     "location": "Increased Servo"
+    },
+    {
+     "ref": "BunnellServo",
+     "quote": "Decreased Servo may indicate worsening compliance or increased resistance leading to a decrease in delivered Vt and may require an increase in set PIP.",
+     "location": "Decreased Servo"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "SERVO - Decreases may indicate • Worsening compliance and/or resistance • Patient needs suctioning • Tension pneumothorax • ET tube obstruction • Right mainstem intubation",
+     "location": "Chapter 3, servo sidebar"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "SERVO - Increases may indicate • Improved compliance and/or resistance • Moisture interference in the LifePort • Air leaks (pulmonary and/or tubing) • Disconnected or kinked tubes",
+     "location": "Chapter 3, servo sidebar"
+    },
+    {
+     "ref": "Bunnell204UM",
+     "quote": "WARNING: Place the LifePulse in Standby mode if there is any concern about the ventilator functionality or safety. Support the patient using the tandem conventional ventilator or other available ventilation options.",
+     "location": "Chapter 5, Alarms overview"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Tingay2026",
+   "role": "source",
+   "authors": "Tingay DG",
+   "title": "High-frequency jet ventilation",
+   "journal": "Pediatr Res",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1038/s41390-026-05560-w",
+   "pmid": "43003927",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/43003927/",
+    "https://api.crossref.org/works/10.1038/s41390-026-05560-w"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "RojasReyes2015",
+   "role": "source",
+   "authors": "Rojas-Reyes MX, Orrego-Rojas PA",
+   "title": "Rescue high-frequency jet ventilation versus conventional ventilation for severe pulmonary dysfunction in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2015",
+   "volume": "2015",
+   "issue": "10",
+   "pages": "CD000437",
+   "doi": "10.1002/14651858.CD000437.pub3",
+   "pmid": "26474355",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26474355/",
+    "https://api.crossref.org/works/10.1002/14651858.CD000437.pub3"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Ethawi2016",
+   "role": "source",
+   "authors": "Ethawi YH, Abou Mehrem A, Minski J, Ruth CA, Davis PG",
+   "title": "High frequency jet ventilation versus high frequency oscillatory ventilation for pulmonary dysfunction in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2016",
+   "volume": "2016",
+   "issue": "5",
+   "pages": "CD010548",
+   "doi": "10.1002/14651858.CD010548.pub2",
+   "pmid": "27149997",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27149997/",
+    "https://api.crossref.org/works/10.1002/14651858.CD010548.pub2"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Keszler1991",
+   "role": "source",
+   "authors": "Keszler M, Donn SM, Bucciarelli RL, et al.",
+   "title": "Multicenter controlled trial comparing high-frequency jet ventilation and conventional mechanical ventilation in newborn infants with pulmonary interstitial emphysema",
+   "journal": "J Pediatr",
+   "year": "1991",
+   "volume": "119",
+   "issue": "1 Pt 1",
+   "pages": "85-93",
+   "doi": "10.1016/s0022-3476(05)81046-7",
+   "pmid": "1906102",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/1906102/",
+    "https://api.crossref.org/works/10.1016/s0022-3476(05)81046-7"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Keszler1997",
+   "role": "source",
+   "authors": "Keszler M, Modanlou HD, Brudno DS, et al.",
+   "title": "Multicenter controlled clinical trial of high-frequency jet ventilation in preterm infants with uncomplicated respiratory distress syndrome",
+   "journal": "Pediatrics",
+   "year": "1997",
+   "volume": "100",
+   "issue": "4",
+   "pages": "593-599",
+   "doi": "10.1542/peds.100.4.593",
+   "pmid": "9310511",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/9310511/",
+    "https://api.crossref.org/works/10.1542/peds.100.4.593"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Plavka2006",
+   "role": "source",
+   "authors": "Plavka R, Dokoupilová M, Pazderová L, et al.",
+   "title": "High-frequency jet ventilation improves gas exchange in extremely immature infants with evolving chronic lung disease",
+   "journal": "Am J Perinatol",
+   "year": "2006",
+   "volume": "23",
+   "issue": "8",
+   "pages": "467-472",
+   "doi": "10.1055/s-2006-954821",
+   "pmid": "17094040",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17094040/",
+    "https://api.crossref.org/works/10.1055/s-2006-954821"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Elgin2022",
+   "role": "source",
+   "authors": "Elgin TG, Stanford AH, Klein JM",
+   "title": "First intention high-frequency jet ventilation for periviable infants",
+   "journal": "Curr Opin Pediatr",
+   "year": "2022",
+   "volume": "34",
+   "issue": "2",
+   "pages": "165-169",
+   "doi": "10.1097/MOP.0000000000001104",
+   "pmid": "35034079",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35034079/",
+    "https://api.crossref.org/works/10.1097/MOP.0000000000001104"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Rallis2024",
+   "role": "source",
+   "authors": "Rallis D, Ben-David D, Woo K, et al.",
+   "title": "Single center experience with first-intention high-frequency jet vs. volume-targeted ventilation in extremely preterm neonates",
+   "journal": "Front Pediatr",
+   "year": "2023",
+   "volume": "11",
+   "issue": "",
+   "pages": "1326668",
+   "doi": "10.3389/fped.2023.1326668",
+   "pmid": "38239592",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38239592/",
+    "https://api.crossref.org/works/10.3389/fped.2023.1326668"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Elgin2024",
+   "role": "source",
+   "authors": "Elgin TG, Berger JN, Kaluarachchi DC, et al.",
+   "title": "Outcomes of infants with birthweights less than 501 g compared to infants weighing 501-750 g at a center utilizing first intention high frequency jet ventilation",
+   "journal": "Front Pediatr",
+   "year": "2024",
+   "volume": "12",
+   "issue": "",
+   "pages": "1392079",
+   "doi": "10.3389/fped.2024.1392079",
+   "pmid": "39315359",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39315359/",
+    "https://api.crossref.org/works/10.3389/fped.2024.1392079"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "BunnellPM",
+   "role": "context",
+   "citation": "Bunnell Incorporated. Patient Management During HFJV (LifePulse High Frequency Jet Ventilator clinical guide). Salt Lake City, UT: Bunnell Inc; accessed 2026-11-15.",
+   "url": "https://bunl.com/wp-content/uploads/2022/05/Patient-Management-During-HFJV.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://bunl.com/wp-content/uploads/2022/05/Patient-Management-During-HFJV.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "BunnellITime",
+   "role": "context",
+   "citation": "Bunnell Incorporated. HFJV I-time and Rate (LifePulse clinical guidance). Salt Lake City, UT: Bunnell Inc; accessed 2026-11-15.",
+   "url": "https://bunl.com/wp-content/uploads/2022/05/HFJV-I-time-and-Rate.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://bunl.com/wp-content/uploads/2022/05/HFJV-I-time-and-Rate.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "BunnellServo",
+   "role": "context",
+   "citation": "Bunnell Incorporated. What is Servo? (LifePulse High Frequency Jet Ventilator clinical guide). Salt Lake City, UT: Bunnell Inc; accessed 2026-11-15.",
+   "url": "https://bunl.com/wp-content/uploads/2023/09/What-is-ServoFNLW.250.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://bunl.com/wp-content/uploads/2023/09/What-is-ServoFNLW.250.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Bunnell204UM",
+   "role": "context",
+   "citation": "Bunnell Incorporated. Bunnell LifePulse HFV User Manual (Model 204), Part # 03215-00.3. North Salt Lake, UT: Bunnell Inc; 2017. Accessed 2026-11-15.",
+   "url": "https://bunl.com/wp-content/uploads/2022/05/204_user_manual.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://bunl.com/wp-content/uploads/2022/05/204_user_manual.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "BunnellPocket",
+   "role": "context",
+   "citation": "Bunnell Incorporated. LifePulse High Frequency Jet Ventilator Pocket Guide, 03833-00.4. North Salt Lake, UT: Bunnell Inc; accessed 2026-11-15.",
+   "url": "https://bunl.com/wp-content/uploads/2025/03/Bunnell-LifePulse-HFJV-Pocket-Guide-03833-00.4.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://bunl.com/wp-content/uploads/2025/03/Bunnell-LifePulse-HFJV-Pocket-Guide-03833-00.4.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Iowa2021",
+   "role": "context",
+   "citation": "Klein JM. Bunnell Life Pulse HFJV 2021: Management Strategies with High Frequency Jet Ventilation. University of Iowa Stead Family Children's Hospital Neonatology Handbook; 2021. Accessed 2026-11-15.",
+   "url": "https://www.healthcare.uiowa.edu/marcom/uichildrens/neonatology-handbook/Jet-Ventilation-Guidelines-2021.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.healthcare.uiowa.edu/marcom/uichildrens/neonatology-handbook/Jet-Ventilation-Guidelines-2021.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "IowaELBW",
+   "role": "context",
+   "citation": "Kern S, Klein J, George T. Iowa Approach to First Intention High Frequency Jet Ventilation Management for Extremely Low Birth Weight Infants (<1000 grams or <27 weeks gestation). University of Iowa Neonatology Handbook; updated 2020-12-07. Accessed 2026-11-15.",
+   "url": "https://www.healthcare.uiowa.edu/marcom/uichildrens/neonatology-handbook/High-Frequency-Jet-Ventilation-in-ELBW-infants-Iowa-Approach.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.healthcare.uiowa.edu/marcom/uichildrens/neonatology-handbook/High-Frequency-Jet-Ventilation-in-ELBW-infants-Iowa-Approach.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Wisconsin2022",
+   "role": "context",
+   "citation": "University of Wisconsin NICU. High Frequency Jet Ventilation Guideline, revised 3/7/2022. Madison, WI: UW Department of Pediatrics; 2022. Accessed 2026-11-15.",
+   "url": "https://nicu.pediatrics.wisc.edu/wp-content/uploads/sites/11/2022/04/High-Frequency-Jet-Ventilation-Guideline-Revised-3.7.22.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://nicu.pediatrics.wisc.edu/wp-content/uploads/sites/11/2022/04/High-Frequency-Jet-Ventilation-Guideline-Revised-3.7.22.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "CAHS2026",
+   "role": "context",
+   "citation": "Child and Adolescent Health Service (Western Australia), Neonatology Coordinating Group. Ventilation: High Frequency Jet Ventilation (HFJV). Neonatal guideline; last reviewed October 2026. Accessed 2026-11-15.",
+   "url": "https://cahs.health.wa.gov.au/-/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Ventilation-High-Frequency-Jet-Ventilation.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://cahs.health.wa.gov.au/-/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Ventilation-High-Frequency-Jet-Ventilation.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "NCCC2023",
+   "role": "source",
+   "citation": "Newborn Critical Care Center (NCCC). Clinical Guidelines: High Frequency Ventilation. Reviewed December 2023. Hosted by the Collaborative for Maternal & Infant Health (mombaby.org, North Carolina). Accessed 2026-11-15.",
+   "url": "https://www.mombaby.org/wp-content/uploads/2020/01/High-Frequency-Ventilation-Guidelines-2023.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.mombaby.org/wp-content/uploads/2020/01/High-Frequency-Ventilation-Guidelines-2023.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Bhuta2000",
+   "role": "source",
+   "authors": "Bhuta T, Henderson-Smart DJ",
+   "title": "Elective high frequency jet ventilation versus conventional ventilation for respiratory distress syndrome in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2000",
+   "volume": "1998",
+   "issue": "2",
+   "pages": "CD000328",
+   "doi": "10.1002/14651858.CD000328",
+   "pmid": "10796194",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/10796194/",
+    "https://api.crossref.org/works/10.1002/14651858.CD000328"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Wiswell1996",
+   "role": "source",
+   "authors": "Wiswell TE, Graziani LJ, Kornhauser MS, et al.",
+   "title": "High-Frequency Jet Ventilation in the Early Management of Respiratory Distress Syndrome Is Associated With a Greater Risk for Adverse Outcomes",
+   "journal": "Pediatrics",
+   "year": "1996",
+   "volume": "98",
+   "issue": "6",
+   "pages": "1035-1043",
+   "doi": "10.1542/peds.98.6.1035",
+   "pmid": null,
+   "verified_against": [
+    "https://api.crossref.org/works/10.1542/peds.98.6.1035"
+   ],
+   "verified_date": "2026-11-15"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-15",
+  "quotes_checked": 403,
+  "references_verified": 21,
+  "known_limitations": [
+   "No society guideline covers neonatal HFJV settings; setting-level evidence is a narrative review (Tingay2026, whose author declares Bunnell ventilator donations), manufacturer documents (commercial interest) and unit protocols. Iowa2021 and Wisconsin2022 share text and are not independent.",
+   "Bhuta2000 (Cochrane CD000328) could be read only as its abstract; the current version (edited 2010, no change to conclusions) no longer carries the older PubMed abstract's 'cannot be recommended' sentence, and its search ends in 2002. Cochrane cites it as 1998, Issue 2; the stored citation follows PubMed.",
+   "Wiswell1996's DOI was taken from CrossRef because PubMed lists none (PMID 8951251, recorded in abstracts.md). RojasReyes2015, Ethawi2016, Keszler1997, Plavka2006 and Elgin2022 are quoted from abstracts only; Miller2021 and Richards2024 were not retrievable.",
+   "c19 rates the whole troubleshooting table as one claim; the discordant verdict rests on the low-PaCO2 row and the servo actions, while most other rows match.",
+   "Tingay2026 text was extracted from the PDF with pypdf and Keszler1991 is an OCR copy; extraction spacing and line-break hyphens were normalized, as noted in the location fields. The refs.json entry WomansNCCC2023 named the wrong institution and is not cited; NCCC2023 replaces it."
+  ]
+ }
+}

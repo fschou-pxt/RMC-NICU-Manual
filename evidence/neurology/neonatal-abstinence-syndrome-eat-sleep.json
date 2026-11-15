@@ -1,0 +1,1445 @@
+{
+ "chapter": "neurology",
+ "section": "Neonatal Abstinence Syndrome - Eat, Sleep, Console",
+ "anchor": "neurology.html#sec-nas-esc",
+ "source": {
+  "file": "site/src/content/docs/neurology.mdx",
+  "lines": "6-204",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-15",
+ "generated_with": "claude-opus-5-5 (Researcher, Comparer, Reviewer)",
+ "triage": {
+  "clinical": 38,
+  "operational": 2,
+  "definition": 0,
+  "context": 8
+ },
+ "scope": {
+  "population": "Infants born at ≥35 weeks' gestation with maternal opioid exposure in the month before birth (prescribed, MOUD or illicit opioids), at risk of or with neonatal opioid withdrawal syndrome, cared for under the ESC inpatient protocol (mother-baby/pediatrics and NICU); 'all infants with recent opioid exposure' (line 28) is read as this same group. ESC trial evidence covers infants ≥36 weeks; the regional ESC guideline covers ≥34 weeks.",
+  "topic": "Eat, Sleep, Console assessment and management of neonatal opioid withdrawal: eligibility and infant toxicology, non-pharmacologic care and breastfeeding, ESC scoring criteria and escalation, opioid (morphine, methadone) and adjunct clonidine/phenobarbital treatment, observation and discharge criteria, and follow-up",
+  "basis": "Chapter \"Neurology\"; heading \"Eat Sleep Console (ESC) Inpatient Protocol for Neonatal Abstinence Syndrome (NAS) - SCAL Regional Guidance\" and subheading \"Patient Eligibility\": \"Infants born at ≥35 weeks with maternal opioid exposure in the month prior to birth\" (line 19)",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "#### Patient Eligibility\nInfants born at ≥35 weeks with maternal opioid exposure in the month prior to birth, including but not limited to:\n- Morphine\n- Methadone\n- Buprenorphine (Subutex or Suboxone)\n- Heroin\n- Fentanyl\n- Prescription pain-control opioids including Tramadol",
+   "verdict": "concordant",
+   "summary": "A regional ESC consensus guideline applies ESC to infants ≥34 weeks who have or are suspected to have neonatal opioid withdrawal syndrome [NCNC2023], and the ESC trials enrolled infants born at ≥36 weeks with antenatal opioid exposure [Young2023; Devlin2026], so infants born at 35 weeks are covered by the guideline but not by the trial evidence; prescribed and illicit opioids are both within the scope of national recommendations [AAPIHS2019], and no source defines a one-month exposure window.",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Inclusion criteria: Infants ≥34 weeks gestational age who have or are suspected to have Neonatal Opioid Withdrawal Syndrome.",
+     "location": "Consensus Clinical Guidelines, scope, p.2"
+    },
+    {
+     "ref": "Young2023",
+     "quote": "who had been born at 36 weeks’ gestation or more, who had been born at or transferred to a trial site within 60 hours after birth, who had evidence of antenatal opioid exposure, and who were being treated for opioid withdrawal.",
+     "location": "Methods, Trial population"
+    },
+    {
+     "ref": "Devlin2026",
+     "quote": "Infants with NOWS with a gestational age at birth of at least 36 weeks and at risk for pharmacologic treatment were enrolled",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "prescription narcotics and illicit opioids",
+     "location": "Background, p.2"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "**Note:** All infants with recent opioid exposure should have a urine toxicology screen performed.",
+   "verdict": "practice_varies",
+   "summary": "A 2019 AAP workgroup report recommends toxicology testing of meconium, urine and/or umbilical cord tissue at delivery for infants at risk for NOWS, without treating on a screen alone [AAPIHS2019], whereas a 2023 regional consensus guideline calls infant toxicology controversial, advises obtaining it only if it will affect management, and advises against universal standing orders [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Infants at risk for NOWS should have toxicology testing on meconium, urine, and/or umbilical cord tissue at time of delivery.",
+     "location": "Care of Infants with NOWS, p.9"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "avoid treating based on a toxicology screen alone.",
+     "location": "Identification of Infants at Risk, p.9"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Obtaining toxicology on a newborn is controversial. There should be thoughtful consideration of what indications are present and toxicology should only be obtained if it will affect the medical management of the infant.",
+     "location": "Section 2, Neonatal Toxicology Testing Considerations, p.5"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Universal standing orders for urine toxicology should be avoided",
+     "location": "Section 2, p.5"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "**THE FIRST AND MOST IMPORTANT STEP OF NON-PHARMACOLOGIC CARE IS CAREGIVER EMPOWERMENT.**\nCaregivers should be encouraged to be champions for their child’s NAS care. Caregivers/family are the best treatment for the NAS patient. Nurses should review the caregivers’ role in supporting **Eat, Sleep, and Console** by:\n- Skin-to-skin contact\n- Swaddling/holding\n- Maintaining a low-stimulation environment\n- Responding early to feeding cues",
+   "verdict": "concordant",
+   "summary": "The ESC approach tested in a cluster randomized trial uses non-pharmacologic care (low-stimulation environment, skin-to-skin contact, clustered care, breastfeeding) as first-line treatment together with empowerment of families and caregivers [Young2023], a regional guideline calls non-pharmacologic therapy the mainstay of initial treatment [NCNC2023], and a Cochrane review notes that evidence for specific non-pharmacologic practices is insufficient [Pahl2020].",
+   "evidence": [
+    {
+     "ref": "Young2023",
+     "quote": "along with the use of nonpharmacologic interventions (e.g., low-stimulation environment, skin-to-skin contact, clustered care, and breast-feeding) as the first line of treatment and empowerment of families and caregivers in the care of their infants.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Non-Pharmacologic Therapies - the mainstay of initial NOWS treatment",
+     "location": "Section 3, p.8"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Continuous parental presence is optimal",
+     "location": "Section 3, Non-Pharmacologic Therapies, p.8"
+    },
+    {
+     "ref": "Grossman2017",
+     "quote": "Key interventions included standardization of nonpharmacologic care coupled with an empowering message to parents",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Pahl2020",
+     "quote": "Although caregivers are encouraged by experts to optimize non-pharmacological care for opioid withdrawal in newborns prior to initiating pharmacological care, we do not have sufficient evidence to inform specific clinical practices.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Caregivers should identify additional support if needed. For mothers compliant with a drug treatment program and no history of illicit drugs, breastfeeding is strongly recommended.\n**Key Point:** Active maternal participation, especially breastfeeding (for compliant mothers), is the best non-pharmacologic care.",
+   "verdict": "partly_concordant",
+   "summary": "The Academy of Breastfeeding Medicine recommends breastfeeding for mothers who stop nonprescribed substance use by the time of delivery, with individualized plans [Harris2023], and a regional guideline lists active heroin or illegal opioid use as the contraindication and stable methadone or buprenorphine in an established program as no contraindication [NCNC2023]; neither requires the absence of any history of illicit drug use, ESC care was associated with more breastfeeding in a trial secondary analysis [Merhar2024], and no source ranks breastfeeding as the best non-pharmacologic care.",
+   "note": "Current evidence suggests breastfeeding is recommended for mothers who have stopped nonprescribed substance use by delivery [Harris2023]. A regional guideline treats only active heroin or illegal opioid use as a contraindication and finds no contraindication with stable methadone or buprenorphine in an established treatment program [NCNC2023]. Neither source makes a past history of illicit drug use a reason to withhold breastfeeding [Harris2023; NCNC2023].",
+   "evidence": [
+    {
+     "ref": "Harris2023",
+     "quote": "In general, breastfeeding is recommended among mothers who stop nonprescribed substance use by the time of delivery, and they should continue to receive ongoing postpartum care, such as lactation support and SUD treatment.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Harris2023",
+     "quote": "For specific breastfeeding recommendations, given the complexity of breastfeeding in mothers with SUD, individualized care plans should be created in partnership with the patient and multidisciplinary team with appropriate clinical support and follow-up.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Contraindications to breastfeeding: birth parent actively using heroin / illegal opioids",
+     "location": "Section 5, Opioids, p.18"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "birth parent on stable methadone/buprenorphine dosing + established treatment program, regardless of methadone dose",
+     "location": "Section 5, Opioids, No contraindication IF, p.18"
+    },
+    {
+     "ref": "Merhar2024",
+     "quote": "In this study, infants cared for with ESC were more likely to initiate and continue breastfeeding and had no difference in percentage weight loss.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "##### Low-Stimulation Environment (Starting at Birth)\n- Parental/Caregiver presence\n- Cluster cares\n- Uninterrupted sleep\n- Dim lights\n- Limit background noise (e.g., TV, phone)\n- Limit visitors\n- Swaddling to lessen stimulation and promote sustained sleep\n- Early response to infant signals before agitation amplifies\n- Kangaroo care and pacifiers to calm infants\n- Teach appropriate positioning and comforting techniques (swaying, rocking)",
+   "verdict": "concordant",
+   "summary": "A regional ESC guideline lists dim lights, reduced noise, swaddling, holding, rocking, skin-to-skin contact, minimal handling, clustered care and pacifier use as non-pharmacologic interventions [NCNC2023], the ESC-NOW protocol includes caregiver involvement, low light, minimal noise, clustered care, swaddling and skin-to-skin care [Young2022], and a Cochrane review found no difference in pharmacological treatment from modifying environmental stimulation (low-certainty evidence) [Pahl2020]; limiting visitors is not named in the retrieved sources.",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Decrease environmental stimuli (dim lights, reduce noise levels). Partially cover bassinet or incubator. Swaddle and hold infant firmly and close to body. Gentle rocking, talking, singing, humming.",
+     "location": "Table 1, Excessive or high-pitched crying, p.9"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Decrease environmental stimuli (dim lights, reduce noise levels). Swaddle infant. Minimize handling. Encourage skin-to-skin contact with parent. May use rocker bed or swing if available.",
+     "location": "Table 1, Sleeplessness, p.9"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Prepare everything for infant care prior to disturbing infant to minimize handling. Cluster care.",
+     "location": "Table 1, Myoclonic jerks, tremors, p.9"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Consult with parent about use of pacifier for non- nutritive sucking to provide comfort.",
+     "location": "Table 1, Excessive sucking, p.9"
+    },
+    {
+     "ref": "Young2022",
+     "quote": "Non-pharmacologic care can include: primary caregiver(s) involvement (rooming-in if possible), promoting breastfeeding (for eligible infants based on the institution’s established breastfeeding guideline), encouraging on-demand feeding, enhancement of low light and minimal noise exposure, supporting clustered care (doing assessments, vitals, and all other care around feeding, to promote sleep), swaddling, and skin-to-skin care by primary caregiver(s) or holding by family/staff volunteers.",
+     "location": "Methods, Intervention"
+    },
+    {
+     "ref": "Pahl2020",
+     "quote": "There was no evidence of a difference in use of pharmacological treatment in three studies of modifying environmental stimulation (typical risk ratio [RR) 1.00, 95% CI 0.86 to 1.16; 92 infants; low-certainty evidence)",
+     "location": "Abstract, Main results"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "- Prevent diaper dermatitis with petrolatum-based ointments or zinc oxide barriers at every diaper change",
+   "verdict": "partly_concordant",
+   "summary": "A regional ESC guideline lists barrier creams with frequent diaper changes as the intervention for loose stools or diarrhea and barrier creams on affected areas for excoriation [NCNC2023]; no retrieved source addresses routine preventive use at every diaper change for all infants or compares petrolatum with zinc oxide products.",
+   "note": "Current evidence suggests that, in a regional ESC guideline, barrier creams are used in response to loose stools or diarrhea, with frequent diaper changes, and on affected areas when excoriation is present [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Frequent diaper changes using barrier creams. Occasional skin exposure to allow buttocks to dry.",
+     "location": "Table 1, Loose stools / diarrhea, p.9"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Apply barrier creams to affected areas.",
+     "location": "Table 1, Excoriation, p.9"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "- Frequent small-volume feeds for adequate growth (special feeding plan if weight gain is inadequate)",
+   "verdict": "concordant",
+   "summary": "A regional ESC guideline recommends on-demand, frequent small feeds with daily weights and hydration checks for poor feeding [NCNC2023], a fentanyl-exposure QI cohort describes early hypercaloric or nasogastric feeds for poor feeding or weight loss >10% [Lin2025], and a Cochrane review rates trial evidence on feeding practices as very low certainty [Pahl2020].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Frequent small feeds with rest between sucking. Weigh and assess hydration daily.",
+     "location": "Table 1, Poor feeding, p.9"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Feed on demand but avoid over-feeding in response to frequent crying.",
+     "location": "Table 1, Poor feeding, p.9"
+    },
+    {
+     "ref": "Lin2025",
+     "quote": "Although not protocolized, early institution of hypercaloric and nasogastric tube (NGT) feeds was recommended when poor feeding or significant weight loss (>10%) was noted.",
+     "location": "Methods, Interventions"
+    },
+    {
+     "ref": "Pahl2020",
+     "quote": "one study of feeding practices (RR 0.92, 95% CI 0.63 to 1.33; 49 infants; very low-certainty evidence)",
+     "location": "Abstract, Main results"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "- Consider partially hydrolyzed low-lactose formula for severe diarrhea",
+   "verdict": "insufficient",
+   "summary": "A systematic review found no benefit of low-lactose formula over standard formula for length of stay, need for or duration of pharmacological therapy, or growth in infants with NAS (low-certainty evidence) [Alsaleem2021], but it does not report diarrhea, and no retrieved source tests partially hydrolyzed low-lactose formula for severe diarrhea.",
+   "evidence": [
+    {
+     "ref": "Alsaleem2021",
+     "quote": "The studies found no benefit to feeding LLF to infants with NAS regarding short-term outcomes (length of stay, duration, and need for pharmacological therapy and growth). Certainty in the evidence is low.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "- Promote rooming-in while assessing NAS severity",
+   "verdict": "concordant",
+   "summary": "A meta-analysis found that opioid-exposed newborns rooming-in with family were less likely to receive pharmacotherapy and had shorter stays than those cared for in NICUs, without more readmissions or in-hospital adverse events [MacMillan2018], and rooming-in is strongly encouraged in a regional ESC guideline [NCNC2023] and endorsed in the AAP workgroup report [AAPIHS2019].",
+   "evidence": [
+    {
+     "ref": "MacMillan2018",
+     "quote": "Opioid-exposed newborns rooming-in with mother or other family members appear to be significantly less likely to be treated with pharmacotherapy and have substantial reductions in LOS compared with those cared for in NICUs. Rooming-in should be recommended as a preferred inpatient care model for NAS.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "MacMillan2018",
+     "quote": "Rooming-in was not associated with higher rates of readmission or in-hospital adverse events.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Rooming-in is strongly encouraged in order to maximize non-pharmacologic interventions and encourage informed parental participation in scoring",
+     "location": "Section 3, Overview, p.7"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Rooming-in practices have shown reductions in infants requiring opioid replacement therapy and shorter duration of hospitalizations.",
+     "location": "p.15"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "- Transfer to NICU/private pediatric room if pharmacologic treatment is needed",
+   "verdict": "concordant",
+   "summary": "A regional ESC guideline requires cardiorespiratory and pulse-oximetry monitoring once pharmacotherapy starts, with transfer to a nursery, ICN/NICU or other unit where monitoring is possible, while allowing monitoring after PRN doses in the birth parent's room if the room and staffing are adequate [NCNC2023]; the AAP workgroup report requires cardiorespiratory monitoring for all infants started on morphine [AAPIHS2019].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Once pharmacotherapy is initiated, infant should have cardiorespiratory and pulse oximetry monitoring ● If needed, transfer to unit where monitoring is possible- nursery, ICN/NICU or other unit depending on institution",
+     "location": "Section 3, Overview, p.7"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Monitoring can be done in the birth parents’ room if the room is appropriately equipped and there is appropriate nurse staffing and training. If not, transfer to unit/facility that can provide appropriate monitoring",
+     "location": "Section 3, Morphine, Monitoring, p.10"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Cardio-respiratory monitoring is required for all infants started on morphine.",
+     "location": "p.15"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "**Start:** 6-8 hours of age  ",
+   "verdict": "partly_concordant",
+   "summary": "The ESC-NOW protocol starts ESC Care Tool assessment by approximately 4 to 6 hours of life when NOWS risk is known [Young2022], the AAP workgroup report starts NOWS monitoring at delivery [AAPIHS2019], and a regional guideline evaluates E-S-C symptoms continuously [NCNC2023].",
+   "note": "Current evidence suggests ESC assessment begins by about 4 to 6 hours of life when the risk of withdrawal is known [Young2022], and that monitoring for withdrawal starts at delivery [AAPIHS2019].",
+   "evidence": [
+    {
+     "ref": "Young2022",
+     "quote": "The clinical team, in collaboration with the primary caregiver(s), will use the ESC Care Tool to assess the infant with respect to the ESC items (eating, sleeping and consoling) by approximately 4 to 6 hours of life (if risk for NOWS is known) or upon identification of the need for NOWS management.",
+     "location": "Methods, Intervention"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Monitoring for NOWS should start at the time of delivery.",
+     "location": "Care of Infants with NOWS, p.9"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Infant should be evaluated continuously for E-S-C symptoms",
+     "location": "Section 3, Scoring frequency, p.7"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "**Frequency:** Score every 3-4 hours AFTER feeding, preferably while held",
+   "verdict": "concordant",
+   "summary": "A regional ESC guideline documents scores every 3-4 hours [NCNC2023] and the ESC-NOW protocol performs ESC Care Tool assessments every 2 to 4 hours after feedings [Young2022]; no retrieved source addresses scoring while the infant is held.",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Score is documented Q3-4 hrs",
+     "location": "Section 3, Scoring frequency, p.7"
+    },
+    {
+     "ref": "Young2022",
+     "quote": "The clinical team will perform ESC Care Tool assessments every 2 to 4 hours after feedings, clustering other infant and maternal care (i.e., vital signs) at the same time.",
+     "location": "Methods, Intervention"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "##### Observation Periods Before Discharge\nBased on maternal substance exposure:\n- **Pain Control Opioids Alone (e.g., Norco, no co-exposures):** 2-3 days\n- **Heroin or Fentanyl:** 3 days\n- **Buprenorphine or Methadone:** 3-5 days\n- **Opioids + Co-Exposures (SSRI, amphetamines, cocaine, smoking/vaping, benzodiazepines):** 3-5 days",
+   "verdict": "partly_concordant",
+   "summary": "The AAP workgroup report recommends observing infants exposed to short-acting opioids for a minimum of 72 hours and those exposed to methadone or buprenorphine for a minimum of 5 days [AAPIHS2019], a regional ESC guideline gives a minimum of 3-5 days depending on substance half-life [NCNC2023], and prenatal serotonin reuptake inhibitor exposure with MOUD was associated with more pharmacologic treatment and longer stays [Bakhireva2022]; no retrieved guideline gives a 2-day minimum after prescribed short-acting opioids.",
+   "note": "Current evidence suggests a minimum observation of 72 hours after short-acting opioid exposure and at least 5 days after methadone or buprenorphine exposure [AAPIHS2019]. A regional guideline uses a minimum of 3-5 days depending on the substance's half-life [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Infants exposed to short- acting opioids should be observed in the hospital for a minimum of 72 hours, ideally with parents to allow for increased non-pharmacological care and parental education.",
+     "location": "Care of Infants with NOWS, p.9"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "observed for a minimum of 5 days by parents or caregivers. Withdrawal from long-acting opioids can begin up to 2 weeks after delivery",
+     "location": "p.10 (sentence begins on p.9: \"Infants exposed to longer-acting opioids, including methadone and buprenorphine, should be\")"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Minimum neonatal observation: 3-5 days without symptoms / scores suggesting potential need for pharmacologic treatment depending on substance half life",
+     "location": "Section 3, Overview, p.7"
+    },
+    {
+     "ref": "Bakhireva2022",
+     "quote": "Infants in the MOUD + SRI group were more likely to receive pharmacologic treatment for NOWS (OR = 3.58; 95% CI: 1.31; 9.76) and had a longer hospitalization (median: 11 vs. 6 days; HR = 0.54; 95% CI: 0.33; 0.89) compared to the MOUD group.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "##### Discharge Breastfeeding Guidance\n- **Methadone or Buprenorphine:** Continue breastfeeding\n- **Pain Control Opioids (Taper Plan):** Continue breastfeeding\n- **Pain Control Opioids (No Taper Plan):** Wean off breast milk at 1 month",
+   "verdict": "partly_concordant",
+   "summary": "A regional guideline finds no contraindication to breastfeeding with stable methadone or buprenorphine in an established program or with physician-prescribed opioids at a stable dose and periodicity, and advises educating the birth parent about infant withdrawal if breastfeeding stops suddenly [NCNC2023]; ESC care was associated with a higher proportion of breastfed infants [Merhar2024], and no retrieved source supports weaning off breast milk at 1 month for mothers on prescribed opioids without a taper plan.",
+   "note": "Current evidence suggests breastfeeding can continue with stable methadone or buprenorphine treatment and with physician-prescribed opioids at a stable dose and periodicity [NCNC2023]. The same guideline warns of infant withdrawal if breastfeeding stops suddenly and sets no weaning age [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "birth parent on stable methadone/buprenorphine dosing + established treatment program, regardless of methadone dose",
+     "location": "Section 5, Opioids, No contraindication IF, p.18"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "opioid use is prescribed by physician at a stable, dose and periodicity (if dose and periodicity are variable, consult with pharmacist",
+     "location": "Section 5, Opioids, No contraindication IF, p.18 (parenthesis unclosed in source)"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "educate birth parent re: risk of infant withdrawal if sudden cessation of breastfeeding",
+     "location": "Section 5, Opioids, p.18"
+    },
+    {
+     "ref": "Merhar2024",
+     "quote": "The proportion of breastfed infants was higher in the ESC group (52.7% vs 41.7%; absolute difference, 11%; 95% CI, 1.0-20.9).",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "**Important:** Use ESC scoring only—do NOT use Finnegan scoring for NICU admission or opioid treatment decisions.",
+   "verdict": "concordant",
+   "summary": "In a cluster randomized trial of infants ≥36 weeks, the ESC care approach reduced opioid treatment (19.5% vs 52.0%) and time to medical readiness for discharge compared with usual (Finnegan-based) care without increasing specified adverse outcomes, with long-term safety still to be established [Young2023], and a regional guideline recommends a functional scoring system such as Eat-Sleep-Console [NCNC2023]; trial evidence does not cover infants born at 35 weeks.",
+   "evidence": [
+    {
+     "ref": "Young2023",
+     "quote": "As compared with usual care, use of the Eat, Sleep, Console care approach significantly decreased the number of days until infants with neonatal opioid withdrawal syndrome were medically ready for discharge, without increasing specified adverse outcomes.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Young2023",
+     "quote": "The proportion of infants who received opioid treatment was 52.0% in the usual-care group and 19.5% in the Eat, Sleep, Console group (absolute difference, 32.5 percentage points; relative risk, 0.38; 95% CI, 0.30 to 0.47).",
+     "location": "Results"
+    },
+    {
+     "ref": "Young2023",
+     "quote": "Long-term follow-up is critical to further inform the safety of this approach.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "New studies have shown assessment of function vs symptoms can help decrease the need for pharmacotherapy and shorten length of hospital stay. We recommend the use of a functional scoring system like Eat-Sleep-Console.",
+     "location": "Section 3, Scoring / Evaluation Tools, p.7"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "Score only after ruling out other causes (e.g., prematurity, tongue-tie, post-circumcision).",
+   "verdict": "partly_concordant",
+   "summary": "In the ESC-NOW protocol a difficulty whose cause is unclear is recorded as \"Yes\" while non-pharmacologic care is optimized, and a caregiver huddle then decides whether it is due to NOWS [Young2022]; a regional guideline advises evaluating a newborn with otherwise unexplained withdrawal-like symptoms for hypoglycemia, electrolyte abnormalities, sepsis and neurologic problems before infant toxicology testing [NCNC2023].",
+   "note": "Current evidence suggests that, in the tested ESC protocol, an eating, sleeping or consoling difficulty of unclear cause is still scored \"Yes\" and monitored, and a parent/caregiver huddle then decides whether it is due to withdrawal [Young2022].",
+   "evidence": [
+    {
+     "ref": "Young2022",
+     "quote": "If it is unclear if the infant’s difficulties with eating, sleeping, or consoling are due to NOWS, the care team will indicate a \"Yes\" on the ESC Care Tool and will continue to monitor the infant closely while optimizing all non-pharmacologic care interventions.",
+     "location": "Methods, Intervention"
+    },
+    {
+     "ref": "Young2022",
+     "quote": "the primary caregiver(s) and clinical team will conduct a “Parent/Caregiver huddle” to determine: 1) if the \"Yes\" is due to NOWS and 2) which non-pharmacologic care interventions the care team can optimize further.",
+     "location": "Methods, Intervention"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "The newborn should be evaluated for hypoglycemia, electrolyte abnormalities, sepsis and/or any underlying neurologic issues",
+     "location": "Section 2, Neonatal Toxicology Testing Considerations, Newborn testing criteria, p.6"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "###### *Eat*\n- **Breastfeeding:**\n  - Day 1 (0-23 hours): Coordinate feeding within 10 minutes\n  - Day 2+ (24+ hours): Sustained latch for 10 minutes\n- **Bottle Feeding:**\n  - Day 1 (0-23 hours): ≥10 ml\n  - Day 2 (24-47 hours): ≥15 ml\n  - Day 3+ (48+ hours): ≥30 ml",
+   "verdict": "partly_concordant",
+   "summary": "The ESC approach defines eating well as breastfeeding well for 10 minutes or taking 10 mL (or an age-appropriate volume) within 10 minutes of hunger [Young2022], and a regional guideline defines it as sustained latch >10 minutes or 2-10 mL at 0-24 hours, 5-15 mL at 24-48 hours, 15-30 mL at 48-72 hours and 30-60 mL at 72-96 hours, correlated with gestational age and hour of life [NCNC2023]; the manual's bottle minimums (10, 15 and 30 mL) equal the upper ends of the first three ranges.",
+   "note": "Current evidence suggests eating well means breastfeeding well for 10 minutes or taking 10 mL or an age-appropriate volume [Young2022]. A regional guideline gives age-appropriate volumes as ranges: 2-10 mL at 0-24 hours, 5-15 mL at 24-48 hours, 15-30 mL at 48-72 hours and 30-60 mL at 72-96 hours [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "Young2022",
+     "quote": "If an infant is able to feed effectively within 10 minutes of showing hunger (breast-feed well x 10 minutes or take 10 mL [or age-appropriate volume] by alternative feeding method), to sleep undisturbed for 1 hour or longer, and is able to be consoled within 10 minutes, pharmacologic treatment is not initiated or escalated.",
+     "location": "Background"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Eating well refers to a baby's ability to breastfeed with sustained latch >10min or eats age-appropriate volume per feed: * ▪ 0-24 hours = 2-10ml ▪ 24-48 hours = 5-15ml ▪ 48-72 hours = 15-30ml ▪ 72-96 hours = 30-60ml",
+     "location": "Section 3, Eat-Sleep-Console Metric, p.7"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "* age-appropriate ability to “eat” should be correlated with gestational age and hour of life -may include gavage feeding or other methods of feeding",
+     "location": "Section 3, p.7"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "**Note:** Offer a bottle if feeding cues persist after breastfeeding to avoid hunger-related agitation.",
+   "verdict": "insufficient",
+   "summary": "ESC eating assessment accepts alternative feeding methods [Young2022; NCNC2023], but no retrieved source tests offering a bottle after breastfeeding to prevent hunger-related agitation.",
+   "evidence": [
+    {
+     "ref": "Young2022",
+     "quote": "breast-feed well x 10 minutes or take 10 mL [or age-appropriate volume] by alternative feeding method",
+     "location": "Background"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "may include gavage feeding or other methods of feeding",
+     "location": "Section 3, p.7"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "manual_text": "###### *Sleep*\n- Sleeps ≥1 hour during the 3-4 hour period preceding assessment",
+   "verdict": "concordant",
+   "summary": "The ESC approach uses sleeping undisturbed for 1 hour or longer as the sleep criterion [Young2022], and a regional guideline uses sleep >1 hour [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "Young2022",
+     "quote": "to sleep undisturbed for 1 hour or longer",
+     "location": "Background"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "If infant is able to eat well, sleep >1 hour, and console within 10 minutes, the infant is considered “well-managed”",
+     "location": "Section 3, Eat-Sleep-Console Metric, p.7"
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "manual_text": "###### *Console*\n- Soothes within 10 minutes on own or with caregiver interventions\n- Do not score as “not consoling” due to NAS until 10 minutes of consoling attempts have been made",
+   "verdict": "concordant",
+   "summary": "The ESC approach [Young2022] and a regional ESC guideline [NCNC2023] both use consoling within 10 minutes as the console criterion.",
+   "evidence": [
+    {
+     "ref": "Young2022",
+     "quote": "and is able to be consoled within 10 minutes",
+     "location": "Background"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "console within 10 minutes",
+     "location": "Section 3, Eat-Sleep-Console Metric, p.7"
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "manual_text": "##### Escalation Steps\nIf unable to eat, sleep, OR console: 1\\. Notify physician 2\\. Team huddle (caregiver/parent, RN, physician) to optimize non-pharmacologic measures 3\\. If still unable, discuss NICU/Pediatrics transfer for pharmacologic intervention",
+   "verdict": "concordant",
+   "summary": "A regional ESC guideline requires maximizing non-pharmacologic support and a team huddle of bedside nurse, MD and primary caregiver before starting pharmacotherapy [NCNC2023]; the ESC-NOW protocol uses a parent/caregiver huddle at the first \"Yes\" and a full care-team huddle at a second consecutive \"Yes\" despite maximal non-pharmacologic care to decide on pharmacologic treatment [Young2022].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Ensure nonpharmacologic supports are maximized and those providing supports are optimized (is parent available, have another nurse try)",
+     "location": "Section 3, Thresholds for pharmacologic treatment, p.7"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Team huddle to determine if pharmacotherapy should be started – team consists of bedside nurse, MD, and infant’s primary caregiver",
+     "location": "Section 3, p.8"
+    },
+    {
+     "ref": "Young2022",
+     "quote": "If the infant has a second consecutive \"Yes\" for any ESC item (or “3” for “Consoling Support Needed”) on the ESC Care Tool (or other significant concerns are present), despite maximal non-pharmacologic care, the care team will conduct a “Full-Care Team Huddle” to determine if: 1) the \"Yes\" is due to NOWS and 2) the infant needs pharmacologic treatment.",
+     "location": "Methods, Intervention"
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "manual_text": "**Initial Treatment:** Morphine rescue doses  ",
+   "verdict": "concordant",
+   "summary": "In a cluster crossover randomized trial of infants ≥36 weeks, symptom-based (as-needed) opioid dosing shortened time to medical readiness for discharge compared with a scheduled taper among infants cared for with ESC (9.18 vs 11.61 days), without a difference in length of stay (10.91 vs 12.09 days), with 35% needing scheduled dosing [Devlin2026]; a regional ESC guideline calls morphine the most common first-line pharmacotherapy and starts with PRN morphine after a team huddle [NCNC2023], and a Cochrane review found the type of opioid may have little or no effect on treatment failure [Zankl2021].",
+   "evidence": [
+    {
+     "ref": "Devlin2026",
+     "quote": "383 were cared for with ESC (primary outcome cohort).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Devlin2026",
+     "quote": "The mean time to medical readiness for discharge was significantly shorter in the symptom-based dosing group compared with the scheduled opioid taper group (9.18 vs 11.61 days; adjusted mean ratio [aMR], 0.79 [95% CI, 0.65-0.96]).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Devlin2026",
+     "quote": "There was no difference in the risk for initiation of pharmacologic treatment (0.4 vs 0.41; adjusted risk ratio, 0.99 [95% CI, 0.77-1.27]) or length of stay (10.91 vs 12.09 days; aMR, 0.9 [95% CI, 0.72-1.13]) between groups.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Devlin2026",
+     "quote": "For infants in the symptom-based group, 35% (95% CI, 25%-45%) required scheduled opioid dosing due to withdrawal severity that was not controlled with intermittent dosing.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Currently the most common first line pharmacotherapy for NOWS",
+     "location": "Section 3, Morphine, p.10"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Consider starting PRN morphine after a team huddle if infant is unable to E-S-C despite optimizing non-pharmacologic care",
+     "location": "Section 3, p.10"
+    },
+    {
+     "ref": "Zankl2021",
+     "quote": "The type of opioid used may have little or no effect on the treatment failure rate.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "manual_text": "**Avoid:** Phenobarbital (except for seizures)",
+   "verdict": "partly_concordant",
+   "summary": "A Cochrane review found less treatment failure with an opioid than with phenobarbital as primary treatment (RR 0.51; moderate certainty) [Zankl2021], but phenobarbital remains an adjunct option for severe withdrawal not relieved by opioids [AAPIHS2019] and a second-line adjunct after clonidine, with concerns about CNS depression and neurodevelopment [NCNC2023]; adjunct phenobarbital was associated with shorter hospitalization than clonidine in a Cochrane review (low certainty) [ZanklSed2021] and a cohort study [Merhar2021], and for seizures the regional guideline uses morphine first for withdrawal seizures and phenobarbital for EEG-confirmed seizures from other causes [NCNC2023].",
+   "note": "Current evidence suggests an opioid rather than phenobarbital as primary treatment [Zankl2021]. Phenobarbital remains an accepted adjunct for severe withdrawal not controlled by opioids [AAPIHS2019; NCNC2023], and was associated with shorter hospitalization than clonidine (low certainty) [ZanklSed2021], with neurodevelopmental concerns noted [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "Zankl2021",
+     "quote": "Opioid versus phenobarbital: there was a reduction in treatment failure from use of an opioid (RR 0.51, 95% CI 0.35 to 0.74; 6 studies, 458 infants; moderate certainty evidence).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Oral liquid clonidine, or oral liquid phenobarbital can be used as adjuvants for infants with severe NAS not adequately relieved by morphine or methadone.",
+     "location": "Pharmacological Interventions, p.13"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "2nd line adjunct: phenobarbital",
+     "location": "Section 3, Adjunctive Pharmacologic Treatment, p.13"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Concerns for neuroapoptosis and potential long-term effects on neurodevelopmental outcomes",
+     "location": "Section 3, Adjunctive Pharmacologic Treatment, p.13"
+    },
+    {
+     "ref": "ZanklSed2021",
+     "quote": "There is low-certainty evidence of an increase in days' hospitalisation and days' treatment with clonidine and opioid compared to phenobarbital and opioid.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Merhar2021",
+     "quote": "After adjustment for covariates, length of hospital stay was 10 days shorter, and, in some models, duration of morphine treatment was 7.5 days shorter in infants receiving phenobarbital compared with those receiving clonidine",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "offer precision treatment (phenobarbital for acute brain injury, infection, etc.)",
+     "location": "Section 3, Complication of NOWS: Seizures, p.13"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Morphine = first-line drug of choice at all institutions",
+     "location": "Section 3, Treatment of Opioid Withdrawal Seizure, p.13"
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "manual_text": "##### Morphine PRN\n- **Dose:** 0.05 mg/kg/dose every 3 hours PRN if unable to eat, sleep, or console",
+   "verdict": "concordant",
+   "summary": "A regional ESC guideline starts as-needed oral morphine at 0.05 mg/kg and gives it no more often than every 3 hours [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "As-needed Initiate 0.05 mg/kg x1 PO orders as needed to E-S-C. Do not dose more frequently than q 3 hours.",
+     "location": "Section 3, Morphine Dosing table, p.11"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Q 3 hr or Q3 hr PRN",
+     "location": "Section 3, Morphine, Dosing frequency, p.10"
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "manual_text": "- **Escalation:** If ≥6 doses in 24 hours, start methadone taper",
+   "verdict": "partly_concordant",
+   "summary": "A regional ESC guideline holds a huddle to consider around-the-clock morphine (0.05 mg/kg every 3 hours) when more than 3 PRN doses are needed in 24 hours [NCNC2023], 35% of infants on symptom-based dosing in a trial needed scheduled dosing [Devlin2026], and the AAP workgroup report notes no universally recommended dosing regimen [AAPIHS2019]; no retrieved source uses a 6-dose threshold or a switch from PRN morphine to methadone.",
+   "note": "Current evidence suggests scheduled opioid therapy is considered when more than 3 as-needed doses are required in 24 hours, using around-the-clock morphine in one regional guideline [NCNC2023]. No universally recommended dosing regimen exists [AAPIHS2019].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Infants who are not improving with PRN dosing and who have received >3 PRN doses in 24 hours should have a huddle to consider Around-the-Clock morphine",
+     "location": "Section 3, p.10"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Around-the-Clock If more than 3 PRN doses are required in 24 hours, initiate morphine 0.05 mg/kg PO q 3 hours scheduled with feeds.",
+     "location": "Section 3, Morphine Dosing table, p.11"
+    },
+    {
+     "ref": "Devlin2026",
+     "quote": "For infants in the symptom-based group, 35% (95% CI, 25%-45%) required scheduled opioid dosing due to withdrawal severity that was not controlled with intermittent dosing.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Currently, there is no universally recommended dosing or weaning regimen for treating NOWS.",
+     "location": "Pharmacological Interventions, p.13"
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "manual_text": "##### Methadone Taper\nFor infants failing morphine PRN dosing:\n| Step    | Dose (mg/kg) | Frequency          | Duration                 |\n|---------|--------------|--------------------|--------------------------|\n| A       | 0.1          | Every 6 hours      | 4 doses                  |\n| **1**\\* | **0.07**     | **Every 12 hours** | **2 doses** (start here) |\n| 2       | 0.05         | Every 12 hours     | 2 doses                  |\n| 3       | 0.04         | Every 12 hours     | 2 doses                  |\n| 4       | 0.03         | Every 12 hours     | 2 doses                  |\n| 5       | 0.02         | Every 12 hours     | 2 doses                  |\n| 6       | 0.01         | Every 12 hours     | 2 doses                  |\n| 7       | 0.01         | Every 24 hours     | 1 dose                   |\n\\*Start at Step 1. If Step 1 fails (unable to eat, sleep, or console ×2 assessments), go to Step A. Then resume Step 1.",
+   "verdict": "partly_concordant",
+   "summary": "A Cochrane review found no difference in treatment failure between morphine and methadone, with more treatment days on morphine (low certainty) [Zankl2021]; a regional ESC guideline starts methadone at 0.07 mg/kg every 8 hours, escalates through levels up to 0.27 mg/kg/dose every 8 hours, and weans by 10% of the maximum daily dose once daily [NCNC2023], and the AAP workgroup report notes that weaning by a consistent protocol shortens treatment and stay without a universal regimen [AAPIHS2019]; in a randomized trial of infants ≥36 weeks on morphine or methadone, at hospitals mostly using Finnegan-type scoring, weaning in 15% rather than 10% decrements shortened opioid treatment during weaning (8.2 vs 11.2 days), though the methadone result alone was not statistically significant and length of stay did not differ [Laptook2026]; no retrieved source uses an every-12-hour step-down schedule or a 0.1 mg/kg every-6-hour step.",
+   "note": "Current evidence suggests methadone is an accepted opioid for treatment [Zankl2021]. A regional ESC guideline doses it every 8 hours, from 0.07 mg/kg up to 0.27 mg/kg/dose, then weans by 10% of the maximum daily dose once daily [NCNC2023]. In infants ≥36 weeks, weaning in 15% rather than 10% steps shortened opioid treatment, though not significantly for methadone alone [Laptook2026]. No universal weaning regimen exists [AAPIHS2019].",
+   "evidence": [
+    {
+     "ref": "Zankl2021",
+     "quote": "Morphine versus methadone: there was no difference in treatment failure (RR 1.59, 95% CI 0.95 to 2.67; 2 studies, 147 infants; low certainty evidence).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Zankl2021",
+     "quote": "data from two studies found an increase in days treatment (MD 2.71, 95% CI 0.22 to 5.21; 147 infants; low certainty) for infants treated with morphine.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "0.07 mg/kg PO",
+     "location": "Section 3, Methadone, Initiation dose, p.11"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Q 8 hr or Q8 hr PRN",
+     "location": "Section 3, Methadone, Dosing frequency, p.11"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "1 0.2 mg/kg/day PO divided q8 hours = 0.07 mg/kg/dose 2 0.4 mg/kg/day PO divided q8 hours = 0.13 mg/kg/dose 3 0.6 mg/kg/day PO divided q8 hours = 0.2 mg/kg/dose 4 0.8 mg/kg/day PO divided q8 hours = 0.27 mg/kg/dose",
+     "location": "Section 3, Daily Dose of Standing Methadone table, p.12"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Wean by 10% of maximum dose in mg/kg/day once daily as tolerated if infant is consistently able to E-S-C.",
+     "location": "Section 3, p.12"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Weaning according to a consistent protocol results in fewer days of opioid treatment and shorter length of stay.",
+     "location": "Pharmacological Interventions, p.13"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Currently, there is no universally recommended dosing or weaning regimen for treating NOWS.",
+     "location": "Pharmacological Interventions, p.13"
+    },
+    {
+     "ref": "Laptook2026",
+     "quote": "Newborns ≥ 36 weeks of gestation receiving morphine or methadone for NOWS were enrolled in a pragmatic blinded, randomized multicenter trial. Newborns underwent protocol-driven weaning with decreasing opioid doses of either 15% or 10% decrements.",
+     "location": "Abstract, Study design"
+    },
+    {
+     "ref": "Laptook2026",
+     "quote": "The durations of opioid treatment during weaning were 8.2 (7.2, 9.5) (adjusted mean [95% confidence interval]) and 11.2 (9.7, 12.9) days for 15% and 10% decrement groups, respectively (p<0.001). Adverse events were few in both groups.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Laptook2026",
+     "quote": "The primary outcome was shorter in the 15% decrement group for morphine; results for methadone paralleled morphine but were not statistically significant (Table IV).",
+     "location": "Results"
+    },
+    {
+     "ref": "Laptook2026",
+     "quote": "There was no difference in the length of hospital stay, reflecting 3 dose levels of placebo in the 15% decrement arm to maintain blinding.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Laptook2026",
+     "quote": "The FNASS or modified FNASS were used in 93% of the hospitals.",
+     "location": "Results"
+    }
+   ]
+  },
+  {
+   "id": "c27",
+   "manual_text": "**Notes:** \\- Methadone may prolong QTc interval; obtain ECG if family history is positive \\- Adjust doses explicitly in mg for small babies in KPHC \\- Rescue Morphine (0.05 mg/kg) if unable to eat, sleep, or console at any step \\- Change methadone dose only once daily",
+   "verdict": "insufficient",
+   "summary": "A regional ESC guideline increases methadone at most once a day and weans it once daily [NCNC2023], but no retrieved neonatal source addresses QTc screening or ECG for methadone-treated infants, or morphine rescue doses during a methadone taper.",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Methadone can be increased 1 time per day (q24 hours)",
+     "location": "Section 3, Initiating and Titrating Standing Methadone, p.12"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Wean by 10% of maximum dose in mg/kg/day once daily as tolerated",
+     "location": "Section 3, p.12"
+    }
+   ]
+  },
+  {
+   "id": "c28",
+   "manual_text": "###### *Daily Methadone Algorithm*\n- **Escalation:** If ≥2 morphine rescue doses on Step 1, move to Step A and consider clonidine\n- **Weaning:** Proceed to next step if &lt;50% of ESC assessments show issues in prior 24 hours\n- **Hold Wean:** If ≥50% of ESC assessments show issues, hold until &lt;50%, then resume\n- **Discontinue:** If no ESC issues after Step 7",
+   "verdict": "partly_concordant",
+   "summary": "A regional ESC guideline starts the methadone wean after a stable dose with consistent ability to eat, sleep and console for 24 hours, weans once daily if the infant is consistently able to E-S-C, and increases to the next level if the infant remains unable to E-S-C [NCNC2023], and the AAP workgroup report notes no universal weaning regimen [AAPIHS2019]; in a randomized weaning trial of infants ≥36 weeks, in which ESC assessments were not standardized, weaning was encouraged every 24 hours and the preceding dose was resumed if signs worsened, rather than holding at the current step [Laptook2026]; no retrieved source uses a <50%/≥50% share of ESC assessments as the weaning threshold.",
+   "note": "Current evidence suggests that, in a regional ESC guideline, methadone is weaned only after a stable dose with consistent ability to eat, sleep and console for 24 hours, and is increased if the infant remains unable to do so [NCNC2023]. A weaning trial weaned daily and returned to the preceding dose if withdrawal signs worsened [Laptook2026]. No universally recommended weaning regimen exists [AAPIHS2019].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Start wean after stable dose with consistent ability to E-S-C for 24 hours",
+     "location": "Section 3, Weaning for Infants who needed to start Standing Methadone, p.12"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Wean by 10% of maximum dose in mg/kg/day once daily as tolerated if infant is consistently able to E-S-C.",
+     "location": "Section 3, p.12"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Increase oral methadone dose to next level if infant continues to be unable to E-S-C due to NOWS",
+     "location": "Section 3, p.12"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Currently, there is no universally recommended dosing or weaning regimen for treating NOWS.",
+     "location": "Pharmacological Interventions, p.13"
+    },
+    {
+     "ref": "Laptook2026",
+     "quote": "Weaning was encouraged every 24 hours and if signs of NOWS worsened, the preceding dose was resumed.",
+     "location": "Abstract, Study design"
+    },
+    {
+     "ref": "Laptook2026",
+     "quote": "FNASS scores and ESC assessments were not standardized nor collected.",
+     "location": "Methods, Intervention"
+    }
+   ]
+  },
+  {
+   "id": "c29",
+   "manual_text": "##### Adjunct Clonidine\n- **When:** If Step 1 fails and escalates to Step A (e.g., polysubstance exposure)",
+   "verdict": "concordant",
+   "summary": "A regional ESC guideline uses clonidine as the first-line adjunct, added to opioid therapy for persistent severe symptoms at the maximum opioid dose or inability to wean [NCNC2023], and adding clonidine to opioid therapy shortened pharmacotherapy without short-term cardiovascular harm in a randomized trial [Agthe2009], although a Cochrane review judged evidence on clonidine's effectiveness and safety insufficient [Zankl2021]; no source ties clonidine use specifically to polysubstance exposure.",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Persistent severe symptoms at maximum dose of opioid therapy or inability to wean opioid therapy due to persistent symptoms",
+     "location": "Section 3, Adjunctive Pharmacologic Treatment, Indications / Uses, p.12"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "1st line adjunct: clonidine",
+     "location": "Section 3, p.12"
+    },
+    {
+     "ref": "Agthe2009",
+     "quote": "In this randomized, double-blind trial, adding clonidine to standard opioid therapy for detoxification from in utero exposure to methadone or heroin reduced the duration of pharmacotherapy for neonatal abstinence without causing short-term adverse cardiovascular outcomes. A larger trial is indicated to determine long-term safety.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Zankl2021",
+     "quote": "There is insufficient evidence to determine the effectiveness and safety of clonidine.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c30",
+   "manual_text": "- **Dose:** 1.5 mcg/kg/dose every 6 hours",
+   "verdict": "partly_concordant",
+   "summary": "A regional ESC guideline starts clonidine at 1 mcg/kg every 6 hours, titrating by 0.5 mcg/kg/dose to a maximum of 2 mcg/kg every 6 hours [NCNC2023], and the adjunct-clonidine trial used 1 μg/kg every 4 hours [Agthe2009]; 1.5 mcg/kg every 6 hours lies within the guideline's titration range but is not its starting dose.",
+   "note": "Current evidence suggests starting clonidine at 1 mcg/kg every 6 hours and increasing by 0.5 mcg/kg/dose as needed to a maximum of 2 mcg/kg every 6 hours [NCNC2023]. The adjunct trial used 1 μg/kg every 4 hours [Agthe2009].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Initiate 1 mcg/kg PO q 6 hours with feeds Titrate May increase by 0.5 mcg/kg/dose q 6 hours Maximum 2 mcg/kg PO q 6 hours",
+     "location": "Section 3, adjunct dosing table, p.13"
+    },
+    {
+     "ref": "Agthe2009",
+     "quote": "randomly assigned to receive oral clonidine (1 μg/kg every 4 hours) (40 infants) or placebo (40 infants).",
+     "location": "Abstract, Methods"
+    }
+   ]
+  },
+  {
+   "id": "c31",
+   "manual_text": "- **Weaning:** After methadone discontinuation—50% dose Day 1, 25% dose Day 2, then off",
+   "verdict": "partly_concordant",
+   "summary": "A regional ESC guideline weans clonidine once the infant has been off morphine or methadone for 24-48 hours, by 0.5 mcg/kg/dose as tolerated to 0.5 mcg/kg every 6 hours, then every 8 hours, then off [NCNC2023]; in a single-center trial (infants ≥35 weeks, Finnegan-guided) whose protocol allowed clonidine or morphine as the second drug, the adjunct was weaned after the primary drug was discontinued [Bada2024]; in the adjunct-clonidine trial 7 infants in the clonidine arm needed opium restarted 12-48 hours after stopping, and the authors, unsure whether this followed stopping clonidine, opium or both, proposed (untested) a 2-step clonidine reduction over 48 hours or weaning opioids before stopping clonidine [Agthe2009]; a Cochrane review reported rebound hypertension and rebound NAS only in clonidine arms [ZanklSed2021].",
+   "note": "Current evidence suggests clonidine is weaned after the opioid is stopped [NCNC2023; Bada2024], in one guideline after 24-48 hours off opioids and in 0.5 mcg/kg/dose steps [NCNC2023]. Rebound withdrawal followed the end of treatment in the clonidine arm of one trial, whose authors proposed, without testing it, a 2-step clonidine reduction over 48 hours [Agthe2009]. Rebound hypertension has been reported with clonidine [ZanklSed2021].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Wean by 0.5 mcg/kg/dose as tolerated until the dose is 0.5 mcg/kg q 6 hours, then space to q 8 hours, then discontinue.",
+     "location": "Section 3, adjunct dosing table, p.13"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "* Clonidine/phenobarbital may be weaned when the patient is off morphine/methadone for 24-48 hours",
+     "location": "Section 3, footnote to adjunct dosing table, p.13"
+    },
+    {
+     "ref": "ZanklSed2021",
+     "quote": "However, there was oversedation only in the phenobarbital and morphine group; and hypotension, rebound hypertension and rebound NAS only in the clonidine and morphine group.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Agthe2009",
+     "quote": "In the clonidine group, 7 infants required restarting opium after initial discontinuation versus none in the placebo group",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Bada2024",
+     "quote": "Some attending physicians preferred clonidine or morphine as an adjunct. Thus, infants were allowed to receive either morphine or clonidine as the secondary drug, which the infant was not randomly assigned to receive.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Bada2024",
+     "quote": "After stabilization after the addition of the adjunct drug, the primary (first) drug was weaned daily by 10% of the maximum dose. After discontinuation of the primary drug, adjunct drug weaning followed.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Bada2024",
+     "quote": "Enrollment criteria included prenatal opioid exposure, age ≤7 days, gestational age ≥35 weeks, no other medical condition, and need for pharmacotherapy.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Agthe2009",
+     "quote": "Seven infants, all in the clonidine/DTO group, rebounded (increasing MFS, necessitating restarting DTO within 12–48 hours after stopping), but most infants were then weaned from DTO within 2 to 5 days (Table 4).",
+     "location": "Results"
+    },
+    {
+     "ref": "Agthe2009",
+     "quote": "It is unclear if rebound was due to withdrawal from clonidine, DTO, or both. A 2-step reduction of the clonidine dose over 48 hours or weaning of opioids before stopping clonidine may result in fewer rebound events.",
+     "location": "Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c32",
+   "manual_text": "- **Monitoring:** Consult Pediatric Nephrology/Cardiology for BP checks (clonidine may lower BP, though not clinically significant at these doses)",
+   "verdict": "partly_concordant",
+   "summary": "A regional ESC guideline notes clonidine may affect blood pressure and monitors heart rate every 3 hours and blood pressure every 12 hours [NCNC2023]; no hypertension, hypotension or bradycardia occurred in the adjunct-clonidine trial [Agthe2009], but a Cochrane review reported hypotension and rebound hypertension only in clonidine arms [ZanklSed2021].",
+   "note": "Current evidence suggests routine heart-rate and blood-pressure monitoring on clonidine, every 3 and 12 hours respectively in a regional guideline [NCNC2023]. Hypotension and rebound hypertension have been reported in clonidine-treated infants [ZanklSed2021], though none occurred in one trial [Agthe2009].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "1st line adjunct: clonidine ● May affect BP ● Monitor HR q3 hours and BP every 12 hours",
+     "location": "Section 3, Adjunctive Pharmacologic Treatment, p.12"
+    },
+    {
+     "ref": "Agthe2009",
+     "quote": "Hypertension, hypotension, bradycardia, or desaturations did not occur in either group.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "ZanklSed2021",
+     "quote": "hypotension, rebound hypertension and rebound NAS only in the clonidine and morphine group.",
+     "location": "Abstract, Main results"
+    }
+   ]
+  },
+  {
+   "id": "c33",
+   "manual_text": "#### Discharge Criteria\n##### Non-Pharmacologic Treatment\n- Admitted ≥72 hours from birth\n- ESC successful for 24 hours without additional nursing support (caregiver independent)",
+   "verdict": "partly_concordant",
+   "summary": "The AAP workgroup report recommends a minimum of 72 hours of observation after short-acting opioid exposure and at least 5 days after methadone or buprenorphine exposure [AAPIHS2019], and a regional guideline gives 3-5 days without symptoms depending on substance half-life [NCNC2023]; the ESC trial's 72-hour post hoc criterion appears only in its Methods [Young2023], and no source defines caregiver-independent ESC success.",
+   "note": "Current evidence suggests a minimum observation of 72 hours after short-acting opioid exposure but at least 5 days after methadone or buprenorphine exposure [AAPIHS2019]. A regional guideline uses 3-5 days without symptoms depending on the substance's half-life [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Infants exposed to short- acting opioids should be observed in the hospital for a minimum of 72 hours, ideally with parents to allow for increased non-pharmacological care and parental education.",
+     "location": "Care of Infants with NOWS, p.9"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "observed for a minimum of 5 days by parents or caregivers. Withdrawal from long-acting opioids can begin up to 2 weeks after delivery",
+     "location": "p.10 (sentence begins on p.9: \"Infants exposed to longer-acting opioids, including methadone and buprenorphine, should be\")"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Minimum neonatal observation: 3-5 days without symptoms / scores suggesting potential need for pharmacologic treatment depending on substance half life",
+     "location": "Section 3, Overview, p.7"
+    },
+    {
+     "ref": "Young2023",
+     "quote": "Modifications included an age of at least 72 hours and at least 24 hours without receipt of an opioid.",
+     "location": "Methods, Statistical analysis"
+    }
+   ]
+  },
+  {
+   "id": "c34",
+   "manual_text": "##### Pharmacologic Treatment\n- Admitted ≥72 hours from birth\n- **PRN Morphine Only:** Observe 24 hours from last dose\n- **Methadone Only:** Observe 36-48 hours from last dose\n- **Methadone + Clonidine:** Observe 24-48 hours from last clonidine dose",
+   "verdict": "partly_concordant",
+   "summary": "A regional ESC guideline monitors for 24-48 hours after morphine is stopped and 48 hours after methadone is stopped (72 hours after >5 days of methadone), and continues scoring for 48 hours after pharmacologic treatment ends [NCNC2023]; the ESC trial's post hoc criterion of at least 24 hours without an opioid appears only in its Methods [Young2023], and no source gives a separate observation period after clonidine.",
+   "note": "Current evidence suggests observation for 24-48 hours after morphine and 48 hours after methadone, extended to 72 hours after more than 5 days of methadone [NCNC2023]. The same guideline continues scoring for 48 hours after any pharmacologic treatment is stopped [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Monitor for 24-48 hours after discontinuing morphine prior to discharge",
+     "location": "Section 3, Morphine, p.11"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Monitor for 48 hours after discontinuing methadone before discharge o Consider extending to 72hr of observation after >5 days of methadone",
+     "location": "Section 3, Methadone, p.12"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Continue scoring x 48hrs after pharmacologic treatment discontinued (extend to 72hr of observation after 5d of methadone)",
+     "location": "Section 3, Scoring frequency, p.7"
+    },
+    {
+     "ref": "Young2023",
+     "quote": "Modifications included an age of at least 72 hours and at least 24 hours without receipt of an opioid.",
+     "location": "Methods, Statistical analysis"
+    }
+   ]
+  },
+  {
+   "id": "c35",
+   "manual_text": "**Additional Consideration:** Adequate weight gain as a proxy for withdrawal severity  ",
+   "verdict": "concordant",
+   "summary": "A regional ESC guideline notes that many infants with NOWS struggle with weight gain and that an adequate growth pattern should be established before discharge [NCNC2023], and ESC care did not increase weight loss >10% in a trial secondary analysis [Merhar2024]; no source frames weight gain as a measure of withdrawal severity.",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Many infants with NOWS struggle with weight gain, and an adequate growth pattern should be established prior to discharge.",
+     "location": "Section 3, Discharge, p.14"
+    },
+    {
+     "ref": "Merhar2024",
+     "quote": "There was no difference in proportion of infants with weight loss greater than 10% or maximum percentage weight loss",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c36",
+   "manual_text": "**Follow-Up:** Primary care visit within 48 hours post-discharge to monitor weight and withdrawal signs",
+   "verdict": "concordant",
+   "summary": "A regional ESC guideline establishes follow-up with a pediatrician within 2 days of discharge [NCNC2023], the AAP workgroup report notes late-onset withdrawal can occur up to 2 weeks after discharge [AAPIHS2019], and infants with NOWS have a higher risk of readmission [Gaither2024].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Establish follow up with a pediatrician within 2 days.",
+     "location": "Section 3, Discharge, p.14"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Many infants who are at risk of or treated for NOWS are also at risk for potential late onset withdrawal symptoms, which can occur up to 2 weeks after discharge.",
+     "location": "Discharge Planning, p.16"
+    },
+    {
+     "ref": "Gaither2024",
+     "quote": "In this nationally representative cohort study, infants with NOWS were at increased risk of readmission for any cause as well as for trauma and confirmed maltreatment.",
+     "location": "Abstract, Conclusions and Relevance"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c24",
+   "topic": "Monitoring after as-needed morphine",
+   "note": "Current evidence suggests at least continuous pulse oximetry for a minimum of 4 hours after each as-needed morphine dose [NCNC2023], and cardiorespiratory monitoring for all infants started on morphine [AAPIHS2019].",
+   "evidence": [
+    {
+     "ref": "NCNC2023",
+     "quote": "Short term monitoring (at minimum continuous pulse oximetry) is recommended for a minimum of 4 hours after PRN dose.",
+     "location": "Section 3, Morphine, Monitoring, p.10"
+    },
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Cardio-respiratory monitoring is required for all infants started on morphine.",
+     "location": "p.15"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c2",
+   "topic": "Consent for toxicology testing",
+   "note": "Current evidence suggests practice differs: a 2019 AAP workgroup report states, in a passage on testing at delivery, that testing should be obtained with the mother's informed consent [AAPIHS2019], while a regional guideline states parental consent is not necessary for infant toxicology but parents should be informed of the reason for testing [NCNC2023].",
+   "evidence": [
+    {
+     "ref": "AAPIHS2019",
+     "quote": "Testing should be obtained with informed consent given to the mother.",
+     "location": "Identification of Infants at Risk, p.9"
+    },
+    {
+     "ref": "NCNC2023",
+     "quote": "Parental consent is not necessary when obtaining a toxicology test on an infant, but best practice is to inform parents and review why a toxicology test is being obtained.",
+     "location": "Section 2, Neonatal Toxicology Testing Considerations, p.5"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Young2023",
+   "role": "source",
+   "authors": "Young LW, Ounpraseuth ST, Merhar SL, et al.",
+   "title": "Eat, Sleep, Console Approach or Usual Care for Neonatal Opioid Withdrawal",
+   "journal": "N Engl J Med",
+   "year": "2023",
+   "volume": "388",
+   "issue": "25",
+   "pages": "2326-2337",
+   "doi": "10.1056/NEJMoa2214470",
+   "pmid": "37125831",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37125831/",
+    "https://api.crossref.org/works/10.1056/NEJMoa2214470"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Devlin2026",
+   "role": "source",
+   "authors": "Devlin LA, Babineau DC, Merhar SL, et al.",
+   "title": "Symptom-Based Dosing for Neonatal Opioid Withdrawal: The OPTimize NOW Randomized Clinical Trial",
+   "journal": "JAMA",
+   "year": "2026",
+   "volume": "335",
+   "issue": "24",
+   "pages": "2114-2125",
+   "doi": "10.1001/jama.2026.5782",
+   "pmid": "42033722",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42033722/",
+    "https://api.crossref.org/works/10.1001/jama.2026.5782"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Harris2023",
+   "role": "source",
+   "authors": "Harris M, Schiff DM, Saia K, Muftu S, Standish KR, Wachman EM",
+   "title": "Academy of Breastfeeding Medicine Clinical Protocol #21: Breastfeeding in the Setting of Substance Use and Substance Use Disorder (Revised 2023)",
+   "journal": "Breastfeed Med",
+   "year": "2023",
+   "volume": "18",
+   "issue": "10",
+   "pages": "715-733",
+   "doi": "10.1089/bfm.2023.29256.abm",
+   "pmid": "37856658",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37856658/",
+    "https://api.crossref.org/works/10.1089/bfm.2023.29256.abm"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Zankl2021",
+   "role": "source",
+   "authors": "Zankl A, Martin J, Davey JG, Osborn DA",
+   "title": "Opioid treatment for opioid withdrawal in newborn infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2021",
+   "volume": "7",
+   "issue": "7",
+   "pages": "CD002059",
+   "doi": "10.1002/14651858.CD002059.pub4",
+   "pmid": "34231914",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34231914/",
+    "https://api.crossref.org/works/10.1002/14651858.CD002059.pub4"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "ZanklSed2021",
+   "role": "source",
+   "authors": "Zankl A, Martin J, Davey JG, Osborn DA",
+   "title": "Sedatives for opioid withdrawal in newborn infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2021",
+   "volume": "5",
+   "issue": "5",
+   "pages": "CD002053",
+   "doi": "10.1002/14651858.CD002053.pub4",
+   "pmid": "34002380",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34002380/",
+    "https://api.crossref.org/works/10.1002/14651858.CD002053.pub4"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Pahl2020",
+   "role": "source",
+   "authors": "Pahl A, Young L, Buus-Frank ME, Marcellus L, Soll R",
+   "title": "Non-pharmacological care for opioid withdrawal in newborns",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2020",
+   "volume": "12",
+   "issue": "12",
+   "pages": "CD013217",
+   "doi": "10.1002/14651858.CD013217.pub2",
+   "pmid": "33348423",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33348423/",
+    "https://api.crossref.org/works/10.1002/14651858.CD013217.pub2"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "MacMillan2018",
+   "role": "source",
+   "authors": "MacMillan KDL, Rendon CP, Verma K, Riblet N, Washer DB, Volpe Holmes A",
+   "title": "Association of Rooming-in With Outcomes for Neonatal Abstinence Syndrome: A Systematic Review and Meta-analysis",
+   "journal": "JAMA Pediatr",
+   "year": "2018",
+   "volume": "172",
+   "issue": "4",
+   "pages": "345-351",
+   "doi": "10.1001/jamapediatrics.2017.5195",
+   "pmid": "29404599",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29404599/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2017.5195"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Agthe2009",
+   "role": "source",
+   "authors": "Agthe AG, Kim GR, Mathias KB, et al.",
+   "title": "Clonidine as an adjunct therapy to opioids for neonatal abstinence syndrome: a randomized, controlled trial",
+   "journal": "Pediatrics",
+   "year": "2009",
+   "volume": "123",
+   "issue": "5",
+   "pages": "e849-856",
+   "doi": "10.1542/peds.2008-0978",
+   "pmid": "19398463",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19398463/",
+    "https://api.crossref.org/works/10.1542/peds.2008-0978"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Merhar2021",
+   "role": "source",
+   "authors": "Merhar SL, Ounpraseuth S, Devlin LA, et al.",
+   "title": "Phenobarbital and Clonidine as Secondary Medications for Neonatal Opioid Withdrawal Syndrome",
+   "journal": "Pediatrics",
+   "year": "2021",
+   "volume": "147",
+   "issue": "3",
+   "pages": "e2020017830",
+   "doi": "10.1542/peds.2020-017830",
+   "pmid": "33632932",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33632932/",
+    "https://api.crossref.org/works/10.1542/peds.2020-017830"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Alsaleem2021",
+   "role": "source",
+   "authors": "Alsaleem M, Dusin J, Akangire G",
+   "title": "Effect of Low Lactose Formula on the Short-Term Outcomes of Neonatal Abstinence Syndrome: A Systematic Review",
+   "journal": "Glob Pediatr Health",
+   "year": "2021",
+   "volume": "8",
+   "issue": "",
+   "pages": "2333794X211035258",
+   "doi": "10.1177/2333794X211035258",
+   "pmid": "34368403",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34368403/",
+    "https://api.crossref.org/works/10.1177/2333794X211035258"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Bakhireva2022",
+   "role": "source",
+   "authors": "Bakhireva LN, Sparks A, Herman M, Hund L, Ashley M, Salisbury A",
+   "title": "Severity of neonatal opioid withdrawal syndrome with prenatal exposure to serotonin reuptake inhibitors",
+   "journal": "Pediatr Res",
+   "year": "2022",
+   "volume": "91",
+   "issue": "4",
+   "pages": "867-873",
+   "doi": "10.1038/s41390-021-01756-4",
+   "pmid": "34588611",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34588611/",
+    "https://api.crossref.org/works/10.1038/s41390-021-01756-4"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Merhar2024",
+   "role": "source",
+   "authors": "Merhar SL, Hu Z, Devlin LA, et al.",
+   "title": "Infant Feeding and Weight Trajectories in the Eat, Sleep, Console Trial: A Secondary Analysis of a Randomized Clinical Trial",
+   "journal": "JAMA Pediatr",
+   "year": "2024",
+   "volume": "178",
+   "issue": "10",
+   "pages": "976-984",
+   "doi": "10.1001/jamapediatrics.2024.2578",
+   "pmid": "39133505",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39133505/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2024.2578"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Lin2025",
+   "role": "source",
+   "authors": "Lin CG, Wade C, Micetic B, Rangan P, Wade N, Arora V",
+   "title": "A Roadmap to Improved Quality Outcomes in Neonates Exposed to Illegally Manufactured Fentanyl",
+   "journal": "J Pediatr Clin Pract",
+   "year": "2025",
+   "volume": "18",
+   "issue": "",
+   "pages": "200190",
+   "doi": "10.1016/j.jpedcp.2025.200190",
+   "pmid": "41498060",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41498060/",
+    "https://api.crossref.org/works/10.1016/j.jpedcp.2025.200190"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Gaither2024",
+   "role": "source",
+   "authors": "Gaither JR, Drago MJ, Grossman MR, et al.",
+   "title": "Hospital Readmissions Among Infants With Neonatal Opioid Withdrawal Syndrome",
+   "journal": "JAMA Netw Open",
+   "year": "2024",
+   "volume": "7",
+   "issue": "9",
+   "pages": "e2435074",
+   "doi": "10.1001/jamanetworkopen.2024.35074",
+   "pmid": "39316398",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39316398/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2024.35074"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Grossman2017",
+   "role": "source",
+   "authors": "Grossman MR, Berkwitt AK, Osborn RR, et al.",
+   "title": "An Initiative to Improve the Quality of Care of Infants With Neonatal Abstinence Syndrome",
+   "journal": "Pediatrics",
+   "year": "2017",
+   "volume": "139",
+   "issue": "6",
+   "pages": "e20163360",
+   "doi": "10.1542/peds.2016-3360",
+   "pmid": "28562267",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28562267/",
+    "https://api.crossref.org/works/10.1542/peds.2016-3360"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Young2022",
+   "role": "source",
+   "authors": "Young LW, Ounpraseuth S, Merhar SL, et al.",
+   "title": "Eating, Sleeping, Consoling for Neonatal Opioid Withdrawal (ESC-NOW): a Function-Based Assessment and Management Approach study protocol for a multi-center, stepped-wedge randomized controlled trial",
+   "journal": "Trials",
+   "year": "2022",
+   "volume": "23",
+   "issue": "1",
+   "pages": "638",
+   "doi": "10.1186/s13063-022-06445-z",
+   "pmid": "35945598",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35945598/",
+    "https://api.crossref.org/works/10.1186/s13063-022-06445-z"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "NCNC2023",
+   "role": "source",
+   "citation": "UCSF Northern California Neonatal Consortium. Consensus Guidelines for Management of Neonatal Opioid Withdrawal Syndrome (NOWS) & Drug-Exposed Infants. Originated 12/2013; last revised 9/2023 (made accessible 04/2026).",
+   "url": "https://55933-bcmed.s3.amazonaws.com/bcp/branded/css/ucs/pediatrics/consortium/pdfs_2026/NCNC-NOWS-Guideline-ax.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://55933-bcmed.s3.amazonaws.com/bcp/branded/css/ucs/pediatrics/consortium/pdfs_2026/NCNC-NOWS-Guideline-ax.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "AAPIHS2019",
+   "role": "source",
+   "citation": "American Academy of Pediatrics Committee on Native American Child Health workgroup. Recommendations to the Indian Health Service on Neonatal Opioid Withdrawal Syndrome. Indian Health Service; 2019.",
+   "url": "https://www.ihs.gov/sites/opioids/themes/responsive2017/display_objects/documents/aapnowsrecommendationstoihs.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.ihs.gov/sites/opioids/themes/responsive2017/display_objects/documents/aapnowsrecommendationstoihs.pdf"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Laptook2026",
+   "role": "source",
+   "authors": "Laptook AR, Czynski A, Chahine R, et al.",
+   "title": "Accelerated Weaning of Opioids to Reduce Pharmacologic Exposure for Neonatal Opioid Withdrawal Syndrome: A Randomized Clinical Trial",
+   "journal": "J Pediatr",
+   "year": "2026",
+   "volume": "292",
+   "issue": "",
+   "pages": "114992",
+   "doi": "10.1016/j.jpeds.2026.114992",
+   "pmid": "41554434",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41554434/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2026.114992"
+   ],
+   "verified_date": "2026-11-15"
+  },
+  {
+   "key": "Bada2024",
+   "role": "source",
+   "authors": "Bada HS, Westgate PM, Sithisarn T, et al.",
+   "title": "Clonidine as Monotherapy for Neonatal Opioid Withdrawal Syndrome: A Randomized Trial",
+   "journal": "Pediatrics",
+   "year": "2024",
+   "volume": "154",
+   "issue": "5",
+   "pages": "e2023065610",
+   "doi": "10.1542/peds.2023-065610",
+   "pmid": "39403061",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39403061/",
+    "https://api.crossref.org/works/10.1542/peds.2023-065610"
+   ],
+   "verified_date": "2026-11-15"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-15",
+  "quotes_checked": 342,
+  "references_verified": 20,
+  "known_limitations": [
+   "Most thresholds rest on one regional consensus guideline (NCNC2023, UCSF Northern California Neonatal Consortium, revised 9/2023) and a 2019 AAP workgroup report to the Indian Health Service (AAPIHS2019) that predates the ESC trial evidence; both were confirmed by hand.",
+   "Patrick2020 (2020 AAP clinical report), Mascarenhas2024, Devlin2026, Harris2023 (ABM protocol), Merhar2024, Merhar2021, Pahl2020, Zankl2021, ZanklSed2021, MacMillan2018 and Grossman2017 were available only as PubMed abstracts. Patrick2020's monitoring criteria appear only as cited in Young2023's Methods and support no verdict.",
+   "Trial evidence for ESC and for weaning pace (Young2023, Devlin2026, Laptook2026) covers infants >=36 weeks; the manual applies the protocol from 35 weeks. Laptook2026's hospitals mostly used Finnegan-type scoring.",
+   "Bada2024 tests clonidine as sole first-line therapy and is not used for the adjunct clonidine dose (c30).",
+   "The two pathway images (Figures/ESC-no-med.png, Figures/ESC-med.png) and the Clinical Library link were not checkable. A quarantined WebFetch summary file and a misidentified Pahl2020 full-text file in the workspace were not used as evidence."
+  ]
+ }
+}
