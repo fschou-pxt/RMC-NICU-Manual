@@ -489,6 +489,17 @@
 .evidence .ev-label { font-size: 0.75rem; font-weight: 750; letter-spacing: 0.04em; text-transform: uppercase; color: var(--sl-color-gray-3); }
 .evidence .ev-label span { text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--sl-color-gray-2); }
 .evidence .ev-manual { color: var(--sl-color-gray-2); font-size: 0.88rem; }
+/* the manual's own statement, formatted as on the page (bold, lists, tables), kept compact inside the box */
+.evidence .ev-md { margin-top: 0.2rem; }
+.evidence .ev-md > * + * { margin-top: 0.3rem; }
+.evidence .ev-md .ev-h { font-weight: 700; }
+.evidence .ev-md ul, .evidence .ev-md ol { padding-left: 1.2rem; list-style: disc; counter-reset: none; }
+.evidence .ev-md ol { list-style: decimal; }
+.evidence .ev-md ul ul { list-style: circle; margin-top: 0.1rem; }
+.evidence .ev-md li { margin: 0.1rem 0; padding: 0; min-height: 0; }
+.evidence .ev-md li::before { display: none; }
+.evidence .ev-md table { font-size: 0.8rem; border-collapse: collapse; margin: 0.3rem 0; display: block; overflow-x: auto; }
+.evidence .ev-md th, .evidence .ev-md td { padding: 0.15rem 0.5rem; border: 1px solid var(--sl-color-gray-5); }
 .evidence .ev-claims { list-style: none; padding: 0; margin-top: 0.25rem; counter-reset: none; }
 .evidence .ev-claims > li { padding: 0.5rem 0; margin: 0; border-top: 1px solid var(--sl-color-gray-5); min-height: 0; }
 .evidence .ev-claims > li::before { display: none; }
