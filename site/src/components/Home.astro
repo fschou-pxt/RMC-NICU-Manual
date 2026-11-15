@@ -3,11 +3,12 @@
 // The page text lives in src/content/docs/index.mdx; this component lays it out.
 import chapters from "../chapters.json";
 import Icon from "./KpIcon.astro";
+import { LEFT_OUT } from "../public-scope.mjs";
 
 const base = import.meta.env.BASE_URL.replace(/\/?$/, "/");
 const href = (path) => (/^https?:/.test(path) ? path : base + path);
 
-const quick = [
+const quick = ([
   ["phone", "Phone numbers", "RMC, regional NICUs, subspecialty consults", "phone-numbers"],
   ["clipboard", "Dot phrases", "Note templates, ready to copy", "dotPhrases"],
   ["hospital", "Admission", "Central lines, UVC/UAC, re-admission", "admission"],
@@ -18,14 +19,14 @@ const quick = [
   ["home", "Discharge", "Criteria, HRIF, navigator", "discharge"],
   ["people", "Agreements", "Radiology, Peds–Neo FCC", "operations#sec-interdept-agreements"],
   ["calculator", "Calculators", "Feeding plan, GIR, fluids, and more", "calculators"],
-];
+]).filter(([, , , path]) => !LEFT_OUT.includes(path.split("#")[0]));
 
 // the manual's parts, in book order (titles read from each chapter)
 const docs = import.meta.glob("../content/docs/*.mdx", { eager: true });
 const titleOf = (slug) => docs[`../content/docs/${slug}.mdx`]?.frontmatter?.title ?? slug;
 const parts = [];
 for (const ch of chapters) {
-  if (ch.slug === "index") continue;
+  if (ch.slug === "index" || LEFT_OUT.includes(ch.slug)) continue;
   let p = parts.find((x) => x.name === ch.part);
   if (!p) parts.push((p = { name: ch.part, items: [] }));
   p.items.push({ slug: ch.slug, title: titleOf(ch.slug), number: ch.number });

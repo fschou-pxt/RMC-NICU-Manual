@@ -1,5 +1,5 @@
 {
- "about": "Evidence-check queue (evidence/NIGHTLY.md). Taken in order of n. status: pending, running, approved, no_clinical (nothing checkable), needs_review (not approved after the revision rounds), error. respiratory/lisa, first done before the queue (2026-10-24), is the last item. Left out on purpose: operational sections, the 'Old' sections (old NAS management, old early- and late-onset sepsis), the LLUCH genetics chapter and formulary. Redo under the section-scope rule began 2026-11-05: every item was reset to pending, and `previous` keeps its old-rule status.",
+ "about": "Evidence-check queue (evidence/NIGHTLY.md). Taken in order of n. status: pending, running, approved, no_clinical (nothing checkable), needs_review (not approved after the revision rounds), error, excluded (taken out by Dr. Chou; never re-checked). respiratory/lisa, first done before the queue (2026-10-24), is the last item. Left out on purpose: operational sections, the 'Old' sections (old NAS management, old early- and late-onset sepsis), the LLUCH genetics chapter and formulary. Redo under the section-scope rule began 2026-11-05: every item was reset to pending, and `previous` keeps its old-rule status.",
  "items": [
   {
    "n": 1,
@@ -167,10 +167,16 @@
     "finished": "2026-10-30T01:00:06-07:00",
     "result": "Approved after 3 reviews (2 revisions). 27 claims: 8 concordant, 12 partly_concordant, 2 practice_varies, 5 insufficient, 0 discordant; 1 omission. Triage: clinical 27, operational 1, definition 0, context 1."
    },
-   "status": "approved",
+   "status": "excluded",
    "started": "2026-11-08T00:13:56-08:00",
    "finished": "2026-11-08T00:54:47-08:00",
-   "result": "APPROVED after 3 reviews (2 revisions). 30 claims: 20 concordant, 3 partly_concordant, 7 insufficient; 0 discordant; 3 omissions. 240 quotes checked, 32 references published."
+   "result": "Excluded by Dr. Chou 2026-11-14: staffing and attendance, no evidence check. Do not re-check, including on text change or the 6-month cycle. Old note in evidence/_work/_excluded/DR/.",
+   "previous_approved": {
+    "status": "approved",
+    "started": "2026-11-08T00:13:56-08:00",
+    "finished": "2026-11-08T00:54:47-08:00",
+    "result": "APPROVED after 3 reviews (2 revisions). 30 claims: 20 concordant, 3 partly_concordant, 7 insufficient; 0 discordant; 3 omissions. 240 quotes checked, 32 references published."
+   }
   },
   {
    "n": 10,

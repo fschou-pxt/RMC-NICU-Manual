@@ -3,6 +3,7 @@
 // (chatbot/widget.html, built on chatbot/engine.js) and the offline service worker with its banner
 // (pwa/register.html). Both files are read at build time, so they stay the single source.
 // PageTools adds search and copy/call to the dot phrase and phone pages.
+import { LEFT_OUT } from "../public-scope.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import Default from "@astrojs/starlight/components/Footer.astro";
@@ -16,7 +17,7 @@ const askOn = process.env.ASK !== "off"; // ASK=off at build time hides Ask ever
 ---
 
 <Default {...Astro.props}><slot /></Default>
-<Fragment set:html={`<script>window.NICU_ASK = ${askOn};</script>`} />
+<Fragment set:html={`<script>window.NICU_ASK = ${askOn}; window.NICU_LEFT_OUT = ${JSON.stringify(LEFT_OUT)};</script>`} />
 <PageTools />
 <Fragment set:html={widget} />
 <Fragment set:html={register} />

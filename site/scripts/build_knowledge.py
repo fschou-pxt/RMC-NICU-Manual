@@ -50,8 +50,18 @@ function Div(el)
 LUA = LUA.replace("function Span(el)\n", "function Span(el)\n  local r = Span_site(el); if r then return r end\n", 1)
 
 
+def left_out():
+    """the pages the public build leaves out (LEFT_OUT in src/public-scope.mjs), when PUBLIC=1"""
+    if os.environ.get("PUBLIC") != "1":
+        return set()
+    src = open(os.path.join(SITE, "src", "public-scope.mjs"), encoding="utf-8").read()
+    m = re.search(r"LEFT_OUT = PUBLIC \? \[([^\]]*)\]", src)
+    return set(re.findall(r'"([\w-]+)"', m.group(1))) if m else set()
+
+
 def book():
-    return json.load(open(os.path.join(SITE, "src", "chapters.json")))
+    skip = left_out()
+    return [c for c in json.load(open(os.path.join(SITE, "src", "chapters.json"))) if c["slug"] not in skip]
 
 
 def chapter_label(ch, title):

@@ -306,6 +306,7 @@ bar.setAttribute("aria-label", "Main sections");
 const ASK_MARK = `<svg class="nc-askmark" viewBox="0 0 440 391" aria-hidden="true"><mask id="nc-askcut"><rect width="440" height="391" fill="#fff"/><text x="220" y="220" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="191" fill="#000">Ask</text></mask><g mask="url(#nc-askcut)" fill="currentColor"><rect width="440" height="308" rx="74"/><path d="M97 307h115L75 391z"/></g></svg>`;
 bar.innerHTML = [...(askOn ? [["ask", "ask", "Ask"]] : []), ["", "book", "Manual"], ["dotPhrases", "clipboard", "Dot phrases"],
   ["phone-numbers", "telephone", "Phones"], ["calculators", "calculator", "Calculators"]]
+  .filter(([path]) => !(window.NICU_LEFT_OUT || []).includes(path)) // pages the public site leaves out
   .map(([path, icon, label]) => {
     const on = path ? here === path : !["ask", "dotPhrases", "phone-numbers", "calculators"].includes(here);
     return `<a href="${ROOT + path}"${on ? ' class="on" aria-current="page"' : ""}>${icon === "ask" ? ASK_MARK : `<i class="bi bi-${icon}"></i>`}<span>${label}</span></a>`;
