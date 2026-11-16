@@ -1,0 +1,622 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Postnatal Enteral Nutrition and Growth",
+ "anchor": "nutrition-fluid.html#postnatal-enteral-nutrition-and-growth",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "144-165",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-16",
+ "generated_with": "Researcher, Comparer: claude-opus-5-5",
+ "triage": {
+  "clinical": 8,
+  "operational": 1,
+  "definition": 0,
+  "context": 0
+ },
+ "scope": {
+  "population": "Preterm infants in the NICU during the in-hospital growing phase on enteral feeds, mainly very preterm, VLBW or birth weight <1800 g (the targets in the evidence are stated mainly for about 23-36 weeks postmenstrual age, with reference chart velocities to 50 weeks); the section names no gestational-age or weight limit, and no evidence was found for term or late-preterm NICU infants.",
+  "topic": "Targets for in-hospital growth velocity and growth trajectory, enteral energy, protein and fluid intake goals, and routine laboratory surveillance once full enteral feeds are reached.",
+  "basis": "Chapter \"Nutrition, Fluid and Electrolytes\" (nutrition-fluid.mdx), heading \"## Postnatal Enteral Nutrition and Growth\" (line 144) with subheadings \"### Growth goal\" (line 150), \"### Nutrition intake goal\" (line 157) and \"### Nutrition surveillance\" (line 163); population read as in the evidence sheet's Population context.",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Growth goal: Weight gain by 15-20 g/kg/day",
+   "verdict": "partly_concordant",
+   "summary": "A bedside velocity analysis and a review describe 15-20 g/kg/day as a reasonable goal for preterm infants from 23 to 36 weeks but not beyond [Fenton2018] [PereiraDaSilva2019], while chart and fetal reference velocities fall with postmenstrual age from about 21 g/kg/day at 22-27 weeks to about 9 g/kg/day at 37-40 weeks [Fenton2025] [Embleton2023], and ESPGHAN states that the optimal growth velocity remains unclear [Embleton2023].",
+   "note": "Current evidence suggests 15-20 g/kg/day is a reasonable weight-gain goal for preterm infants from 23 to 36 weeks, but not beyond [Fenton2018]. Reference weight-gain velocities fall with postmenstrual age, with a median of about 9 g/kg/day at 37-40 weeks [Fenton2025], and fetal rates are about 10-13 g/kg/day at 35-37 weeks [Embleton2023].",
+   "evidence": [
+    {
+     "ref": "Fenton2018",
+     "quote": "Rates of 15-20 g/kg/d (calculated using average or exponential methods) are a reasonable goal for infants 23-36 weeks, but not beyond.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "PereiraDaSilva2019",
+     "quote": "A recent analysis of growth velocity curves concluded that body weight rates of 15–20 g/kg/d are a reasonable goal for infants born at 23–36 weeks gestation",
+     "location": "Section 2.1.3, To Monitor Intra-Hospital Growth"
+    },
+    {
+     "ref": "Fenton2025",
+     "quote": "The weight gain velocity from 22 to 36 weeks ranged from 21 to 12 g/kg/day.",
+     "location": "Results, paragraph before Table 2"
+    },
+    {
+     "ref": "Fenton2025",
+     "quote": "37–40 | 9.0 | 8.7 | 8.9 | 9.5 | 9.1 | 8.7",
+     "location": "Table 2, weight gain g/kg/day (girls P3/P50/P97, boys P3/P50/P97)"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "an average foetal weight gain of 20-23 g/kg/d during 23-25 weeks of gestation, decreasing to 17-20 g/kg/d during weeks 26-29, 13-17 g/kg/d during weeks 30-34 and 10-13 g/kg/d during weeks 35-37 can be guiding",
+     "location": "Growth section, eprint p. 38"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "Based on current evidence, the optimal growth velocity that optimises outcomes in preterm infants remains unclear.",
+     "location": "Growth, Conclusion C1, eprint p. 40"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Growth goal: Length increase by 0.8-1 cm/week",
+   "verdict": "partly_concordant",
+   "summary": "Third-generation chart length velocities are 1.4 cm/week at 23-31 weeks and 1.1-1.2 cm/week at 32-36 weeks, reaching 0.8-0.9 cm/week only at 37-40 weeks [Fenton2025], 1 cm/week fits length references only at 37-40 weeks [Fenton2018], and one review gives 0.9-1.1 cm/week as a reasonable goal [PereiraDaSilva2019] and another reports this velocity in preterm infants [McNelis2025].",
+   "note": "Current evidence suggests preterm length velocity on reference charts is about 1.4 cm/week at 23-31 weeks and 1.1-1.2 cm/week at 32-36 weeks, and 0.8-0.9 cm/week only at 37-40 weeks [Fenton2025]. One review describes about 0.9-1.1 cm/week as a reasonable goal, particularly at 23-30 weeks [PereiraDaSilva2019], and another reports this velocity in preterm infants [McNelis2025].",
+   "evidence": [
+    {
+     "ref": "Fenton2025",
+     "quote": "23–27 | 1.4 | 1.4 | 1.5 | 1.4 | 1.5 | 1.5",
+     "location": "Table 2, body length cm/week (girls P3/P50/P97, boys P3/P50/P97)"
+    },
+    {
+     "ref": "Fenton2025",
+     "quote": "28–31 | 1.4 | 1.4 | 1.4 | 1.4 | 1.4 | 1.4",
+     "location": "Table 2, body length cm/week"
+    },
+    {
+     "ref": "Fenton2025",
+     "quote": "32–36 | 1.2 | 1.2 | 1.1 | 1.2 | 1.2 | 1.1",
+     "location": "Table 2, body length cm/week"
+    },
+    {
+     "ref": "Fenton2025",
+     "quote": "37–40 | 0.9 | 0.9 | 0.8 | 0.9 | 0.9 | 0.8",
+     "location": "Table 2, body length cm/week"
+    },
+    {
+     "ref": "Fenton2018",
+     "quote": "Head growth rates generally fit the 1 cm/week velocity for 23-30 weeks, and length growth rates fit for 37-40 weeks.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "PereiraDaSilva2019",
+     "quote": "Body length velocity provides a more sensitive measurement of linear growth and a rate of approximately 0.9–1.1 cm/week is a reasonable goal, particularly for 23–30 weeks postmenstrual age",
+     "location": "Section 2.2.2, Reference Values"
+    },
+    {
+     "ref": "McNelis2025",
+     "quote": "The linear growth velocity of 0.9 to 1.1 cm/week has been reported in preterm infants",
+     "location": "Length section, paragraph 1"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Growth goal: Head circumference increase by 0.8-1 cm/week",
+   "verdict": "partly_concordant",
+   "summary": "Head circumference velocity on third-generation charts is 0.9-1.1 cm/week at 23-31 weeks and 0.7-0.8 cm/week at 32-36 weeks, falling to 0.4-0.6 cm/week at 37-40 weeks [Fenton2025], and 1 cm/week (0.9-1.0 cm/week in a review) fits mainly 23-30 weeks [Fenton2018] [PereiraDaSilva2019].",
+   "note": "Current evidence suggests head growth of about 0.9-1.0 cm/week is a reasonable goal particularly at 23-30 weeks postmenstrual age [PereiraDaSilva2019]. Reference head-circumference velocity falls to 0.7-0.8 cm/week at 32-36 weeks and about 0.5 cm/week at 37-40 weeks [Fenton2025].",
+   "evidence": [
+    {
+     "ref": "Fenton2018",
+     "quote": "Head growth rates generally fit the 1 cm/week velocity for 23-30 weeks, and length growth rates fit for 37-40 weeks.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "PereiraDaSilva2019",
+     "quote": "Head circumference growth velocity provides a more sensitive assessment of head growth and rates of 0.9–1.0 cm/week are a reasonable goal for preterm infants, particularly for 23–30 weeks postmenstrual ages",
+     "location": "Section 2.3.2, Reference Values"
+    },
+    {
+     "ref": "Fenton2025",
+     "quote": "23–27 | 1.0 | 1.1 | 1.1 | 1.0 | 1.1 | 1.1",
+     "location": "Table 2, head circumference cm/week (girls P3/P50/P97, boys P3/P50/P97)"
+    },
+    {
+     "ref": "Fenton2025",
+     "quote": "28–31 | 0.9 | 1.0 | 1.0 | 0.9 | 1.0 | 1.0",
+     "location": "Table 2, head circumference cm/week"
+    },
+    {
+     "ref": "Fenton2025",
+     "quote": "32–36 | 0.8 | 0.8 | 0.7 | 0.8 | 0.8 | 0.7",
+     "location": "Table 2, head circumference cm/week"
+    },
+    {
+     "ref": "Fenton2025",
+     "quote": "37–40 | 0.5 | 0.5 | 0.4 | 0.6 | 0.5 | 0.5",
+     "location": "Table 2, head circumference cm/week"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Growth goal: Weight/length/head circumference to follow growth chart curve",
+   "verdict": "concordant",
+   "summary": "ESPGHAN recommends following each infant's weight, length and head circumference trajectories on a growth chart, with growth along a target centile after birth weight is regained [Embleton2023], and expert groups describe growth approximately parallel to growth chart curves as the goal, without a fixed percentile target [Fenton2024] [Fenton2026].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R4: Postnatal growth trajectories (weight, length and head circumference) of each infant must be followed and evaluated to ensure nutrition is adequate; ideally using a growth chart based on a large robust dataset",
+     "location": "Growth, R4 (GPP), eprint p. 40"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "nutritional strategies should aim to regain birth weight by 7-10 days of age, followed by growth along a target centile",
+     "location": "Growth, R2 (GPP), eprint p. 40"
+    },
+    {
+     "ref": "Fenton2024",
+     "quote": "No specific percentile should be set as a growth goal; rather, individual variability should be expected. Aim for growth approximately parallel to growth chart curves.",
+     "location": "Statements of Significance"
+    },
+    {
+     "ref": "Fenton2026",
+     "quote": "Growth approximately parallel to growth chart curves can be appropriate even when plotting below any given percentile.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Nutrition intake goal: Calories: 120-130 kcal/kg/day",
+   "verdict": "concordant",
+   "summary": "The manual's range lies within ESPGHAN's 115-140 kcal/kg/day for most healthy growing preterm infants (with >140 and up to 160 kcal/kg/day when growth is below range) [Embleton2023] and within the 110-130 kcal/kg/day AAP range as tabulated in a review [Alur2025].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R1: A reasonable range of total energy intake for most healthy growing preterm infants is 115-140kcal/kg/day.",
+     "location": "Energy, R1 (GOR A), eprint pp. 8-9"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "R2: Energy intakes >140kcal/kg/day may be needed where growth is below the recommended range but should not be provided until protein and other nutrient sufficiency has been ensured and should not exceed 160kcal/kg/day.",
+     "location": "Energy, R2 (GOR B), eprint p. 9"
+    },
+    {
+     "ref": "Alur2025",
+     "quote": "Once full enteral nutrition (EN) is achieved, caloric targets typically increase to 110–130 kcal/kg/day, often corresponding to fluid volumes approaching 150 ml/kg/day.",
+     "location": "Nutrition guidelines, paragraph 1"
+    },
+    {
+     "ref": "Alur2025",
+     "quote": "| Enteral Energy (kCal/kg/day) | 110–130 | 115–140 |",
+     "location": "Table 1 (columns AAP | ESPGHAN)"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Nutrition intake goal: Protein: 3.0-3.5 g/kg/day [Link to NEJM NEJMoa2204886]",
+   "verdict": "discordant",
+   "summary": "ESPGHAN strongly recommends at least 3.5-4.0 g/kg/day of enteral protein for very preterm infants, up to 4.5 g/kg/day when growth is slow [Embleton2023], the AAP target as tabulated is 3.5-4.0 g/kg/day [Alur2025], and systematic reviews link 3.5-4.0 g/kg/day or more to better weight gain [Fenton2021] [SanchezHolgado2025], whereas one meta-analysis of early enteral or parenteral intake ≥3.5 g/kg/day in the first 4 weeks reported possible harm [Das2024] and the linked trial tested extra parenteral amino acids in the first 5 days rather than an enteral target [Bloomfield2022].",
+   "note": "Current evidence suggests enteral protein intakes of at least 3.5-4.0 g/kg/day for very preterm infants, up to 4.5 g/kg/day when growth is slow [Embleton2023], with an AAP target of 3.5-4.0 g/kg/day as tabulated in a review [Alur2025]. One meta-analysis of early (first 4 weeks) enteral or parenteral intake ≥3.5 g/kg/day reported possible metabolic and neurodevelopmental harm [Das2024]. The linked trial tested extra parenteral amino acids in the first 5 days after birth, not an enteral intake goal [Bloomfield2022].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R1: We strongly recommend very preterm infants are given at least 3.5 to 4.0 g protein/kg/d together with sufficient other macro- and micronutrients. Protein intake may be further increased up to 4.5 g/kg/d where growth is slow",
+     "location": "Protein, R1 (GOR A), eprint p. 12"
+    },
+    {
+     "ref": "Alur2025",
+     "quote": "| Enteral Protein (g/kg/day) | 3.5–4.0 | 3.5–4.0 |",
+     "location": "Table 1 (columns AAP | ESPGHAN)"
+    },
+    {
+     "ref": "Fenton2021",
+     "quote": "This systematic review found that protein intake between 3.5 and 4.0 g/kg/day promotes weight gain and improved development.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "SanchezHolgado2025",
+     "quote": "Meta-regression suggests most premature infants may require 4.0–4.5 g/kg/day to achieve in utero growth rates, rather than 3.5–4.0 g/kg/day.",
+     "location": "Impact statement"
+    },
+    {
+     "ref": "Das2024",
+     "quote": "HP intake for children born preterm may be harmful for neonatal metabolism and later neurodisability and has few short-term benefits for growth.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Das2024",
+     "quote": "compared planned high (≥3.5 g/kg/d) and low (<3.5 g/kg/d) protein intake to children born preterm (<37 completed weeks of gestation) by enteral, parenteral or both routes during the first 4 weeks after birth",
+     "location": "Methods, Inclusion and exclusion criteria"
+    },
+    {
+     "ref": "Bloomfield2022",
+     "quote": "we assigned infants with birth weights of less than 1000 g at 8 neonatal intensive care units to receive amino acids at a dose of 1 g per day (intervention group) or placebo in addition to usual nutrition for the first 5 days after birth.",
+     "location": "Abstract, Methods"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Nutrition intake goal: Fluids: 120-180 ml/kg/day",
+   "verdict": "partly_concordant",
+   "summary": "ESPGHAN gives 150-180 mL/kg/day for most stable growing infants, as low as 135 mL/kg/day if nutrition needs can be met, and up to 200 mL/kg/day for individual infants [Embleton2023], the AAP range as tabulated is 135-200 mL/kg/day [Alur2025], and high-volume feeds probably improve in-hospital weight gain [Abiramalatha2021]; no source gives 120 mL/kg/day as a full-feed lower bound.",
+   "note": "Current evidence suggests most stable growing preterm infants need enteral fluid intakes of 150-180 mL/kg/day, with 135 mL/kg/day as the lowest intake considered safe when nutrition needs can be met and up to 200 mL/kg/day in individual infants [Embleton2023]. The AAP range as tabulated in a review is 135-200 mL/kg/day [Alur2025].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R1: Most stable growing infants will require fluid intakes of 150-180 mL/kg/d to achieve appropriate nutrient intakes.",
+     "location": "Water, R1 (GOR B), eprint p. 5"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "R2: If nutrition needs can be met, fluid intake as low as 135 ml/kg/d may be considered safe to maintain body homeostasis and avoid renal compromise.",
+     "location": "Water, R2 (GPP), eprint p. 6"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "R3: In individual preterm infants, enteral fluid intakes up to 200 ml/kg/d may be appropriate and safe depending on current clinical status.",
+     "location": "Water, R3 (GPP), eprint p. 6"
+    },
+    {
+     "ref": "Alur2025",
+     "quote": "| Enteral Fluids (ml/kg/day) | 135–200 | 150–180 |",
+     "location": "Table 1 (columns AAP | ESPGHAN)"
+    },
+    {
+     "ref": "Abiramalatha2021",
+     "quote": "High volume feeds (≥ 180 mL/kg/day of fortified human milk or preterm formula, or ≥ 200 mL/kg/day of unfortified human milk or term formula) probably improves weight gain during hospital stay.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "Nutrition surveillance: Obtain Na, Phos, ALP, BUN, every Monday once full enteral feeds achieved",
+   "verdict": "partly_concordant",
+   "summary": "Weekly or every-other-week laboratory monitoring is described as sufficient in stable enterally fed preterm infants, with BUN useful for protein adequacy [PereiraDaSilva2019], ESPGHAN recommends regular phosphorus, calcium and urea monitoring without a fixed interval [Embleton2023], and bone-mineral screening (calcium, phosphorus, ALP) is described as risk-based, starting around 4-6 weeks after birth and repeated every 1-2 weeks [Grover2025]; serum sodium is described as a weaker marker of sodium status than urinary sodium [PereiraDaSilva2019], and no study tested a fixed weekly panel.",
+   "note": "Current evidence suggests weekly or every-other-week laboratory monitoring is sufficient in stable enterally fed preterm infants [PereiraDaSilva2019]. Bone-mineral screening is described as risk-based, beginning around 4-6 weeks after birth and repeated every 1-2 weeks [Grover2025].",
+   "evidence": [
+    {
+     "ref": "PereiraDaSilva2019",
+     "quote": "In stable growing infants receiving enteral nutrition, laboratory monitoring every week or every other week is sufficient",
+     "location": "Section 3.1, Metabolic and Electrolyte Status"
+    },
+    {
+     "ref": "PereiraDaSilva2019",
+     "quote": "In clinically stable preterm infants with adequate hydration and normal renal function, BUN may be useful to monitor the adequacy of protein intake during enteral nutrition",
+     "location": "Section 3.3.1, Blood Urea Nitrogen"
+    },
+    {
+     "ref": "PereiraDaSilva2019",
+     "quote": "Although serum sodium is the most commonly used measure of sodium status, urinary sodium better reflects total body sodium status.",
+     "location": "Section 3.1"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "R5: Regular monitoring of P and Ca status is recommended.",
+     "location": "Minerals, R5 (GOR C), eprint p. 22"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "R2: We conditionally recommend monitoring plasma urea at regular intervals.",
+     "location": "Protein, R2 (GOR C), eprint p. 12"
+    },
+    {
+     "ref": "Grover2025",
+     "quote": "American Academy of Pediatrics (AAP) guidelines suggest MBDP screening begin around 4–6 weeks after birth as clinical rickets is uncommon in the first few weeks of life",
+     "location": "Clinical Consideration: Evaluation/Screening, paragraph 1"
+    },
+    {
+     "ref": "Grover2025",
+     "quote": "MBDP screening should be determined by prevalent risk.",
+     "location": "Evaluation/Screening, paragraph 1"
+    },
+    {
+     "ref": "Grover2025",
+     "quote": "Once screening is initiated, we recommend repeat monitoring every 1–2 weeks based on initial results and baseline risk",
+     "location": "Evaluation/Screening"
+    },
+    {
+     "ref": "Grover2025",
+     "quote": "Published screening algorithms for MBDP most commonly include initial testing of serum Ca, phosphorus, and ALP to provide a mineral homeostasis overview.",
+     "location": "Evaluation/Screening, paragraph 2"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c8",
+   "topic": "Calcium in mineral monitoring",
+   "note": "Current evidence suggests regular monitoring of both phosphorus and calcium status [Embleton2023], and published bone-mineral screening algorithms most commonly start with serum calcium, phosphorus and ALP [Grover2025].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R5: Regular monitoring of P and Ca status is recommended.",
+     "location": "Minerals, R5 (GOR C), eprint p. 22"
+    },
+    {
+     "ref": "Grover2025",
+     "quote": "Published screening algorithms for MBDP most commonly include initial testing of serum Ca, phosphorus, and ALP to provide a mineral homeostasis overview.",
+     "location": "Evaluation/Screening, paragraph 2"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Embleton2023",
+   "role": "source",
+   "authors": "Embleton ND, Jennifer Moltu S, Lapillonne A, et al.",
+   "title": "Enteral Nutrition in Preterm Infants (2022): A Position Paper From the ESPGHAN Committee on Nutrition and Invited Experts",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2023",
+   "volume": "76",
+   "issue": "2",
+   "pages": "248-268",
+   "doi": "10.1097/MPG.0000000000003642",
+   "pmid": "36705703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36705703/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003642"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Fenton2025",
+   "role": "source",
+   "authors": "Fenton TR, Elmrayed S, Alshaikh BN",
+   "title": "Fenton Third-Generation Growth Charts of Preterm Infants Without Abnormal Fetal Growth: A Systematic Review and Meta-Analysis",
+   "journal": "Paediatr Perinat Epidemiol",
+   "year": "2025",
+   "volume": "39",
+   "issue": "6",
+   "pages": "543-555",
+   "doi": "10.1111/ppe.70035",
+   "pmid": "40534585",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40534585/",
+    "https://api.crossref.org/works/10.1111/ppe.70035"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Fenton2018",
+   "role": "source",
+   "authors": "Fenton TR, Anderson D, Groh-Wargo S, Hoyos A, Ehrenkranz RA, Senterre T",
+   "title": "An Attempt to Standardize the Calculation of Growth Velocity of Preterm Infants-Evaluation of Practical Bedside Methods",
+   "journal": "J Pediatr",
+   "year": "2018",
+   "volume": "196",
+   "issue": "",
+   "pages": "77-83",
+   "doi": "10.1016/j.jpeds.2017.10.005",
+   "pmid": "29246464",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29246464/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2017.10.005"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Fenton2024",
+   "role": "source",
+   "authors": "Fenton TR, Merlino Barr S, Elmrayed S, Alshaikh B",
+   "title": "Expected and Desirable Preterm and Small Infant Growth Patterns",
+   "journal": "Adv Nutr",
+   "year": "2024",
+   "volume": "15",
+   "issue": "6",
+   "pages": "100220",
+   "doi": "10.1016/j.advnut.2024.100220",
+   "pmid": "38670164",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38670164/",
+    "https://api.crossref.org/works/10.1016/j.advnut.2024.100220"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Fenton2026",
+   "role": "source",
+   "authors": "Fenton TR, Embleton ND, Beltempo M, et al.",
+   "title": "Expert recommendations for preterm neonates' growth goals: Considerations for clinicians",
+   "journal": "Semin Perinatol",
+   "year": "2026",
+   "volume": "50",
+   "issue": "4",
+   "pages": "152228",
+   "doi": "10.1016/j.semperi.2026.152228",
+   "pmid": "42049591",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42049591/",
+    "https://api.crossref.org/works/10.1016/j.semperi.2026.152228"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "PereiraDaSilva2019",
+   "role": "source",
+   "authors": "Pereira-da-Silva L, Virella D, Fusch C",
+   "title": "Nutritional Assessment in Preterm Infants: A Practical Approach in the NICU",
+   "journal": "Nutrients",
+   "year": "2019",
+   "volume": "11",
+   "issue": "9",
+   "pages": "1999",
+   "doi": "10.3390/nu11091999",
+   "pmid": "31450875",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31450875/",
+    "https://api.crossref.org/works/10.3390/nu11091999"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "McNelis2025",
+   "role": "source",
+   "authors": "McNelis K, Thoene M, Huff KA, Fu TT, Alja'nini Z, Viswanathan S",
+   "title": "Postnatal Growth Assessment of the Very-Low-Birth-Weight Preterm Infant",
+   "journal": "Children (Basel)",
+   "year": "2025",
+   "volume": "12",
+   "issue": "2",
+   "pages": "197",
+   "doi": "10.3390/children12020197",
+   "pmid": "40003299",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40003299/",
+    "https://api.crossref.org/works/10.3390/children12020197"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Alur2025",
+   "role": "source",
+   "authors": "Alur P, Ramarao S",
+   "title": "Transition phase of nutrition-optimizing nutrient administration",
+   "journal": "Front Pediatr",
+   "year": "2025",
+   "volume": "13",
+   "issue": "",
+   "pages": "1658550",
+   "doi": "10.3389/fped.2025.1658550",
+   "pmid": "40980127",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40980127/",
+    "https://api.crossref.org/works/10.3389/fped.2025.1658550"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Bloomfield2022",
+   "role": "source",
+   "authors": "Bloomfield FH, Jiang Y, Harding JE, Crowther CA, Cormack BE",
+   "title": "Early Amino Acids in Extremely Preterm Infants and Neurodisability at 2 Years",
+   "journal": "N Engl J Med",
+   "year": "2022",
+   "volume": "387",
+   "issue": "18",
+   "pages": "1661-1672",
+   "doi": "10.1056/NEJMoa2204886",
+   "pmid": "36322845",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36322845/",
+    "https://api.crossref.org/works/10.1056/NEJMoa2204886"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "SanchezHolgado2025",
+   "role": "source",
+   "authors": "Sanchez-Holgado M, Johnson MJ, Witte Castro A, et al.",
+   "title": "Systematic review and meta-analysis of enteral protein intake effects on growth in preterm infants",
+   "journal": "Pediatr Res",
+   "year": "2025",
+   "volume": "98",
+   "issue": "5",
+   "pages": "1696-1710",
+   "doi": "10.1038/s41390-025-04115-9",
+   "pmid": "40473805",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40473805/",
+    "https://api.crossref.org/works/10.1038/s41390-025-04115-9"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Das2024",
+   "role": "source",
+   "authors": "Das S, McClintock T, Cormack BE, Bloomfield FH, Harding JE, Lin L",
+   "title": "High protein intake on later outcomes in preterm children: a systematic review and meta-analysis",
+   "journal": "Pediatr Res",
+   "year": "2025",
+   "volume": "97",
+   "issue": "1",
+   "pages": "67-80",
+   "doi": "10.1038/s41390-024-03296-z",
+   "pmid": "38858504",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38858504/",
+    "https://api.crossref.org/works/10.1038/s41390-024-03296-z"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Fenton2021",
+   "role": "source",
+   "authors": "Fenton TR, Groh-Wargo S, Gura K, et al.",
+   "title": "Effect of Enteral Protein Amount on Growth and Health Outcomes in Very-Low-Birth-Weight Preterm Infants: Phase II of the Pre-B Project and an Evidence Analysis Center Systematic Review",
+   "journal": "J Acad Nutr Diet",
+   "year": "2021",
+   "volume": "121",
+   "issue": "11",
+   "pages": "2287-2300.e12",
+   "doi": "10.1016/j.jand.2020.11.002",
+   "pmid": "33358688",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33358688/",
+    "https://api.crossref.org/works/10.1016/j.jand.2020.11.002"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Abiramalatha2021",
+   "role": "source",
+   "authors": "Abiramalatha T, Thomas N, Thanigainathan S",
+   "title": "High versus standard volume enteral feeds to promote growth in preterm or low birth weight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2021",
+   "volume": "3",
+   "issue": "3",
+   "pages": "CD012413",
+   "doi": "10.1002/14651858.CD012413.pub3",
+   "pmid": "33733486",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33733486/",
+    "https://api.crossref.org/works/10.1002/14651858.CD012413.pub3"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Grover2025",
+   "role": "source",
+   "authors": "Grover M, Ashraf AP, Bowden SA, et al.",
+   "title": "Invited Mini Review Metabolic Bone Disease of Prematurity: Overview and Practice Recommendations",
+   "journal": "Horm Res Paediatr",
+   "year": "2025",
+   "volume": "98",
+   "issue": "1",
+   "pages": "40-50",
+   "doi": "10.1159/000536228",
+   "pmid": "38211570",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38211570/",
+    "https://api.crossref.org/works/10.1159/000536228"
+   ],
+   "verified_date": "2026-11-16"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-16",
+  "quotes_checked": 129,
+  "references_verified": 14,
+  "known_limitations": [
+   "All evidence is for preterm infants (mainly very preterm, VLBW or <1800 g); nothing was found for term or late-preterm NICU infants.",
+   "AAP intake figures are second-hand, from Table 1 of the Alur2025 review; the AAP Pediatric Nutrition source was not retrieved.",
+   "Bloomfield2022 (the manual's linked NEJM trial) was abstract only (publisher returned 403)."
+  ]
+ }
+}

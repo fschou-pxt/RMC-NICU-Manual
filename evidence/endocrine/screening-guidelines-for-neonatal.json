@@ -1,0 +1,688 @@
+{
+ "chapter": "endocrine",
+ "section": "Screening Guidelines for Neonatal Graves Disease",
+ "anchor": "endocrine.html#screening-guidelines-for-neonatal-graves-disease",
+ "source": {
+  "file": "site/src/content/docs/endocrine.mdx",
+  "lines": "223-246",
+  "manual_commit": "f112cde"
+ },
+ "checked": "2026-11-16",
+ "generated_with": "claude-opus-5-5 (Researcher, Comparer, Reviewer)",
+ "triage": {
+  "clinical": 10,
+  "operational": 1,
+  "definition": 0,
+  "context": 1
+ },
+ "scope": {
+  "population": "Neonates born to mothers with current or past Graves disease (treated or untreated, including after ablation), with no gestational-age or weight limit; the first line concerns testing of the pregnant mother to stratify the neonate's risk. Retrieved first-week thyroid reference intervals come from term infants.",
+  "topic": "Identifying neonates at risk of neonatal Graves disease (maternal and neonatal TSH-receptor antibody testing) and first-week thyroid function screening, its interpretation and when follow-up ends",
+  "basis": "Chapter \"Endocrinology\"; heading \"Screening Guidelines for Neonatal Graves Disease\" (line 223) and first flowchart node \"Mom with Graves Disease (hyperthyroidism) or history of Graves disease (hyperthyroidism)\" (line 227)",
+  "set_aside": [
+   {
+    "ref": "Yao2024",
+    "population": "Adults with Graves disease (diagnosis and prognosis cohort)",
+    "reason": "No pregnant women or neonates; does not inform the assay choice for neonatal risk screening"
+   },
+   {
+    "ref": "Kahaly2018",
+    "population": "Adults with Graves hyperthyroidism (ETA management guideline)",
+    "reason": "Abstract carries no pregnancy- or neonate-specific statement"
+   },
+   {
+    "ref": "Kalra2024",
+    "population": "Table 3 assay positivity in newly diagnosed (non-pregnant) Graves disease",
+    "reason": "That table is not about pregnant women or neonates; only Kalra2024's pregnancy and neonatal recommendations and assay-type text are used"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Mom with Graves Disease (hyperthyroidism) or history of Graves disease (hyperthyroidism) --> Obtain TSH Receptor Ab (TR Ab) or TSI in 2nd/3rd Trimester",
+   "verdict": "partly_concordant",
+   "summary": "The 2026 ATA guideline calls for TRAb and/or TSI in all pregnant women with a history of Graves disease in the first trimester, with repeats at 18–22 and 30–34 weeks when the level is >3 times the upper limit of normal, and in women not taking ATDs it repeats the measurement only when the level is >3 times the upper limit and stops it when the level is <3 times the upper limit and the mother is euthyroid [ATA2026QR]; earlier ATA guidance, a laboratory guideline and a cohort used the late-pregnancy (30–34 week or third-trimester) value to decide on neonatal monitoring [ATA2017QR; Kalra2024; Besancon2014], and the same laboratory guideline and a consensus report hold a high maternal level in the second or last trimester to be predictive of neonatal hyperthyroidism [Kalra2024; Ozon2018].",
+   "note": "Current evidence suggests the first maternal TRAb and/or TSI measurement is made in the first trimester, with repeats at 18–22 and 30–34 weeks when the level is more than 3 times the upper limit of normal [ATA2026QR]. The late-pregnancy value is the one earlier guidance and a cohort used to decide on neonatal monitoring [ATA2017QR; Besancon2014].",
+   "evidence": [
+    {
+     "ref": "ATA2026QR",
+     "quote": "All pregnant women with a history of Graves' disease should have serum TSH, FT4, and TRAb and/or TSI measured in the first trimester. Good Practice Statement",
+     "location": "p32, Recommendations Table 16"
+    },
+    {
+     "ref": "ATA2026QR",
+     "quote": "For women with a history of Graves' disease who are not taking ATDs a and who have TRAb and/or TSI measured in the first trimester: A. If the TRAb and/or TSI concentration is >3 fold the upper limit of normal, TRAb and/or TSI measurements should be repeated at 18–22 and 30–34 weeks along with monitoring for signs of fetal hyperthyroidism (see neonatal/fetal hyperthyroidism section). B. If the TRAb and/or TSI concentration at any time during pregnancy is <3 times the upper limit of normal and mother remains euthyroid, TRAb and/or TSI follow-up measurements and fetal hyperthyroidism monitoring should be stopped. Strong Moderate",
+     "location": "p32, Recommendations Table 16"
+    },
+    {
+     "ref": "ATA2026QR",
+     "quote": "a Serum TRAb and/or TSI should initially be measured in the first trimester, and if elevated to >3 times the upper limit of normal, the measurement should be repeated at 18–22 weeks and 30–34 weeks gestation to guide need for a fetal ultrasound if the elevated TRAb and/or TSI concentration is sustained.",
+     "location": "p40, Table 4 footnote"
+    },
+    {
+     "ref": "ATA2017QR",
+     "quote": "f. If elevated TRAb is detected at weeks 18–22 or the mother is taking ATD in the third trimester, a TRAb measurement should again be performed in late pregnancy (weeks 30–34) to evaluate the need for neonatal and postnatal monitoring. (S-H)",
+     "location": "page 11, TRAb Measurement"
+    },
+    {
+     "ref": "Kalra2024",
+     "quote": "R13. If TRAbs levels are elevated in early pregnancy, the levels must be reassessed at weeks 18–22, and again at weeks 30–34, to evaluate the need for monitoring the neonate for thyroid dysfunction | High | Strong",
+     "location": "Table 5"
+    },
+    {
+     "ref": "Kalra2024",
+     "quote": "R14. High maternal serum TRAbs level in women with GD during 2nd trimester is prognostic for development of neonatal hyperthyroidism | High | Strong",
+     "location": "Table 5"
+    },
+    {
+     "ref": "Besancon2014",
+     "quote": "TRAb status should be checked in the third trimester in mothers with GD and on cord blood in their neonates; if positive, it indicates a high risk of neonatal hyperthyroidism.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Ozon2018",
+     "quote": "A TSHR-stimulating antibody level above 3-fold of the normal value in the mother in the last trimester is predictive for neonatal hyperthyroidism (normal <1.75, in patients >5.0 IU/L).",
+     "location": "section G, Neonatal hyperthyroidism"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Positive or unknown TR Ab/TSI or Negative TR Ab but active maternal hyperthyroidism and/or Treated with anti-thyroid drugs (PTU/methimazole) --> High risk neonate",
+   "verdict": "partly_concordant",
+   "summary": "A neonatal management algorithm regards the newborn as at risk when maternal TRAb is positive or unavailable [vanderKaay2016], and maternal antithyroid treatment is a stated reason for neonatal monitoring because neonatal hyperthyroidism has occurred in ATD-treated mothers despite low maternal TRAb [Illouz2018; Saleh2026]; sources define a positive maternal level variably (for example 3.7 times the upper limit of normal or assay-specific IU/L cutoffs) [vanDijk2018; Banige2017; Saleh2026], while the same algorithm needs no specific neonatal follow-up when maternal TRAb is negative, with no exception for active maternal hyperthyroidism [vanderKaay2016], and no infant of 8 TRAb-negative, ATD-treated mothers developed neonatal hyperthyroidism in one cohort [Besancon2014].",
+   "note": "Current evidence suggests the newborn is regarded as at risk when maternal TRAb is positive or unavailable [vanderKaay2016], and that neonatal monitoring is also warranted after maternal antithyroid treatment because neonatal hyperthyroidism has occurred despite low maternal TRAb [Illouz2018; Saleh2026]. One algorithm needs no specific neonatal follow-up when maternal TRAb is negative [vanderKaay2016], and no infant of a TRAb-negative mother developed hyperthyroidism in one cohort [Besancon2014].",
+   "evidence": [
+    {
+     "ref": "vanderKaay2016",
+     "quote": "(1) Base initial risk assessment on maternal thyroid stimulating hormone (TSH) receptor antibodies. If levels are negative, no specific neonatal follow-up is necessary; if unavailable or positive, regard the newborn as \"at risk\" for the development of hyperthyroidism.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Besancon2014",
+     "quote": "TRAb(-ve)/ATD(+) (ve), n=8",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Besancon2014",
+     "quote": "None of the infants born to TRAb(-ve) mothers with GD developed neonatal hyperthyroidism.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Illouz2018",
+     "quote": "Neonatal monitoring is also crucial if the mother still shows anti-TSH-receptor antibodies at end of pregnancy or underwent antithyroid treatment.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Saleh2026",
+     "quote": "Neonatal hyperthyroidism occurred despite low or declining maternal TRAb levels in mothers treated with antithyroid drugs.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "vanDijk2018",
+     "quote": "The lowest level of maternal TRAb leading to neonatal thyrotoxicosis was 4.4 U/L, which corresponds to 3.7 times the upper limit of normal. The level of evidence for this threshold is moderate to low.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Banige2017",
+     "quote": "The optimal cutoff for predicting ND was 5.9 IU/L (sensitivity, 100%; specificity, 82%; PPV, 26%; NPV, 100%; AUC, 0.97).",
+     "location": "Results, TRAb cutoff paragraph (maternal TRAb, all women)"
+    },
+    {
+     "ref": "Saleh2026",
+     "quote": "Our findings question the widespread practice, endorsed by both national and international guidelines, of applying a uniform threshold titer of 3.7 times the assay-specific ULN across all TRAb assays.",
+     "location": "Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "NO current anti-thyroid treatment and NEGATIVE TR Ab/TSI in 2nd/3rd Trimester --> No screening needed",
+   "verdict": "concordant",
+   "summary": "A neonatal management algorithm states that no specific neonatal follow-up is needed when maternal TRAb is negative [vanderKaay2016], no infant of a TRAb-negative mother developed neonatal hyperthyroidism in one cohort [Besancon2014], and in a cohort of TRAb-positive women not receiving ATDs, a maternal TRAb cutoff of 5.9 IU/L had a negative predictive value of 100% for neonatal dysthyroidism [Banige2017].",
+   "evidence": [
+    {
+     "ref": "vanderKaay2016",
+     "quote": "If levels are negative, no specific neonatal follow-up is necessary",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Besancon2014",
+     "quote": "None of the infants born to TRAb(-ve) mothers with GD developed neonatal hyperthyroidism.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Banige2017",
+     "quote": "417 women with Graves disease and positive for TRAbs during pregnancy (estimated prevalence of Graves disease, 0.15%) were included.",
+     "location": "Results"
+    },
+    {
+     "ref": "Banige2017",
+     "quote": "We determined in TRAb-positive patients, the optimal cutoff values for the risk of FD and ND in three clinical situations: for patients with TRAbs, irrespective of ATD treatment; for patients taking ATDs; and for patients with no need of ATDs.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Banige2017",
+     "quote": "The optimal cutoff value for predicting ND was 5.9 IU/L (sensitivity, 100%; specificity, 92%; PPV, 19%; NPV, 100%; AUC, 0.99).",
+     "location": "Results, women not receiving ATDs"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Obtain TR Ab/TSI in cord blood or nursery. If not done: Order TR Ab/TSI, free T4, TSH for outpatient draw in first 7 days of life",
+   "verdict": "concordant",
+   "summary": "A neonatal management algorithm recommends TRAb in cord blood or as soon as possible thereafter, with free T4 and TSH at day 3 to 5 [vanderKaay2016]; neonatal TRAb from cord blood or days 0 to 5 predicted neonatal dysthyroidism in a cohort [Banige2017], and a cohort advises repeating free T4 between days 3 and 5 and by day 7 at the latest [Besancon2014].",
+   "evidence": [
+    {
+     "ref": "vanderKaay2016",
+     "quote": "(2) Determine levels of TSH-receptor antibodies in cord blood, or as soon as possible thereafter, so that newborns with negative antibodies can be discharged from follow-up. (3) Measurement of cord TSH and fT4 levels is not indicated.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "vanderKaay2016",
+     "quote": "(4) Perform fT4 and TSH levels at day 3 to 5 of life, repeat at day 10 to 14 of life and follow clinically until 2 to 3 months of life.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Banige2017",
+     "quote": "We have shown that, after birth, the optimal cutoff for ND using any TRAb measurement taken between days 0 and 5 is 6.8 IU/L. Therefore, all newborns with a TRAb level >6.8 IU/L should be examined by a pediatrician for thyroid dysfunction and treated if necessary.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Besancon2014",
+     "quote": "FT4 measurement at birth should be repeated between days 3 and 5 (and by day 7 at the latest); rapid FT4 elevation during the first postnatal week is predictive of hyperthyroidism and warrants ATD therapy.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "+ TR Ab/TSI = High risk neonate (Observe for clinical symptoms of hyper/hypothyroidism)",
+   "verdict": "concordant",
+   "summary": "Positive cord-blood TRAb indicates a high risk of neonatal hyperthyroidism [Besancon2014], newborns with TRAb ≥6.8 IU/L (one assay) warrant examination for thyroid dysfunction [Banige2017], and central or primary hypothyroidism can also occur in these newborns [vanderKaay2016; Leger2022]; the ATA lists the neonatal signs of hyperthyroidism [ATA2026QR].",
+   "evidence": [
+    {
+     "ref": "Besancon2014",
+     "quote": "TRAb status should be checked in the third trimester in mothers with GD and on cord blood in their neonates; if positive, it indicates a high risk of neonatal hyperthyroidism.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Banige2017",
+     "quote": "All newborns with TRAb levels ≥6.8 IU/L should be examined by a pediatrician with special attention for thyroid dysfunction and treated, if necessary.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "vanderKaay2016",
+     "quote": "(8) Be cognizant that central or primary hypothyroidism can occur in these newborns.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Leger2022",
+     "quote": "The presence of antibodies predominantly blocking thyroid-stimulating hormone receptors may result in transient hypothyroidism, possibly followed by neonatal hyperthyroidism, depending on the balance between the antibodies present.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "ATA2026QR",
+     "quote": "Small for gestational age at birth • Hyperexcitability • Diarrhea • Failure to thrive • Vomiting • Ophthalmopathy • Heart failure and cardiac arrhythmias • Systemic and pulmonary hypertension • Hepatosplenomegaly • Jaundice • Hyperviscosity syndrome • Thrombocytopenia • Craniosynostosis • Small anterior fontanelle",
+     "location": "p41, Table 6A, Neonate column"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Negative TR Ab/TSI = Low risk neonate --> No further workup necessary",
+   "verdict": "concordant",
+   "summary": "A neonatal management algorithm states that newborns with negative TRAb in cord blood or soon after can be discharged from follow-up [vanderKaay2016], and in one cohort a neonatal TRAb cutoff of 6.8 IU/L had a negative predictive value of 100% for neonatal dysthyroidism in infants of ATD-treated mothers [Banige2017]; maternal ATDs can cause transient neonatal hypothyroidism by a mechanism that does not involve antibodies [Leger2022], but that cohort's dysthyroidism outcome included only 2 hypothyroid cases [Banige2017], so evidence on ATD-related hypothyroidism after a negative neonatal TRAb is limited.",
+   "evidence": [
+    {
+     "ref": "vanderKaay2016",
+     "quote": "(2) Determine levels of TSH-receptor antibodies in cord blood, or as soon as possible thereafter, so that newborns with negative antibodies can be discharged from follow-up.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Banige2017",
+     "quote": "Using the newborn TRAb level (either cord blood at delivery or peripheral blood sampling at days 0 to 5), the optimal cutoff value was 6.8 IU/L for predicting ND (sensitivity, 100%; specificity, 89%; PPV, 59%; NPV, 100%",
+     "location": "Results, women receiving ATDs"
+    },
+    {
+     "ref": "Banige2017",
+     "quote": "ND developed in 25 newborns, 23 with hyperthyroidism and 2 with hypothyroidism.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Leger2022",
+     "quote": "Antithyroid drugs taken by the mother cross the placenta, treating potential fetal hyperthyroidism, but they may also cause transient fetal and neonatal hypothyroidism.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Draw TSH and free T4 at 3-7 days (if not done prior, or if symptomatic)",
+   "verdict": "concordant",
+   "summary": "A neonatal management algorithm places the first free T4 and TSH at day 3 to 5 [vanderKaay2016], a cohort found free T4 elevation between days 3 and 7 predictive of hyperthyroidism and advises testing by day 7 at the latest [Besancon2014], and TSH below 0.90 mIU/L between days 3 and 7 predicted neonatal hyperthyroidism in another cohort [Banige2018]; other sources suggest testing on days 2 to 3 or every 2 days in the first week [BenZeev2022; Kalra2024].",
+   "evidence": [
+    {
+     "ref": "vanderKaay2016",
+     "quote": "(4) Perform fT4 and TSH levels at day 3 to 5 of life, repeat at day 10 to 14 of life and follow clinically until 2 to 3 months of life.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Besancon2014",
+     "quote": "FT4 elevation between days 3 and 7 but not at birth was predictive of the development of hyperthyroidism.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Besancon2014",
+     "quote": "FT4 measurement at birth should be repeated between days 3 and 5 (and by day 7 at the latest); rapid FT4 elevation during the first postnatal week is predictive of hyperthyroidism and warrants ATD therapy.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Banige2018",
+     "quote": "A thyroid-stimulating hormone (TSH) level of less than 0.90 mIU/L between days 3 and 7 of life predicted neonatal hyperthyroidism with a sensitivity 78% (95% CI, 74%-82%) and a and specificity of 99% (95% CI, 98%-100%)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "BenZeev2022",
+     "quote": "In maternal Graves' disease, thyroid function test on days 2–3 of life is recommended.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Kalra2024",
+     "quote": "If serum maternal TRAbs are detectable at the end of gestation, neonatal thyroid dysfunction can be suspected due to the transplacental effect of the same. In such cases, it is recommended that thyroid function tests be performed every 2 days in the first week of life [50].",
+     "location": "section \"Neonatal thyroid dysfunction\""
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "(TSH < 1mIU/ml and/or free T4 > 2ng/dl is abnormal)",
+   "verdict": "partly_concordant",
+   "summary": "A TSH below 0.90 mIU/L between days 3 and 7 predicted neonatal hyperthyroidism with 78% sensitivity and 99% specificity [Banige2018] (the source unit is mIU/L, not mIU/mL), whereas in term infants mean free T4 was 2.70, 2.41 and 2.37 ng/dL at 72, 120 and 144 hours with upper reference limits of 3.58, 3.13 and 2.91 ng/dL [Kawahara2002], so 2 ng/dL lies below the first-week mean and upper limit in one term cohort [Kawahara2002] and near or below the newborn 97.5th percentiles of 1.94–2.49 ng/dL reported elsewhere [Ozon2018]; reference values vary by laboratory [Ozon2018].",
+   "note": "Current evidence suggests a TSH below 0.90 mIU/L between days 3 and 7 predicts neonatal hyperthyroidism [Banige2018]. In term infants, mean free T4 is 2.37–2.70 ng/dL from 72 to 144 hours, with upper reference limits of 2.91–3.58 ng/dL [Kawahara2002], and the 97.5th percentile at day 10 is 2.49 ng/dL [Ozon2018].",
+   "evidence": [
+    {
+     "ref": "Banige2018",
+     "quote": "A thyroid-stimulating hormone (TSH) level of less than 0.90 mIU/L between days 3 and 7 of life predicted neonatal hyperthyroidism with a sensitivity 78% (95% CI, 74%-82%) and a and specificity of 99% (95% CI, 98%-100%), a positive predictive value of 90% (95% CI, 87%-93%), a negative predictive value of 98% (95% CI, 97%-99%)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Kawahara2002",
+     "quote": "72 hour 46 2.18 0.86 ~5.51 2.70 ± 0.44 1.82 ~3.58 4.13 ± 0.71 2.71 ~5.55",
+     "location": "Table 1, row 72 h (n, TSH geometric mean µU/ml, TSH ref. interval, f-T4 mean ± SD ng/dl, f-T4 ref. interval, f-T3)"
+    },
+    {
+     "ref": "Kawahara2002",
+     "quote": "120 hour 32 1.57 0.43 ~5.65 2.41 ± 0.36 1.69 ~3.13 3.64 ± 0.70 2.24 ~5.04",
+     "location": "Table 1, row 120 h"
+    },
+    {
+     "ref": "Kawahara2002",
+     "quote": "144 hour 23 1.53 0.51 ~4.57 2.37 ± 0.27 1.83 ~2.91 3.61 ± 0.48 2.65 ~4.57",
+     "location": "Table 1, row 144 h"
+    },
+    {
+     "ref": "Ozon2018",
+     "quote": "fT4 (ng/dL)c | 1.18 | 1.75 | 2.49",
+     "location": "Table 9, healthy newborns aged 10 days (2.5th percentile, median, 97.5th percentile)"
+    },
+    {
+     "ref": "Ozon2018",
+     "quote": "cIn other studies, the 2.5 percentile was reported as 8-12 pmol/L (0.6-0.93 ng/dL) and the 97.5 percentile was reported as 25-30 pmol/L (1.94-2.33) for fT4 level in newborns (44-48)",
+     "location": "Table 9 footnote"
+    },
+    {
+     "ref": "Ozon2018",
+     "quote": "However, it should be kept in mind that normal values of fT4 levels may show variance in different laboratories (see footnote 3, Table 9).",
+     "location": "text above Table 9"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "Normal TSH, free T4 for age --> No further workup necessary",
+   "verdict": "discordant",
+   "summary": "For TRAb-positive newborns, a neonatal management algorithm repeats free T4 and TSH at day 10 to 14 and follows the infant clinically until 2 to 3 months [vanderKaay2016], a consensus review describes hyperthyroidism appearing at 5–10 days, generally within 3 weeks, and sometimes at 45 days or later [Ozon2018], and TSH stayed suppressed for up to three months in one cohort [LevyShraga2014].",
+   "note": "Current evidence suggests TRAb-positive newborns have free T4 and TSH repeated at day 10 to 14 and are followed clinically until 2 to 3 months of age [vanderKaay2016]. Neonatal hyperthyroidism can appear at 5–10 days, generally within 3 weeks, and sometimes at 45 days or later [Ozon2018].",
+   "evidence": [
+    {
+     "ref": "vanderKaay2016",
+     "quote": "(4) Perform fT4 and TSH levels at day 3 to 5 of life, repeat at day 10 to 14 of life and follow clinically until 2 to 3 months of life.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Ozon2018",
+     "quote": "It may be present at birth or emerges on the postnatal 5-10th day.",
+     "location": "section G, Neonatal hyperthyroidism"
+    },
+    {
+     "ref": "Ozon2018",
+     "quote": "Although the picture of hyperthyroidism generally emerges in 3 weeks, it may also occur in 45 days or even in months.",
+     "location": "section G, Neonatal hyperthyroidism"
+    },
+    {
+     "ref": "LevyShraga2014",
+     "quote": "After day 14, all measurements of fT4 returned to the normal range, although measurements of TSH remained suppressed for up to three months.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "Though TSI is acceptable it is preferred to screen with TR Ab (TSH receptor binding antibody)",
+   "verdict": "practice_varies",
+   "summary": "The 2026 ATA guideline accepts either assay (\"TRAb and/or TSI\") [ATA2026QR]; binding (TBII) assays are cheaper and simpler than TSI bioassays, which give information on antibody type [Kalra2024], and in one cohort maternal TBII >5 IU/l had 100% sensitivity for neonatal hyperthyroidism while a stimulating-antibody bioassay identified more specifically the mothers needing close fetal follow-up [AbeillonDuPayrat2014]; no retrieved guideline states a preference for either assay.",
+   "evidence": [
+    {
+     "ref": "ATA2026QR",
+     "quote": "All pregnant women with a history of Graves' disease should have serum TSH, FT4, and TRAb and/or TSI measured in the first trimester. Good Practice Statement",
+     "location": "p32, Recommendations Table 16"
+    },
+    {
+     "ref": "Kalra2024",
+     "quote": "The TSI bioassays provide valuable information about the type of TRAbs which the TBII assays cannot provide. However, while the TBII assays are relatively cheap and easy to perform, the TSI bioassays are generally more expensive, technically complex and time-consuming [23].",
+     "location": "section on assay types, before Table 3"
+    },
+    {
+     "ref": "AbeillonDuPayrat2014",
+     "quote": "All hyperthyroid neonates were born to mothers with TBII levels >5 IU/l in the second trimester (sensitivity, 100% and specificity, 43%). No mother with TSH receptor-stimulating antibodies (TSAb measured by bioassay) below 400% gave birth to a hyperthyroid neonate.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "AbeillonDuPayrat2014",
+     "quote": "Maternal TBII value over 5 IU/l indicates a risk of neonatal hyperthyroidism. Among these mothers, a TSAb measurement contributes to identify more specifically those who require a close fetal thyroid ultrasound follow-up.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "vanderKaay2016",
+   "role": "source",
+   "authors": "van der Kaay DC, Wasserman JD, Palmert MR",
+   "title": "Management of Neonates Born to Mothers With Graves' Disease",
+   "journal": "Pediatrics",
+   "year": "2016",
+   "volume": "137",
+   "issue": "4",
+   "pages": "e20151878",
+   "doi": "10.1542/peds.2015-1878",
+   "pmid": "26980880",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26980880/",
+    "https://api.crossref.org/works/10.1542/peds.2015-1878"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Leger2022",
+   "role": "source",
+   "authors": "Léger J, Delcour C, Carel JC",
+   "title": "Fetal and Neonatal Thyroid Dysfunction",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2022",
+   "volume": "107",
+   "issue": "3",
+   "pages": "836-846",
+   "doi": "10.1210/clinem/dgab747",
+   "pmid": "34636892",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34636892/",
+    "https://api.crossref.org/works/10.1210/clinem/dgab747"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "vanDijk2018",
+   "role": "source",
+   "authors": "van Dijk MM, Smits IH, Fliers E, Bisschop PH",
+   "title": "Maternal Thyrotropin Receptor Antibody Concentration and the Risk of Fetal and Neonatal Thyrotoxicosis: A Systematic Review",
+   "journal": "Thyroid",
+   "year": "2018",
+   "volume": "28",
+   "issue": "2",
+   "pages": "257-264",
+   "doi": "10.1089/thy.2017.0413",
+   "pmid": "29325496",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29325496/",
+    "https://api.crossref.org/works/10.1089/thy.2017.0413"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Saleh2026",
+   "role": "source",
+   "authors": "Saleh L, Schreurs MWJ, Boersma E, Drexhage HA, de Muinck Keizer-Schrama SMPF, Visser W",
+   "title": "Maternal TSH-receptor antibodies predict fetal/neonatal hyperthyroidism in pregnancies with a history of Graves disease",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2026",
+   "volume": "111",
+   "issue": "9",
+   "pages": "e2161-e2170",
+   "doi": "10.1210/clinem/dgag118",
+   "pmid": "41846542",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41846542/",
+    "https://api.crossref.org/works/10.1210/clinem/dgag118"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Banige2018",
+   "role": "source",
+   "authors": "Banigé M, Polak M, Luton D",
+   "title": "Prediction of Neonatal Hyperthyroidism",
+   "journal": "J Pediatr",
+   "year": "2018",
+   "volume": "197",
+   "issue": "",
+   "pages": "249-254.e1",
+   "doi": "10.1016/j.jpeds.2018.01.071",
+   "pmid": "29605392",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29605392/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2018.01.071"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "AbeillonDuPayrat2014",
+   "role": "source",
+   "authors": "Abeillon-du Payrat J, Chikh K, Bossard N, et al.",
+   "title": "Predictive value of maternal second-generation thyroid-binding inhibitory immunoglobulin assay for neonatal autoimmune hyperthyroidism",
+   "journal": "Eur J Endocrinol",
+   "year": "2014",
+   "volume": "171",
+   "issue": "4",
+   "pages": "451-460",
+   "doi": "10.1530/eje-14-0254",
+   "pmid": "25214232",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25214232/",
+    "https://api.crossref.org/works/10.1530/eje-14-0254"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "BenZeev2022",
+   "role": "source",
+   "authors": "Ben-Zeev ZS, Peniakov M, Felszer C, et al.",
+   "title": "Usefulness of thyroid function assessment in infants born to mothers with thyroid dysfunction during pregnancy",
+   "journal": "Eur Thyroid J",
+   "year": "2022",
+   "volume": "11",
+   "issue": "4",
+   "pages": "",
+   "doi": "10.1530/etj-22-0055",
+   "pmid": "35613337",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35613337/",
+    "https://api.crossref.org/works/10.1530/etj-22-0055"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "LevyShraga2014",
+   "role": "source",
+   "authors": "Levy-Shraga Y, Tamir-Hostovsky L, Boyko V, Lerner-Geva L, Pinhas-Hamiel O",
+   "title": "Follow-up of newborns of mothers with Graves' disease",
+   "journal": "Thyroid",
+   "year": "2014",
+   "volume": "24",
+   "issue": "6",
+   "pages": "1032-1039",
+   "doi": "10.1089/thy.2013.0489",
+   "pmid": "24472020",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24472020/",
+    "https://api.crossref.org/works/10.1089/thy.2013.0489"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Kawahara2002",
+   "role": "source",
+   "authors": "Kawahara K, Yokoya S",
+   "title": "Establishment of Reference Intervals of Thyrotropin and Free Thyroid Hormones during The First Week of Life",
+   "journal": "Clin Pediatr Endocrinol",
+   "year": "2002",
+   "volume": "11",
+   "issue": "1",
+   "pages": "1-9",
+   "doi": "10.1297/cpe.11.1",
+   "pmid": null,
+   "verified_against": [
+    "https://api.crossref.org/works/10.1297/cpe.11.1"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Ozon2018",
+   "role": "source",
+   "authors": "Özon A, Tekin N, Şıklar Z, et al.",
+   "title": "Neonatal effects of thyroid diseases in pregnancy and approach to the infant with increased TSH: Turkish Neonatal and Pediatric Endocrinology and Diabetes Societies consensus report",
+   "journal": "Turk Pediatri Ars",
+   "year": "2018",
+   "volume": "53",
+   "issue": "Suppl 1",
+   "pages": "S209-S223",
+   "doi": "10.5152/TurkPediatriArs.2018.01819",
+   "pmid": "31236034",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31236034/",
+    "https://api.crossref.org/works/10.5152/TurkPediatriArs.2018.01819"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Illouz2018",
+   "role": "source",
+   "authors": "Illouz F, Luton D, Polak M, Besançon A, Bournaud C",
+   "title": "Graves' disease and pregnancy",
+   "journal": "Ann Endocrinol (Paris)",
+   "year": "2018",
+   "volume": "79",
+   "issue": "6",
+   "pages": "636-646",
+   "doi": "10.1016/j.ando.2018.08.004",
+   "pmid": "30224035",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30224035/",
+    "https://api.crossref.org/works/10.1016/j.ando.2018.08.004"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "ATA2026QR",
+   "role": "source",
+   "citation": "American Thyroid Association. ATA Guidelines Tools: Thyroid Disease in Preconception, Pregnancy, and Postpartum (Guideline Central quick-reference guide to the American Thyroid Association 2026 guidelines; source: Korevaar TIM, Leung AM, et al. Thyroid 2026). Guideline Central; 2026.",
+   "url": "https://eguideline.guidelinecentral.com/i/1545288",
+   "doi": null,
+   "verified_against": [
+    "https://eguideline.guidelinecentral.com/i/1545288"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "ATA2017QR",
+   "role": "source",
+   "citation": "American Thyroid Association. ATA Guidelines Tools: Thyroid Disease During Pregnancy (Guideline Central quick-reference guide to the ATA pregnancy guidelines). Guideline Central.",
+   "url": "https://eguideline.guidelinecentral.com/i/789888",
+   "doi": null,
+   "verified_against": [
+    "https://eguideline.guidelinecentral.com/i/789888"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Kalra2024",
+   "role": "source",
+   "authors": "Kalra S, Selim S, Shrestha D, et al.",
+   "title": "Best practices in the laboratory diagnosis, prognostication, prediction, and monitoring of Graves' disease: role of TRAbs",
+   "journal": "BMC Endocr Disord",
+   "year": "2024",
+   "volume": "24",
+   "issue": "1",
+   "pages": "274",
+   "doi": "10.1186/s12902-024-01809-9",
+   "pmid": "39707289",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39707289/",
+    "https://api.crossref.org/works/10.1186/s12902-024-01809-9"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Besancon2014",
+   "role": "source",
+   "authors": "Besançon A, Beltrand J, Le Gac I, Luton D, Polak M",
+   "title": "Management of neonates born to women with Graves' disease: a cohort study",
+   "journal": "Eur J Endocrinol",
+   "year": "2014",
+   "volume": "170",
+   "issue": "6",
+   "pages": "855-862",
+   "doi": "10.1530/EJE-13-0994",
+   "pmid": "24670885",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24670885/",
+    "https://api.crossref.org/works/10.1530/EJE-13-0994"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Banige2017",
+   "role": "source",
+   "authors": "Banigé M, Estellat C, Biran V, et al.",
+   "title": "Study of the Factors Leading to Fetal and Neonatal Dysthyroidism in Children of Patients With Graves Disease",
+   "journal": "J Endocr Soc",
+   "year": "2017",
+   "volume": "1",
+   "issue": "6",
+   "pages": "751-761",
+   "doi": "10.1210/js.2017-00189",
+   "pmid": "29130077",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29130077/",
+    "https://api.crossref.org/works/10.1210/js.2017-00189"
+   ],
+   "verified_date": "2026-11-16"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-16",
+  "quotes_checked": 143,
+  "references_verified": 16,
+  "known_limitations": [
+   "The ATA 2026 pregnancy guideline (Korevaar2026) full text was not accessible (paywall/Cloudflare check); ATA 2026 recommendations were quoted from the Guideline Central quick reference (ATA2026QR), which has no neonatal recommendations table. c4-c9 should be rechecked when the full text is available.",
+   "The ATA2016QR and ATA2017QR quick-reference pages do not state their years."
+  ]
+ }
+}

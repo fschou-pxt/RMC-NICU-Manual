@@ -1,0 +1,607 @@
+{
+ "chapter": "hemonc",
+ "section": "Vitamin K Administration at Birth",
+ "anchor": "hemonc.html#sec-vitK",
+ "source": {
+  "file": "site/src/content/docs/hemonc.mdx",
+  "lines": "304-329",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-16",
+ "generated_with": "claude-opus-5-5 (Researcher, Comparer, Reviewer)",
+ "triage": {
+  "clinical": 7,
+  "operational": 1,
+  "definition": 0,
+  "context": 4
+ },
+ "scope": {
+  "population": "Newborn infants at birth, term and preterm, split by birth weight: infants weighing >1500 g (term and preterm) and preterm infants weighing ≤1500 g, with the dosing table extending down to <400 g; line 320 extends to infants up to 6 months of age who are evaluated for bleeding after prophylaxis at birth. 'All newborn infants weighing >1500 g' is read as all newborns above that birth weight, whatever the gestational age; 'preterm' in the guidelines' prophylaxis recommendations means a birth weight ≤1500 g.",
+  "topic": "Prophylaxis of vitamin K deficiency bleeding at birth: rationale, dose, route and timing of vitamin K by birth weight, avoidance of IV prophylaxis in preterm infants, caregiver counselling on refusal, and recognition of VKDB in the first 6 months",
+  "basis": "Chapter \"Hematology & Oncology\"; heading \"Vitamin K Administration at Birth\" with subheadings \"AAP policy statement summary\" and \"Dosing table\"; lines 314 (\"all newborn infants weighing >1500 g\") and 316 (\"Preterm infants weighing ≤1500 g\")",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Vitamin K Deficiency Bleeding (VKDB) remains a significant concern in newborn and young infants. Parenteral vitamin K has been shown to be the most effective way to prevent VKDB of the newborn and young infant, and the AAP recommends the following:",
+   "verdict": "concordant",
+   "summary": "The AAP reports that VKDB incidence appears to be rising because of parental refusal and less effective alternative routes [Hand2022], and in two 2026 cohorts of infants born at ≥35 weeks, infants without IM vitamin K had higher bleeding and intracranial bleeding risk [Scott2026; Simatou2026]; IM prophylaxis greatly reduces late VKDB compared with none and a single oral dose carries more risk than IM [Sankar2016], and the CPS finds oral doses less effective than IM [Ng2018], although the IM evidence is low quality and observational, multiple oral doses did not differ significantly from IM [Sankar2016], and ESPGHAN found no significant difference between IM and the 3 × 2 mg oral regimen in recent surveillance data while preferring IM for efficiency and reliability [Mihatsch2016].",
+   "evidence": [
+    {
+     "ref": "Hand2022",
+     "quote": "Despite the success of prevention of VKDB with vitamin K administration, the incidence of VKDB appears to be on the rise. This increase in incidence of VKDB is attributable to parental refusal as well as lowered efficacy of alternate methods of administration.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Sankar2016",
+     "quote": "Data from four surveillance studies indicate that the use of IM/subcutaneous vitamin K prophylaxis could significantly reduce the risk of late VKDB when compared with no prophylaxis (pooled RR 0.02; 95% CI 0.00 to 0.10).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Sankar2016",
+     "quote": "When compared with IM prophylaxis, a single oral dose of vitamin K increased the risk of VKDB (RR 24.5; 95% CI 7.4 to 81.0) but multiple oral doses did not (RR 3.64; CI 0.82 to 16.3). There is low-quality evidence from observational studies that routine IM administration of 1 mg of vitamin K at birth reduces the incidence of late VKDB during infancy.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Ng2018",
+     "quote": "Current scientific data suggest that single or repeated doses of oral (PO) vitamin K are less effective than IM vitamin K in preventing VKDB.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Mihatsch2016",
+     "quote": "(3) Intramuscular application is the preferred route for efﬁciency and reliability of administration.",
+     "location": "Conclusions"
+    },
+    {
+     "ref": "Mihatsch2016",
+     "quote": "Analysis of the more recent epidemiological data obtained from >4.5 million children (Table 2) does not suggest a significant difference between these 2 options with regard to the efficacy in prevention of late VKDB.",
+     "location": "Conclusions, comment after item 3 (IM vs 3 x 2 mg oral)"
+    },
+    {
+     "ref": "Scott2026",
+     "quote": "Infants who did not receive vitamin K had significantly higher risk of bleeding by 6 months than infants who did receive vitamin K (288.0 vs 185.9 per 10 000; adjusted risk ratio [ARR], 1.47; 95% CI, 1.43-1.51).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Scott2026",
+     "quote": "They also had higher risk of intracranial bleeding (33.0 vs 13.2 per 10 000; ARR, 2.43; 95% CI, 2.26-2.62) and mortality with concurrent bleeding during the birth hospitalization (2.9 vs 1.1 per 10 000; ARR, 2.69; 95% CI, 2.09-3.47).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Simatou2026",
+     "quote": "Infants without intramuscular vitamin K administration had 1.54-fold higher odds (aOR, 1.52; 95% CI,1.27-1.81) of bleeding and 3.18-fold higher odds (aOR, 2.91; 95% CI, 2.13-3.96) of an intracranial bleeding episode during infancy, compared with infants with intramuscular vitamin K.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Vitamin K should be administered to all newborn infants weighing >1500 g as a single, intramuscular dose of 1 mg within 6 hours of birth.",
+   "verdict": "concordant",
+   "summary": "The AAP recommends a single 1 mg IM dose within six hours of birth for all newborns >1500 g [AAP2022press], the CPS recommends 1.0 mg IM for infants >1,500 g within the first 6 hours [Ng2018], and WHO, ESPGHAN and the Belgian consensus recommend 1 mg IM after or at birth [WHO2017; Mihatsch2016; Fiesack2021], with WHO placing it after the first hour of skin-to-skin contact [WHO2017]; the US prescribing information gives 0.5 mg to 1 mg within one hour of birth [HospiraVitK2025].",
+   "evidence": [
+    {
+     "ref": "AAP2022press",
+     "quote": "Vitamin K should be administered to all newborn infants weighing >1500 g as a single, intramuscular dose of 1 mg within six hours of birth.",
+     "location": "\"The AAP recommends\" list"
+    },
+    {
+     "ref": "Ng2018",
+     "quote": "Administering one intramuscular (IM) dose of vitamin K (0.5 mg for infants weighing ≤1,500 g or 1.0 mg for infants weighing >1,500 g) routinely to all newborns within the first 6 hours post-birth and following initial stabilization and appropriate maternal/newborn interaction, is now the recommended best practice.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "WHO2017",
+     "quote": "All newborns should be given 1 mg of vitamin K intramuscularly [IM] after birth [after the first hour during which the infant should be in skin-to-skin contact with the mother and breastfeeding should be initiated]. (Strong recommendation, moderate quality evidence).",
+     "location": "Vitamin K prophylaxis"
+    },
+    {
+     "ref": "Mihatsch2016",
+     "quote": "(4) Healthy newborn infants should either receive: (a) 1 mg of Vitamin K 1 by IM injection at birth,",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Fiesack2021",
+     "quote": "For term born infants, we recommend the administration of 1 mg IM vit K once at birth to all term neonates.",
+     "location": "Conclusions"
+    },
+    {
+     "ref": "HospiraVitK2025",
+     "quote": "The recommended dosage of Vitamin K1 Injection is 0.5 mg to 1 mg within one hour of birth for a single dose.",
+     "location": "2.3 Recommended Dosage, Prophylaxis of Vitamin K-Deficiency Bleeding in Neonates"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Preterm infants weighing ≤1500 g should receive a vitamin K dose of 0.3 mg/kg to 0.5 mg/kg as a single, intramuscular dose.",
+   "verdict": "practice_varies",
+   "summary": "The AAP recommends a single IM dose of 0.3 mg/kg to 0.5 mg/kg for preterm infants ≤1500 g [AAP2022press], whereas the CPS recommends a fixed 0.5 mg IM dose for infants ≤1,500 g [Ng2018], and the Belgian consensus and WHO recommend 1 mg IM for preterm infants [Fiesack2021; WHO2017]; a guideline appraisal found considerable variability in dose and route for preterm and low birth weight infants, with most guidelines using IM weight-based dosing [Liu2025], and a Cochrane review found no studies of vitamin K versus no treatment in preterm infants, few dosing studies, and dosing data suggesting current preterm doses lead to supraphysiologic levels [Ardell2018].",
+   "evidence": [
+    {
+     "ref": "AAP2022press",
+     "quote": "Preterm infants weighing ≤1500 g should receive a vitamin K dose of 0.3 mg/kg to 0.5 mg/kg as a single, intramuscular dose.",
+     "location": "\"The AAP recommends\" list"
+    },
+    {
+     "ref": "Ng2018",
+     "quote": "Administering one intramuscular (IM) dose of vitamin K (0.5 mg for infants weighing ≤1,500 g or 1.0 mg for infants weighing >1,500 g) routinely to all newborns within the first 6 hours post-birth and following initial stabilization and appropriate maternal/newborn interaction, is now the recommended best practice.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Fiesack2021",
+     "quote": "We recommend 1 mg IM in preterm <32 weeks, and the same alternative in the case of parental refusal.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "WHO2017",
+     "quote": "Neonates requiring surgical procedures, those with birth trauma, preterm newborns, and those exposed in utero to maternal medication known to interfere with vitamin K are at especially high risk of bleeding and must be given vitamin K [1 mg IM]. (Strong recommendation, moderate quality evidence).",
+     "location": "Vitamin K prophylaxis"
+    },
+    {
+     "ref": "Liu2025",
+     "quote": "Considerable variability was observed in the recommendations for vitamin K prophylaxis among special neonatal populations, such as preterm infants, low birth weight infants, those with maternal medication exposure, hepatobiliary disease, gastrointestinal malabsorption, birth trauma, surgical needs, or exclusive breastfeeding. These differences were reflected in the route of administration, dosage, timing, and frequency.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Liu2025",
+     "quote": "Most guidelines recommended intramuscular injection with weight-based dosing, while a few provided oral regimens as an alternative.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Ardell2018",
+     "quote": "Despite being at risk for VKDB, there are no studies comparing vitamin K versus non-treatment and few studies that address potential dosing strategies for effective treatment. Dosage studies suggest that we are currently giving doses of vitamin K to preterm infants that lead to supraphysiologic levels.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "A single intravenous dose of vitamin K for preterm infants is not recommended for prophylaxis.",
+   "verdict": "concordant",
+   "summary": "The CPS finds evidence insufficient to recommend routine IV vitamin K in preterm infants in intensive care because a single 0.2 mg IV dose may protect less than IM dosing [Ng2018], ESPGHAN notes that IV administration seems less efficient than IM against late VKDB, especially without repeat dosing, while allowing it to be considered in preterm infants [Mihatsch2016], and in a trial in preterm infants <32 weeks serum vitamin K1 after 2 weeks of full enteral feeding was lower after 0.2 mg IV than in the 0.5 mg IM control group [Clarke2006]; the Belgian consensus uses a single 0.5 mg IV dose only when IM is perceived impossible, followed by an IM dose when IV lipids stop [Fiesack2021], and the retrieved AAP news release does not address IV dosing [AAP2022press].",
+   "evidence": [
+    {
+     "ref": "Ng2018",
+     "quote": "For preterm infants undergoing intensive care, limited data suggest that a single IV dose of 0.2 mg at birth may not be as protective against late VKDB as a 0.2 mg or 0.5 mg dose of vitamin K delivered IM. Therefore, current evidence is insufficient to recommend routine use of IV vitamin K in this population.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Mihatsch2016",
+     "quote": "IV administration does not seem to bring the same efficiency as the IM route for the prevention of the late form of VKDB especially if the injection is not repeated (73).",
+     "location": "Prophylaxis section, intravenous paragraph"
+    },
+    {
+     "ref": "Mihatsch2016",
+     "quote": "IV vitamin K1 administration may be considered in preterm infants, sick term infants, or infants with cholestatic liver disease. The use of IV vitamin K1 has, however, not been extensively examined for prophylaxis of VKDB.",
+     "location": "Prophylaxis section, intravenous paragraph"
+    },
+    {
+     "ref": "Clarke2006",
+     "quote": "After 2 weeks of full enteral feeding, serum vitamin K1 was lower in the infants who received 0.2 mg intravenously compared with the infants in the control group.",
+     "location": "Abstract, Results (control group: 0.5 mg IM; infants <32 weeks)"
+    },
+    {
+     "ref": "Fiesack2021",
+     "quote": "When IM is perceived impossible in preterm <32 weeks, 0.5 mg IV once is recommended, with a single additional IM 1 mg dose when IV lipids are discontinued.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Pediatricians and other health care providers must be aware of the benefits of vitamin K administration as well as the risks of refusal and convey this information to the infant’s caregivers.",
+   "verdict": "concordant",
+   "summary": "The AAP makes this recommendation [AAP2022press], the CPS advises counselling parents who decline injection on the serious risks of VKDB [Ng2018], and ESPGHAN recommends documenting refusal after adequate information [Mihatsch2016]; in a US cohort of infants born at 35-43 weeks, nonreceipt rose from 3.1% in 2017 to 6.8% in 2025 and was associated with higher intracranial bleeding risk [Scott2026].",
+   "evidence": [
+    {
+     "ref": "AAP2022press",
+     "quote": "Pediatricians and other health care providers must be aware of the benefits of vitamin K administration as well as the risks of refusal and convey this information to the infant’s caregivers.",
+     "location": "\"The AAP recommends\" list"
+    },
+    {
+     "ref": "Ng2018",
+     "quote": "For parents who decline injection, counselling on the serious health risks of VKDB is advised.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Mihatsch2016",
+     "quote": "(3) Parental refusal of vitamin K prophylaxis after adequate information is provided should be documented especially because of the risk of late VKDB (96,97).",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Scott2026",
+     "quote": "Among 5 240 780 infants, the rate of vitamin K nonreceipt increased from 3.1% in 2017 to 6.8% in 2025.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Scott2026",
+     "quote": "They also had higher risk of intracranial bleeding (33.0 vs 13.2 per 10 000; ARR, 2.43; 95% CI, 2.26-2.62) and mortality with concurrent bleeding during the birth hospitalization (2.9 vs 1.1 per 10 000; ARR, 2.69; 95% CI, 2.09-3.47).",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "VKDB should be considered when evaluating bleeding in the first 6 months of life, even in infants who received prophylaxis, and especially in exclusively breastfed infants.",
+   "verdict": "concordant",
+   "summary": "The AAP makes this recommendation and notes that late-onset VKDB can be diagnosed as late as six months [AAP2022press]; the CPS states that injected vitamin K does not completely protect infants, especially breastfed infants with low intake, and that vitamin K deficiency should be considered in any bleeding in the first six months [Ng2018], and late VKDB cases despite prophylaxis at birth are reported, including in exclusively breastmilk-fed preterm infants [Fiesack2021; Clarke2022].",
+   "evidence": [
+    {
+     "ref": "AAP2022press",
+     "quote": "Vitamin K deficiency bleeding should be considered when evaluating bleeding in the first six months of life, even in infants who received prophylaxis, and especially in exclusively breastfed infants.",
+     "location": "\"The AAP recommends\" list"
+    },
+    {
+     "ref": "AAP2022press",
+     "quote": "Late-onset presentation of the disease is most often seen between 2 and 8 weeks but can also be diagnosed as late as six months.",
+     "location": "Paragraph on presentations"
+    },
+    {
+     "ref": "Ng2018",
+     "quote": "It is important to note that injected vitamin K does not completely protect infants from VKDB, especially if they are breastfed and their oral intake of vitamin K is low (34). Health providers should consider the possibility of vitamin K deficiency at an early stage when evaluating any case of bleeding that occurs in the first six months of life.",
+     "location": "Prevention of late VKDB section"
+    },
+    {
+     "ref": "Fiesack2021",
+     "quote": "However, even after administering 1 mg IM once at birth or 1 mg oral weekly, not all cases of late VKDB were prevented [41,60,61].",
+     "location": "Results/Discussion, paragraph on Dutch and Danish regimens"
+    },
+    {
+     "ref": "Clarke2022",
+     "quote": "Breastmilk has a low VK content and cases of late VKDB are reported in exclusively breastmilk‐fed preterm infants despite VK prophylaxis at birth.",
+     "location": "Abstract, Background"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "| >1500g | 1 mg (0.5 mL) |\n| 1000-1500g | 0.5 mg (0.25 mL) |\n| 600-999g | 0.3 mg (0.15 mL) |\n| 400-599g | 0.2 mg (0.1 mL) |\n| <400g | 0.1 mg (0.05 mL) |",
+   "verdict": "partly_concordant",
+   "summary": "The 1 mg dose for >1500 g matches the AAP and CPS [AAP2022press; Ng2018], and the 0.5, 0.3 and 0.2 mg bands correspond to 0.30-0.50 mg/kg, within the AAP range of 0.3 mg/kg to 0.5 mg/kg [AAP2022press], whereas 0.1 mg corresponds to 0.25-0.30 mg/kg at 334-399 g, below that range [AAP2022press]; the CPS uses a fixed 0.5 mg for all infants ≤1,500 g [Ng2018], a commentary on extremely low birth weight infants proposes fixed doses of 0.5 mg below 1 kg and 1 mg above [Manzar2023], small trials in preterm infants found lower sufficiency at day 28 after 0.3 mg than after 0.5 or 1.0 mg [Hunnali2023] and adequate status to a median of 25 days after 0.2 mg IM [Clarke2006], and the listed volumes match the 1 mg/0.5 mL product [HospiraVitK2025].",
+   "note": "Current evidence suggests a weight-based IM dose of 0.3 mg/kg to 0.5 mg/kg for infants ≤1500 g [AAP2022press]; a 0.1 mg dose falls below 0.3 mg/kg in infants weighing more than about 333 g [AAP2022press]. Other guidelines and authors use fixed doses for small infants, such as 0.5 mg for all infants ≤1,500 g [Ng2018] or 0.5 mg below 1 kg and 1 mg above [Manzar2023].",
+   "evidence": [
+    {
+     "ref": "AAP2022press",
+     "quote": "Preterm infants weighing ≤1500 g should receive a vitamin K dose of 0.3 mg/kg to 0.5 mg/kg as a single, intramuscular dose.",
+     "location": "\"The AAP recommends\" list"
+    },
+    {
+     "ref": "AAP2022press",
+     "quote": "Vitamin K should be administered to all newborn infants weighing >1500 g as a single, intramuscular dose of 1 mg within six hours of birth.",
+     "location": "\"The AAP recommends\" list"
+    },
+    {
+     "ref": "Ng2018",
+     "quote": "Administering one intramuscular (IM) dose of vitamin K (0.5 mg for infants weighing ≤1,500 g or 1.0 mg for infants weighing >1,500 g) routinely to all newborns within the first 6 hours post-birth and following initial stabilization and appropriate maternal/newborn interaction, is now the recommended best practice.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Manzar2023",
+     "quote": "In the meantime, we suggest to use a fixed dose of Vitamin K rather than weight based dose, that is, infants < 1 kg would receive 0.5 mg and infants > 1 kg would receive 1 mg.",
+     "location": "Final paragraph"
+    },
+    {
+     "ref": "Hunnali2023",
+     "quote": "However, on day 28, there was a significant decrease in the proportion of vitamin K-sufficient infants in the 0.3-mg IM group (72.7%) compared with the 1.0-mg (100%) or 0.5-mg (91.3) groups.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Clarke2006",
+     "quote": "Vitamin K1 prophylaxis with 0.2 mg administered intramuscularly maintained adequate vitamin K status of preterm infants until a median age of 25 postnatal days and did not cause early vitamin K1 2,3-epoxide accumulation.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "HospiraVitK2025",
+     "quote": "Injection: 1 mg/0.5 mL and 10 mg/mL single-dose ampuls.",
+     "location": "3 Dosage Forms and Strengths"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c5",
+   "topic": "Oral regimen when parents decline the injection",
+   "note": "Current evidence suggests that when parents still decline injection after counselling, the CPS recommends oral vitamin K 2.0 mg at the first feeding, repeated at 2 to 4 and 6 to 8 weeks [Ng2018], and the Belgian consensus describes an oral alternative regimen as slightly inferior [Fiesack2021]; a single oral dose carries a higher VKDB risk than IM prophylaxis [Sankar2016].",
+   "evidence": [
+    {
+     "ref": "Ng2018",
+     "quote": "For parents who decline injection, counselling on the serious health risks of VKDB is advised. If they still decline, health care providers should recommend an oral (PO) dose of 2.0 mg vitamin K at the time of the first feeding, to be repeated at 2 to 4 and 6 to 8 weeks of age.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Fiesack2021",
+     "quote": "In the case of parental refusal, healthcare providers should inform parents of the slightly inferior alternative (2 mg oral vitamin K at birth, followed by 1 or 2 mg oral weekly for 3 months when breastfed).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Sankar2016",
+     "quote": "When compared with IM prophylaxis, a single oral dose of vitamin K increased the risk of VKDB (RR 24.5; 95% CI 7.4 to 81.0) but multiple oral doses did not (RR 3.64; CI 0.82 to 16.3).",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Hand2022",
+   "role": "source",
+   "authors": "Hand I, Noble L, Abrams SA",
+   "title": "Vitamin K and the Newborn Infant",
+   "journal": "Pediatrics",
+   "year": "2022",
+   "volume": "149",
+   "issue": "3",
+   "pages": "e2021056036",
+   "doi": "10.1542/peds.2021-056036",
+   "pmid": "35190810",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35190810/",
+    "https://api.crossref.org/works/10.1542/peds.2021-056036"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Ng2018",
+   "role": "source",
+   "authors": "Ng E, Loewy AD",
+   "title": "Guidelines for vitamin K prophylaxis in newborns",
+   "journal": "Paediatr Child Health",
+   "year": "2018",
+   "volume": "23",
+   "issue": "6",
+   "pages": "394-402",
+   "doi": "10.1093/pch/pxy082",
+   "pmid": "30919833",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30919833/",
+    "https://api.crossref.org/works/10.1093/pch/pxy082"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Mihatsch2016",
+   "role": "source",
+   "authors": "Mihatsch WA, Braegger C, Bronsky J, et al.",
+   "title": "Prevention of Vitamin K Deficiency Bleeding in Newborn Infants: A Position Paper by the ESPGHAN Committee on Nutrition",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2016",
+   "volume": "63",
+   "issue": "1",
+   "pages": "123-129",
+   "doi": "10.1097/mpg.0000000000001232",
+   "pmid": "27050049",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27050049/",
+    "https://api.crossref.org/works/10.1097/mpg.0000000000001232"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Fiesack2021",
+   "role": "source",
+   "authors": "Fiesack S, Smits A, Rayyan M, et al.",
+   "title": "Belgian Consensus Recommendations to Prevent Vitamin K Deficiency Bleeding in the Term and Preterm Infant",
+   "journal": "Nutrients",
+   "year": "2021",
+   "volume": "13",
+   "issue": "11",
+   "pages": "4109",
+   "doi": "10.3390/nu13114109",
+   "pmid": "34836364",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34836364/",
+    "https://api.crossref.org/works/10.3390/nu13114109"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Sankar2016",
+   "role": "source",
+   "authors": "Sankar MJ, Chandrasekaran A, Kumar P, Thukral A, Agarwal R, Paul VK",
+   "title": "Vitamin K prophylaxis for prevention of vitamin K deficiency bleeding: a systematic review",
+   "journal": "J Perinatol",
+   "year": "2016",
+   "volume": "36 Suppl 1",
+   "issue": "Suppl 1",
+   "pages": "S29-35",
+   "doi": "10.1038/jp.2016.30",
+   "pmid": "27109090",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27109090/",
+    "https://api.crossref.org/works/10.1038/jp.2016.30"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Ardell2018",
+   "role": "source",
+   "authors": "Ardell S, Offringa M, Ovelman C, Soll R",
+   "title": "Prophylactic vitamin K for the prevention of vitamin K deficiency bleeding in preterm neonates",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2018",
+   "volume": "2",
+   "issue": "2",
+   "pages": "CD008342",
+   "doi": "10.1002/14651858.cd008342.pub2",
+   "pmid": "29401369",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29401369/",
+    "https://api.crossref.org/works/10.1002/14651858.cd008342.pub2"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Clarke2006",
+   "role": "source",
+   "authors": "Clarke P, Mitchell SJ, Wynn R, et al.",
+   "title": "Vitamin K prophylaxis for preterm infants: a randomized, controlled trial of 3 regimens",
+   "journal": "Pediatrics",
+   "year": "2006",
+   "volume": "118",
+   "issue": "6",
+   "pages": "e1657-1666",
+   "doi": "10.1542/peds.2005-2742",
+   "pmid": "17101711",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17101711/",
+    "https://api.crossref.org/works/10.1542/peds.2005-2742"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Hunnali2023",
+   "role": "source",
+   "authors": "Hunnali CR, Devi U, Kitchanan S, Sethuraman G",
+   "title": "Three Different Regimens for Vitamin K Birth Prophylaxis in Infants Born Preterm: A Randomized Clinical Trial",
+   "journal": "J Pediatr",
+   "year": "2023",
+   "volume": "255",
+   "issue": "",
+   "pages": "98-104",
+   "doi": "10.1016/j.jpeds.2022.10.031",
+   "pmid": "36343740",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36343740/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2022.10.031"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Manzar2023",
+   "role": "source",
+   "authors": "Manzar S, Johnston MK",
+   "title": "Injectable Vitamin K Dosing in Extremely-Low Birth Weight Infants",
+   "journal": "J Pediatr Pharmacol Ther",
+   "year": "2023",
+   "volume": "28",
+   "issue": "7",
+   "pages": "674-675",
+   "doi": "10.5863/1551-6776-28.7.674",
+   "pmid": "38025142",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38025142/",
+    "https://api.crossref.org/works/10.5863/1551-6776-28.7.674"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Clarke2022",
+   "role": "source",
+   "authors": "Clarke P, Shearer MJ, Card DJ, et al.",
+   "title": "Exclusively breastmilk-fed preterm infants are at high risk of developing subclinical vitamin K deficiency despite intramuscular prophylaxis at birth",
+   "journal": "J Thromb Haemost",
+   "year": "2022",
+   "volume": "20",
+   "issue": "12",
+   "pages": "2773-2785",
+   "doi": "10.1111/jth.15874",
+   "pmid": "36087073",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36087073/",
+    "https://api.crossref.org/works/10.1111/jth.15874"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Scott2026",
+   "role": "source",
+   "authors": "Scott K, Handley SC, Lo JY, et al.",
+   "title": "Nonreceipt of Newborn Vitamin K and Risk of Bleeding",
+   "journal": "JAMA",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1001/jama.2026.21764",
+   "pmid": "42986716",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42986716/",
+    "https://api.crossref.org/works/10.1001/jama.2026.21764"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Simatou2026",
+   "role": "source",
+   "authors": "Simatou E, Tsamantioti E, Hallström A, et al.",
+   "title": "Vitamin K Prophylaxis in Newborns and Bleeding in Infancy",
+   "journal": "JAMA Pediatr",
+   "year": "2026",
+   "volume": "180",
+   "issue": "9",
+   "pages": "995-1004",
+   "doi": "10.1001/jamapediatrics.2026.2606",
+   "pmid": "42440325",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42440325/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2026.2606"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Liu2025",
+   "role": "source",
+   "authors": "Liu Y, Zhao Y, Wang Z, et al.",
+   "title": "Prophylactic use of vitamin k in special neonatal populations: a quality assessment of clinical guidelines",
+   "journal": "Eur J Pediatr",
+   "year": "2025",
+   "volume": "184",
+   "issue": "12",
+   "pages": "803",
+   "doi": "10.1007/s00431-025-06645-0",
+   "pmid": "41313362",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41313362/",
+    "https://api.crossref.org/works/10.1007/s00431-025-06645-0"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "AAP2022press",
+   "role": "context",
+   "citation": "American Academy of Pediatrics. American Academy of Pediatrics Policy Statement: Newborns Require Vitamin K Shortly After Birth to Prevent Bleeding Disease. AAP News Release; February 22, 2022.",
+   "url": "https://www.aap.org/en/news-room/news-releases/aap/2022/american-academy-of-pediatrics-policy-statement-newborns-require-vitamin-k-shortly-after-birth-to-prevent-bleeding-disease/",
+   "doi": null,
+   "verified_against": [
+    "https://www.aap.org/en/news-room/news-releases/aap/2022/american-academy-of-pediatrics-policy-statement-newborns-require-vitamin-k-shortly-after-birth-to-prevent-bleeding-disease/"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "WHO2017",
+   "role": "context",
+   "citation": "World Health Organization. WHO Recommendations on Newborn Health: Guidelines Approved by the WHO Guidelines Review Committee. Updated May 2017. Geneva: WHO; 2017.",
+   "url": "https://www.who.int/publications/i/item/WHO-MCA-17.07",
+   "doi": null,
+   "verified_against": [
+    "https://www.who.int/publications/i/item/WHO-MCA-17.07"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "HospiraVitK2025",
+   "role": "context",
+   "citation": "Hospira, Inc. Vitamin K1 Injection (Phytonadione Injectable Emulsion, USP) prescribing information. Revised 10/2025. DailyMed.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8808230-2c44-44c6-8cab-8f29b6b34051",
+   "doi": null,
+   "verified_against": [
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e8808230-2c44-44c6-8cab-8f29b6b34051"
+   ],
+   "verified_date": "2026-11-16"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-16",
+  "quotes_checked": 105,
+  "references_verified": 16,
+  "known_limitations": [
+   "The AAP 2022 policy statement (Hand2022) full text returned HTTP 403 and its abstract has no recommendations; its recommendations were read from the AAP news release (AAP2022press), which does not address IV dosing."
+  ]
+ }
+}

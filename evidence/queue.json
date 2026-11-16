@@ -610,7 +610,10 @@
     "finished": "2026-11-04T00:52:37-08:00",
     "result": "Not approved after 3 reviews (2 revisions); nothing published. 6 claims: 4 concordant, 1 partly_concordant, 1 insufficient; 0 discordant; 2 omissions. Open mandatory item (round 3, Comparer 1): o1 note, first sentence: change \"in the two guidelines that could be read in full:\" to \"in the two national or society guidelines that could be read in full:\". Gaps: NICE NG224 withdrawn and NG195 not retrievable (403); AAP 2026 abstract only."
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-16T00:14:21-08:00",
+   "finished": "2026-11-16T00:36:41-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 8 claims: 6 concordant, 2 partly_concordant; 0 discordant; 1 omission. 140 quotes checked, 10 references published."
   },
   {
    "n": 33,
@@ -626,7 +629,10 @@
     "finished": "2026-11-05T01:52:36-08:00",
     "result": "NOT APPROVED after 3 reviews (2 revisions); not published. 11 claims: 4 concordant, 5 partly_concordant, 2 practice_varies; 0 discordant; 2 omissions. One open mandatory item (reviews/round_3.md, COMPARER-FIX 1): c1 note sentence 2, replace 'it adds that there are no randomized head-to-head trials, that surveillance data are at risk of underreporting, and that the oral route is not appropriate for preterm infants [Mihatsch2016].' with 'it adds that the efficiency of individual policies can only be assessed by surveillance data, which are at risk of underreporting, and that the oral route is not appropriate for preterm infants [Mihatsch2016].' and change that quote's location to 'Oral Supplementation of Vitamin K, following the sentence on the 3 oral prophylaxis patterns'."
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-16T00:14:21-08:00",
+   "finished": "2026-11-16T00:33:07-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 7 claims: 5 concordant, 1 partly_concordant, 1 practice_varies; 0 discordant; 1 omission. 105 quotes checked, 16 references published."
   },
   {
    "n": 34,
@@ -642,7 +648,10 @@
     "finished": "2026-11-05T01:22:46-08:00",
     "result": "APPROVED after 2 reviews (1 revision). 12 claims: 5 concordant, 5 partly_concordant, 1 discordant, 1 insufficient; 0 omissions. 223 quotes checked, 15 references published."
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-16T00:14:21-08:00",
+   "finished": "2026-11-16T00:43:07-08:00",
+   "result": "APPROVED after 3 reviews (2 revisions). 10 claims: 5 concordant, 3 partly_concordant, 1 discordant, 1 practice_varies; 0 omissions. 143 quotes checked, 16 references published."
   },
   {
    "n": 35,
@@ -658,7 +667,10 @@
     "finished": "2026-11-05T01:12:24-08:00",
     "result": "APPROVED after 3 reviews (2 revisions). 8 claims: 2 concordant, 6 partly_concordant; 0 discordant; 1 omission. 176 quotes checked, 14 references published."
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-16T00:14:21-08:00",
+   "finished": "2026-11-16T00:37:12-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 8 claims: 2 concordant, 5 partly_concordant, 1 discordant; 1 omission. 129 quotes checked, 14 references published."
   },
   {
    "n": 36,

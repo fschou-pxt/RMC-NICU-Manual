@@ -1,0 +1,554 @@
+{
+ "chapter": "infectious-disease",
+ "section": "Urinary Tract Infection",
+ "anchor": "infectious-disease.html#sec-urinary-tract-infection",
+ "source": {
+  "file": "site/src/content/docs/infectious-disease.mdx",
+  "lines": "190-216",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-16",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 9,
+  "operational": 1,
+  "definition": 0,
+  "context": 0
+ },
+ "scope": {
+  "population": "NICU infants of any gestational age (term and preterm, including VLBW infants) with suspected or confirmed urinary tract infection, from admission through the NICU stay, including community-onset UTI in neonates and young infants and UTI acquired during the NICU stay; the section names no gestational-age or weight limit.",
+  "topic": "Laboratory work-up, empiric antibiotic choice, follow-up urine culture and referral for urinary tract infection in NICU infants. The CPQCC video and slides are not checkable.",
+  "basis": "Chapter \"Infectious Disease\", section heading \"Urinary Tract Infection\" with subheadings \"Lab studies\", \"Empiric antibiotics\" and \"Consensus guides\".",
+  "set_aside": [
+   {
+    "ref": "Alverson2026",
+    "population": "Children 8 days to 5 years of age with low medical complexity",
+    "reason": "Excludes NICU infants with medical complexity and infants under 8 days, does not report NICU infants separately, and only the abstract was available; not used for any claim."
+   },
+   {
+    "ref": "Forster2026",
+    "population": "Children covered by the AAP 2026 guideline (8 days to 5 years)",
+    "reason": "Companion technical report with the same population as Alverson2026; abstract only and no separate NICU data; not used."
+   },
+   {
+    "ref": "Oreskovic2007",
+    "population": "Children 18 years or younger admitted with UTI",
+    "reason": "Mixed paediatric cohort without separate results for neonates or NICU infants (c6)."
+   },
+   {
+    "ref": "Currie2003",
+    "population": "Children hospitalized with UTI",
+    "reason": "Mixed paediatric cohort without separate results for neonates or NICU infants (c6, c7)."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Lab studies: CBC/D",
+   "verdict": "concordant",
+   "summary": "A European guideline lists a full blood count among the investigations for neonates with UTI [Bryant2025] and Swiss recommendations list a complete blood count as testing to consider at 90 days of age or younger [Buettcher2021], although in one NICU case-control study the peripheral WBC count did not discriminate between infants with and without UTI [Foglia2012].",
+   "evidence": [
+    {
+     "ref": "Bryant2025",
+     "quote": "Additional blood investigations for cUTI may include inflammatory markers, full blood count, blood culture, urea, creatinine and electrolytes (GRADE C).",
+     "location": "Results, Which Investigations Are Needed at Diagnosis and During Complicated UTI?"
+    },
+    {
+     "ref": "Bryant2025",
+     "quote": "Blood/CSF cultures, full blood count, inflammatory markers, serum electrolytes, renal function tests and USS",
+     "location": "Table 2, row Neonates"
+    },
+    {
+     "ref": "Buettcher2021",
+     "quote": "CRP and/or PCT, complete blood count, blood culture, plasma creatinine, sodium (Na), potassium",
+     "location": "Table 1 A, Additional laboratory testing (to consider), row ≤ 90 days"
+    },
+    {
+     "ref": "Foglia2012",
+     "quote": "Peripheral WBC count and CRP do not help discriminate between patients with and without UTI.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Lab studies: (optional) CRP",
+   "verdict": "concordant",
+   "summary": "Guidelines list inflammatory markers or CRP as investigations that may be included or considered in neonates and infants 90 days or younger [Bryant2025; Buettcher2021], and neonatal sources describe CRP as having low sensitivity and specificity for UTI [Ting2022] and not discriminating between NICU infants with and without UTI [Foglia2012].",
+   "evidence": [
+    {
+     "ref": "Bryant2025",
+     "quote": "Additional blood investigations for cUTI may include inflammatory markers, full blood count, blood culture, urea, creatinine and electrolytes (GRADE C).",
+     "location": "Results, Which Investigations Are Needed at Diagnosis and During Complicated UTI?"
+    },
+    {
+     "ref": "Buettcher2021",
+     "quote": "CRP and/or PCT, complete blood count, blood culture, plasma creatinine, sodium (Na), potassium",
+     "location": "Table 1 A, Additional laboratory testing (to consider), row ≤ 90 days"
+    },
+    {
+     "ref": "Ting2022",
+     "quote": "Elevated CRP and erythrocyte sedimentation rates were reported to have low sensitivity and specificity among neonates with UTI (204–206).",
+     "location": "Urinary Tract Infection, Diagnostic Definitions"
+    },
+    {
+     "ref": "Foglia2012",
+     "quote": "Peripheral WBC count and CRP do not help discriminate between patients with and without UTI.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Lab studies: Blood culture",
+   "verdict": "concordant",
+   "summary": "Swiss and European guidelines include blood culture in the work-up of neonates with UTI [Buettcher2021; Bryant2025], and NICU cohorts report concordant bacteremia in 13% of UTIs with a blood culture within 3 days in infants younger than 121 days [Downey2013] and in 8% of VLBW infants of 32 weeks or less with UTI [Kilpatrick2024].",
+   "evidence": [
+    {
+     "ref": "Buettcher2021",
+     "quote": "In cases where parenteral therapy is indicated, blood cultures should always be obtained in addition to a urine culture before starting therapy.",
+     "location": "Recommendation no. 4"
+    },
+    {
+     "ref": "Bryant2025",
+     "quote": "Blood/CSF cultures, full blood count, inflammatory markers, serum electrolytes, renal function tests and USS",
+     "location": "Table 2, row Neonates"
+    },
+    {
+     "ref": "Downey2013",
+     "quote": "Nine hundred seventy-six UTIs (84%) had a blood culture collected within 3 days, and 127 (13%) were concordant.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Kilpatrick2024",
+     "quote": "Concordant positive blood culture was present in 8% of infants with a UTI diagnoses.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Lab studies: Urinalysis (straight cath); Urine culture (straight cath)",
+   "verdict": "concordant",
+   "summary": "Guidelines for neonates and young infants advise urinalysis and culture on urine collected by catheterization or suprapubic aspiration [Bryant2025; Gnech2026; Buettcher2021], as does a published NICU guideline with suprapubic aspiration as the alternative [Magers2026]; a Canadian neonatal practice summary names suprapubic aspiration as the recommended method and catheterization as feasible in preterm infants [Ting2022], and a UK guideline for all under-16s prefers clean catch where possible [NICE2022].",
+   "evidence": [
+    {
+     "ref": "Bryant2025",
+     "quote": "In infants under 2 months, clean catch methods are challenging and can result in up to 38% contaminated samples, so catheterization or suprapubic aspiration is advised.",
+     "location": "Results, Which Investigations Are Needed at Diagnosis and During Complicated UTI? (text after Table 2)"
+    },
+    {
+     "ref": "Gnech2026",
+     "quote": "Use bladder catheterisation or suprapubic bladder aspiration to collect urine for urinalysis and cultures in non toilet-trained children.",
+     "location": "Summary recommendations table (Strong)"
+    },
+    {
+     "ref": "Buettcher2021",
+     "quote": "In infants and toddlers, bladder catheterization and suprapubic aspiration are recommended methods of urine collection and are considered the “gold standard” for a reliable UTI diagnosis (evidence quality: high; recommendation: strong)",
+     "location": "Recommendation no. 3"
+    },
+    {
+     "ref": "Magers2026",
+     "quote": "Urine sample should be obtained by catheterization before antibiotic initiation (suprapubic bladder aspiration [SBA] is an alternativea).",
+     "location": "Table 1, item 2"
+    },
+    {
+     "ref": "Magers2026",
+     "quote": "All infants undergoing a sepsis evaluation after 3 days of age should have a urine analysis (including urine NGAL [neutrophil gelatinase-associated lipocalin] if available) and culture performed.",
+     "location": "Table 1, item 1"
+    },
+    {
+     "ref": "Ting2022",
+     "quote": "Suprapubic aspiration is the recommended method, but it is an invasive procedure that requires operators with skills in point-of-care ultrasound (POCUS) (206, 214, 215). Urinary catheterization has also been shown to be feasible in preterm infants, even with 24 weeks gestation, although it can also be technically difficult (214).",
+     "location": "Urinary Tract Infection, Sample Collection"
+    },
+    {
+     "ref": "NICE2022",
+     "quote": "1.1.13 Use a clean catch method for urine collection wherever possible. [2007]",
+     "location": "Recommendation 1.1.13"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Empiric antibiotics: Ampicillin and gentamicin",
+   "verdict": "partly_concordant",
+   "summary": "Ampicillin (or amoxicillin) plus an aminoglycoside is the empiric regimen for neonatal UTI in WHO advice cited in European guidance and in Swiss, Canadian and published NICU guidance [Bryant2025; Buettcher2021; Ting2022; Magers2026]; for NICU-acquired UTI, sources describe broader cover guided by surveillance and colonization data [Lashkar2026] and vancomycin for severely unwell infants after prolonged stays [Bryant2025] or with MRSA colonization [Magers2026], and a VLBW cohort found Klebsiella spp. (18%) and Candida spp. (6%) among urine pathogens [Kilpatrick2024].",
+   "note": "Current evidence suggests ampicillin plus gentamicin is a standard empiric regimen for neonatal UTI [Bryant2025; Magers2026; Ting2022], with local resistance patterns to be considered [Ting2022]. For UTI acquired in the NICU after prolonged stays, antibiotic exposure or catheters, a 2026 review describes broader empiric cover guided by unit surveillance data and colonization status [Lashkar2026], and a European guideline describes vancomycin for severely unwell infants after prolonged NICU stays [Bryant2025].",
+   "evidence": [
+    {
+     "ref": "Bryant2025",
+     "quote": "Empirical IV ampicillin and gentamicin are recommended for neonatal UTI by the World Health Organization.",
+     "location": "Results, Empiric Antibiotic Choice"
+    },
+    {
+     "ref": "Bryant2025",
+     "quote": "For prolonged stays in neonatal intensive care, resistant hospital pathogens, including MRSA,109 should be considered with empirical vancomycin if the infant is severely unwell.",
+     "location": "Results, Empiric Antibiotic Choice"
+    },
+    {
+     "ref": "Buettcher2021",
+     "quote": "Amoxicillin + aminoglycoside IV",
+     "location": "Table 1 B, Fever (> 38 °C) Pyelonephritis, column ≤30 days"
+    },
+    {
+     "ref": "Ting2022",
+     "quote": "A combination of ampicillin and gentamicin or ampicillin and cefotaxime can be administered to provide empirical coverage for UTI, although local resistance patterns should be considered.",
+     "location": "Practice Summary"
+    },
+    {
+     "ref": "Magers2026",
+     "quote": "High suspicion for UTI: gentamicin and ampicillin (provides Enterococcus coverage)",
+     "location": "Table 1, item 4a"
+    },
+    {
+     "ref": "Magers2026",
+     "quote": "c. General late-onset sepsis (> 3 days of life) workup in a patient with MRSA colonization/past infection: gentamicin and vancomycin",
+     "location": "Table 1, item 4c"
+    },
+    {
+     "ref": "Lashkar2026",
+     "quote": "Healthcare-associated UTI, those occurring in hospitalized infants with prolonged NICU stays, prior antibiotic exposure, invasive procedures, or indwelling urinary catheters, carries a substantially higher risk of resistant Gram-negative infection, including ESBL-producing Klebsiella pneumoniae and Pseudomonas aeruginosa.",
+     "location": "Section 4.4 Healthcare-Associated and NICU-Acquired UTI"
+    },
+    {
+     "ref": "Lashkar2026",
+     "quote": "Empiric coverage should be broadened beyond the standard community-onset regimen, guided by unit-specific surveillance data and the infant’s known colonization status.",
+     "location": "Section 4.4 Healthcare-Associated and NICU-Acquired UTI"
+    },
+    {
+     "ref": "Kilpatrick2024",
+     "quote": "The most common pathogen was Enterococcus spp. (20%), followed by Escherichia coli (19%) and Klebsiella spp. (18%). Candida spp. (6%) was the most common non-bacterial pathogen.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Consensus guides: do not need to repeat urine culture for test of cure",
+   "verdict": "concordant",
+   "summary": "UK and EAU/ESPU guidelines advise against routine repeat urine testing in asymptomatic children after UTI [NICE2022; Gnech2026], European and Swiss guidelines that include neonates limit repeat testing to inadequate treatment response [Bryant2025; Buettcher2021], and a published NICU guideline needs no follow-up culture except for a multidrug-resistant isolate, lack of clinical response or before a VCUG [Magers2026].",
+   "evidence": [
+    {
+     "ref": "NICE2022",
+     "quote": "1.5.9 Do not routinely retest babies' and children's urine for infection if they are asymptomatic after an episode of UTI. [2007]",
+     "location": "Recommendation 1.5.9"
+    },
+    {
+     "ref": "Gnech2026",
+     "quote": "Routine urine culture following treatment completion is not recommended in asymptomatic children, as there is no strong evidence supporting its utility in clinical practice.",
+     "location": "Management"
+    },
+    {
+     "ref": "Bryant2025",
+     "quote": "Repeat urine testing is only needed if there is inadequate treatment response (GRADE D).",
+     "location": "Results, Which Investigations Are Needed at Diagnosis and During Complicated UTI?"
+    },
+    {
+     "ref": "Buettcher2021",
+     "quote": "Repeat urine testing is only needed if no adequate response to treatment is seen (consider complications or other differential diagnoses).",
+     "location": "Table 1 C"
+    },
+    {
+     "ref": "Magers2026",
+     "quote": "No follow-up urine culture needed, either at 24–48 h after initiation of antibiotics or after completion of therapy, unless: a. Bacterial isolate is multi-drug resistant (e.g., ESBL Gram-negative bacilli) b. Lack of clinical response c. VCUG (voiding cystourethrogram) is performed (see below #8)",
+     "location": "Table 1, item 6"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Consensus guides: repeat of urine culture may be considered if clinical symptoms/signs do not subside",
+   "verdict": "concordant",
+   "summary": "European and Swiss guidelines that include neonates advise repeat urine testing when treatment response is inadequate, with reassessment for complications [Bryant2025; Buettcher2021], a published NICU guideline lists lack of clinical response as an indication for follow-up culture [Magers2026], and a 2026 review advises repeat blood and urine cultures when an infant fails to improve, an approach it derives from clinical principle and broader evidence [Lashkar2026].",
+   "evidence": [
+    {
+     "ref": "Bryant2025",
+     "quote": "Repeat urine testing is only needed if there is inadequate treatment response (GRADE D).",
+     "location": "Results, Which Investigations Are Needed at Diagnosis and During Complicated UTI?"
+    },
+    {
+     "ref": "Bryant2025",
+     "quote": "If the response to treatment is atypical and does not follow the expected trajectory after 48 hours, reassessment for the cause is imperative, rather than simply switching to IV or broader-spectrum antibiotics (although either of these could be needed). Depending on the clinical situation, repeat urine culture, inflammatory markers, serum creatinine and renal USS may be needed to confirm the UTI diagnosis and assess for complications.",
+     "location": "Results, Which Investigations Are Needed at Diagnosis and During Complicated UTI?"
+    },
+    {
+     "ref": "Buettcher2021",
+     "quote": "Repeat urine testing is only needed if no adequate response to treatment is seen (consider complications or other differential diagnoses).",
+     "location": "Table 1 C"
+    },
+    {
+     "ref": "Magers2026",
+     "quote": "b. Lack of clinical response",
+     "location": "Table 1, item 6"
+    },
+    {
+     "ref": "Lashkar2026",
+     "quote": "When an infant fails to improve or has persistently positive blood cultures, the following questions should be addressed:",
+     "location": "Section 9 Treatment Failure and Persistent Bacteremia"
+    },
+    {
+     "ref": "Lashkar2026",
+     "quote": "Repeat cultures from blood and urine should be obtained.",
+     "location": "Section 9 Treatment Failure and Persistent Bacteremia"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "Consensus guides: consult ID if recurrent UTI",
+   "verdict": "partly_concordant",
+   "summary": "A UK guideline refers babies with recurrent UTI to a paediatric specialist [NICE2022], European guidance and a published NICU guideline direct follow-up after recurrent or complicated UTI to imaging and nephrology/urology [Bryant2025; Magers2026], infectious disease specialists are named for prophylaxis decisions after 2 or more episodes in children with severe clinical presentation or nonurological underlying conditions [Bryant2025], multidrug-resistant pathogens [Buettcher2021] and treatment failure [Lashkar2026], and a 2026 review advises infectious disease consultation for premature infants with UTI [Lashkar2026]; no source names infectious disease consultation as the routine referral for recurrent UTI in neonates.",
+   "note": "Current evidence suggests specialist referral after recurrent UTI, with a UK guideline naming a paediatric specialist [NICE2022] and European and NICU guidance pointing to imaging and nephrology/urology [Bryant2025; Magers2026]. Infectious disease input is described mainly for premature infants, multidrug-resistant pathogens, treatment failure and some prophylaxis decisions [Lashkar2026; Buettcher2021; Bryant2025].",
+   "evidence": [
+    {
+     "ref": "NICE2022",
+     "quote": "1.5.5 Refer babies and children who have recurrent UTI or abnormal imaging results for assessment by a paediatric specialist. [2007]",
+     "location": "Recommendation 1.5.5"
+    },
+    {
+     "ref": "Bryant2025",
+     "quote": "Follow-up of children with cUTI involves consideration of antimicrobial prophylaxis, imaging and referral to nephrology/urology.",
+     "location": "Results, How Should We Follow Up Children With cUTI?"
+    },
+    {
+     "ref": "Bryant2025",
+     "quote": "*Consider if ≥2 episodes, in consultation with pediatric infectious diseases and pediatric nephrology specialists.",
+     "location": "Table 4 footnote"
+    },
+    {
+     "ref": "Magers2026",
+     "quote": "VCUG should be performed only after a 2nd UTI or if the RUS is abnormal for renal disease or significant reflux (e.g., hydronephrosis, scarring, findings suggestive of high-grade vesicoureteral reflux, or obstructive uropathy) and in consultation with nephrology/urology.",
+     "location": "Table 1, item 8"
+    },
+    {
+     "ref": "Buettcher2021",
+     "quote": "In the case of a multidrug-resistant pathogen (e.g., extended-spectrum beta-lactamase (ESBL) producing Gram negatives), discuss infection control measures and treatment with a pediatric infectious disease specialist.",
+     "location": "Summary of treatment recommendations"
+    },
+    {
+     "ref": "Lashkar2026",
+     "quote": "Infectious disease consultation is recommended for persistent bacteremia, suspected resistant organism, or failure to respond within 48–72 h of apparently appropriate therapy [22].",
+     "location": "Section 11.1.3 Treatment Failure"
+    },
+    {
+     "ref": "Lashkar2026",
+     "quote": "Infectious disease consultation is strongly advised [22].",
+     "location": "Section 11.1.1 Premature Infants (<37 Weeks Gestational Age)"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c3",
+   "topic": "CSF culture in neonates",
+   "note": "Current evidence suggests that Swiss and European guidelines include cerebrospinal fluid investigations and culture with blood and urine cultures in the work-up of neonates with UTI [Buettcher2021; Bryant2025]. In a NICU cohort of infants younger than 121 days, 7% of UTIs had a CSF culture within 3 days and 2 of 77 were concordant [Downey2013].",
+   "evidence": [
+    {
+     "ref": "Buettcher2021",
+     "quote": "Particularly in neonates and also in infants in reduced general state, a sepsis workup (blood, urine, and cerebrospinal fluid investigations and cultures) should be obtained if possible prior to starting empiric antibacterial therapy.",
+     "location": "Recommendation no. 4"
+    },
+    {
+     "ref": "Bryant2025",
+     "quote": "Blood/CSF cultures, full blood count, inflammatory markers, serum electrolytes, renal function tests and USS",
+     "location": "Table 2, row Neonates"
+    },
+    {
+     "ref": "Downey2013",
+     "quote": "Of the 1162 UTIs, 77 (7%) had a CSF culture collected within 3 days, and 2 (3%) were concordant.",
+     "location": "Abstract, Results"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Bryant2025",
+   "role": "source",
+   "authors": "Bryant PA, Bitsori M, Vardaki K, Vaezipour N, Khan M, Buettcher M",
+   "title": "Guidelines for Complicated Urinary Tract Infections in Children: A Review by the European Society for Pediatric Infectious Diseases",
+   "journal": "Pediatr Infect Dis J",
+   "year": "2025",
+   "volume": "44",
+   "issue": "6",
+   "pages": "e211-e223",
+   "doi": "10.1097/INF.0000000000004790",
+   "pmid": "40106750",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40106750/",
+    "https://api.crossref.org/works/10.1097/INF.0000000000004790"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Gnech2026",
+   "role": "source",
+   "authors": "Gnech M, Bujons A, Radmayr C, et al.",
+   "title": "Update and summary of the EAU/ESPU paediatric guidelines on urinary tract infection in children",
+   "journal": "J Pediatr Urol",
+   "year": "2026",
+   "volume": "22",
+   "issue": "2",
+   "pages": "105481",
+   "doi": "10.1016/j.jpurol.2025.06.016",
+   "pmid": "40615247",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40615247/",
+    "https://api.crossref.org/works/10.1016/j.jpurol.2025.06.016"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Buettcher2021",
+   "role": "source",
+   "authors": "Buettcher M, Trueck J, Niederer-Loher A, et al.",
+   "title": "Swiss consensus recommendations on urinary tract infections in children",
+   "journal": "Eur J Pediatr",
+   "year": "2021",
+   "volume": "180",
+   "issue": "3",
+   "pages": "663-674",
+   "doi": "10.1007/s00431-020-03714-4",
+   "pmid": "32621135",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32621135/",
+    "https://api.crossref.org/works/10.1007/s00431-020-03714-4"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Ting2022",
+   "role": "source",
+   "authors": "Ting JY, Autmizguine J, Dunn MS, et al.",
+   "title": "Practice Summary of Antimicrobial Therapy for Commonly Encountered Conditions in the Neonatal Intensive Care Unit: A Canadian Perspective",
+   "journal": "Front Pediatr",
+   "year": "2022",
+   "volume": "10",
+   "issue": "",
+   "pages": "894005",
+   "doi": "10.3389/fped.2022.894005",
+   "pmid": "35874568",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35874568/",
+    "https://api.crossref.org/works/10.3389/fped.2022.894005"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Magers2026",
+   "role": "source",
+   "authors": "Magers J, Burton A, Prusakov P, et al.",
+   "title": "Urinary tract infection in the neonatal intensive care unit",
+   "journal": "J Perinatol",
+   "year": "2026",
+   "volume": "46",
+   "issue": "5",
+   "pages": "754-760",
+   "doi": "10.1038/s41372-026-02690-1",
+   "pmid": "42056240",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42056240/",
+    "https://api.crossref.org/works/10.1038/s41372-026-02690-1"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Lashkar2026",
+   "role": "source",
+   "authors": "Lashkar MO, Nahata MC",
+   "title": "Treatment of Urinary Tract Infections in Neonates and Young Infants: Evidence and Recommendations",
+   "journal": "Antibiotics (Basel)",
+   "year": "2026",
+   "volume": "15",
+   "issue": "8",
+   "pages": "788",
+   "doi": "10.3390/antibiotics15080788",
+   "pmid": "42650713",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42650713/",
+    "https://api.crossref.org/works/10.3390/antibiotics15080788"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Kilpatrick2024",
+   "role": "source",
+   "authors": "Kilpatrick R, Boutzoukas AE, Chan E, et al.",
+   "title": "Urinary Tract Infection Epidemiology in NICUs in the United States",
+   "journal": "Am J Perinatol",
+   "year": "2024",
+   "volume": "41",
+   "issue": "S 01",
+   "pages": "e2202-e2208",
+   "doi": "10.1055/s-0043-1771015",
+   "pmid": "37429320",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37429320/",
+    "https://api.crossref.org/works/10.1055/s-0043-1771015"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Downey2013",
+   "role": "source",
+   "authors": "Downey LC, Benjamin DK Jr, Clark RH, et al.",
+   "title": "Urinary tract infection concordance with positive blood and cerebrospinal fluid cultures in the neonatal intensive care unit",
+   "journal": "J Perinatol",
+   "year": "2013",
+   "volume": "33",
+   "issue": "4",
+   "pages": "302-306",
+   "doi": "10.1038/jp.2012.111",
+   "pmid": "22935772",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22935772/",
+    "https://api.crossref.org/works/10.1038/jp.2012.111"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "Foglia2012",
+   "role": "source",
+   "authors": "Foglia EE, Lorch SA",
+   "title": "Clinical Predictors of Urinary Tract Infection in the Neonatal Intensive Care Unit",
+   "journal": "J Neonatal Perinatal Med",
+   "year": "2012",
+   "volume": "5",
+   "issue": "4",
+   "pages": "327-333",
+   "doi": "10.3233/NPM-1262812",
+   "pmid": "23630636",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23630636/",
+    "https://api.crossref.org/works/10.3233/NPM-1262812"
+   ],
+   "verified_date": "2026-11-16"
+  },
+  {
+   "key": "NICE2022",
+   "role": "source",
+   "citation": "National Institute for Health and Care Excellence. Urinary tract infection in under 16s: diagnosis and management. NICE guideline NG224. Published 27 July 2022. Recommendations chapter read from the UK Government Web Archive capture (sources/NICE_NG224_archived.txt); nice.org.uk returned HTTP 403 on 2026-11-16",
+   "url": "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations",
+   "doi": null,
+   "verified_against": [
+    "https://www.nice.org.uk/guidance/ng224/chapter/Recommendations"
+   ],
+   "verified_date": "2026-11-16"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-16",
+  "quotes_checked": 140,
+  "references_verified": 10,
+  "known_limitations": [
+   "The AAP 2026 UTI guideline (Alverson2026; 8 days to 5 years) was available as abstract only and was set aside as outside the section's population.",
+   "The NICE2022 reference note says nice.org.uk returned HTTP 403 during research; the Reviewer opened the live NG224 page (HTTP 200) on 2026-11-16 and confirmed the quoted recommendations. refs.py has no edit command, so the note was not updated."
+  ]
+ }
+}
