@@ -1,0 +1,480 @@
+{
+ "chapter": "cardiovascular",
+ "section": "Supraventricular Tachyarrhythmia",
+ "anchor": "cardiovascular.html#supraventricular-tachyarrhythmia",
+ "source": {
+  "file": "site/src/content/docs/cardiovascular.mdx",
+  "lines": "203-215",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-17",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 4,
+  "operational": 0,
+  "definition": 0,
+  "context": 4
+ },
+ "scope": {
+  "population": "Neonates in the NICU with supraventricular tachyarrhythmia, term and preterm, with no gestational-age or weight limit; evidence from infant-only cohorts and from guidelines covering newborns and infants is taken to include them",
+  "topic": "Acute termination (vagal manoeuvre, adenosine) and long-term oral prophylaxis (propranolol, flecainide) of supraventricular tachyarrhythmia",
+  "basis": "Chapter \"Cardiovascular\", heading \"Supraventricular Tachyarrhythmia\" with subheadings \"Treatment\", \"Acute\" and \"Long-term\"; the section names no gestational-age or weight limit (brief, Population context of evidence_sheet.md)",
+  "set_aside": [
+   {
+    "ref": "Lasa2025PALS",
+    "population": "Infants and children up to 18 years, excluding newborn infants",
+    "reason": "The guideline explicitly excludes newborn infants; the abstract also gives no doses."
+   },
+   {
+    "ref": "Ong2026SingaporePLS",
+    "population": "Paediatric patients <18 years, excluding newborns",
+    "reason": "Excludes newborns and states that neonates managed in neonatal units follow newborn life support guidelines."
+   },
+   {
+    "ref": "Kim2026KoreanPALS",
+    "population": "Pediatric patients in advanced life support (infants under 1 year to 18 years)",
+    "reason": "Paediatric life support guideline that does not state whether newborns or neonates in neonatal units are covered; its companion AHA/AAP PALS guideline excludes newborns. Not used for any verdict."
+   },
+   {
+    "ref": "DosSantos2026",
+    "population": "480 patients <18 years in 9 observational studies (infants to adolescents, including postoperative and emergency department patients)",
+    "reason": "Mixed paediatric meta-analysis that does not report neonates separately; a correction notice could not be read."
+   },
+   {
+    "ref": "ElAmrousy2026",
+    "population": "120 children with haemodynamically stable SVT in a paediatric emergency department; age range not stated in the abstract",
+    "reason": "Children of unstated age; neonates not reported separately."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Ice on face",
+   "verdict": "concordant",
+   "summary": "A review of newborns and infants, a neonatal review, a paediatric WPW consensus and a neonatal formulary describe the diving reflex with ice applied to the face as the first-line vagal manoeuvre for haemodynamically stable SVT, the formulary grading it LOE IV [IPEJ2024; Srinivasan2019; Italian2023WPW; ANMF2023Adenosine]; a newborn case report describes cold panniculitis after ice packs and suggests limiting the duration and protecting the skin [Chen2025].",
+   "evidence": [
+    {
+     "ref": "IPEJ2024",
+     "quote": "In newborns and infants under 12 months of age, the primary vagal maneuver is stimulating the diving reflex, which is performed by placing a bag of ice over the face for a few seconds.",
+     "location": "Medical management of SVT in newborns and infants > Acute management of SVT"
+    },
+    {
+     "ref": "IPEJ2024",
+     "quote": "Vagal maneuvers are often the first-line treatment for the acute management of newborns and infants with SVT who are hemodynamically stable.",
+     "location": "Acute management of SVT"
+    },
+    {
+     "ref": "Srinivasan2019",
+     "quote": "Vagal maneuvers (e.g., ‘application of ice on face’) or intravenous Adenosine (0.1–0.3 mg/kg) is used for termination of hemodynamically stable acute episodes of reentrant SVT involving atrioventricular node.",
+     "location": "Management of neonatal SVT > Acute management"
+    },
+    {
+     "ref": "Italian2023WPW",
+     "quote": "When the patient is in good clinical condition and there are no signs of heart failure/cardiogenic shock, vagal maneuvers (such as the ‘diving reflex’) often interrupt the arrhythmia.",
+     "location": "Drug therapy section (paediatric AVRT)"
+    },
+    {
+     "ref": "ANMF2023Adenosine",
+     "quote": "If haemodynamically stable (adequate perfusion and blood pressure), initial treatment of SVT for infants and young children should be application to the face of a plastic bag filled with iced-water.[LOE IV; GOR B].",
+     "location": "Evidence (citing ARC 2010)"
+    },
+    {
+     "ref": "Chen2025",
+     "quote": "To mitigate the risk of cold panniculitis in the treatment of SVT, it is advisable to limit the duration of ice application and apply the ice to a less fatty area of the face.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Chen2025",
+     "quote": "Additionally, ice packs should be applied with appropriate protection, such as a towel to reduce direct contact with the skin.",
+     "location": "Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "**Adenosine** 50mcg/kg/dose quick push followed by NS flush.",
+   "verdict": "partly_concordant",
+   "summary": "Rapid push with an immediate saline flush matches neonatal formularies [ANMF2023Adenosine; LHSC2026Adenosine], but the newborn formulary and a French PICU guideline for neonates and children start at 100 mcg/kg (0.1 mg/kg), with increases to 200 and 300 mcg/kg or doubling of the second dose [ANMF2023Adenosine; Breinig2026], a review of newborns and infants gives 0.10–0.15 mg/kg initially up to 0.3 mg/kg [IPEJ2024], and one NICU formulary starts at 0.05 mg/kg/dose with 0.05 mg/kg/dose increases every 1 to 2 minutes to 0.3 mg/kg/dose [LHSC2026Adenosine], a start that the guideline and review retrieved do not use, as both begin at 0.1 mg/kg or more [Breinig2026; IPEJ2024]; no preterm-specific dosing study was found.",
+   "note": "Current evidence suggests an initial adenosine dose of 100 mcg/kg in newborns and infants (100–150 mcg/kg in one review), with stepwise escalation up to 300 mcg/kg if SVT persists [ANMF2023Adenosine; IPEJ2024]; a French PICU guideline also allows a double first dose in infants [Breinig2026]. One NICU formulary starts at 0.05 mg/kg/dose and increases by 0.05 mg/kg/dose every 1 to 2 minutes to a maximum of 0.3 mg/kg/dose [LHSC2026Adenosine]. Neonatal formularies specify a proximal vein or the IV site closest to the heart [ANMF2023Adenosine; LHSC2026Adenosine].",
+   "evidence": [
+    {
+     "ref": "ANMF2023Adenosine",
+     "quote": "1st dose: 100 microgram/kg/dose. If no response within 2 minutes,* administer",
+     "location": "Dose"
+    },
+    {
+     "ref": "ANMF2023Adenosine",
+     "quote": "2nd dose: 200 microgram/kg/dose. If no response within 2 minutes,* administer",
+     "location": "Dose"
+    },
+    {
+     "ref": "ANMF2023Adenosine",
+     "quote": "3rd dose: 300 microgram/kg/dose.",
+     "location": "Dose"
+    },
+    {
+     "ref": "ANMF2023Adenosine",
+     "quote": "Intravenous as a rapid bolus through proximal vein followed immediately by 3-5 mL of sodium chloride 0.9% flush. Use a three-way stopcock and connect 2 syringes, one with adenosine and the other with sodium chloride 0.9% to ensure rapid bolus.",
+     "location": "Administration"
+    },
+    {
+     "ref": "Breinig2026",
+     "quote": "The recommended paediatric dosages should be respected: ATP 1 mg/kg (max10 mg) or adenosine 0.1 mg/kg (max6 mg) for the first dose, with doubling of the dosage for the second dose (max20 mg and 12 mg, respectively) [42]. Administration of a double dose at the first attempt may be considered in infants.",
+     "location": "R16 rationale (PICU guideline, neonates and children)"
+    },
+    {
+     "ref": "IPEJ2024",
+     "quote": "The typical initial dose is 0.10–0.15 mg/kg, usually given as a rapid IV bolus through a peripheral line. If the initial dose is not effective, the dose may be increased by 0.05–0.1 mg/kg every 2 min up to a maximum dose of 0.3 mg/kg (not exceeding 12 mg) [1,5,6].",
+     "location": "Antiarrhythmic drugs > Adenosine"
+    },
+    {
+     "ref": "IPEJ2024",
+     "quote": "IV administration into lower extremities, PICC lines, or smaller veins may result in therapeutic failure, as adenosine may be metabolized before reaching the heart.",
+     "location": "Antiarrhythmic drugs > Adenosine"
+    },
+    {
+     "ref": "LHSC2026Adenosine",
+     "quote": "If conversion to sinus rhythm does not occur in 1-2 minutes; increase by 0.05 mg/kg/dose every 1 to 2 minutes until SVT resolves or to a maximum of 0.3 mg/kg/dose",
+     "location": "Dosage Guidelines (NICU medication manual)"
+    },
+    {
+     "ref": "LHSC2026Adenosine",
+     "quote": "IV rapid push over 1-2 seconds at IV site closest to the patient’s heart by MD or NP only",
+     "location": "Administration"
+    },
+    {
+     "ref": "LHSC2026Adenosine",
+     "quote": "Follow each dose with a rapid saline flush of at least twice the volume of the line",
+     "location": "Administration"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "**Propranolol** 0.25 to 1 mg/kg/dose orally every 6 hours.",
+   "verdict": "concordant",
+   "summary": "The manual's range (1–4 mg/kg/day) lies within the oral prophylactic doses given for neonates and infants, from starting doses of 1–2 mg/kg/day in three doses or 0.5–1 mg/kg/dose every 8 hours to 2–5 mg/kg/day every 6–8 hours and target doses of 3–5 mg/kg/day [IPEJ2024; ANMF2019PropranololCardiac; Srinivasan2019; Bruder2022]; most sources dose every 8 hours, a neonatal formulary advises a cautious start for preterm or low-weight infants at risk of hypoglycaemia [ANMF2019PropranololCardiac], and an infant RCT found SVT recurrence of 31% on propranolol versus 19% on digoxin (P=0.25) [Sanatani2012SAMIS].",
+   "evidence": [
+    {
+     "ref": "ANMF2019PropranololCardiac",
+     "quote": "Cardiac conditions and hypertension: Commence at 0.5–1 mg/kg/dose* 8 hourly and increase to 1–2 mg/kg/dose 8 hourly once dose tolerated.",
+     "location": "Dosage / Interval"
+    },
+    {
+     "ref": "ANMF2019PropranololCardiac",
+     "quote": "*For infants with comorbidities that are likely to lead to hypoglycaemia (e.g. hyperinsulinism/preterm/low weight) – commence at 0.5 mg/kg/dose 8 hourly and increase to 1–2 mg/kg/dose 8 hourly as tolerated.",
+     "location": "Dosage / Interval"
+    },
+    {
+     "ref": "Srinivasan2019",
+     "quote": "2–5 mg/kg/day in divided doses every 6–8 h",
+     "location": "Table 4, Common first-line medications in the treatment of SVT in neonates (oral therapy), Propranolol row"
+    },
+    {
+     "ref": "IPEJ2024",
+     "quote": "Initial doses may range from 1 to 2 mg/kg/day divided into three doses [2,5]. Propranolol is often started at a low dose and gradually titrated upwards to achieve the desired therapeutic effect while minimizing side effects (maximum reported dose 3–5 mg/kg/day) [1,2,5,6].",
+     "location": "Antiarrhythmic drugs > Beta-blockers"
+    },
+    {
+     "ref": "Bruder2022",
+     "quote": "propranolol every 8 h, target doses 3–5 mg/kg/day",
+     "location": "Methods (institutional protocol, neonates and infants)"
+    },
+    {
+     "ref": "Sanatani2012SAMIS",
+     "quote": "SVT recurred in 19% of patients on digoxin and 31% of patients on propranolol (P=0.25).",
+     "location": "Abstract, Methods and Results (infants <4 months)"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "**Flecainide** 2mg/kg q12h PO.",
+   "verdict": "partly_concordant",
+   "summary": "Twice-daily oral dosing and a total of 4 mg/kg/day match the maintenance ranges for neonates and infants (2–7 mg/kg/day usually in two doses; usual 3–6 mg/kg/day) [IPEJ2024; Srinivasan2019], and twice-daily dosing under 1 year is supported by a drug-level study [Thomas2023], but neonatal sources start lower, at 1 mg/kg/dose every 8 or 12 hours or 2 mg/kg/day divided every 12 hours, titrate to response up to 8 mg/kg/day, and start treatment in hospital with ECG monitoring in consultation with a paediatric cardiologist [ANMF2024Flecainide; Srinivasan2019; Ferlini2009].",
+   "note": "Current evidence suggests oral flecainide in neonates and infants is started at 1 mg/kg/dose every 8 or 12 hours or 2 mg/kg/day divided every 12 hours and titrated to response, with usual maintenance doses of 3–6 mg/kg/day and a maximum of 8 mg/kg/day [ANMF2024Flecainide; Srinivasan2019; Ferlini2009]. A neonatal formulary describes initiation in hospital with ECG monitoring in consultation with a paediatric cardiologist, and contraindication with reduced myocardial contractility [ANMF2024Flecainide].",
+   "evidence": [
+    {
+     "ref": "ANMF2024Flecainide",
+     "quote": "Oral (recommended): Starting dose: 1 mg/kg/dose 8 or 12 hourly. Increase by 1 mg/kg/dose as necessary to achieve maintenance of sinus rhythm up to the maximum dose.",
+     "location": "Dose"
+    },
+    {
+     "ref": "ANMF2024Flecainide",
+     "quote": "Maximum dose 8 mg/kg/day",
+     "location": "Maximum dose"
+    },
+    {
+     "ref": "ANMF2024Flecainide",
+     "quote": "Alert Use in consultation with paediatric cardiologist. Contraindicated in infants with reduced myocardial contractility.",
+     "location": "Alert"
+    },
+    {
+     "ref": "ANMF2024Flecainide",
+     "quote": "Initiate treatment in hospital with ECG monitoring in consultation with paediatric cardiologist.",
+     "location": "Monitoring"
+    },
+    {
+     "ref": "Srinivasan2019",
+     "quote": "Initial: 2 mg/kg/day divided every 12 h; titrate to clinical response. Usual dose: 3–6 mg/kg/day",
+     "location": "Table 5, Common second-line medications in the treatment of SVT in neonates (oral therapy), Flecainide row"
+    },
+    {
+     "ref": "IPEJ2024",
+     "quote": "The oral maintenance dose for prophylactic treatment may range from 2 to 7 mg/kg/day (recommended range 50–200 mg/m2), usually divided into two doses [1,3,5,6,14].",
+     "location": "Antiarrhythmic drugs > Class Ic"
+    },
+    {
+     "ref": "Ferlini2009",
+     "quote": "Once stable sinus rhythm had been restored, the drug was administered orally at a dose of 2 mg/kg/day twice daily, which was uptitrated as the patients gained weight.",
+     "location": "Abstract (20 newborns without structural heart disease)"
+    },
+    {
+     "ref": "Thomas2023",
+     "quote": "Our results would suggest the need for a change of practice from prescribing flecainide at a frequency of three times a day in children aged younger than 1 year to twice a day in line with other ages.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c2",
+   "topic": "Haemodynamically unstable SVT",
+   "note": "Current evidence suggests that infants with SVT and serious cardiovascular compromise, such as severe hypotension or decompensated heart failure, are converted with synchronised electrical cardioversion rather than adenosine [ANMF2023Adenosine]; a paediatric WPW consensus lists synchronized cardioversion (0.5–2 J/kg) or adenosine in heart failure or cardiogenic shock [Italian2023WPW].",
+   "evidence": [
+    {
+     "ref": "ANMF2023Adenosine",
+     "quote": "Infants with SVT associated with serious cardiovascular compromise such as severe hypotension and decompensated heart failure should be converted with synchronised electrical cardioversion rather than adenosine.",
+     "location": "Alert"
+    },
+    {
+     "ref": "Italian2023WPW",
+     "quote": "Therapeutic management changes according to clinical presentation: in heart failure or cardiogenic shock patients, synchronized external electrical cardioversion (0.5–2 J/kg) or adenosine are indicated.",
+     "location": "Drug therapy section (paediatric AVRT)"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Breinig2026",
+   "role": "source",
+   "authors": "Breinig S, Amadieu R, Béranger A, et al.",
+   "title": "Clinical practice guidelines: management of non-post-operative supra-ventricular tachycardia in neonates and children less than 18 years old hospitalized in a Pediatric Intensive Care Unit",
+   "journal": "Ann Intensive Care",
+   "year": "2026",
+   "volume": "16",
+   "issue": "",
+   "pages": "100160",
+   "doi": "10.1016/j.aicoj.2026.100160",
+   "pmid": "42861350",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42861350/",
+    "https://api.crossref.org/works/10.1016/j.aicoj.2026.100160"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Italian2023WPW",
+   "role": "source",
+   "authors": "Leoni L, Bronzetti G, Colonna D, Porcedda G, Rimini A, Silvetti MS",
+   "title": "Diagnosis and treatment of fetal and pediatric age patients (0-12 years) with Wolff-Parkinson-White syndrome and atrioventricular accessory pathways",
+   "journal": "J Cardiovasc Med (Hagerstown)",
+   "year": "2023",
+   "volume": "24",
+   "issue": "9",
+   "pages": "589-601",
+   "doi": "10.2459/JCM.0000000000001484",
+   "pmid": "37409656",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37409656/",
+    "https://api.crossref.org/works/10.2459/JCM.0000000000001484"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "IPEJ2024",
+   "role": "source",
+   "authors": "Ciriello GD, Sorice D, Orlando A, et al.",
+   "title": "Antiarrhythmic therapy for narrow QRS supraventricular tachyarrhythmias in newborns and infants in the first year of life: Potent tools to be handled with care",
+   "journal": "Indian Pacing Electrophysiol J",
+   "year": "2024",
+   "volume": "24",
+   "issue": "5",
+   "pages": "271-281",
+   "doi": "10.1016/j.ipej.2024.07.005",
+   "pmid": "39033975",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39033975/",
+    "https://api.crossref.org/works/10.1016/j.ipej.2024.07.005"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Srinivasan2019",
+   "role": "source",
+   "authors": "Srinivasan C, Balaji S",
+   "title": "Neonatal supraventricular tachycardia",
+   "journal": "Indian Pacing Electrophysiol J",
+   "year": "2019",
+   "volume": "19",
+   "issue": "6",
+   "pages": "222-231",
+   "doi": "10.1016/j.ipej.2019.09.004",
+   "pmid": "31541680",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31541680/",
+    "https://api.crossref.org/works/10.1016/j.ipej.2019.09.004"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Sanatani2012SAMIS",
+   "role": "source",
+   "authors": "Sanatani S, Potts JE, Reed JH, et al.",
+   "title": "The study of antiarrhythmic medications in infancy (SAMIS): a multicenter, randomized controlled trial comparing the efficacy and safety of digoxin versus propranolol for prophylaxis of supraventricular tachycardia in infants",
+   "journal": "Circ Arrhythm Electrophysiol",
+   "year": "2012",
+   "volume": "5",
+   "issue": "5",
+   "pages": "984-991",
+   "doi": "10.1161/CIRCEP.112.972620",
+   "pmid": "22962431",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22962431/",
+    "https://api.crossref.org/works/10.1161/CIRCEP.112.972620"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Bruder2022",
+   "role": "source",
+   "authors": "Bruder D, Weber R, Gass M, Balmer C, Cavigelli-Brunner A",
+   "title": "Antiarrhythmic Medication in Neonates and Infants with Supraventricular Tachycardia",
+   "journal": "Pediatr Cardiol",
+   "year": "2022",
+   "volume": "43",
+   "issue": "6",
+   "pages": "1311-1318",
+   "doi": "10.1007/s00246-022-02853-9",
+   "pmid": "35258638",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35258638/",
+    "https://api.crossref.org/works/10.1007/s00246-022-02853-9"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Chen2025",
+   "role": "source",
+   "authors": "Chen A, Rhein JG, Hsu S",
+   "title": "Cold panniculitis in a newborn due to ice packs in treatment of supraventricular tachycardia",
+   "journal": "JAAD Case Rep",
+   "year": "2025",
+   "volume": "60",
+   "issue": "",
+   "pages": "34-36",
+   "doi": "10.1016/j.jdcr.2025.02.045",
+   "pmid": "40353103",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40353103/",
+    "https://api.crossref.org/works/10.1016/j.jdcr.2025.02.045"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Thomas2023",
+   "role": "source",
+   "authors": "Thomas SAL, Ferguson R, Wilson DG",
+   "title": "Flecainide administration in children: dosage, drug levels, and clinical effect",
+   "journal": "Cardiol Young",
+   "year": "2023",
+   "volume": "33",
+   "issue": "10",
+   "pages": "2072-2077",
+   "doi": "10.1017/S1047951122003729",
+   "pmid": "36546365",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36546365/",
+    "https://api.crossref.org/works/10.1017/S1047951122003729"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Ferlini2009",
+   "role": "source",
+   "authors": "Ferlini M, Colli AM, Bonanomi C, et al.",
+   "title": "Flecainide as first-line treatment for supraventricular tachycardia in newborns",
+   "journal": "J Cardiovasc Med (Hagerstown)",
+   "year": "2009",
+   "volume": "10",
+   "issue": "5",
+   "pages": "372-375",
+   "doi": "10.2459/JCM.0b013e328329154d",
+   "pmid": "19300276",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19300276/",
+    "https://api.crossref.org/works/10.2459/JCM.0b013e328329154d"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "ANMF2024Flecainide",
+   "role": "source",
+   "citation": "ANMF Consensus Group. Flecainide. Newborn use only. Australasian Neonatal Medicines Formulary; version 3.0, 18/07/2024.",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Flecainide_ANMFv3.0_20240718.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Flecainide_ANMFv3.0_20240718.pdf"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "LHSC2026Adenosine",
+   "role": "source",
+   "citation": "London Health Sciences Centre. Neonatal Intensive Care Unit (NICU) Medication Manual: adenosine. London, Ontario: LHSC; accessed 2026-11-17.",
+   "url": "https://www.lhsc.on.ca/nicu/adenosine",
+   "doi": null,
+   "verified_against": [
+    "https://www.lhsc.on.ca/nicu/adenosine"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "ANMF2023Adenosine",
+   "role": "source",
+   "citation": "ANMF Consensus Group. Adenosine. Newborn use only. Australasian Neonatal Medicines Formulary; version 2.0 (minor errata), 22/06/2023; review due 01/07/2026 (no newer version listed on the ANMF index, accessed 2026-11-17).",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Adenosine_ANMFv2.0_20230622.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Adenosine_ANMFv2.0_20230622.pdf"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "ANMF2019PropranololCardiac",
+   "role": "source",
+   "citation": "ANMF Consensus Group. Propranolol. Newborn use only. Australasian Neonatal Medicines Formulary; 2019 (due for review 15/04/2024; not listed on the ANMF index, accessed 2026-11-17).",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/neomed19propanololfull.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/neomed19propanololfull.pdf"
+   ],
+   "verified_date": "2026-11-17"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-17",
+  "quotes_checked": 105,
+  "references_verified": 13,
+  "known_limitations": [
+   "The AHA/AAP 2025 PALS guideline and the AHA 2024 fetal/neonatal arrhythmia statement were available only as abstracts, which give no doses, so no US guideline is cited for the drug doses.",
+   "The ANMF cardiac propranolol monograph (2019) is past its review date (15/04/2024) and was not listed on the ANMF formulary index on 2026-11-17; the propranolol range is also supported by the reviews cited."
+  ]
+ }
+}

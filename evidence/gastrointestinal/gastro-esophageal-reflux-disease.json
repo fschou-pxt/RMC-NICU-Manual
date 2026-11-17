@@ -1,0 +1,376 @@
+{
+ "chapter": "gastrointestinal",
+ "section": "Gastro-Esophageal Reflux Disease (GERD)",
+ "anchor": "gastrointestinal.html#gastro-esophageal-reflux-disease-gerd",
+ "source": {
+  "file": "site/src/content/docs/gastrointestinal.mdx",
+  "lines": "38-48",
+  "manual_commit": "f112cde"
+ },
+ "checked": "2026-11-17",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 4,
+  "operational": 0,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "Neonates and young infants in the NICU with suspected gastro-esophageal reflux disease, preterm and term; no gestational-age or weight limit stated. Infant/pediatric GERD guidelines (0-18 years, including infants) apply [Rosen2018] [NICE2019]; preterm infants are a specific subgroup addressed by the AAP report [Eichenwald2018].",
+  "topic": "How GERD is diagnosed (laryngoscopy, pH monitoring, emesis with poor weight gain) and its drug treatment (omeprazole dose).",
+  "basis": "Chapter Gastrointestinal, heading \"## Gastro-Esophageal Reflux Disease (GERD)\" with subheadings \"### Diagnosis\" and \"### Treatment\"; the section names no gestational-age or weight limit.",
+  "set_aside": [
+   {
+    "ref": "Mantegazza2020",
+    "population": "197 children with laryngeal or respiratory symptoms (median 53 months; 61 infants)",
+    "reason": "Mixed-age study; the abstract does not report the reflux finding score's accuracy for infants separately, so it is not used for c1."
+   },
+   {
+    "ref": "Jung2025",
+    "population": "Infants in the first year of life (French HAS summary)",
+    "reason": "Reference record only, no abstract or full text retrieved; not quotable."
+   },
+   {
+    "ref": "Jadcherla2026",
+    "population": "NICU infants 35-47 weeks PMA",
+    "reason": "Trial protocol; its pH-impedance inclusion criteria are a Methods line, not a recommendation, and do not affect the c2 verdict."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Diagnosis: - Flex laryngoscope showing erosion in the larynx",
+   "verdict": "discordant",
+   "summary": "The NASPGHAN/ESPGHAN guideline shifts away from attributing laryngeal symptoms to reflux and suggests, from a blinded prospective pediatric study, that airway appearance does not correlate with pathologic reflux on pH-impedance [Rosen2018]; NICE lists unexplained upper airway inflammation only as a reason to consider pH monitoring [NICE2019]; no source addresses laryngeal findings in neonates.",
+   "note": "Current evidence suggests that laryngeal appearance on laryngoscopy does not correlate with pathologic reflux measured by pH-impedance, and current pediatric guidance moves away from attributing laryngeal findings to reflux [Rosen2018]. Unexplained upper airway inflammation is listed as a reason to consider pH monitoring rather than as a finding that establishes the diagnosis [NICE2019].",
+   "evidence": [
+    {
+     "ref": "Rosen2018",
+     "quote": "it shifts away from attributing respiratory and laryngeal symptoms to GER",
+     "location": "Introduction, differences from 2009 guidelines (Rosen2018.txt line 22)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "In a single prospective pediatric study, in which airway exams were blindly scored by three otolaryngologists in children undergoing pH-MII testing for respiratory symptoms, no relationship was found between laryngeal appearance scored by using a validated scoring system, the reflux finding score, and any reflux parameter by pH-MII. These findings suggest that the appearance of the airway does not correlate with pathologic reflux.",
+     "location": "Question 3, Airway appearance (Rosen2018.txt line 223)"
+    },
+    {
+     "ref": "NICE2019",
+     "quote": "Consider performing an oesophageal pH study (or combined oesophageal pH and impedance monitoring if available) in infants, children and young people with:",
+     "location": "Recommendation 1.1.21, p. 18 (list includes \"unexplained upper airway inflammation\")"
+    },
+    {
+     "ref": "NICE2019",
+     "quote": "unexplained upper airway inflammation",
+     "location": "Recommendation 1.1.21, p. 18"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Diagnosis: - pH meter study",
+   "verdict": "partly_concordant",
+   "summary": "Guidelines find insufficient evidence for routine pH-metry to diagnose GERD in infants and children, note that it misses non-acid reflux (45-89% of pediatric episodes) and prefer pH-impedance, keeping pH-metry for when pH-MII is not available to correlate symptoms with acid reflux, clarify the role of acid and judge acid suppression [Rosen2018]; NICE advises considering a pH study (or pH-impedance if available) for specific presentations such as unexplained apnoeas or suspected recurrent aspiration [NICE2019].",
+   "note": "Current evidence suggests that pH-metry alone is insufficient for the routine diagnosis of GERD in infants, because it does not detect non-acid reflux, which makes up 45-89% of pediatric reflux episodes [Rosen2018]. Guidelines favor combined pH-impedance where available and reserve pH monitoring for specific questions or presentations, such as correlating symptoms with acid reflux or unexplained apnoeas [Rosen2018] [NICE2019].",
+   "evidence": [
+    {
+     "ref": "Rosen2018",
+     "quote": "Non-acid reflux particularly in young infants and children is common, and pH-metry is blind to reflux episodes with pH>4, which comprises 45–89% of pediatric reflux episodes.",
+     "location": "Question 3, pH-metry limitations (Rosen2018.txt line 211)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "In conclusion, there is insufficient evidence to support the routine use of pH-metry for the diagnosis of GERD in infants and children.",
+     "location": "Question 3, pH-metry (Rosen2018.txt line 215)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "3.16 Based on expert opinion, when pH-MII is not available, the working group suggests to consider to use pH-metry only to Correlate persistent troublesome symptoms with acid gastroesophageal reflux events",
+     "location": "Recommendation 3.16 (Rosen2018.txt line 224)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "Clarify the role of acid reflux in the etiology of esophagitis and other signs and symptoms suggestive for GERD.",
+     "location": "Summary of recommendations 3.16, second purpose (Rosen2018.txt line 540)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "Determine the efficacy of acid suppression therapy.",
+     "location": "Summary of recommendations 3.16, third purpose (Rosen2018.txt line 541)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "Because of these advantages, in validation studies, pH-MII had a high sensitivity compared to pH-metry for the detection of reflux episodes, particularly when non-acid reflux was prevalent (e.g. patients taking acid suppression, infants who are fed frequently).",
+     "location": "Question 3, pH-MII (Rosen2018.txt line 232)"
+    },
+    {
+     "ref": "NICE2019",
+     "quote": "Consider performing an oesophageal pH study (or combined oesophageal pH and impedance monitoring if available) in infants, children and young people with: • suspected recurrent aspiration pneumonia • unexplained apnoeas",
+     "location": "Recommendation 1.1.21, p. 18"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Diagnosis: - Frequent emesis resulting in poor weight gain / malnourishment",
+   "verdict": "partly_concordant",
+   "summary": "Guidelines list failure to thrive among symptoms that may be associated with GERD and define GERD by troublesome symptoms or complications [Rosen2018], but treat faltering growth with regurgitation as a reason for specialist assessment and for excluding other causes such as urinary tract infection, and list weight loss [Rosen2018] and persistent forceful vomiting (pyloric stenosis) [NICE2019] [Rosen2018] as red flags for other diagnoses.",
+   "note": "Current evidence suggests that poor weight gain with regurgitation is a sign that may be associated with GERD rather than a criterion that establishes it [Rosen2018]. Guidelines treat it as a prompt for further assessment and for excluding other causes, including urinary tract infection and, with persistent forceful vomiting, pyloric stenosis [NICE2019] [Rosen2018].",
+   "evidence": [
+    {
+     "ref": "Rosen2018",
+     "quote": "Symptoms and signs that may be associated with gastroesophageal reflux disease (GERD) in infants and children 0–18 years old.",
+     "location": "Table 1 title (Rosen2018_tables.txt line 35); General symptoms include \"Failure to Thrive\""
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "when GER leads to troublesome symptoms that affect daily functioning and/or complications.",
+     "location": "Question 1, Definitions (Rosen2018.txt line 80)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "In the presence of ‘red flags’ (Table 2), conditions other than GERD may be more likely (differential diagnosis of GERD, Table 3).",
+     "location": "Question 2 (Rosen2018.txt line 95)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "-Weight loss-Lethargy-Fever-Excessive irritability/pain | Suggesting a variety of conditions, including systemic infections.",
+     "location": "Table 2 (Rosen2018_tables.txt line 50)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "-Persistent forceful vomiting | Indicative of hypertrophic pyloric stenosis (infants up to 2 months old)",
+     "location": "Table 2 (Rosen2018_tables.txt line 64)"
+    },
+    {
+     "ref": "NICE2019",
+     "quote": "persistent, faltering growth associated with overt regurgitation",
+     "location": "Recommendation 1.1.20 (specialist assessment for possible upper GI endoscopy with biopsies), p. 18"
+    },
+    {
+     "ref": "NICE2019",
+     "quote": "Investigate the possibility of a urinary tract infection in infants with regurgitation if there is: • faltering growth",
+     "location": "Recommendation 1.1.23, p. 19"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Treatment: - Omeprazole 0.5-1.5mg/kg/dose once daily",
+   "verdict": "partly_concordant",
+   "summary": "The pediatric guideline lists omeprazole 1–4 mg/kg/day [Rosen2018]; a neonatal dose-finding trial (pH endpoint, once-daily dosing, doses 1 to 3 mg/kg/day) found a minimum effective dose of 1 mg/kg/day in neonates born after 32 weeks and 2.5 mg/kg/day in those born before 32 weeks [Kaguelidou2016], and 0.7 mg/kg/day reduced esophageal acid exposure in 10 preterm infants [Omari2007]; separately, the AAP advises acid blockers be used sparingly, if at all, in preterm infants, and Cochrane reviews find insufficient or no clear evidence of benefit [Eichenwald2018] [King2025] [Tighe2023].",
+   "note": "Current evidence suggests omeprazole doses of 1–4 mg/kg/day in infants and children [Rosen2018]. In a neonatal dose-finding trial with a pH endpoint, the minimum effective dose was 1 mg/kg/day in neonates born after 32 weeks and 2.5 mg/kg/day in those born before 32 weeks [Kaguelidou2016]; omeprazole also lowered acid exposure in a small preterm trial [Omari2007]. The lowest omeprazole dose studied in preterm infants was 0.7 mg/kg/day [Omari2007].",
+   "evidence": [
+    {
+     "ref": "Rosen2018",
+     "quote": "Omeprazole | 1–4 mg/kg/day | 40 mg",
+     "location": "Table 4 (Recommended pediatric dosages | Maximum dosages), Rosen2018_tables.txt line 104"
+    },
+    {
+     "ref": "Kaguelidou2016",
+     "quote": "In neonates born at less than 32 weeks of GA (n = 30), the MED was 2.5mg/kg/day with an estimated mean posterior probability of success of 97.7% (95% credibility interval: 90.3–99.7%). The MED was 1mg/kg/day for neonates born at more than 32 GA (n = 24).",
+     "location": "Abstract, Results (Kaguelidou2016.txt line 34)"
+    },
+    {
+     "ref": "Kaguelidou2016",
+     "quote": "Five preselected doses of oral omeprazole from 1 to 3 mg/kg/day.",
+     "location": "Abstract, Methods (Kaguelidou2016.txt line 28)"
+    },
+    {
+     "ref": "Kaguelidou2016",
+     "quote": "Following inclusion, omeprazole was administered orally, once a day in the morning for 5 days.",
+     "location": "Methods (Kaguelidou2016.txt line 57)"
+    },
+    {
+     "ref": "Omari2007",
+     "quote": "The aim of this study was to determine the effect of 0.7 mg/kg/d omeprazole on gastric acidity and acid gastroesophageal reflux in preterm infants with reflux symptoms and pathological acid reflux on 24-h pH probe.",
+     "location": "Abstract, Introduction"
+    },
+    {
+     "ref": "Omari2007",
+     "quote": "A randomized, double blind, placebo-controlled, crossover design trial of omeprazole therapy was performed in 10 preterm infants (34-40 weeks postmenstrual age).",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Omari2007",
+     "quote": "Omeprazole is effective in reducing esophageal acid exposure in premature infants with pathological acid reflux on 24-h pH probe; however, the far more complex issues of safety and efficacy have yet to be addressed.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Eichenwald2018",
+     "quote": "a lack of evidence of efficacy together with emerging evidence of significant harm (particularly with gastric acid blockade) strongly suggest that these agents should be used sparingly, if at all, in preterm infants.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "King2025",
+     "quote": "Although widely used, there are insufficient data regarding the benefits and harms of proton pump inhibitors in preterm infants with gastroesophageal reflux disease.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Tighe2023",
+     "quote": "Infants Omeprazole versus placebo: there is no clear effect on symptoms from omeprazole.",
+     "location": "Abstract, Main results"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c4",
+   "topic": "Time-limited trial and reassessment",
+   "note": "Current evidence suggests that acid suppression in infants be given as a time-limited trial (4 weeks in NICE guidance) with assessment of response [NICE2019], with evaluation of efficacy after 4-8 weeks and regular review of the ongoing need for long-term therapy [Rosen2018].",
+   "evidence": [
+    {
+     "ref": "NICE2019",
+     "quote": "Consider a 4‑week trial of a PPI or H2RA for those who are unable to tell you about their symptoms (for example, infants and young children, and those with a neurodisability associated with expressive communication difficulties) who have overt regurgitation with 1 or more of the following:",
+     "location": "Recommendation 1.3.2, p. 20"
+    },
+    {
+     "ref": "NICE2019",
+     "quote": "Assess the response to the 4‑week trial of the PPI or H2RA, and consider referral to a specialist for possible endoscopy if the symptoms:",
+     "location": "Recommendation 1.3.4, p. 21"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "5.8 Based on expert opinion, the working group recommends evaluation of treatment efficacy and exclusion of alternative causes of symptoms in infants and children not responding to 4 – 8 weeks of optimal medical therapy for GERD (Algorithm 2).",
+     "location": "Recommendation 5.8 (Rosen2018.txt line 386)"
+    },
+    {
+     "ref": "Rosen2018",
+     "quote": "We recommend the regular assessment of the ongoing need of long-term acid suppression therapy in infants and children with GERD (Algorithm 2)",
+     "location": "Summary of recommendations 5.9 (Rosen2018.txt line 568)"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Rosen2018",
+   "role": "source",
+   "authors": "Rosen R, Vandenplas Y, Singendonk M, et al.",
+   "title": "Pediatric Gastroesophageal Reflux Clinical Practice Guidelines: Joint Recommendations of the North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition and the European Society for Pediatric Gastroenterology, Hepatology, and Nutrition",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2018",
+   "volume": "66",
+   "issue": "3",
+   "pages": "516-554",
+   "doi": "10.1097/MPG.0000000000001889",
+   "pmid": "29470322",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29470322/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000001889"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Eichenwald2018",
+   "role": "source",
+   "authors": "Eichenwald EC",
+   "title": "Diagnosis and Management of Gastroesophageal Reflux in Preterm Infants",
+   "journal": "Pediatrics",
+   "year": "2018",
+   "volume": "142",
+   "issue": "1",
+   "pages": "e20181061",
+   "doi": "10.1542/peds.2018-1061",
+   "pmid": "29915158",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29915158/",
+    "https://api.crossref.org/works/10.1542/peds.2018-1061"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "King2025",
+   "role": "source",
+   "authors": "King E, Horn D, Gluchowski N, et al.",
+   "title": "Safety and efficacy of proton pump inhibitors in preterm infants with gastroesophageal reflux disease",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2025",
+   "volume": "3",
+   "issue": "3",
+   "pages": "CD015127",
+   "doi": "10.1002/14651858.CD015127.pub2",
+   "pmid": "40066936",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40066936/",
+    "https://api.crossref.org/works/10.1002/14651858.CD015127.pub2"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Tighe2023",
+   "role": "source",
+   "authors": "Tighe MP, Andrews E, Liddicoat I, Afzal NA, Hayen A, Beattie RM",
+   "title": "Pharmacological treatment of gastro-oesophageal reflux in children",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2023",
+   "volume": "8",
+   "issue": "8",
+   "pages": "CD008550",
+   "doi": "10.1002/14651858.CD008550.pub3",
+   "pmid": "37635269",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37635269/",
+    "https://api.crossref.org/works/10.1002/14651858.CD008550.pub3"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Kaguelidou2016",
+   "role": "source",
+   "authors": "Kaguelidou F, Alberti C, Biran V, et al.",
+   "title": "Dose-Finding Study of Omeprazole on Gastric pH in Neonates with Gastro-Esophageal Acid Reflux Using a Bayesian Sequential Approach",
+   "journal": "PLoS One",
+   "year": "2016",
+   "volume": "11",
+   "issue": "12",
+   "pages": "e0166207",
+   "doi": "10.1371/journal.pone.0166207",
+   "pmid": "28002471",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28002471/",
+    "https://api.crossref.org/works/10.1371/journal.pone.0166207"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Omari2007",
+   "role": "source",
+   "authors": "Omari TI, Haslam RR, Lundborg P, Davidson GP",
+   "title": "Effect of omeprazole on acid gastroesophageal reflux and gastric acidity in preterm infants with pathological acid reflux",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2007",
+   "volume": "44",
+   "issue": "1",
+   "pages": "41-44",
+   "doi": "10.1097/01.mpg.0000252190.97545.07",
+   "pmid": "17204951",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17204951/",
+    "https://api.crossref.org/works/10.1097/01.mpg.0000252190.97545.07"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "NICE2019",
+   "role": "source",
+   "citation": "National Institute for Health and Care Excellence. Gastro-oesophageal reflux disease in children and young people: diagnosis and management. NICE guideline NG1. Published 14 January 2015; last updated 9 October 2019.",
+   "url": "https://www.nice.org.uk/guidance/ng1",
+   "doi": null,
+   "verified_against": [
+    "https://www.nice.org.uk/guidance/ng1"
+   ],
+   "verified_date": "2026-11-17"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-17",
+  "quotes_checked": 103,
+  "references_verified": 7
+ }
+}

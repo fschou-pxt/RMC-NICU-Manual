@@ -1,0 +1,959 @@
+{
+ "chapter": "renal-urology",
+ "section": "Before you refer to PEDIATRIC UROLOGY – read this! E-Mail",
+ "anchor": "renal-urology.html#before-you-refer-to-pediatric-urology--read-this-e-mail",
+ "source": {
+  "file": "site/src/content/docs/renal-urology.mdx",
+  "lines": "54-74",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-17",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 20,
+  "operational": 5,
+  "definition": 0,
+  "context": 7
+ },
+ "scope": {
+  "population": "Neonates and infants, term and preterm, in the KP Riverside / Moreno Valley NICUs who are being considered for referral to pediatric urology for prenatally detected hydronephrosis, undescended testes, hydrocele or phimosis; no gestational-age or weight limit is stated. Infant and pediatric urology guidelines that include newborns apply (preterm infants are not separated for hydronephrosis; for undescended testes guidelines time referral by corrected age). Lines written for older boys (hydrocele after age 2, foreskin care after toilet training) are judged for this infant population, so evidence from older or mixed-age populations without separate infant data is set aside.",
+  "topic": "When to refer to pediatric urology and what to do before referral: postnatal imaging for hydronephrosis (ultrasound timing, diuretic renography, VCUG), examination and timing for undescended or retractile testes, observation versus referral for hydroceles, and foreskin care and topical steroid treatment of phimosis.",
+  "basis": "Chapter Renal & Urology, heading \"## Before you refer to PEDIATRIC UROLOGY – read this! E-Mail\" with subheadings \"### Hydronephrosis\", \"### Undescended Testes\", \"### Hydroceles\" and \"### Phimosis\"; the section names no gestational-age limit.",
+  "set_aside": [
+   {
+    "ref": "Agarwal2006",
+    "population": "122 boys (mean age 5.4 years) referred for suspected undescended testis and found to have retractile testes",
+    "reason": "Older children; infants are not reported separately, so it is not used for c11 or c12."
+   },
+   {
+    "ref": "Boyd2024",
+    "population": "268 children referred for anomalies of testicular descent (median age at referral 15.5 months)",
+    "reason": "Mixed-age cohort; infants are not reported separately, so it is not used for c6 (the guidelines suffice)."
+   },
+   {
+    "ref": "Jiang2026",
+    "population": "449 children aged 0-12 years with primary hydrocele",
+    "reason": "Mixed-age cohort; the resolution factors are not reported for infants separately, so it is not used for c13."
+   },
+   {
+    "ref": "AcerDemir2018",
+    "population": "355 pediatric patients with hydroceles; noncongenital hydroceles",
+    "reason": "Its recommendation on noncongenital hydroceles (which names tense hydrocele as a reason for earlier surgery) concerns acquired hydroceles in older children, so it is not used for c14; its recommendation on congenital hydroceles is used for c13."
+   },
+   {
+    "ref": "Moreno2024",
+    "population": "Randomized trials of topical corticosteroids in boys with phimosis; participant age varied considerably",
+    "reason": "Mixed ages; infants are included but not reported separately in the abstract, so it is not used for c17 or c18."
+   },
+   {
+    "ref": "Shanmugham2025",
+    "population": "Randomized trials of topical corticosteroids in boys with physician-diagnosed phimosis",
+    "reason": "Mixed ages; the abstract does not report infants separately, so it is not used for c17."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Most babies will outgrow mild to moderate hydro without problems.",
+   "verdict": "concordant",
+   "summary": "In isolated antenatal hydronephrosis, pelvic dilation stabilized in 98% of grade 1-2 cases and in 51% of grade 3-4 cases [Sidhu2006], most low-grade cases improve by 2 years with a 2% long-term risk of surgery [Capolicchio2018], and most antenatal hydronephrosis is transient [Brown2020]; \"moderate\" is not a defined category in these sources, and higher grades stabilize less often.",
+   "evidence": [
+    {
+     "ref": "Sidhu2006",
+     "quote": "Meta-analysis of data extracted from seven papers showed stabilization of pelviectasis in 98% of patients with grades 1-2 (95% confidence interval [CI] 0.93-1.0; p =0.0008) and in 51% of patients with grades 3-4 (95% CI 0.34-0.68; p <0.00001).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Capolicchio2018",
+     "quote": "Szymanski et al demonstrated the risk of UTI in isolated LGHN with no renal size discrepancy and no ureteral or bladder abnormalities to be less than 1 % (26), hence CAP is unnecessary. The majority of such cases improve by 2 years of age (48).",
+     "location": "Followup protocols, SFU Grade 1 and 2"
+    },
+    {
+     "ref": "Capolicchio2018",
+     "quote": "Multiple authors have shown that with long-term follow-up to 10 years the risk of deterioration requiring surgical intervention to be 2% (49, 50).",
+     "location": "Followup protocols, SFU Grade 1 and 2"
+    },
+    {
+     "ref": "Brown2020",
+     "quote": "Most antenatal hydronephrosis is transient with little long-term significance, and few children with antenatal hydronephrosis will have significant obstruction, develop symptoms or complications, and require surgery.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Urologists are surgeons so we need to see patients that might require surgery: SEVERE hydronephrosis, bilateral hydro in a male (possible posterior urethral valves), Hydronephrosis with hydroureter, Ureteral Duplication, Ureteroceles. ... If severe, refer.",
+   "verdict": "concordant",
+   "summary": "Guidelines refer persistent high-grade hydronephrosis to a pediatric urologist and treat bilateral high-grade dilation as urgent because of possible posterior urethral valves [Capolicchio2018], advise urgent ultrasound for male newborns with bilateral dilation of 7 mm or more and discussion of ureteroceles, ureter dilation and bladder anomalies with a uro-nephrology team [Bahadori2024]; no retrieved source names ureteral duplication alone as a referral criterion.",
+   "evidence": [
+    {
+     "ref": "Capolicchio2018",
+     "quote": "Bilateral HGHN requires more urgent consultation, including a VCUG to exclude PUV. If the postnatal US reveals persistent HGHN, these cases should be referred to a Pediatric Urologist for immediate consultation.",
+     "location": "Followup protocols, SFU Grades 3 and 4"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Our study group recommends an urgent US at day 0 or 1 of life for male newborns with a bilateral APRPD of ≥7 mm. Evidence quality: high; recommendation: strong.",
+     "location": "Section 6, Postnatal follow-up"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Our study group recommends discussing all prenatal and postnatal cases presenting with a bladder anomaly, uni- or bilateral ureterocele, or solitary kidney with a uro-nephrology team. Evidence quality: moderate; recommendation: strong.",
+     "location": "Section 6"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Our study group suggests discussing the need for VCUG with a uro-nephrology team in cases of ureter dilation or bladder anomalies. Evidence quality: moderate; recommendation: weak.",
+     "location": "Section 6"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "A child with a prenatal or postnatal high-risk UTD upon US should be followed by a pediatric nephrologist/urologist.",
+     "location": "Section 8, When to refer"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Typically: renal ultrasound at birth, another about 3-4 weeks postnatally, and if mild to moderate can then check at 3 mos if no UTIs.",
+   "verdict": "partly_concordant",
+   "summary": "Guidelines avoid the first postnatal ultrasound in the first 2 days of life because neonatal oliguria can understage dilation, except when PUV is suspected [Capolicchio2018], and the Swiss consensus advises a scan on day 5-7 in high-risk and day 15-30 in low-risk dilation, a follow-up at 1 month in high-risk dilation and at 3-6 months for an APRPD of 10-15 mm, and day 0-1 only for male newborns with bilateral dilation [Bahadori2024].",
+   "note": "Current evidence suggests the first postnatal ultrasound is usually done after the first 48 hours of life, because earlier scans can underestimate dilation, with immediate imaging kept for suspected bladder outlet obstruction such as posterior urethral valves [Capolicchio2018] [Bahadori2024]. Follow-up scans are advised between day 15 and 30 in low-risk dilation, at 1 month in high-risk dilation, and at 3 to 6 months for an APRPD of 10-15 mm [Bahadori2024].",
+   "evidence": [
+    {
+     "ref": "Capolicchio2018",
+     "quote": "Timing of the first postnatal ultrasound has been studied in a limited fashion, yet the practice standard has become to avoid doing an US in the first 2 days of life due to a concern of understaging secondary to neonatal oliguria (1, 21). Others have studied this issue and have not confirmed the findings(22). Certainly, in cases such as PUV where immediate postnatal management is required, there is no reason to delay the US.",
+     "location": "Diagnostic evaluation, postnatal ultrasound"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Of note, early US is known to underestimate dilation due to relative dehydration in newborns [36,37].",
+     "location": "Section 6"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Our study group recommends performing a follow-up postnatal US between the 15th and 30th day of life in low-risk groups. Evidence quality: moderate; recommendation: strong.",
+     "location": "Section 8"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Our study group recommends performing a postnatal US between the 5th and 7th day of life in high-risk groups. Evidence quality: moderate; recommendation: strong.",
+     "location": "Section 8"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Postnatally, if APRPD is between 10 and 15 mm and there is an absence of peripheral calyceal dilation, normal parenchymal thickness and appearance, an absence of ureteral dilation, and a normal appearance of the bladder (excluding single kidney), our study group recommends follow-up with US between 3 and 6 months of life. Evidence quality: high; recommendation: strong.",
+     "location": "Section 8"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Our study group recommends an urgent US at day 0 or 1 of life for male newborns with a bilateral APRPD of ≥7 mm. Evidence quality: high; recommendation: strong.",
+     "location": "Section 6, Postnatal follow-up"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Postnatally, if APRPD upon US is ≥15 mm alone or ≥10 mm with at least one of the stated criteria—peripheral calyceal dilation, abnormal parenchymal thickness or appearance, ureteral dilation, or abnormal appearance of the bladder—our study group recommends follow-up with US at 1 month of life with complimentary investigations to be discussed with a uro-nephrology team. Evidence quality: moderate; recommendation: strong.",
+     "location": "Section 6, Postnatal follow-up"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Lasix renograms are done after 2 months of age.",
+   "verdict": "partly_concordant",
+   "summary": "The Swiss consensus places the lower age limit for MAG3 scintigraphy at 4-6 weeks of life and advises it after 1 month of age in high-risk dilation [Bahadori2024], the CUA guideline states that renograms can be done at any age when used as a baseline and reserves diuretic renography for high-grade hydronephrosis [Capolicchio2018], and the SNMMI/EANM procedural guideline lists initial evaluation of infants with hydronephrosis as an indication and prefers tubular agents in neonates without setting a minimum age [Majd2018].",
+   "note": "Current evidence suggests MAG3 diuretic renography can be done from 4 to 6 weeks of life, once tubular secretion has matured [Bahadori2024]. One guideline states that renograms can be done at any age when used as a baseline for serial comparison [Capolicchio2018], and the nuclear medicine procedural guideline sets no minimum age [Majd2018].",
+   "evidence": [
+    {
+     "ref": "Bahadori2024",
+     "quote": "MAG3 scintigraphy should not be performed earlier than 4–6 weeks of life because MAG3 is excreted primarily via proximal tubular secretion, which requires maturation of the system.",
+     "location": "Section 6.2, Indication Tc-MAG3 Scan"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "In the presence of high-risk pelvic dilation with APRPD ≥ 15–20 mm, an MAG3-scan or functional uro-MRI should be performed after 1 month of age to help identify impaired function or delayed drainage, which, in some cases, may indicate obstruction.",
+     "location": "Section 4.2.1, UPJO"
+    },
+    {
+     "ref": "Capolicchio2018",
+     "quote": "In conclusion, renograms can be performed at any age, as long as they are used as a baseline study for serial comparison.",
+     "location": "Diagnostic evaluation, Diuretic renography"
+    },
+    {
+     "ref": "Capolicchio2018",
+     "quote": "5. Diuretic renography is not necessary in the evaluation of isolated low grade (SFU 1 and 2) HN with normal renal parenchyma and symmetric renal size (Level 4 evidence; Grade D recommendation).",
+     "location": "Summary of recommendations"
+    },
+    {
+     "ref": "Majd2018",
+     "quote": "Initial evaluation of renal function and drainage in asymptomatic infants and children with sonographic diagnosis of HN/HUN and voiding cystourethrography demonstrating either no evidence of VUR or findings suggestive of coexistent reflux and UPJ obstruction.",
+     "location": "IV. Common clinical indications"
+    },
+    {
+     "ref": "Majd2018",
+     "quote": "The preferred radiopharmaceuticals for diuresis renography are 99mT-labeled tubular agents, because they are much more efficiently extracted by the kidney than the glomerular agents. This is particularly important in neonates and in children with severely dilated collecting systems or impaired renal function.",
+     "location": "VI.B Radiopharmaceuticals"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Routine VCUG not needed for mild to moderate unilateral hydro without hydroureter.",
+   "verdict": "practice_varies",
+   "summary": "Guidelines differ on VCUG in isolated pelvic dilation: the CUA guideline finds it unnecessary in isolated low-grade (SFU 1-2) hydronephrosis with normal parenchyma and symmetric kidneys but recommends it for high-grade (SFU III-IV) hydronephrosis, and cites the AUA panel recommending it for high-grade hydronephrosis, hydroureter or bladder anomalies [Capolicchio2018], and the ACR criteria recommend it for moderate or severe cases [Brown2020], whereas the Swiss consensus advises discussing VCUG with a uro-nephrology team in cases of ureter dilation or bladder anomalies, with ureterocele, bladder anomalies and urethral anomalies such as PUV as its other indications [Bahadori2024]; \"moderate\" is not a defined category in these sources.",
+   "evidence": [
+    {
+     "ref": "Capolicchio2018",
+     "quote": "3. VCUG is not necessary in the evaluation of isolated low grade (SFU 1 and 2) HN with normal renal parenchyma and symmetric renal size (Level 3 evidence; Grade C recommendation).",
+     "location": "Summary of recommendations"
+    },
+    {
+     "ref": "Capolicchio2018",
+     "quote": "4. High grade HN (SFU III-IV) should be investigated with a VCUG, followed by diuretic renography if the HN cannot be explained by VUR (Level 4 evidence; Grade D recommendation).",
+     "location": "Summary of recommendations"
+    },
+    {
+     "ref": "Capolicchio2018",
+     "quote": "The American Urological Association (AUA) guidelines panel on VUR similarly recommends that VCUG be performed in infants with HGHN, hydroureter or bladder anomalies (25).",
+     "location": "Diagnostic evaluation, VCUG"
+    },
+    {
+     "ref": "Brown2020",
+     "quote": "In general, follow-up neonatal ultrasound is recommended for all cases of antenatal hydronephrosis, while further imaging, including voiding cystourethrography and nuclear scintigraphy, is recommended for moderate or severe cases, or when renal parenchymal or bladder wall abnormalities are suspected.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Our study group suggests discussing the need for VCUG with a uro-nephrology team in cases of ureter dilation or bladder anomalies. Evidence quality: moderate; recommendation: weak.",
+     "location": "Section 6, Postnatal follow-up"
+    },
+    {
+     "ref": "Bahadori2024",
+     "quote": "Other indications for VCUG include the detection of ureterocele, bladder anomalies (e.g., diverticula), and urethral anomalies, such as PUVs.",
+     "location": "Section 6.1, VCUG"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "No ultrasound is needed!",
+   "verdict": "concordant",
+   "summary": "The AUA and CUA guidelines do not recommend imaging before referral for cryptorchidism, the CUA guideline allowing selective imaging only after specialist evaluation, for example in suspected disorders of sex development [Kolon2014] [Braga2017].",
+   "evidence": [
+    {
+     "ref": "Kolon2014",
+     "quote": "Imaging for cryptorchidism is not recommended prior to referral, which should occur by 6 months of age.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Imaging studies, such as ultrasound, computed tomography scan or magnetic resonance imaging, are unnecessary, expensive, potentially misleading, and not warranted. They can be selectively ordered after specialist evaluation, including patients with suspected disorder of sexual development, and prior to surgical intervention at the discretion of the specialist",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Ultrasound evaluation is not a substitute for a well-performed exam and it does not add diagnostic accuracy to an evaluation by a less experienced healthcare provider or a limited exam due to an uncooperative child.",
+     "location": "Physical exam"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "If there is concern for UDT please send a referral.",
+   "verdict": "concordant",
+   "summary": "Guidelines advise referral by 6 months of age [Kolon2014], at or before six months of corrected age with monitoring for spontaneous descent until then [Braga2017].",
+   "evidence": [
+    {
+     "ref": "Kolon2014",
+     "quote": "Imaging for cryptorchidism is not recommended prior to referral, which should occur by 6 months of age.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "If cryptorchidism is documented on newborn exam, regular monitoring is warranted to assess for spontaneous descent, and appropriate referral for specialized evaluation should be secured at or before six months of corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "We will operate on these starting at 6 MONTHS of age at LAMC.",
+   "verdict": "partly_concordant",
+   "summary": "The CUA guideline recommends orchidopexy between six and 18 months of age and ends expectant management at six months corrected age [Braga2017], the EAU/ESPU guideline sets 18 months as the latest age [Radmayr2016], and a cohort of term and preterm neonates found that prematurity increased the likelihood of spontaneous descent [Jeong2026].",
+   "note": "Current evidence suggests orchidopexy between 6 and 18 months of age [Braga2017] [Radmayr2016]. For preterm infants, the guideline counts the end of expectant management from six months corrected age [Braga2017], and prematurity increases the likelihood of spontaneous descent [Jeong2026].",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "These findings, as well as the fact that testicular descent is unlikely to occur in full-term babies after six months of age,4 support our current recommendation of performing orchidopexy between six and 18 months of age (Level 2 evidence, Grade B recommendation).",
+     "location": "Surgical exploration, Timing"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Unless the child has important comorbidities or high anesthetic risk, there is no role for conservative (i.e., expectant) management in children diagnosed with cryptorchidism past six months corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Radmayr2016",
+     "quote": "There is consensus that early treatment, by 18 months at the latest, for undescended testes is mandatory to avoid possible sequelae regarding fertility potential and cancer risk.",
+     "location": "Abstract, Evidence synthesis"
+    },
+    {
+     "ref": "Jeong2026",
+     "quote": "Urogenital anomalies were associated with a lower likelihood of spontaneous descent (OR 0.32, p=0.028), whereas prematurity, low birth weight, and maternal estrogen exposure increased the likelihood of descent.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "If they are not down at 6 months they will not drop later.",
+   "verdict": "partly_concordant",
+   "summary": "The CUA guideline states that descent is unlikely after six months of age in full-term babies and uses six months corrected age for ending expectant management [Braga2017], and in a cohort of 976 neonates 72.1% of undescended testes descended by 6 months, with prematurity increasing the likelihood of descent [Jeong2026].",
+   "note": "Current evidence suggests spontaneous descent is unlikely after six months of age in full-term babies [Braga2017]. For preterm infants the guideline uses six months corrected age [Braga2017], and prematurity and low birth weight increase the likelihood of spontaneous descent [Jeong2026].",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "These findings, as well as the fact that testicular descent is unlikely to occur in full-term babies after six months of age,4 support our current recommendation of performing orchidopexy between six and 18 months of age (Level 2 evidence, Grade B recommendation).",
+     "location": "Surgical exploration, Timing"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Unless the child has important comorbidities or high anesthetic risk, there is no role for conservative (i.e., expectant) management in children diagnosed with cryptorchidism past six months corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Jeong2026",
+     "quote": "Among infants with UDT, 72.1% showed spontaneous descent by 6 months.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Jeong2026",
+     "quote": "Urogenital anomalies were associated with a lower likelihood of spontaneous descent (OR 0.32, p=0.028), whereas prematurity, low birth weight, and maternal estrogen exposure increased the likelihood of descent.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "I use warm soapy water on my hands when I examine the boy. If I can easily feel the testes in the scrotum, or if I see them down before I touch him, then they are likely OK. (They will usually pull up and down if you touch the thigh or if he cries)",
+   "verdict": "concordant",
+   "summary": "The CUA guideline advises examining in a quiet, warm environment with lubrication if needed [Braga2017], and a review describes eliciting the cremasteric reflex by stimulating the inner thigh [Florou2026]; no source tests soap as the lubricant.",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "The exam should be performed in a quiet, warm environment, assisted with lubrication if needed, and focus on the inguinal canal and scrotum, along with less common ectopic sites (perineal, femoral, prepubic).",
+     "location": "Physical exam"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Physical exam is the cornerstone of cryptorchidism evaluation, and should be conducted by an experienced healthcare provider in a warm, relaxed environment",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Florou2026",
+     "quote": "The cremasteric reflex is elicited by gentle stimulation of the inner thigh and graded for vigor and laterality.",
+     "location": "Clinical presentation and examination"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "Retractile testes should be able to be brought into the scrotum and should stay there (if the child is quiet) until you touch him, then they will usually pull up.",
+   "verdict": "concordant",
+   "summary": "The CUA guideline defines a retractile testis as one that can be manipulated to its normal location and remains there after release [Braga2017], and the AUA definition, as summarized in a review, is a testis that can be replaced in a stable scrotal position without tension and stays there at least temporarily [Florou2026].",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "Retractile testis: Refers to a testicle that intermittently migrates to a higher location along the normal path of descent due to a brisk cremasteric reflex. On exam, the testicle can be manipulated to its normal location and remains there after releasing it.",
+     "location": "Definitions inset"
+    },
+    {
+     "ref": "Florou2026",
+     "quote": "The American Urological Association (AUA) defines a retractile testis as one that is initially extrascrotal or moves easily out of the scrotum, often with a vigorous cremasteric reflex, but that can be replaced in a stable, dependent scrotal position without tension and remain there at least temporarily; it advises assessing testicular position at least annually to monitor for secondary ascent and does not recommend surgery for a true retractile testis [14].",
+     "location": "Guideline landscape"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "Parents can check him sitting cross-legged in warm water. That relaxes the cremasteric muscle and both testes should be down. Another option is to check him when he is sleeping. He needs to be a sound sleeper and they need warm hands. If they can feel both testicles down, he probably does not need surgery.",
+   "verdict": "partly_concordant",
+   "summary": "The CUA guideline finds no role for surgery in retractile testes but asks for regular clinician examination with referral if the testis ascends, and makes examination by an experienced provider the cornerstone of evaluation [Braga2017]; a review notes that retractile testes reappear during sleep or a warm bath and that the AUA advises reassessment at least annually [Florou2026]; no retrieved source evaluates parent checks.",
+   "note": "Current evidence suggests a retractile testis needs no surgery, but the diagnosis rests on examination by an experienced clinician, and boys with retractile testes are re-examined regularly, with referral if the testis ascends [Braga2017]. Guideline summaries describe reassessment at least once a year to detect secondary ascent [Florou2026].",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "There is no role for medical (hormonal) or surgical intervention(s) for children with retractile testicle(s)",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Children with retractile testicle(s) should be regularly examined and the location of the gonad in the absence of an active cremasteric reflex clearly documented. If noted to ascend into an ectopic/undescended location, specialist referral is warranted",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Physical exam is the cornerstone of cryptorchidism evaluation, and should be conducted by an experienced healthcare provider in a warm, relaxed environment",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Florou2026",
+     "quote": "As the child grows, parents, primary-care clinicians, or school physicians often note that one or both testes intermittently disappear from the scrotum, particularly during bathing, urination, stress or play, and reappear during sleep or in a warm bath.",
+     "location": "Clinical presentation and examination"
+    },
+    {
+     "ref": "Florou2026",
+     "quote": "The American Urological Association (AUA) defines a retractile testis as one that is initially extrascrotal or moves easily out of the scrotum, often with a vigorous cremasteric reflex, but that can be replaced in a stable, dependent scrotal position without tension and remain there at least temporarily; it advises assessing testicular position at least annually to monitor for secondary ascent and does not recommend surgery for a true retractile testis [14].",
+     "location": "Guideline landscape"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "Communicating hydroceles are common and should resolve by age 2. If fluctuating scrotal swelling after age 2, they can be referred.",
+   "verdict": "concordant",
+   "summary": "In 174 infants (32 preterm) with communicating hydroceles, 62.7% of those followed to disposition resolved without surgery by a mean age of 11.7 months and observation was low risk [Koski2010], most hydroceles resolve before 2 years [Hall2011], observation is the initial approach [Gnech2024], and guidance favors observation through the first one to two years [Guerra2017] [AcerDemir2018]; one narrative review lists a communicating hydrocele that often changes in size as an exception that may need earlier surgery [Patoulias2020].",
+   "evidence": [
+    {
+     "ref": "Koski2010",
+     "quote": "Of the 110 boys followed to disposition, 69 (62.7%) had complete resolution without surgery by a mean age of 11.7 months. Forty-one patients (37.3%) underwent surgery for correction at a mean age of 14 months because of persistence in size or development of a hernia. Six developed a hernia during observation, none of whom had any episode of incarceration.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Koski2010",
+     "quote": "Many infant hydroceles that are communicating by history or examination do resolve clinically without surgery and deserve observation. Progression to hernia was rare in our experience and did not result in incarceration. Consequently, little risk is taken by initial observation.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Koski2010",
+     "quote": "Most had been full term at delivery, although 32 had been premature (<37 weeks' gestational age) and 11 extremely so (<32 weeks).",
+     "location": "Abstract, Materials and methods"
+    },
+    {
+     "ref": "Hall2011",
+     "quote": "Most hydroceles resolve before 2 years of age, but their natural history beyond this age is poorly documented. Current guidelines recommend PPV ligation at 2 years of age.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Gnech2024",
+     "quote": "For hydrocele, observation is the initial approach recommended. For persistent cases, treatment varies according to the type of hydrocele.",
+     "location": "Abstract, Key findings"
+    },
+    {
+     "ref": "Guerra2017",
+     "quote": "Communicating hydroceles have a tendency to resolve within the first year or two of life and, therefore, surgical management should be postponed until past that time.",
+     "location": "Hydroceles"
+    },
+    {
+     "ref": "AcerDemir2018",
+     "quote": "Until strong evidence of hydrocele-induced testicular damage in children arises, we recommend following up congenital hydroceles until at least 1 year and preferably 2 years of age.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Patoulias2020",
+     "quote": "In conclusion, the advised strategy is to avoid surgical procedure during the first 2 years of life, except for the following cases: a) the existence of inguinal hernia cannot be excluded, b) it concerns a large, symptomatic and under pressure hydrocele and c) it concerns a communicating hydrocele with frequent increase and decrease of its size, a fact that means that a great volume of fluid is being transferred between the peritoneal cavity and the processus vaginalis, so its width is large, suggesting a potential inguinal hernia.",
+     "location": "Clinical manifestation and evolution"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "VERY LARGE, TENSE HYDROCELES should be sent at any time.",
+   "verdict": "insufficient",
+   "summary": "Only narrative reviews address this: one lists a large, symptomatic, under-pressure hydrocele as an exception to avoiding surgery in the first 2 years and advises urgent evaluation when pressure develops [Patoulias2020], and another advises scrotal ultrasound when a tense hydrocele hides the testis [Guerra2017]; no guideline-level source on tense hydroceles in infants was available.",
+   "evidence": [
+    {
+     "ref": "Patoulias2020",
+     "quote": "Urgent evaluation may be required if it suddenly increases in size or pressure develops.",
+     "location": "Clinical manifestation and evolution"
+    },
+    {
+     "ref": "Patoulias2020",
+     "quote": "In conclusion, the advised strategy is to avoid surgical procedure during the first 2 years of life, except for the following cases: a) the existence of inguinal hernia cannot be excluded, b) it concerns a large, symptomatic and under pressure hydrocele",
+     "location": "Clinical manifestation and evolution"
+    },
+    {
+     "ref": "Guerra2017",
+     "quote": "Usually, they are tense and the underlying testis is not easily palpated. Since such hydroceles may be secondary to underlying testicular pathology (inflammation, tumour) and if the testis cannot be palpated, scrotal ultrasound is indicated to assure normalcy of the gonad.",
+     "location": "Hydroceles (non-communicating hydroceles)"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "The foreskin is a normal anatomic structure if cared for properly. It should never be forcibly retracted, but it does require just a little gentle stretching to clean.",
+   "verdict": "insufficient",
+   "summary": "A systematic review found non-retractility (phimosis) near universal in newborns [Morris2020], and published care recommendations uniformly advise against premature retraction of the intact foreskin, but no guideline or scientific evidence was found and the recommendations came from consumer websites [Wodwaski2020]; no source addresses gentle stretching to clean in infants.",
+   "evidence": [
+    {
+     "ref": "Morris2020",
+     "quote": "Phimosis is considered virtually universal in newborn males and likely to resolve within a few years.",
+     "location": "Abstract, Context"
+    },
+    {
+     "ref": "Morris2020",
+     "quote": "Phimosis was reported in most newborns, then gradually decreased in prevalence.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Wodwaski2020",
+     "quote": "While recommendations for hygiene practices were variable, all review sources (n = 12) were clear in advising against the premature retraction of the intact foreskin and identified this as a route for injury.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Wodwaski2020",
+     "quote": "As no evidence was found in the scientific literature, readily available consumer website resources were reviewed.",
+     "location": "Abstract, Purpose"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "When the boy is toilet trained he should be taught to hold it when voiding and gently pull back on the foreskin to stretch it a bit. (Like touching your toes, it will gradually stretch).",
+   "verdict": "insufficient",
+   "summary": "This line concerns older boys, and no retrieved guideline or study evaluates teaching foreskin stretching at toilet training; the available reviews address only physiological non-retractility in newborns and avoiding premature retraction [Morris2020] [Wodwaski2020].",
+   "evidence": [
+    {
+     "ref": "Morris2020",
+     "quote": "Phimosis takes many years to resolve. Apart from spontaneous resolution, clinical interventions also contribute to the gradual reduction in prevalence among uncircumcised boys.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Wodwaski2020",
+     "quote": "While recommendations for hygiene practices were variable, all review sources (n = 12) were clear in advising against the premature retraction of the intact foreskin and identified this as a route for injury.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "If the foreskin is causing UTIs, balanitis, difficulty voiding: You can try topical Betamethasone Dipropionate 0.05% - THEY NEED TO STRETCH DOWN AND RUB A DROP OF CREAM IN FOR 60 SECONDS 2 TIMES A DAY (RUB IT IN WHILE THE FORESKIN IS ON STRETCH).",
+   "verdict": "concordant",
+   "summary": "A systematic review of male infants with prior UTI found no recurrent UTI in 27 infants treated with topical corticosteroids versus 16% of untreated infants, and phimosis resolution in 90% with corticosteroids versus 21% with Vaseline, but rated the evidence as limited [HeisingerHeidler2026]; infant evidence on balanitis, voiding difficulty, the specific product and strength, and the rubbing technique was not found.",
+   "evidence": [
+    {
+     "ref": "HeisingerHeidler2026",
+     "quote": "Among 27 uncircumcised infants who received topical corticosteroids, none developed rUTI, versus 27/165 (16%) untreated infants.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "HeisingerHeidler2026",
+     "quote": "Another study found phimosis resolution in 35/39 (90%) infants using topical corticosteroids versus 8/39 (21%) using Vaseline.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "HeisingerHeidler2026",
+     "quote": "This first systematic review on this topic suggests circumcision and topical corticosteroids may reduce rUTI risk, but available evidence is limited",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "If no improvement after 4 weeks send referral for possible circumcision.",
+   "verdict": "insufficient",
+   "summary": "No retrieved infant source defines how long a topical corticosteroid trial should last before referral for circumcision; the infant systematic review does not report treatment duration in its abstract [HeisingerHeidler2026], and the trial reviews using 4-8 week courses mix ages (set aside).",
+   "evidence": [
+    {
+     "ref": "HeisingerHeidler2026",
+     "quote": "This first systematic review on this topic suggests circumcision and topical corticosteroids may reduce rUTI risk, but available evidence is limited",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "manual_text": "If severe problems with voiding or infections, just send referral.",
+   "verdict": "concordant",
+   "summary": "In infants, recurrent UTI occurred in 31% of uncircumcised preterm infants and 11% of uncircumcised boys versus none after circumcision, with limited evidence [HeisingerHeidler2026], and in infants with megaureter circumcision and prophylaxis significantly lowered febrile UTI rates [Capolicchio2018]; no source defines severe voiding problems as a referral threshold.",
+   "evidence": [
+    {
+     "ref": "HeisingerHeidler2026",
+     "quote": "Around 11/35 (31%) uncircumcised premature infants and 6/53 (11%) uncircumcised boys developed a rUTI compared to none post-circumcision.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "HeisingerHeidler2026",
+     "quote": "This first systematic review on this topic suggests circumcision and topical corticosteroids may reduce rUTI risk, but available evidence is limited",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Capolicchio2018",
+     "quote": "Moreover, another study demonstrated that febrile UTIs developed in 34% of megaureter patients within the first 6 months of life and that circumcision and CAP significantly decreased their infection rates(44).",
+     "location": "Antibiotic prophylaxis"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c6",
+   "topic": "Bilateral non-palpable testes",
+   "note": "Current evidence suggests that a phenotypic male newborn with bilateral non-palpable gonads raises suspicion of congenital adrenal hyperplasia with a 46XX karyotype or another disorder of sex development, with work-up before discharge to rule out salt wasting [Braga2017].",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "Phenotypic males with bilateral non-palpable gonads should raise the index of suspicion of congenital adrenal hyperplasia with a 46XX karyotype (along with other disorders of sexual development), and appropriate workup should be conducted prior to discharge to rule out a salt-wasting condition",
+     "location": "Appendix 1, Summary of recommendations"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Capolicchio2018",
+   "role": "source",
+   "authors": "Capolicchio JP, Braga LH, Szymanski KM",
+   "title": "Canadian Urological Association/Pediatric Urologists of Canada guideline on the investigation and management of antenatally detected hydronephrosis",
+   "journal": "Can Urol Assoc J",
+   "year": "2018",
+   "volume": "12",
+   "issue": "4",
+   "pages": "85-92",
+   "doi": "10.5489/cuaj.5094",
+   "pmid": "29319488",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29319488/",
+    "https://api.crossref.org/works/10.5489/cuaj.5094"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Brown2020",
+   "role": "source",
+   "authors": "Brown BP, Simoneaux SF, Dillman JR, et al.",
+   "title": "ACR Appropriateness Criteria® Antenatal Hydronephrosis-Infant",
+   "journal": "J Am Coll Radiol",
+   "year": "2020",
+   "volume": "17",
+   "issue": "11S",
+   "pages": "S367-S379",
+   "doi": "10.1016/j.jacr.2020.09.017",
+   "pmid": "33153550",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33153550/",
+    "https://api.crossref.org/works/10.1016/j.jacr.2020.09.017"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Bahadori2024",
+   "role": "source",
+   "authors": "Bahadori A, Wilhelm-Bals A, Caccia J, et al.",
+   "title": "Swiss Consensus on Prenatal and Early Postnatal Urinary Tract Dilation: Practical Approach and When to Refer",
+   "journal": "Children (Basel)",
+   "year": "2024",
+   "volume": "11",
+   "issue": "12",
+   "pages": "1561",
+   "doi": "10.3390/children11121561",
+   "pmid": "39767990",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39767990/",
+    "https://api.crossref.org/works/10.3390/children11121561"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Sidhu2006",
+   "role": "source",
+   "authors": "Sidhu G, Beyene J, Rosenblum ND",
+   "title": "Outcome of isolated antenatal hydronephrosis: a systematic review and meta-analysis",
+   "journal": "Pediatr Nephrol",
+   "year": "2006",
+   "volume": "21",
+   "issue": "2",
+   "pages": "218-224",
+   "doi": "10.1007/s00467-005-2100-9",
+   "pmid": "16362721",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/16362721/",
+    "https://api.crossref.org/works/10.1007/s00467-005-2100-9"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Gnech2024",
+   "role": "source",
+   "authors": "Gnech M, van Uitert A, Kennedy U, et al.",
+   "title": "European Association of Urology/European Society for Paediatric Urology Guidelines on Paediatric Urology: Summary of the 2024 Updates",
+   "journal": "Eur Urol",
+   "year": "2024",
+   "volume": "86",
+   "issue": "5",
+   "pages": "447-456",
+   "doi": "10.1016/j.eururo.2024.03.025",
+   "pmid": "38627150",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38627150/",
+    "https://api.crossref.org/works/10.1016/j.eururo.2024.03.025"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Kolon2014",
+   "role": "source",
+   "authors": "Kolon TF, Herndon CD, Baker LA, et al.",
+   "title": "Evaluation and treatment of cryptorchidism: AUA guideline",
+   "journal": "J Urol",
+   "year": "2014",
+   "volume": "192",
+   "issue": "2",
+   "pages": "337-345",
+   "doi": "10.1016/j.juro.2014.05.005",
+   "pmid": "24857650",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24857650/",
+    "https://api.crossref.org/works/10.1016/j.juro.2014.05.005"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Radmayr2016",
+   "role": "source",
+   "authors": "Radmayr C, Dogan HS, Hoebeke P, et al.",
+   "title": "Management of undescended testes: European Association of Urology/European Society for Paediatric Urology Guidelines",
+   "journal": "J Pediatr Urol",
+   "year": "2016",
+   "volume": "12",
+   "issue": "6",
+   "pages": "335-343",
+   "doi": "10.1016/j.jpurol.2016.07.014",
+   "pmid": "27687532",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27687532/",
+    "https://api.crossref.org/works/10.1016/j.jpurol.2016.07.014"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Patoulias2020",
+   "role": "source",
+   "authors": "Patoulias I, Koutsogiannis E, Panopoulos I, Michou P, Feidantsis T, Patoulias D",
+   "title": "Hydrocele in Pediatric Population",
+   "journal": "Acta Medica (Hradec Kralove)",
+   "year": "2020",
+   "volume": "63",
+   "issue": "2",
+   "pages": "57-62",
+   "doi": "10.14712/18059694.2020.17",
+   "pmid": "32771069",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32771069/",
+    "https://api.crossref.org/works/10.14712/18059694.2020.17"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Hall2011",
+   "role": "source",
+   "authors": "Hall NJ, Ron O, Eaton S, Pierro A",
+   "title": "Surgery for hydrocele in children-an avoidable excess?",
+   "journal": "J Pediatr Surg",
+   "year": "2011",
+   "volume": "46",
+   "issue": "12",
+   "pages": "2401-2405",
+   "doi": "10.1016/j.jpedsurg.2011.07.029",
+   "pmid": "22152892",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22152892/",
+    "https://api.crossref.org/works/10.1016/j.jpedsurg.2011.07.029"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Guerra2017",
+   "role": "source",
+   "authors": "Guerra L, Leonard M",
+   "title": "Inguinoscrotal pathology",
+   "journal": "Can Urol Assoc J",
+   "year": "2017",
+   "volume": "11",
+   "issue": "1-2Suppl1",
+   "pages": "S41-S46",
+   "doi": "10.5489/cuaj.4336",
+   "pmid": "28265317",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28265317/",
+    "https://api.crossref.org/works/10.5489/cuaj.4336"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Morris2020",
+   "role": "source",
+   "authors": "Morris BJ, Matthews JG, Krieger JN",
+   "title": "Prevalence of Phimosis in Males of All Ages: Systematic Review",
+   "journal": "Urology",
+   "year": "2020",
+   "volume": "135",
+   "issue": "",
+   "pages": "124-132",
+   "doi": "10.1016/j.urology.2019.10.003",
+   "pmid": "31655079",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31655079/",
+    "https://api.crossref.org/works/10.1016/j.urology.2019.10.003"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "HeisingerHeidler2026",
+   "role": "source",
+   "authors": "Heisinger-Heidler T, Shannon R, Meyer T, et al.",
+   "title": "Phimosis Treatment and Risk of Recurrent Urinary Tract Infection in Infant Males: A Systematic Review",
+   "journal": "Urology",
+   "year": "2026",
+   "volume": "208",
+   "issue": "",
+   "pages": "185-192",
+   "doi": "10.1016/j.urology.2025.11.239",
+   "pmid": "41274309",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41274309/",
+    "https://api.crossref.org/works/10.1016/j.urology.2025.11.239"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Koski2010",
+   "role": "source",
+   "authors": "Koski ME, Makari JH, Adams MC, et al.",
+   "title": "Infant communicating hydroceles--do they need immediate repair or might some clinically resolve?",
+   "journal": "J Pediatr Surg",
+   "year": "2010",
+   "volume": "45",
+   "issue": "3",
+   "pages": "590-593",
+   "doi": "10.1016/j.jpedsurg.2009.06.026",
+   "pmid": "20223325",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20223325/",
+    "https://api.crossref.org/works/10.1016/j.jpedsurg.2009.06.026"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "AcerDemir2018",
+   "role": "source",
+   "authors": "Acer-Demir T, Ekenci BY, Özer D, et al.",
+   "title": "Natural History and Conservative Treatment Outcomes for Hydroceles: A Retrospective Review of One Center's Experience",
+   "journal": "Urology",
+   "year": "2018",
+   "volume": "112",
+   "issue": "",
+   "pages": "155-160",
+   "doi": "10.1016/j.urology.2017.10.003",
+   "pmid": "29032240",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29032240/",
+    "https://api.crossref.org/works/10.1016/j.urology.2017.10.003"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Florou2026",
+   "role": "source",
+   "authors": "Florou M, Koletsa T, Tsokkou S, Raptou G, Spyridakis I, Kaselas C",
+   "title": "Retractile Testis in the Pediatric Population: Clinical Outcomes, Complications, and Management Implications",
+   "journal": "J Clin Med",
+   "year": "2026",
+   "volume": "15",
+   "issue": "15",
+   "pages": "5846",
+   "doi": "10.3390/jcm15155846",
+   "pmid": "42589949",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42589949/",
+    "https://api.crossref.org/works/10.3390/jcm15155846"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Jeong2026",
+   "role": "source",
+   "authors": "Jeong Y, Lim DG, Yu SH, Chung HS, Kim SO",
+   "title": "Can we predict which cryptorchidism will descend? A cohort study in 976 Korean neonates",
+   "journal": "Investig Clin Urol",
+   "year": "2026",
+   "volume": "67",
+   "issue": "5",
+   "pages": "496-501",
+   "doi": "10.4111/icu.20250660",
+   "pmid": "42683862",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42683862/",
+    "https://api.crossref.org/works/10.4111/icu.20250660"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Wodwaski2020",
+   "role": "source",
+   "authors": "Wodwaski N, Munyan K",
+   "title": "Self-care promotion of the intact (non-circumcised) patient: A review of available recommendations",
+   "journal": "J Spec Pediatr Nurs",
+   "year": "2020",
+   "volume": "25",
+   "issue": "4",
+   "pages": "e12297",
+   "doi": "10.1111/jspn.12297",
+   "pmid": "32478471",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32478471/",
+    "https://api.crossref.org/works/10.1111/jspn.12297"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Braga2017",
+   "role": "source",
+   "authors": "Braga LH, Lorenzo AJ, Romao RLP",
+   "title": "Canadian Urological Association-Pediatric Urologists of Canada (CUA-PUC) guideline for the diagnosis, management, and followup of cryptorchidism",
+   "journal": "Can Urol Assoc J",
+   "year": "2017",
+   "volume": "11",
+   "issue": "7",
+   "pages": "E251-E260",
+   "doi": "10.5489/cuaj.4585",
+   "pmid": "28761584",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28761584/",
+    "https://api.crossref.org/works/10.5489/cuaj.4585"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Majd2018",
+   "role": "source",
+   "authors": "Majd M, Bar-Sever Z, Santos AI, De Palma D",
+   "title": "The SNMMI and EANM Procedural Guidelines for Diuresis Renography in Infants and Children",
+   "journal": "J Nucl Med",
+   "year": "2018",
+   "volume": "59",
+   "issue": "10",
+   "pages": "1636-1640",
+   "doi": "10.2967/jnumed.118.215921",
+   "pmid": "30275286",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30275286/",
+    "https://api.crossref.org/works/10.2967/jnumed.118.215921"
+   ],
+   "verified_date": "2026-11-17"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-17",
+  "quotes_checked": 210,
+  "references_verified": 19,
+  "known_limitations": [
+   "The EAU/ESPU 2026 paediatric urology guideline and the AUA cryptorchidism guideline web page were not used directly because their terms forbid use in AI tools; they are represented only by published abstracts (Kolon2014, Radmayr2016, Gnech2024) and secondary summaries.",
+   "The section reproduces a pediatric urology e-mail; some lines concern older boys (after age 2, toilet training), which were judged against infant evidence only."
+  ]
+ }
+}

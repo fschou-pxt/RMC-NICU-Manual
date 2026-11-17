@@ -1,0 +1,380 @@
+{
+ "chapter": "VLBW",
+ "section": "Blood transfusion",
+ "anchor": "VLBW.html#sec-blood-transfusion",
+ "source": {
+  "file": "site/src/content/docs/VLBW.mdx",
+  "lines": "182-203",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-17",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 3,
+  "operational": 7,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "ELGAN (<28 weeks' gestation) and ELBW (<1,000 g) infants admitted to the NICU, whether or not transfusion is anticipated at admission.",
+  "topic": "Pretransfusion blood-bank testing (Type & Screen with a confirmation specimen) obtained on admission, and which specimens are used (cord blood; a sample drawn at umbilical line placement).",
+  "basis": "Chapter \"VLBW/ELGAN/ELBW Infants\", section \"## Blood transfusion\", subheading \"### For all ELGAN and ELBW infants\" (lines 184-188).",
+  "set_aside": [
+   {
+    "ref": "Uehlinger2017",
+    "population": "Educational case of a 35-year-old adult with a wrong-blood-in-tube error",
+    "reason": "Adult patient; does not address neonatal pretransfusion specimens."
+   },
+   {
+    "ref": "Dunbar2022",
+    "population": "Wrong-blood-in-tube errors from 36 centers in 11 countries, patients of all ages",
+    "reason": "Mixed-age case series; neonates are not reported separately."
+   },
+   {
+    "ref": "Cottrell2013",
+    "population": "Systematic review of interventions against wrong-blood-in-tube errors, patients of all ages",
+    "reason": "Neonates are not reported separately."
+   },
+   {
+    "ref": "BoltonMaggs2015",
+    "population": "Review of wrong-blood-in-tube errors and group-check samples, patients of all ages",
+    "reason": "Neonates are not reported separately."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "### For all ELGAN and ELBW infants\n\n- Obtain Type & Screen with confirmation ON ADMISSION",
+   "verdict": "insufficient",
+   "summary": "For infants under 4 months, guidelines set an initial ABO/Rh type on the infant's sample and an antibody screen on the infant's or the mother's sample [NYSCouncil2016] or, in the national Australian–New Zealand laboratory standards, a maternal ABO/RhD and antibody screen with a neonatal ABO/RhD and DAT [ANZSBT2026; NPAAC2022], and no repeat testing up to 4 months if no antibodies are found [NYSCouncil2016; CAHS2024; RCH2025; ANZSBT2026; NPAAC2022]; both national standards require the ABO/RhD group of a new patient, neonates included, to be confirmed before transfusion, by comparison with a historical group, a re-test of the original specimen, or a second, separately collected specimen [ANZSBT2026; NPAAC2022]; one national standard compares the neonatal ABO/RhD with a cord blood ABO/RhD when available [NPAAC2022], and one hospital guideline ties the test to a planned transfusion or surgery [RCH2025], but no retrieved neonatal source addresses testing every ELGAN/ELBW infant on admission, and none requires the confirmation to use a separately collected specimen.",
+   "evidence": [
+    {
+     "ref": "NYSCouncil2016",
+     "quote": "An initial pretransfusion specimen from the infant must be tested for ABO group (forward grouping only) and Rh type (cord blood or heelstick specimen).",
+     "location": "Section I.A.1, Patients < 4 Months of Age, page 1"
+    },
+    {
+     "ref": "NYSCouncil2016",
+     "quote": "An initial antibody screen must be done using a sample from either the infant or the mother. If no unexpected antibodies are detected initially, the red blood cell (RBC) unit should be ABO compatible with the infant and mother and either Rh negative or of the same Rh group as the infant: a. repeat ABO/Rh grouping is not required;",
+     "location": "Section I.A.2, Patients < 4 Months of Age, page 1"
+    },
+    {
+     "ref": "NYSCouncil2016",
+     "quote": "b. repeat antibody screening is not required; and c. compatibility testing is not required.",
+     "location": "Section I.A.2, Patients < 4 Months of Age, page 2"
+    },
+    {
+     "ref": "CAHS2024",
+     "quote": "For the first neonatal transfusion, compatibility testing includes a group and DAT which consists of an ABO and Rh D type and a Direct Antiglobulin Test or ‘DAT’ (also known as Coombs’ test) to identify bound maternal antibodies on the infant’s red blood cells.",
+     "location": "Group and DAT, page 3"
+    },
+    {
+     "ref": "CAHS2024",
+     "quote": "Where the neonatal DAT and maternal antibody screen are negative, no further samples for crossmatching are required during the hospital admission up to 4 months of age (see table below).",
+     "location": "Group and DAT, page 4"
+    },
+    {
+     "ref": "RCH2025",
+     "quote": "A Blood group and antibody screen (BGAB) is necessary prior to any routine or non-emergency transfusion.",
+     "location": "3.2 Blood group and antibody screen"
+    },
+    {
+     "ref": "RCH2025",
+     "quote": "It should be requested if a patient is planned for surgery where blood loss is expected or they require a planned red cell transfusion.",
+     "location": "3.2 Blood group and antibody screen"
+    },
+    {
+     "ref": "RCH2025",
+     "quote": "The neonatal extended expiry (ASBT protocol) prevents repeated BGAB testing prior to transfusion for infants meeting certain criteria during the first 4 months of life.",
+     "location": "3.5 Neonatal extended expiry"
+    },
+    {
+     "ref": "ANZSBT2026",
+     "quote": "Initial pretransfusion testing should be performed on specimens from both the mother and neonate, as follows: Maternal sample ABO, RhD and antibody screen Neonatal sample ABO, RhD and DAT",
+     "location": "4.4.1.1, Neonates and infants up to the age of 4 months (table cells joined)"
+    },
+    {
+     "ref": "ANZSBT2026",
+     "quote": "If the pretransfusion antibody screen and DAT are negative, no further testing is required until the infant reaches 4 months of age; red cells may be issued by eXM.",
+     "location": "4.4.1.2, Neonates and infants up to the age of 4 months"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "C8.4(i) Initial pretransfusion testing in the four postnatal months should include: a) Maternal ABO/RhD and antibody screen b) Neonatal ABO/RhD and DAT performed on a capillary or venous blood sample and the results compared with cord blood ABO/RhD, if available.",
+     "location": "Standard 8 (Cord blood and neonatal pretransfusion testing), C8.4(i), page 25"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "C8.4(iii) If the initial maternal pretransfusion antibody screen performed at the time of delivery and neonatal DAT are negative, no further specimens are required until the infant reaches four months of age and ABO/RhD compatible red cells can be provided without serological crossmatching.",
+     "location": "Standard 8 (Cord blood and neonatal pretransfusion testing), C8.4(iii), page 25"
+    },
+    {
+     "ref": "ANZSBT2026",
+     "quote": "New patients must have a second confirmatory ABO and RhD group performed on either a new aliquot from the original specimen tested with the same or different reagents, or a new specimen collected independently of the original specimen:",
+     "location": "2.5.3.2 (2.5.3, Confirming the ABO and RhD group)"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "S4.3 The ABO and RhD group must be confirmed on all specimens and prior to transfusion by: a) comparing the current findings with those recorded for previous specimens where available; or b) repeating the test (manual or automated) on the same specimen by re-testing on a separate occasion to the first test; or c) testing a second specimen collected separately from the original specimen.",
+     "location": "Standard 4 (Pretransfusion testing of patients), S4.3, page 19"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "C4.1(i) Forward and reverse groups must be performed for all specimens for pretransfusion testing. For neonates and confirmatory groups, only the forward group is required.",
+     "location": "Standard 4 (Pretransfusion testing of patients), C4.1(i), page 19"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "### For all ELGAN and ELBW infants\n\n- Obtain Type & Screen with confirmation ON ADMISSION\n  - one specimen from cord blood",
+   "verdict": "practice_varies",
+   "summary": "An AAP clinical report states that postnatal cord blood originates from the infant and can be reliably used for blood typing and crossmatching [Kaufman2025], and a New York State guideline accepts cord blood for the initial ABO/Rh type in infants under 4 months [NYSCouncil2016], whereas the national Australian–New Zealand laboratory standards state that cord blood should not or must not be used for pretransfusion testing [ANZSBT2026; NPAAC2022], a Western Australian neonatal guideline judges it not suitable for compatibility or crossmatch testing because of sample quality and patient identification [CAHS2024], and a Canadian review found few studies validating cord blood immunohematology results against peripheral samples [Hajjaj2022]; one national standard compares the neonatal capillary or venous ABO/RhD with a cord blood ABO/RhD when available while barring cord blood as the pretransfusion specimen [NPAAC2022]; no retrieved source addresses a cord specimen as one of two specimens for confirmation.",
+   "evidence": [
+    {
+     "ref": "Kaufman2025",
+     "quote": "Blood contained in the umbilical cord after placental separation originates from the infant and can be used for neonatal blood sampling and testing after birth.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Kaufman2025",
+     "quote": "PCBS can be the first option and reliably used for complete blood cell counts, blood cultures, blood typing and crossmatching, newborn screening and metabolic tests, genetic testing, blood chemistries, and coagulation studies.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "NYSCouncil2016",
+     "quote": "An initial pretransfusion specimen from the infant must be tested for ABO group (forward grouping only) and Rh type (cord blood or heelstick specimen).",
+     "location": "Section I.A.1, Patients < 4 Months of Age, page 1"
+    },
+    {
+     "ref": "CAHS2024",
+     "quote": "Cord blood collected immediately following birth is NOT suitable for neonatal compatibility or crossmatch testing as cord samples are often of a poorer quality than peripheral samples AND samples are drawn before the infant has been assigned a UMRN and has no ID band attached.",
+     "location": "Group and DAT, page 4"
+    },
+    {
+     "ref": "Hajjaj2022",
+     "quote": "Literature on CB testing is limited; few studies have investigated laboratory testing methodologies or validated CB test results with peripheral samples.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Hajjaj2022",
+     "quote": "CB tests should only be performed when indicated and validated on this sample type.",
+     "location": "Abstract, Discussion"
+    },
+    {
+     "ref": "ANZSBT2026",
+     "quote": "Cord blood specimens should not be used for pretransfusion testing.",
+     "location": "1.1.2, General principles (note)"
+    },
+    {
+     "ref": "ANZSBT2026",
+     "quote": "Note: cord samples are not suitable for pretransfusion testing",
+     "location": "4.4.1.1, Neonates and infants up to the age of 4 months"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "C8.3(i) Cord blood must not be used for pretransfusion testing.",
+     "location": "Standard 8 (Cord blood and neonatal pretransfusion testing), C8.3(i), page 25 (a commentary containing 'must' is normative, Introduction, page 12)"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "b) Neonatal ABO/RhD and DAT performed on a capillary or venous blood sample and the results compared with cord blood ABO/RhD, if available.",
+     "location": "Standard 8 (Cord blood and neonatal pretransfusion testing), C8.4(i)(b), page 25"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "### For all ELGAN and ELBW infants\n\n- Obtain Type & Screen with confirmation ON ADMISSION\n  - one specimen from umbilical line during line placement",
+   "verdict": "insufficient",
+   "summary": "Neonatal guidance requires the initial pretransfusion specimen to come from the infant, naming cord blood or a heelstick [NYSCouncil2016] or, in a national laboratory standard, a capillary or venous sample [NPAAC2022], requires the neonatal request and specimen to identify the infant as an individual [ANZSBT2026; NPAAC2022], and has samples collected one infant at a time against the details on the infant's ID band [CAHS2024]; no retrieved source addresses drawing the pretransfusion or confirmation specimen from an umbilical catheter at placement.",
+   "evidence": [
+    {
+     "ref": "NYSCouncil2016",
+     "quote": "An initial pretransfusion specimen from the infant must be tested for ABO group (forward grouping only) and Rh type (cord blood or heelstick specimen).",
+     "location": "Section I.A.1, Patients < 4 Months of Age, page 1"
+    },
+    {
+     "ref": "CAHS2024",
+     "quote": "Only bleed one infant at a time. NEVER pre-label sample collection tubes",
+     "location": "Pretransfusion Testing, Practice point (Identification of the infant), page 3"
+    },
+    {
+     "ref": "CAHS2024",
+     "quote": "Procedure/Patient Match Check prior to sampling: SURNAME, UMRN, DOB on the infant’s ID band is identical to the details on the TM request form.",
+     "location": "Pretransfusion Testing, Practice point (Identification of the infant), page 3"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "b) Neonatal ABO/RhD and DAT performed on a capillary or venous blood sample and the results compared with cord blood ABO/RhD, if available.",
+     "location": "Standard 8 (Cord blood and neonatal pretransfusion testing), C8.4(i)(b), page 25"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "S8.1 The request and specimen must clearly identify the neonate as an individual and meet the patient identification and labelling requirements in Standard 2.",
+     "location": "Standard 8 (Cord blood and neonatal pretransfusion testing), S8.1, page 25"
+    },
+    {
+     "ref": "ANZSBT2026",
+     "quote": "Requests regarding newborns/neonates, including cord blood testing, must identify the newborn/neonate as an individual and meet all expected identification and labelling criteria.",
+     "location": "1.5.8.1, Requests for newborn/neonate testing"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c1",
+   "topic": "Maternal antibody screen and neonatal DAT in the initial testing",
+   "note": "Current evidence suggests that national Australian–New Zealand laboratory standards include a maternal ABO/RhD and antibody screen and a neonatal ABO/RhD and DAT in the initial pretransfusion testing of infants up to 4 months, with testing on the infant's sample when no maternal sample is available [ANZSBT2026; NPAAC2022], as does a Western Australian neonatal guideline [CAHS2024]. By contrast, a New York State guideline lists an infant ABO/Rh type and an antibody screen on the infant's or the mother's sample as the initial testing, with no DAT listed [NYSCouncil2016].",
+   "evidence": [
+    {
+     "ref": "ANZSBT2026",
+     "quote": "Initial pretransfusion testing should be performed on specimens from both the mother and neonate, as follows: Maternal sample ABO, RhD and antibody screen Neonatal sample ABO, RhD and DAT",
+     "location": "4.4.1.1, Neonates and infants up to the age of 4 months (table cells joined)"
+    },
+    {
+     "ref": "ANZSBT2026",
+     "quote": "Maternal sample is recommended to identify clinically significant antibodies. If the maternal sample cannot be collected, and transfusion requested for neonate, testing must be performed on the neonatal sample: antibody identification, elution and IAT crossmatch.",
+     "location": "4.4.1.1, Neonates and infants up to the age of 4 months (table)"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "C8.4(i) Initial pretransfusion testing in the four postnatal months should include: a) Maternal ABO/RhD and antibody screen b) Neonatal ABO/RhD and DAT performed on a capillary or venous blood sample and the results compared with cord blood ABO/RhD, if available.",
+     "location": "Standard 8 (Cord blood and neonatal pretransfusion testing), C8.4(i), page 25"
+    },
+    {
+     "ref": "NPAAC2022",
+     "quote": "C8.4(ii) If maternal plasma is not available an IAT antibody screen and IAT crossmatching (as required) should be performed on the infant’s plasma.",
+     "location": "Standard 8 (Cord blood and neonatal pretransfusion testing), C8.4(ii), page 25"
+    },
+    {
+     "ref": "CAHS2024",
+     "quote": "For the first neonatal transfusion, compatibility testing includes a group and DAT which consists of an ABO and Rh D type and a Direct Antiglobulin Test or ‘DAT’ (also known as Coombs’ test) to identify bound maternal antibodies on the infant’s red blood cells.",
+     "location": "Group and DAT, page 3"
+    },
+    {
+     "ref": "CAHS2024",
+     "quote": "Maternal testing: a maternal group and screen (6mL EDTA maternal sample) is required for all neonates requiring transfusion.",
+     "location": "Group and DAT, page 3"
+    },
+    {
+     "ref": "NYSCouncil2016",
+     "quote": "An initial pretransfusion specimen from the infant must be tested for ABO group (forward grouping only) and Rh type (cord blood or heelstick specimen).",
+     "location": "Section I.A.1, Patients < 4 Months of Age, page 1"
+    },
+    {
+     "ref": "NYSCouncil2016",
+     "quote": "An initial antibody screen must be done using a sample from either the infant or the mother. If no unexpected antibodies are detected initially, the red blood cell (RBC) unit should be ABO compatible with the infant and mother and either Rh negative or of the same Rh group as the infant: a. repeat ABO/Rh grouping is not required;",
+     "location": "Section I.A.2, Patients < 4 Months of Age, page 1"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Kaufman2025",
+   "role": "source",
+   "authors": "Kaufman DA, Lucke AM, Cummings JJ",
+   "title": "Postnatal Cord Blood Sampling: Clinical Report",
+   "journal": "Pediatrics",
+   "year": "2025",
+   "volume": "155",
+   "issue": "6",
+   "pages": "e2025071811",
+   "doi": "10.1542/peds.2025-071811",
+   "pmid": "40419287",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40419287/",
+    "https://api.crossref.org/works/10.1542/peds.2025-071811"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "Hajjaj2022",
+   "role": "source",
+   "authors": "Hajjaj OI, Clarke G, Lieberman L",
+   "title": "Immunohematology testing using umbilical cord blood: review of the literature, survey of practice and guidance development",
+   "journal": "Transfusion",
+   "year": "2022",
+   "volume": "62",
+   "issue": "4",
+   "pages": "871-886",
+   "doi": "10.1111/trf.16834",
+   "pmid": "35322408",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35322408/",
+    "https://api.crossref.org/works/10.1111/trf.16834"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "NYSCouncil2016",
+   "role": "context",
+   "citation": "New York State Council on Human Blood and Transfusion Services. Guidelines for Transfusion of Pediatric Patients. Albany, NY: Wadsworth Center, New York State Department of Health; 2016.",
+   "url": "https://wadsworth.org/sites/default/files/WebDoc/ped_tx_guidelines_2.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://wadsworth.org/sites/default/files/WebDoc/ped_tx_guidelines_2.pdf"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "CAHS2024",
+   "role": "context",
+   "citation": "Child and Adolescent Health Service (Western Australia), Neonatology. Blood Components and Blood Products: Administration. Guideline. Last reviewed January 2024.",
+   "url": "https://cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Blood-Components-and-Blood-Products-Administration.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Blood-Components-and-Blood-Products-Administration.pdf"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "RCH2025",
+   "role": "context",
+   "citation": "The Royal Children's Hospital Melbourne, Laboratory Services. Pre-transfusion testing. Clinical guideline. Last reviewed 4 March 2025.",
+   "url": "https://www.rch.org.au/bloodtrans/blood_provision/Pre-transfusion_testing/",
+   "doi": null,
+   "verified_against": [
+    "https://www.rch.org.au/bloodtrans/blood_provision/Pre-transfusion_testing/"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "ANZSBT2026",
+   "role": "source",
+   "citation": "Australian and New Zealand Society of Blood Transfusion, Transfusion Science Committee. Guidelines for Transfusion and Immunohaematology Laboratory Practice. Revised 2nd ed. Sydney: ANZSBT; September 2026 (2nd ed. June 2025).",
+   "url": "https://anzsbt.org.au/wp-content/uploads/2025/06/Guidelines-for-transfusion-and-immunohaematology-laboratory-practice-2nd-Edition-Revised-September-2026-PUBLISHED-1.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://anzsbt.org.au/wp-content/uploads/2025/06/Guidelines-for-transfusion-and-immunohaematology-laboratory-practice-2nd-Edition-Revised-September-2026-PUBLISHED-1.pdf"
+   ],
+   "verified_date": "2026-11-17"
+  },
+  {
+   "key": "NPAAC2022",
+   "role": "source",
+   "citation": "National Pathology Accreditation Advisory Council; Australian Commission on Safety and Quality in Health Care. Requirements for Transfusion Laboratory Practice. 5th ed. Sydney: ACSQHC; 2022.",
+   "url": "https://www.safetyandquality.gov.au/resources/requirements-transfusion-laboratory-practice-fifth-edition",
+   "doi": null,
+   "verified_against": [
+    "https://www.safetyandquality.gov.au/resources/requirements-transfusion-laboratory-practice-fifth-edition"
+   ],
+   "verified_date": "2026-11-17"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-17",
+  "quotes_checked": 114,
+  "references_verified": 7,
+  "known_limitations": [
+   "No current US national standard was readable: the AABB Standards are not open access, the AAP 2025 clinical report on postnatal cord blood sampling (Kaufman2025) was available only as an abstract (its 2026 erratum could not be read), and the BSH 2026 neonatal transfusion guideline (Kelly2026) had no abstract or open full text.",
+   "The NPAAC 2022 standard was read in the browser from the publisher's PDF; only the relevant pages were saved as text (size and SHA-256 recorded, quotes confirmed against the live PDF by the Reviewer)."
+  ]
+ }
+}

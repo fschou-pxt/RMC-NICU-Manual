@@ -686,46 +686,49 @@
     "finished": "2026-11-05T02:19:50-08:00",
     "result": "APPROVED after 3 reviews (2 revisions). 4 claims: 1 concordant, 3 partly_concordant; 0 discordant; 3 omissions. 206 quotes checked, 31 references published."
    },
-   "status": "pending"
+   "status": "approved",
+   "started": "2026-11-17T00:14:29-08:00",
+   "finished": "2026-11-17T00:41:42-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 4 claims: 2 concordant, 2 partly_concordant; 0 discordant; 1 omission. 105 quotes checked, 13 references published."
   },
   {
    "n": 37,
    "chapter": "VLBW",
    "section": "Blood transfusion",
    "anchor": "VLBW.html#sec-blood-transfusion",
-   "lines": "182-204",
+   "lines": "182-203",
    "file": "site/src/content/docs/VLBW.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "blood-transfusion",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-17T00:14:29-08:00",
+   "finished": "2026-11-17T00:59:59-08:00",
+   "result": "APPROVED after 3 reviews (2 revisions). 3 claims: 1 practice_varies, 2 insufficient; 0 discordant; 1 omission. 114 quotes checked, 7 references published."
   },
   {
    "n": 38,
    "chapter": "gastrointestinal",
    "section": "Gastro-Esophageal Reflux Disease (GERD)",
    "anchor": "gastrointestinal.html#gastro-esophageal-reflux-disease-gerd",
-   "lines": "38-49",
+   "lines": "38-48",
    "file": "site/src/content/docs/gastrointestinal.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "gastro-esophageal-reflux-disease",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-17T00:14:29-08:00",
+   "finished": "2026-11-17T00:37:12-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 4 claims: 3 partly_concordant, 1 discordant; 1 omission. 103 quotes checked, 7 references published."
   },
   {
    "n": 39,
    "chapter": "renal-urology",
    "section": "Before you refer to PEDIATRIC UROLOGY – read this! E-Mail",
    "anchor": "renal-urology.html#before-you-refer-to-pediatric-urology--read-this-e-mail",
-   "lines": "54-75",
+   "lines": "54-74",
    "file": "site/src/content/docs/renal-urology.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "before-you-refer-to-pediatric-urology",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-17T00:14:29-08:00",
+   "finished": "2026-11-17T00:53:15-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 19 claims: 9 concordant, 5 partly_concordant, 1 practice_varies, 4 insufficient; 0 discordant; 1 omission. 210 quotes checked, 19 references published."
   },
   {
    "n": 40,
