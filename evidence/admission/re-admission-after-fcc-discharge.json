@@ -1,0 +1,495 @@
+{
+ "chapter": "admission",
+ "section": "Re-Admission After FCC Discharge",
+ "anchor": "admission.html#re-admission-after-fcc-discharge",
+ "source": {
+  "file": "site/src/content/docs/admission.mdx",
+  "lines": "107-125",
+  "manual_commit": "f112cde"
+ },
+ "checked": "2026-11-18",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 3,
+  "operational": 2,
+  "definition": 0,
+  "context": 5
+ },
+ "scope": {
+  "population": "Infants discharged home from the FCC (newborn nursery) and re-admitted to the NICU from home, clinic or the ED, including for hyperbilirubinemia; no gestational-age or weight limit is stated, so in practice term and late-preterm (≥35 weeks) neonates in the first days to weeks of life.",
+  "topic": "Pre-admission screening for RSV, influenza and SARS-CoV-2 before NICU re-admission, and starting hyperbilirubinemia treatment while screening results are pending.",
+  "basis": "Chapter 'NICU Admission', heading 'Re-Admission After FCC Discharge' with subheadings 'From home', 'From clinic', 'Re-admission through ED' and 'Re-admission for hyperbilirubinemia'.",
+  "set_aside": [
+   {
+    "ref": "Bruning2017",
+    "population": "Adults and children with suspected respiratory virus infection, pooled",
+    "reason": "Summary sensitivities are pooled across ages with no pediatric or infant estimates reported separately."
+   },
+   {
+    "ref": "HomePhotoSR2024",
+    "population": "Neonates treated with home versus inpatient phototherapy",
+    "reason": "Addresses home phototherapy, not therapy started in the clinic or ED; the only relevant line is a secondary report of the AAP guideline, not the guideline itself."
+   },
+   {
+    "ref": "HomePhotoSR2026",
+    "population": "Near-term neonates treated with home phototherapy",
+    "reason": "Addresses home phototherapy as an alternative to inpatient care, not a bridge in the clinic or ED before admission; not used for the verdict."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Instruct family to bring infant to the Emergency Department for RSV, Flu, and COVID-19 screening with a rapid antigen test before admission.",
+   "verdict": "partly_concordant",
+   "summary": "No study addresses screening infants re-admitted to a NICU; IDSA recommends a single antigen test over none in symptomatic people suspected of COVID-19, suggests a single antigen test for asymptomatic people only after a known exposure, prefers NAAT, reports that routine COVID-19 NAAT is not suggested for unexposed, asymptomatic people planned for hospital admission (conditional), and states that antigen-test performance under 6 months of age is poorly understood [Hayden2024]; IDSA's influenza guideline recommends testing on admission in patients with acute respiratory illness, does not address asymptomatic infection, and advises against rapid antigen tests in hospitalized patients when molecular assays are available [Uyeki2019]; RSV carries a high risk of nosocomial spread in the NICU, with PCR the gold-standard test [NICUnosocomial2020]; and pooled pediatric antigen-test sensitivities were 74% to 81% for RSV [Pediatric2023RSV, Chartrand2015] and 51.6% for SARS-CoV-2 in asymptomatic children [Cochrane2025Antigen].",
+   "note": "Current evidence suggests molecular tests are preferred, with antigen tests kept for when timely molecular testing is unavailable [Hayden2024, Uyeki2019]. IDSA recommends an antigen test over none in symptomatic people, makes no antigen recommendation for unexposed asymptomatic people at admission, and its algorithm notes routine COVID-19 NAAT is not suggested for them (conditional) [Hayden2024]. Sensitivity was 7.6% for one RSV antigen test in infants with acute respiratory infection [BinaxNOW2020].",
+   "evidence": [
+    {
+     "ref": "Uyeki2019",
+     "quote": "Clinicians should test for influenza on admission in all patients requiring hospitalization with acute respiratory illness, including pneumonia, with or without fever (A-II).",
+     "location": "Executive summary, \"During influenza activity\""
+    },
+    {
+     "ref": "Uyeki2019",
+     "quote": "Clinicians should not use RIDTs in hospitalized patients except when more sensitive molecular assays are not available (A-II), and follow-up testing with RT-PCR or other molecular assays should be performed to confirm negative RIDT results (A-II).",
+     "location": "Executive summary, recommendations on which tests to use"
+    },
+    {
+     "ref": "Uyeki2019",
+     "quote": "Therefore, RIDTs are not recommended for use in hospitalized patients with suspected influenza, and rapid influenza molecular assays may be a better alternative in outpatient settings.",
+     "location": "Diagnosis section, evidence summary on RIDTs"
+    },
+    {
+     "ref": "Uyeki2019",
+     "quote": "The scope of the guidelines pertains to diagnostic testing and treatment of illness caused by infection with influenza A and B viruses circulating among humans during seasonal epidemics and does not address asymptomatic infections.",
+     "location": "Introduction, scope of the guidelines"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Based on these observations, rapid RT-PCR or laboratory-based NAAT remain the testing methods of choice for diagnosing SARS-CoV-2 infection. However, when timely molecular testing is not readily available or is logistically infeasible, Ag testing helps identify individuals with SARS-CoV-2 infection.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 1: For symptomatic individuals suspected of having COVID-19, the IDSA panel recommends a single Ag test over no test. (strong recommendation, moderate certainty evidence)",
+     "location": "Executive summary, Recommendation 1"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 4: For asymptomatic individuals with known exposure to SARS-CoV-2 infection, the IDSA panel suggests using a single (ie, one-time) Ag test over no testing in specific situations. (conditional recommendation, moderate certainty evidence)",
+     "location": "Executive summary, Recommendation 4"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 5: For asymptomatic individuals with known exposure to SARS-CoV-2 infection, the IDSA panel suggests using a single standard NAAT (ie, rapid RT-PCR or laboratory-based NAAT) over a single rapid Ag test. (conditional recommendation, low certainty evidence)",
+     "location": "Executive summary, Recommendation 5"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 7: Among students in educational settings or employees in workplaces for whom SARS-CoV-2 testing is desired, the IDSA panel suggests neither for nor against 2 consecutive Ag tests over no testing for the diagnosis of SARS-CoV-2 infection. (evidence gap)",
+     "location": "Executive summary, Recommendation 7"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 8: For asymptomatic individuals planning to attend a large gathering (eg, concert, conference, party, sporting event), the IDSA panel suggests neither for nor against Ag testing over no testing. (evidence gap)",
+     "location": "Executive summary, Recommendation 8"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "For unexposed, asymptomatic individuals undergoing procedures or planned for hospital admission, routine NAAT testing is not suggested (conditional recommendations).",
+     "location": "Executive summary, Figure 1 legend, footnote e (reports the IDSA panel's NAAT recommendations)"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "The performance of antigen testing in very young children (eg, <6 months of age) is also poorly understood.",
+     "location": "Recommendation 1, Conclusions and Research Needs for This Recommendation"
+    },
+    {
+     "ref": "Cochrane2025Antigen",
+     "quote": "| Children – direct comparison | 5 | 8855 | 250 | 51.6 (42.7, 60.4) | Ref | 99.7 (99.6, 99.8) | Ref |",
+     "location": "Results, summary table, 'By age (within‐study comparisons; asymptomatic only)' (evaluations, samples, cases, sensitivity % (95% CI), difference, specificity % (95% CI), difference)"
+    },
+    {
+     "ref": "Pediatric2023RSV",
+     "quote": "Compared to RT-PCR, direct fluorescence antibody tests, viral culture, and rapid antigen tests were 87%, 76%, and 74% sensitive, respectively (pooled specificities all ≥98%).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Pediatric2023RSV",
+     "quote": "RT-PCR was the most sensitive pediatric RSV diagnostic test.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Chartrand2015",
+     "quote": "Sensitivity was higher in children (81% [95% CI, 78%, 84%]) than in adults (29% [95% CI, 11% to 48%]).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "BinaxNOW2020",
+     "quote": "Five of these samples tested positive with BN, leading to an overall sensitivity of BN of 7.6% (95% confidence interval [CI], 3.3%-16.5%) and a specificity of 100% (95% CI, 96.2%-100%).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "NICUnosocomial2020",
+     "quote": "Respiratory syncytial virus (RSV), a highly contagious pathogen, is the most common etiologic agent, and it carries a high risk of nosocomial spread.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "NICUnosocomial2020",
+     "quote": "The etiologic agent should be confirmed and polymerase chain reaction (PCR) is the gold-standard test.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Screen for RSV, Flu, and COVID-19 with a rapid antigen test before direct admission to the NICU",
+   "verdict": "partly_concordant",
+   "summary": "The evidence is the same as for re-admission from home: no study addresses pre-admission screening of infants sent from clinic; IDSA recommends a single antigen test over none in symptomatic people suspected of COVID-19, suggests antigen testing of asymptomatic people only after a known exposure, and reports that routine COVID-19 NAAT is not suggested for unexposed, asymptomatic people planned for hospital admission (conditional) [Hayden2024]; IDSA's influenza guideline does not address asymptomatic infection and advises against rapid antigen tests in hospitalized patients when molecular assays are available [Uyeki2019]; RT-PCR was the most sensitive pediatric RSV test [Pediatric2023RSV]; and antigen-test sensitivity was 51.6% for SARS-CoV-2 in asymptomatic children [Cochrane2025Antigen].",
+   "note": "Current evidence suggests molecular tests are preferred, with antigen tests kept for when timely molecular testing is unavailable [Hayden2024, Uyeki2019]. IDSA recommends an antigen test over none in symptomatic people, makes no antigen recommendation for unexposed asymptomatic people at admission, and its algorithm notes routine COVID-19 NAAT is not suggested for them (conditional) [Hayden2024]. Sensitivity was 7.6% for one RSV antigen test in infants with acute respiratory infection [BinaxNOW2020].",
+   "evidence": [
+    {
+     "ref": "Uyeki2019",
+     "quote": "Clinicians should not use RIDTs in hospitalized patients except when more sensitive molecular assays are not available (A-II), and follow-up testing with RT-PCR or other molecular assays should be performed to confirm negative RIDT results (A-II).",
+     "location": "Executive summary, recommendations on which tests to use"
+    },
+    {
+     "ref": "Uyeki2019",
+     "quote": "Therefore, RIDTs are not recommended for use in hospitalized patients with suspected influenza, and rapid influenza molecular assays may be a better alternative in outpatient settings.",
+     "location": "Diagnosis section, evidence summary on RIDTs"
+    },
+    {
+     "ref": "Uyeki2019",
+     "quote": "The scope of the guidelines pertains to diagnostic testing and treatment of illness caused by infection with influenza A and B viruses circulating among humans during seasonal epidemics and does not address asymptomatic infections.",
+     "location": "Introduction, scope of the guidelines"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Based on these observations, rapid RT-PCR or laboratory-based NAAT remain the testing methods of choice for diagnosing SARS-CoV-2 infection. However, when timely molecular testing is not readily available or is logistically infeasible, Ag testing helps identify individuals with SARS-CoV-2 infection.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 1: For symptomatic individuals suspected of having COVID-19, the IDSA panel recommends a single Ag test over no test. (strong recommendation, moderate certainty evidence)",
+     "location": "Executive summary, Recommendation 1"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 4: For asymptomatic individuals with known exposure to SARS-CoV-2 infection, the IDSA panel suggests using a single (ie, one-time) Ag test over no testing in specific situations. (conditional recommendation, moderate certainty evidence)",
+     "location": "Executive summary, Recommendation 4"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 5: For asymptomatic individuals with known exposure to SARS-CoV-2 infection, the IDSA panel suggests using a single standard NAAT (ie, rapid RT-PCR or laboratory-based NAAT) over a single rapid Ag test. (conditional recommendation, low certainty evidence)",
+     "location": "Executive summary, Recommendation 5"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 7: Among students in educational settings or employees in workplaces for whom SARS-CoV-2 testing is desired, the IDSA panel suggests neither for nor against 2 consecutive Ag tests over no testing for the diagnosis of SARS-CoV-2 infection. (evidence gap)",
+     "location": "Executive summary, Recommendation 7"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "Recommendation 8: For asymptomatic individuals planning to attend a large gathering (eg, concert, conference, party, sporting event), the IDSA panel suggests neither for nor against Ag testing over no testing. (evidence gap)",
+     "location": "Executive summary, Recommendation 8"
+    },
+    {
+     "ref": "Hayden2024",
+     "quote": "For unexposed, asymptomatic individuals undergoing procedures or planned for hospital admission, routine NAAT testing is not suggested (conditional recommendations).",
+     "location": "Executive summary, Figure 1 legend, footnote e (reports the IDSA panel's NAAT recommendations)"
+    },
+    {
+     "ref": "Cochrane2025Antigen",
+     "quote": "| Children – direct comparison | 5 | 8855 | 250 | 51.6 (42.7, 60.4) | Ref | 99.7 (99.6, 99.8) | Ref |",
+     "location": "Results, summary table, 'By age (within‐study comparisons; asymptomatic only)' (evaluations, samples, cases, sensitivity % (95% CI), difference, specificity % (95% CI), difference)"
+    },
+    {
+     "ref": "Pediatric2023RSV",
+     "quote": "Compared to RT-PCR, direct fluorescence antibody tests, viral culture, and rapid antigen tests were 87%, 76%, and 74% sensitive, respectively (pooled specificities all ≥98%).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Pediatric2023RSV",
+     "quote": "RT-PCR was the most sensitive pediatric RSV diagnostic test.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "BinaxNOW2020",
+     "quote": "Five of these samples tested positive with BN, leading to an overall sensitivity of BN of 7.6% (95% confidence interval [CI], 3.3%-16.5%) and a specificity of 100% (95% CI, 96.2%-100%).",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "May ask the NICU staff to bring bili-blanket and formula to the clinic/ED to begin therapy while waiting for screening test results",
+   "verdict": "concordant",
+   "summary": "In neonates ≥35 weeks admitted with hyperbilirubinemia at 24 hours to 14 days of age to a free-standing children's hospital, ED admission delayed phototherapy compared with direct admission (median 4.2 vs 0.8 hours) [EDvsDirect2024]; a 2001 Cochrane review found that fibreoptic phototherapy lowered bilirubin more than no treatment and less than conventional phototherapy overall, with equal effect in preterm infants or when two devices were used together [Mills2001], and two LED fibreoptic devices lowered bilirubin in term and late-preterm neonates [Luciano2019]; the formula evidence is indirect, with trials of mainly IV fluids versus none, one trial finding no difference between IV and oral fluids; the abstract does not name the oral fluid [Lai2017]; and no study addresses starting therapy in the clinic or ED while viral screening is pending.",
+   "evidence": [
+    {
+     "ref": "EDvsDirect2024",
+     "quote": "Single-center, retrospective study at a large, academic, free-standing children's hospital (2017-2021).",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "EDvsDirect2024",
+     "quote": "Patients were between 24 hours and 14 days old with a gestational age of ≥35 weeks, admitted with a primary diagnosis of neonatal hyperbilirubinemia.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "EDvsDirect2024",
+     "quote": "DAs experienced a shorter median time to bilirubin level collection (1.9 vs 2.1 hours, P = .003), received less intravenous fluids (8.9% vs 51.4%, P < .001), had less bilirubin levels collected (median of 3.0 vs 4.0, P < .001), received phototherapy sooner (median of 0.8 vs 4.2 hours, P < .001), and had a shorter LOS (median of 21 vs 23 hours, P = .002).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Mills2001",
+     "quote": "Fibreoptic phototherapy was more effective at lowering SBR than no treatment but less effective than conventional phototherapy (percentage change in SBR after 24 hours of treatment: WMD -10.7%, 95%CI -18.14, -3.26 and WMD 3.59%, 95%CI 1.27, 5.92 respectively).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Mills2001",
+     "quote": "Fibreoptic phototherapy was equally as effective as conventional phototherapy in preterm infants and when two fibreoptic devices were used simultaneously",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Mills2001",
+     "quote": "It is probably a safe alternative to conventional phototherapy in term infants with physiological jaundice.",
+     "location": "Abstract, Reviewer's conclusions"
+    },
+    {
+     "ref": "Luciano2019",
+     "quote": "The two LED FPT devices were both effective in lowering TSB either in TN or LPN.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Lai2017",
+     "quote": "There were two major comparisons: IV fluid supplementation versus no fluid supplementation (six studies) and IV fluid supplementation versus oral fluid supplementation (one study).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Lai2017",
+     "quote": "Duration of phototherapy was significantly shorter for fluid-supplemented infants, but the estimate was affected by heterogeneity which was not clearly explained (MD -10.70 hours, 95% CI -15.55 to -5.85; participants = 218; studies = 3; I² = 67%).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Lai2017",
+     "quote": "There is no evidence of a difference between the effectiveness of IV and oral fluid supplementations in reducing serum bilirubin.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Uyeki2019",
+   "role": "source",
+   "authors": "Uyeki TM, Bernstein HH, Bradley JS, et al.",
+   "title": "Clinical Practice Guidelines by the Infectious Diseases Society of America: 2018 Update on Diagnosis, Treatment, Chemoprophylaxis, and Institutional Outbreak Management of Seasonal Influenzaa",
+   "journal": "Clin Infect Dis",
+   "year": "2019",
+   "volume": "68",
+   "issue": "6",
+   "pages": "e1-e47",
+   "doi": "10.1093/cid/ciy866",
+   "pmid": "30566567",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30566567/",
+    "https://api.crossref.org/works/10.1093/cid/ciy866"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Hayden2024",
+   "role": "source",
+   "authors": "Hayden MK, Hanson KE, Englund JA, et al.",
+   "title": "The Infectious Diseases Society of America Guidelines on the Diagnosis of COVID-19: Antigen Testing (January 2023)",
+   "journal": "Clin Infect Dis",
+   "year": "2024",
+   "volume": "78",
+   "issue": "7",
+   "pages": "e350-e384",
+   "doi": "10.1093/cid/ciad032",
+   "pmid": "36702617",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36702617/",
+    "https://api.crossref.org/works/10.1093/cid/ciad032"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Cochrane2025Antigen",
+   "role": "source",
+   "authors": "Dinnes J, Berhane S, Walsh J, et al.",
+   "title": "Rapid, point-of-care antigen tests for diagnosis of SARS-CoV-2 infection",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2025",
+   "volume": "11",
+   "issue": "11",
+   "pages": "CD013705",
+   "doi": "10.1002/14651858.CD013705.pub4",
+   "pmid": "41312797",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41312797/",
+    "https://api.crossref.org/works/10.1002/14651858.CD013705.pub4"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Chartrand2015",
+   "role": "source",
+   "authors": "Chartrand C, Tremblay N, Renaud C, Papenburg J",
+   "title": "Diagnostic Accuracy of Rapid Antigen Detection Tests for Respiratory Syncytial Virus Infection: Systematic Review and Meta-analysis",
+   "journal": "J Clin Microbiol",
+   "year": "2015",
+   "volume": "53",
+   "issue": "12",
+   "pages": "3738-3749",
+   "doi": "10.1128/JCM.01816-15",
+   "pmid": "26354816",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26354816/",
+    "https://api.crossref.org/works/10.1128/JCM.01816-15"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Pediatric2023RSV",
+   "role": "source",
+   "authors": "Onwuchekwa C, Atwell J, Moreo LM, et al.",
+   "title": "Pediatric Respiratory Syncytial Virus Diagnostic Testing Performance: A Systematic Review and Meta-analysis",
+   "journal": "J Infect Dis",
+   "year": "2023",
+   "volume": "228",
+   "issue": "11",
+   "pages": "1516-1527",
+   "doi": "10.1093/infdis/jiad185",
+   "pmid": "37285396",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37285396/",
+    "https://api.crossref.org/works/10.1093/infdis/jiad185"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "BinaxNOW2020",
+   "role": "source",
+   "authors": "Zuurbier RP, Bont LJ, Langedijk AC, et al.",
+   "title": "Low Sensitivity of BinaxNOW RSV in Infants",
+   "journal": "J Infect Dis",
+   "year": "2020",
+   "volume": "222",
+   "issue": "Suppl 7",
+   "pages": "S640-S647",
+   "doi": "10.1093/infdis/jiaa050",
+   "pmid": "32227106",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32227106/",
+    "https://api.crossref.org/works/10.1093/infdis/jiaa050"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "NICUnosocomial2020",
+   "role": "source",
+   "authors": "Vain NE",
+   "title": "Nosocomial Respiratory Viral Infection in the Neonatal Intensive Care Unit",
+   "journal": "Am J Perinatol",
+   "year": "2020",
+   "volume": "37",
+   "issue": "S 02",
+   "pages": "S22-S25",
+   "doi": "10.1055/s-0040-1714081",
+   "pmid": "32898879",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32898879/",
+    "https://api.crossref.org/works/10.1055/s-0040-1714081"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Mills2001",
+   "role": "source",
+   "authors": "Mills JF, Tudehope D",
+   "title": "Fibreoptic phototherapy for neonatal jaundice",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2001",
+   "volume": "2001",
+   "issue": "1",
+   "pages": "CD002060",
+   "doi": "10.1002/14651858.CD002060",
+   "pmid": "11279748",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/11279748/",
+    "https://api.crossref.org/works/10.1002/14651858.CD002060"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Lai2017",
+   "role": "source",
+   "authors": "Lai NM, Ahmad Kamar A, Choo YM, Kong JY, Ngim CF",
+   "title": "Fluid supplementation for neonatal unconjugated hyperbilirubinaemia",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2017",
+   "volume": "8",
+   "issue": "8",
+   "pages": "CD011891",
+   "doi": "10.1002/14651858.CD011891.pub2",
+   "pmid": "28762235",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28762235/",
+    "https://api.crossref.org/works/10.1002/14651858.CD011891.pub2"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "EDvsDirect2024",
+   "role": "source",
+   "authors": "Slemmer A, Klamer B, Schmerge C, et al.",
+   "title": "Comparing Outcomes Between Direct and ED Admissions for Neonatal Hyperbilirubinemia",
+   "journal": "Hosp Pediatr",
+   "year": "2024",
+   "volume": "14",
+   "issue": "6",
+   "pages": "421-429",
+   "doi": "10.1542/hpeds.2023-007527",
+   "pmid": "38766712",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38766712/",
+    "https://api.crossref.org/works/10.1542/hpeds.2023-007527"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Luciano2019",
+   "role": "source",
+   "authors": "Luciano R, Mancini G, Cota F, et al.",
+   "title": "New high intensity fibreoptic phototherapy devices in healthy newborns: a single pad wrapped around the neonate body in comparison with a double pad device",
+   "journal": "Ital J Pediatr",
+   "year": "2019",
+   "volume": "45",
+   "issue": "1",
+   "pages": "68",
+   "doi": "10.1186/s13052-019-0663-5",
+   "pmid": "31171028",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31171028/",
+    "https://api.crossref.org/works/10.1186/s13052-019-0663-5"
+   ],
+   "verified_date": "2026-11-18"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-18",
+  "quotes_checked": 95,
+  "references_verified": 11,
+  "known_limitations": [
+   "The AAP 2022 hyperbilirubinemia guideline (Kemper 2022) and ABM Protocol #22 (Flaherman 2017) had no quotable text (AAP site 403; no abstract), and CDC infection-control pages returned 403; no study addresses screening asymptomatic infants re-admitted to a NICU from the community.",
+   "The IDSA COVID-19 molecular diagnostic guideline was not retrieved; its admission-testing recommendation is known only as reported in the IDSA antigen-testing guideline (Hayden 2024, Figure 1 footnote e)."
+  ]
+ }
+}

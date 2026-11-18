@@ -1,0 +1,727 @@
+{
+ "chapter": "neurology",
+ "section": "Hypotonia Workup",
+ "anchor": "neurology.html#hypotonia-workup",
+ "source": {
+  "file": "site/src/content/docs/neurology.mdx",
+  "lines": "554-612",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-18",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 15,
+  "operational": 1,
+  "definition": 0,
+  "context": 4
+ },
+ "scope": {
+  "population": "Neonates in the NICU with hypotonia, of any gestational age (the section names no gestational-age or weight limit); the NICU-specific hypotonia evidence is mostly from term and near-term infants.",
+  "topic": "Diagnostic evaluation of neonatal hypotonia: physical examination, laboratory and genetic tests, and neuroimaging.",
+  "basis": "Heading '## Hypotonia Workup' (line 554) in the Neurology chapter, with subheadings 'Physical exam', 'Blood tests' and 'Imaging'.",
+  "set_aside": [
+   {
+    "ref": "AlBanji2020",
+    "population": "Children with hypotonia at a single center in Riyadh; 55% presented at 12-60 months and 35% at 1-12 months",
+    "reason": "Mostly beyond the neonatal period, and neonates are not reported separately."
+   },
+   {
+    "ref": "Djordjevic2020",
+    "population": "Infants under 1 year with hypotonia and/or global developmental delay (inpatients and outpatients, Toronto)",
+    "reason": "Mixed age group and diagnoses (including developmental delay) with no separate results for neonates."
+   },
+   {
+    "ref": "Tuysuz2014",
+    "population": "Infants with hypotonia aged 0-2 years, mean age 8 months",
+    "reason": "Mostly older infants; neonates are not reported separately."
+   },
+   {
+    "ref": "Lisi2011",
+    "population": "Neonatal and pediatric patients seen in a hypotonia specialty clinic",
+    "reason": "Mixed ages with no separate neonatal data; the abstract gives only a general staged-approach statement."
+   },
+   {
+    "ref": "Miller2010",
+    "population": "Individuals with developmental disabilities, autism spectrum disorders or multiple congenital anomalies",
+    "reason": "Not neonates with hypotonia, and neonates are not reported separately."
+   },
+   {
+    "ref": "Manickam2021",
+    "population": "Pediatric patients with congenital anomalies, developmental delay or intellectual disability",
+    "reason": "Not neonates with hypotonia, and neonates are not reported separately."
+   },
+   {
+    "ref": "JCIH2007",
+    "population": "Infants in early hearing detection and intervention programs",
+    "reason": "No abstract or full text could be retrieved, so it supplies no quotable content."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "#### Cranial Nerves:\n- CN II: red reflex bilaterally\n- CN III, IV, VI: pupil response to light, EOM, nystagmus\n- CN V: facial sensation, rooting and suck strength\n- CN VII: facial strength\n- CN VIII: conversational hearing\n- CN IX & X: gag reflex\n- CN XI\n- CN XII: tongue movement",
+   "verdict": "concordant",
+   "summary": "Expert review of the floppy neonate [Ahmed2016] and an international consensus statement on congenital myopathies [North2014] support a detailed neurological examination that includes facial strength, suck, extraocular movements and ptosis, and the tongue (fasciculations suggest denervation, most often SMA) [Ahmed2016][North2014], and the AAP calls red reflex testing an essential part of the neonatal examination [AAP2008]; the evidence is expert review and consensus, and no retrieved source addresses pupillary light response, nystagmus, facial sensation, rooting, hearing, the gag reflex or CN XI in the neonatal hypotonia examination.",
+   "evidence": [
+    {
+     "ref": "Ahmed2016",
+     "quote": "The physical examination should include the assessment of relevant clinical signs including a detailed neurologic evaluation and an assessment for dysmorphic features.",
+     "location": "Important Aspects in History and Examination, Clinical examination"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "Weakness can be assessed by the cry, facial expressions, sucking and Moro's reflex, antigravity movements, and respiratory effort.",
+     "location": "Clinical examination"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "Babies with anterior horn cell disease usually have sparing of extra-ocular muscles while the disorders of neuromuscular junctions may have ptosis and extra-ocular muscle weakness.",
+     "location": "Clinical Features of Peripheral Hypotonia"
+    },
+    {
+     "ref": "North2014",
+     "quote": "Ophthalmoparesis, often associated with ptosis, is an important and diagnostically useful finding that should be sought on clinical examination.",
+     "location": "4.1 The neonatal and infantile period"
+    },
+    {
+     "ref": "North2014",
+     "quote": "The presence of tongue fasciculations is suggestive of denervation, most commonly due to SMA",
+     "location": "Section 3"
+    },
+    {
+     "ref": "AAP2008",
+     "quote": "Red reflex testing is an essential component of the neonatal, infant, and child physical examination.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "#### Muscle strength:\n- Upper Extremities\n- Lower Extremities",
+   "verdict": "concordant",
+   "summary": "Expert reviews of neonatal hypotonia distinguish weakness from low tone and use the presence and distribution of weakness to localize the cause, with profound weakness typical of peripheral (PNS) disorders [Ahmed2016][Morton2022]; the evidence is expert narrative review, without trial data.",
+   "evidence": [
+    {
+     "ref": "Ahmed2016",
+     "quote": "It is important to determine whether the baby has low tone with or without weakness.",
+     "location": "Clinical examination"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "It is important to evaluate the distribution and progression of weakness in differentiating the causes of neonatal hypotonia.",
+     "location": "Clinical examination"
+    },
+    {
+     "ref": "Morton2022",
+     "quote": "The PNS conditions, in contrast to CNS disorders, often (1) have hypotonia as the presenting symptom and (2) have absent or diminished deep tendon reflexes, absent neonatal reflexes, and profound weakness.",
+     "location": "Clinical Presentation"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "#### Muscle Tone\n- Central\n- Appendicular - Upper extremities, lower Extremities",
+   "verdict": "concordant",
+   "summary": "Expert review describes assessing appendicular tone by posture (frog-legged legs, flaccid arms) and axial tone by head lag and vertical and ventral suspension, with axial weakness a feature of central hypotonia [Ahmed2016], and the initial examination had a higher positive predictive value in central hypotonia in a 144-neonate cohort [Laugel2008].",
+   "evidence": [
+    {
+     "ref": "Ahmed2016",
+     "quote": "Most hypotonic neonates demonstrate a characteristic frog-legged posture-full abduction and external rotation of the legs as well as a flaccid extension of the arms.[1] Other signs of hypotonia include head lag, slip-through on vertical suspension, and draping on ventral suspension.",
+     "location": "Clinical examination"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "Muscle power is relatively preserved and axial weakness is a significant clinical feature.",
+     "location": "Clinical Features of Central Hypotonia"
+    },
+    {
+     "ref": "Laugel2008",
+     "quote": "Positive predictive value of the initial clinical examination was higher in central type hypotonia.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "#### Sensation",
+   "verdict": "insufficient",
+   "summary": "The only retrieved statement is that sensation is intact in congenital myopathies, given as a disease feature rather than a neonatal examination recommendation [North2014]; no retrieved neonatal hypotonia source describes a sensory examination in neonates.",
+   "evidence": [
+    {
+     "ref": "North2014",
+     "quote": "Sensation is intact and intelligence is usually normal.",
+     "location": "Section 3"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "#### Deep Tendon Reflexes",
+   "verdict": "concordant",
+   "summary": "Neonatal hypotonia reviews use deep tendon reflexes to localize the lesion: normal or brisk reflexes point to CNS hypotonia and diminished or absent reflexes to a lower motor neuron cause, while reflexes are preserved in transient neonatal myasthenia [Morton2022][Ahmed2016].",
+   "evidence": [
+    {
+     "ref": "Morton2022",
+     "quote": "CNS hypotonia manifests as low muscle tone, normal or exaggerated deep tendon reflexes, and relative preservation of antigravity movements.",
+     "location": "Clinical Presentation"
+    },
+    {
+     "ref": "Morton2022",
+     "quote": "Transient neonatal myasthenia presents with initial weakness with preservation of deep tendon reflexes.",
+     "location": "Clinical Presentation"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "Diminished or absent tendon reflexes point toward lower motor neuron lesion and brisk reflexes indicate CNS dysfunctions.",
+     "location": "Clinical Features of Central Hypotonia"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "#### Primitive Reflexes\n- Moro\n- Rooting\n- Sucking\n- Grasping",
+   "verdict": "concordant",
+   "summary": "In expert review and consensus, the cry, suck and Moro reflex are used to assess weakness, postural reflexes are generally preserved in cerebral hypotonia but absent or diminished in peripheral hypotonia [Ahmed2016], and absent neonatal reflexes are typical of peripheral nervous system disorders [Morton2022]; no retrieved source addresses rooting or grasp individually.",
+   "evidence": [
+    {
+     "ref": "Morton2022",
+     "quote": "The PNS conditions, in contrast to CNS disorders, often (1) have hypotonia as the presenting symptom and (2) have absent or diminished deep tendon reflexes, absent neonatal reflexes, and profound weakness.",
+     "location": "Clinical Presentation"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "Postural reflexes are generally preserved in infants with cerebral hypotonia despite a paucity of spontaneous movements. In some acute encephalopathies, the Moro reflex may be exaggerated.",
+     "location": "Clinical Features of Central Hypotonia"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "Postural reflexes are absent or diminished, and limbs that lack voluntary movement also cannot move reflexively.",
+     "location": "Clinical Features of Peripheral Hypotonia"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "Weakness can be assessed by the cry, facial expressions, sucking and Moro's reflex, antigravity movements, and respiratory effort.",
+     "location": "Clinical examination"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "#### Back\n- Spine alignment\n- Sacral dimple",
+   "verdict": "concordant",
+   "summary": "Spinal cord lesions are a recognized cause of central neonatal hypotonia [Morton2022], early fixed kyphoscoliosis is a diagnostic clue in some congenital myopathies [North2014], and a review of sacral dimples in infants separates simple dimples, which need no imaging, from atypical dimples and infants with neurological impairment, who warrant spinal imaging [Eun2026]; none of these sources is specific to the hypotonia workup.",
+   "evidence": [
+    {
+     "ref": "Morton2022",
+     "quote": "Non-genetic causes of CNS hypotonia include hypoxic-ischemic encephalopathy, infection, intracranial hemorrhage, CNS/spinal cord trauma, or craniocervical junction lesions, such as Chiari malformation.",
+     "location": "Clinical Presentation"
+    },
+    {
+     "ref": "North2014",
+     "quote": "Early fixed kyphoscoliosis can occur in nemaline myopathy and RYR1-related myopathies but is also seen in collagen VI-related CMD (typically Ullrich), in severe CMS and in Ehlers Danlos type VI (kyphoscoliotic type).",
+     "location": "4.1. The neonatal and infantile period"
+    },
+    {
+     "ref": "Eun2026",
+     "quote": "Simple sacral dimples—solitary midline depressions less than 5 mm in diameter, located within 2.5 cm of the anus, and lacking associated cutaneous stigmata—are not associated with spinal dysraphism and do not require imaging.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Eun2026",
+     "quote": "Conversely, in infants presenting with a neurological or orthopedic impairment, multiple cutaneous stigmata, or specific high-risk markers such as dermal sinus, a human tail, or subcutaneous lipoma, MRI should be performed directly given the elevated risk of spinal dysraphism [3].",
+     "location": "Imaging"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "- Serum amino acids\n- Urine organic acid\n- Lactate\n- Pyruvate\n- Carnitine total and free\n- Acylcarnitine profile",
+   "verdict": "partly_concordant",
+   "summary": "Amino acids, urine organic acids, lactate and pyruvate, total and free carnitine and acylcarnitines are the standard first-pass blood and urine screen for mitochondrial and other metabolic disease, with care needed in collecting lactate and pyruvate and the lactate/pyruvate ratio of value only when lactate is elevated [Parikh2015], but neonatal hypotonia reviews use these metabolites for infants with multisystemic disease or suspected inborn errors [Morton2022][Ahmed2016]; the sources name plasma amino acids and urine organic acids [Morton2022].",
+   "note": "Current evidence suggests these analytes make up the standard first-pass screen for mitochondrial and other metabolic disorders [Parikh2015]. Reviews of neonatal hypotonia, however, use them as targeted tests when there is multisystem involvement or a suspected inborn error of metabolism [Morton2022][Ahmed2016].",
+   "evidence": [
+    {
+     "ref": "Parikh2015",
+     "quote": "The initial evaluation in blood for mitochondrial disease should include complete blood count, creatine phosphokinase, transaminases, albumin, lactate and pyruvate, amino acids, and acylcarnitines, along with quantitative or qualitative urinary organic acids. Caution must be taken to ensure that specimens are collected appropriately, especially for lactate and pyruvate measurements.",
+     "location": "Biochemical testing, Consensus recommendations"
+    },
+    {
+     "ref": "Parikh2015",
+     "quote": "The lactate/pyruvate ratio in blood or CSF is of value only when the lactate level is elevated.",
+     "location": "Consensus recommendations"
+    },
+    {
+     "ref": "Parikh2015",
+     "quote": "Quantification of blood total and free carnitine levels, along with acylcarnitine profiling, permits identification of primary or secondary fatty-acid oxidation defects, as well as some primary amino and organic acidemias.",
+     "location": "Biochemical testing"
+    },
+    {
+     "ref": "Morton2022",
+     "quote": "PNS conditions that can be multisystemic include metabolic conditions, such as mitochondrial disorders, acid maltase deficiency, and fatty acid oxidation disorders. Such multisystemic disorders may be diagnosed through additional evaluation of metabolites such as lactic acid, plasma amino acids, plasma acylcarnitines, and urine organic acids.",
+     "location": "Clinical Presentation"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "Other biochemical investigations (e.g., serum lactate and carnitine levels) may be required in specific circumstances.",
+     "location": "Investigations, Blood investigations"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "If the clinical picture suggests multisystem involvement, screening should be done for inborn errors of metabolism.[4]",
+     "location": "Investigations, Screening for inborn errors of metabolism"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "- TSH",
+   "verdict": "insufficient",
+   "summary": "The AAP indicates measuring serum TSH and free thyroxine when clinical signs of hypothyroidism are present, regardless of newborn screen results, but hypotonia is not among the signs its abstract lists [Rose2023] (the full clinical report is not open access, so only the abstract could be checked), and no retrieved neonatal hypotonia source addresses thyroid testing.",
+   "evidence": [
+    {
+     "ref": "Rose2023",
+     "quote": "Physicians need to consider hypothyroidism in the face of clinical symptoms, even if NBS thyroid test results are normal. When clinical symptoms and signs of hypothyroidism are present (such as large posterior fontanelle, large tongue, umbilical hernia, prolonged jaundice, constipation, lethargy, and/or hypothermia), measurement of serum thyroid-stimulating hormone and free thyroxine is indicated, regardless of NBS results.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "- Creatine Kinase",
+   "verdict": "concordant",
+   "summary": "Creatine kinase helps diagnose muscle disease in hypotonic neonates and is typically elevated in congenital muscular dystrophy [Ahmed2016][Morton2022], but it is often normal or mildly raised in congenital myopathies, may be non-specifically elevated in the first week of life or after vaginal delivery, and should be drawn before EMG or muscle biopsy [North2014][Ahmed2016].",
+   "evidence": [
+    {
+     "ref": "Ahmed2016",
+     "quote": "Muscle enzymes (creatine kinase [CK] assay) are helpful in diagnosing muscle disorders such as congenital muscular dystrophies, metabolic myopathies, and some forms of the congenital myopathies. The blood for CK measurement should be obtained before performing the electromyography or muscle biopsy, as these procedures may cause false elevation of CK levels. The CK and iso-enzyme levels may be increased 10-fold for up to 1 week following normal vaginal delivery (presumably due to muscle trauma).",
+     "location": "Investigations, Blood investigations"
+    },
+    {
+     "ref": "Morton2022",
+     "quote": "Evidence of muscle injury, such as elevated creatine phosphokinase levels, is typical of congenital muscular dystrophy",
+     "location": "Clinical Presentation"
+    },
+    {
+     "ref": "North2014",
+     "quote": "Serum creatine kinase is usually normal or mildly elevated and if raised more than five times normal should prompt consideration of a muscular dystrophy. It must be noted that serum creatine kinase is often non-specifically elevated during the first week of life.",
+     "location": "Section 3"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "- Chromosome methylation study for Angelman syndrome and Prader Willi syndrome",
+   "verdict": "concordant",
+   "summary": "PWS is one of three common causes of neonatal hypotonia for which rapid targeted testing should be considered early [Morton2022], and in infants from birth to age 2, hypotonia with a poor suck and feeding problems with inadequate weight gain should trigger PWS testing, beginning with DNA methylation analysis [Butler2019]; methylation-specific MLPA of 15q11-q13 detects methylation errors, deletions, imprinting-center microdeletions and uniparental disomy 15, and Angelman syndrome may not present until later in infancy [Butler2026].",
+   "evidence": [
+    {
+     "ref": "Morton2022",
+     "quote": "Three common causes of neonatal hypotonia that have rapid targeted testing available should be considered early in evaluation: DM1, PWS, and SMA.",
+     "location": "Optimizing Genetic Diagnosis"
+    },
+    {
+     "ref": "Morton2022",
+     "quote": "PWS may be detected by chromosomal microarray (CMA), methylation testing, and/or detection of isodisomic regions via GS or ES.14",
+     "location": "Optimizing Genetic Diagnosis"
+    },
+    {
+     "ref": "Butler2019",
+     "quote": "Birth to age 2: Hypotonia with a poor suck and feeding problems with inadequate weight gain should trigger testing for PWS using current molecular genetic testing assays for PWS.",
+     "location": "Clinical Presentation and Testing, Testing Strategy"
+    },
+    {
+     "ref": "Butler2019",
+     "quote": "Molecular testing for PWS should begin with DNA methylation analysis of a blood specimen, but will not identify the specific genetic subtype. If the DNA methylation test is normal, then other clinical disorders should be considered.",
+     "location": "Clinical Presentation and Testing, Molecular Analysis"
+    },
+    {
+     "ref": "Butler2026",
+     "quote": "This assay can detect DNA methylation errors, deletions, imprinting center microdeletions, and uniparental disomy 15.",
+     "location": "3.2.1. Laboratory Methods for Prader–Willi and Angelman Syndromes"
+    },
+    {
+     "ref": "Butler2026",
+     "quote": "They may not present for evaluation until later in infancy with the onset of seizures, while those with PWS have severe infantile hypotonia, lack of suck, and hypogonadism/hypogenitalism with cryptorchidism at birth and hyperphagia in childhood",
+     "location": "4. Conclusions, Limitations, and Future Directions"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "- Congenital myopathy panel",
+   "verdict": "partly_concordant",
+   "summary": "A five-center NICU consensus review notes that many NICUs use multigene panels but favours rapid trio exome or genome sequencing (ES/GS) as the first-line test for unexplained neonatal hypotonia, and in its series congenital myopathy accounted for 4 of 10 diagnoses in primary hypotonia [Morton2022]; in a 147-infant NICU cohort, 72 of 121 (60%) infants who had ES and/or GS received a molecular diagnosis [Morton2025].",
+   "note": "Current evidence suggests rapid trio exome or genome sequencing is the preferred first-line genetic test for unexplained neonatal hypotonia, ahead of multigene panels [Morton2022]. In one consensus series, congenital myopathy accounted for 4 of 10 diagnoses in infants with primary hypotonia [Morton2022].",
+   "evidence": [
+    {
+     "ref": "Morton2022",
+     "quote": "Although many NICUs use multigene panels to evaluate neonatal hypotonia or use ES/GS after a substantial number of other investigations have been completed, our experience argues that rapid-diagnostic trio ES/GS analysis is the preferred first-line diagnostic test.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Morton2022",
+     "quote": "When separately considering the 12 infants who have primary hypotonia compared with those with multisystemic findings, such as seizures or structural brain abnormalities, 10 (83%) had a genetic diagnosis, which included 4 (40%) with congenital myopathy, 4 (40%) with PNS disorder (including 3 with SMA), 1 (10%) with a syndrome that included myopathy, and 1 (10%) with PWS",
+     "location": "Optimizing Genetic Diagnosis"
+    },
+    {
+     "ref": "Morton2025",
+     "quote": "Of the 121 infants who underwent ES and/or GS, 72 (60%) had the primary outcome of a molecular diagnosis.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "- Microarray (Constitutional Genetics )",
+   "verdict": "concordant",
+   "summary": "A NICU consensus review lists microarray among the rapid tests to consider in the initial evaluation of neonatal hypotonia, while noting that genome sequencing has a higher diagnostic yield than microarray in neurodevelopmental disorders [Morton2022].",
+   "evidence": [
+    {
+     "ref": "Morton2022",
+     "quote": "Microarray analysis and/or targeted testing for trisomy 21, PWS, SMA, and DM1 are important to consider during the initial evaluation as those results can be returned rapidly and influence care decisions.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Morton2022",
+     "quote": "Patients with neurodevelopmental disorders have higher diagnostic yields for GS than for microarray.29,30",
+     "location": "Optimizing Genetic Diagnosis"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "- Head ultrasound",
+   "verdict": "insufficient",
+   "summary": "Hypoxic and hemorrhagic brain lesions and malformations are common central causes of neonatal hypotonia and neuroimaging was among the most helpful tests [Laugel2008], and neonatal MRI recommendations describe cranial ultrasound as a complement to MRI [MartinezBiarge2025], but no retrieved source evaluates head ultrasound specifically in the hypotonia workup.",
+   "evidence": [
+    {
+     "ref": "Laugel2008",
+     "quote": "Central (cerebral) causes represented 82% of the elucidated cases, mostly hypoxic and hemorrhagic lesions of the brain (34%), chromosomal aberrations and syndromic disorders (26%) and brain malformations (12%).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Laugel2008",
+     "quote": "Neuroimaging, karyotype analysis and DNA-based tests were the most helpful diagnostic tools.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "MartinezBiarge2025",
+     "quote": "Magnetic resonance imaging (MRI) of the brain is a key tool in the diagnosis and prognosis of neurological conditions in newborn infants, especially when used along cranial ultrasound (cUS).",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "- Brain MRI without contrast",
+   "verdict": "concordant",
+   "summary": "Brain MRI is a key diagnostic tool in neonatal neurological conditions [MartinezBiarge2025], identifies malformations and features of metabolic and mitochondrial disease in hypotonic neonates [Ahmed2016][Parikh2015], and neuroimaging was among the most helpful tests in neonatal hypotonia [Laugel2008]; no retrieved source addresses the use of contrast for this indication.",
+   "evidence": [
+    {
+     "ref": "MartinezBiarge2025",
+     "quote": "Magnetic resonance imaging (MRI) of the brain is a key tool in the diagnosis and prognosis of neurological conditions in newborn infants, especially when used along cranial ultrasound (cUS).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "Cranial and spinal neuroimaging (computed tomography/magnetic resonance imaging) studies are helpful in the identification of structural malformations, neuronal migration defects, brain stem and cerebellar abnormalities, and can identify features suggestive of mitochondrial abnormalities and metabolic diseases.",
+     "location": "Investigations, Neuroimaging"
+    },
+    {
+     "ref": "Ahmed2016",
+     "quote": "In babies with features of central hypotonia, neuroimaging is a valuable tool for diagnosis.",
+     "location": "Investigations, Neuroimaging"
+    },
+    {
+     "ref": "Parikh2015",
+     "quote": "When the central nervous system is involved, brain magnetic resonance imaging should be performed in the evaluation of a patient suspected of having a mitochondrial disease.",
+     "location": "Neuroimaging, Consensus recommendations"
+    },
+    {
+     "ref": "Laugel2008",
+     "quote": "Neuroimaging, karyotype analysis and DNA-based tests were the most helpful diagnostic tools.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c12",
+   "topic": "Rapid exome or genome sequencing as first-line genetic test",
+   "note": "Current evidence suggests rapid exome or genome sequencing is a first-line testing option for NICU infants with unexplained hypotonia, per a multicenter consensus review [Morton2022]; in a 147-infant NICU cohort it gave a molecular diagnosis in 60% of those tested (Class IV evidence) [Morton2025].",
+   "evidence": [
+    {
+     "ref": "Morton2022",
+     "quote": "the consensus recommendation is to use rapid genome or exome sequencing as a first-line testing option for NICU patients with unexplained hypotonia.",
+     "location": "Abstract, Conclusions and Relevance"
+    },
+    {
+     "ref": "Morton2025",
+     "quote": "Of the 121 infants who underwent ES and/or GS, 72 (60%) had the primary outcome of a molecular diagnosis.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Morton2025",
+     "quote": "This study provides Class IV evidence that in unexplained neonatal hypotonia, rapid ES or GS adds diagnostic specificity.",
+     "location": "Abstract, Classification of Evidence"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c11",
+   "topic": "Early targeted testing for SMA and congenital myotonic dystrophy (DM1)",
+   "note": "Current evidence suggests SMA and DM1, with PWS, are common causes of neonatal hypotonia for which rapid targeted testing is considered early; DM1 is best detected by targeted testing, and reliable SMA diagnosis requires targeted assays or optimized genomic pipelines [Morton2022]; they were the main neuromuscular causes in a 144-neonate cohort [Laugel2008].",
+   "evidence": [
+    {
+     "ref": "Morton2022",
+     "quote": "Three common causes of neonatal hypotonia that have rapid targeted testing available should be considered early in evaluation: DM1, PWS, and SMA. DM1 is best detected by targeted testing; GS also offers the potential to detect repeated expansions.",
+     "location": "Optimizing Genetic Diagnosis"
+    },
+    {
+     "ref": "Morton2022",
+     "quote": "Finally, diagnosis of SMA, caused by recessive variants of SMN1 (most commonly deletion of exon 7), poses specific technical challenges, and reliable diagnosis requires targeted assays or optimization of genomic analysis pipelines.",
+     "location": "Optimizing Genetic Diagnosis"
+    },
+    {
+     "ref": "Laugel2008",
+     "quote": "Peripheral (neuromuscular) causes were mainly represented by spinal muscular atrophy (6%) and myotonic dystrophy (4%).",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Morton2022",
+   "role": "source",
+   "authors": "Morton SU, Christodoulou J, Costain G, et al.",
+   "title": "Multicenter Consensus Approach to Evaluation of Neonatal Hypotonia in the Genomic Era: A Review",
+   "journal": "JAMA Neurol",
+   "year": "2022",
+   "volume": "79",
+   "issue": "4",
+   "pages": "405-413",
+   "doi": "10.1001/jamaneurol.2022.0067",
+   "pmid": "35254387",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35254387/",
+    "https://api.crossref.org/works/10.1001/jamaneurol.2022.0067"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Morton2025",
+   "role": "source",
+   "authors": "Morton SU, Costain G, French CE, et al.",
+   "title": "Exome and Genome Sequencing to Diagnose the Genetic Basis of Neonatal Hypotonia: An International Consortium Study",
+   "journal": "Neurology",
+   "year": "2025",
+   "volume": "104",
+   "issue": "1",
+   "pages": "e210106",
+   "doi": "10.1212/WNL.0000000000210106",
+   "pmid": "39700446",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39700446/",
+    "https://api.crossref.org/works/10.1212/WNL.0000000000210106"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Ahmed2016",
+   "role": "source",
+   "authors": "Ahmed MI, Iqbal M, Hussain N",
+   "title": "A structured approach to the assessment of a floppy neonate",
+   "journal": "J Pediatr Neurosci",
+   "year": "2016",
+   "volume": "11",
+   "issue": "1",
+   "pages": "2-6",
+   "doi": "10.4103/1817-1745.181250",
+   "pmid": "27195025",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27195025/",
+    "https://api.crossref.org/works/10.4103/1817-1745.181250"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Laugel2008",
+   "role": "source",
+   "authors": "Laugel V, Cossée M, Matis J, et al.",
+   "title": "Diagnostic approach to neonatal hypotonia: retrospective study on 144 neonates",
+   "journal": "Eur J Pediatr",
+   "year": "2008",
+   "volume": "167",
+   "issue": "5",
+   "pages": "517-523",
+   "doi": "10.1007/s00431-007-0539-3",
+   "pmid": "17641914",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17641914/",
+    "https://api.crossref.org/works/10.1007/s00431-007-0539-3"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Parikh2015",
+   "role": "source",
+   "authors": "Parikh S, Goldstein A, Koenig MK, et al.",
+   "title": "Diagnosis and management of mitochondrial disease: a consensus statement from the Mitochondrial Medicine Society",
+   "journal": "Genet Med",
+   "year": "2015",
+   "volume": "17",
+   "issue": "9",
+   "pages": "689-701",
+   "doi": "10.1038/gim.2014.177",
+   "pmid": "25503498",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25503498/",
+    "https://api.crossref.org/works/10.1038/gim.2014.177"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "North2014",
+   "role": "source",
+   "authors": "North KN, Wang CH, Clarke N, et al.",
+   "title": "Approach to the diagnosis of congenital myopathies",
+   "journal": "Neuromuscul Disord",
+   "year": "2014",
+   "volume": "24",
+   "issue": "2",
+   "pages": "97-116",
+   "doi": "10.1016/j.nmd.2013.11.003",
+   "pmid": "24456932",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24456932/",
+    "https://api.crossref.org/works/10.1016/j.nmd.2013.11.003"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Butler2019",
+   "role": "source",
+   "authors": "Butler MG, Miller JL, Forster JL",
+   "title": "Prader-Willi Syndrome - Clinical Genetics, Diagnosis and Treatment Approaches: An Update",
+   "journal": "Curr Pediatr Rev",
+   "year": "2019",
+   "volume": "15",
+   "issue": "4",
+   "pages": "207-244",
+   "doi": "10.2174/1573396315666190716120925",
+   "pmid": "31333129",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31333129/",
+    "https://api.crossref.org/works/10.2174/1573396315666190716120925"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Butler2026",
+   "role": "source",
+   "authors": "Butler MG",
+   "title": "Clinical Presentation, Genetics, and Laboratory Testing with Integrated Genetic Analysis of Molecular Mechanisms in Prader-Willi and Angelman Syndromes: A Review",
+   "journal": "Int J Mol Sci",
+   "year": "2026",
+   "volume": "27",
+   "issue": "3",
+   "pages": "1270",
+   "doi": "10.3390/ijms27031270",
+   "pmid": "41683698",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41683698/",
+    "https://api.crossref.org/works/10.3390/ijms27031270"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Rose2023",
+   "role": "source",
+   "authors": "Rose SR, Wassner AJ, Wintergerst KA, et al.",
+   "title": "Congenital Hypothyroidism: Screening and Management",
+   "journal": "Pediatrics",
+   "year": "2023",
+   "volume": "151",
+   "issue": "1",
+   "pages": "e2022060419",
+   "doi": "10.1542/peds.2022-060419",
+   "pmid": "36827523",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36827523/",
+    "https://api.crossref.org/works/10.1542/peds.2022-060419"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Eun2026",
+   "role": "source",
+   "authors": "Eun J, Lee KS, Yang SH",
+   "title": "Sacral dimple: clinical perspectives of lesions hidden beneath the skin",
+   "journal": "Clin Exp Pediatr",
+   "year": "2026",
+   "volume": "69",
+   "issue": "2",
+   "pages": "103-113",
+   "doi": "10.3345/cep.2025.01802",
+   "pmid": "41331294",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41331294/",
+    "https://api.crossref.org/works/10.3345/cep.2025.01802"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "MartinezBiarge2025",
+   "role": "source",
+   "authors": "Martinez-Biarge M, Arnaez J, Arca G, Valverde E, Llorens-Salvador R, García-Alix A",
+   "title": "Recommendations for the use of brain MRI in the neonatal period",
+   "journal": "An Pediatr (Engl Ed)",
+   "year": "2025",
+   "volume": "103",
+   "issue": "3",
+   "pages": "503935",
+   "doi": "10.1016/j.anpede.2025.503935",
+   "pmid": "41022518",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41022518/",
+    "https://api.crossref.org/works/10.1016/j.anpede.2025.503935"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "AAP2008",
+   "role": "source",
+   "authors": "American Academy of Pediatrics, Section on Ophthalmology, American Association for Pediatric Ophthalmology And Strabismus, American Academy of Ophthalmology, American Association of Certified Orthoptists",
+   "title": "Red reflex examination in neonates, infants, and children",
+   "journal": "Pediatrics",
+   "year": "2008",
+   "volume": "122",
+   "issue": "6",
+   "pages": "1401-1404",
+   "doi": "10.1542/peds.2008-2624",
+   "pmid": "19047263",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19047263/",
+    "https://api.crossref.org/works/10.1542/peds.2008-2624"
+   ],
+   "verified_date": "2026-11-18"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-18",
+  "quotes_checked": 172,
+  "references_verified": 12,
+  "known_limitations": [
+   "The AAP 2023 congenital hypothyroidism clinical report (Rose 2023) was abstract only (not open access), so whether its full list of signs includes hypotonia could not be checked.",
+   "The JCIH 2019 position statement could not be retrieved (publisher PDF returned a 403 bot-check page), so neonatal hearing assessment is unaddressed.",
+   "The neonatal hypotonia evidence is mostly from term and near-term infants and rests largely on expert consensus and narrative review."
+  ]
+ }
+}

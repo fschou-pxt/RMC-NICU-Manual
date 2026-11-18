@@ -1,0 +1,743 @@
+{
+ "chapter": "respiratory",
+ "section": "Extubation Workflow for ELGAN/ELBW",
+ "anchor": "respiratory.html#sec-extubation",
+ "source": {
+  "file": "site/src/content/docs/respiratory.mdx",
+  "lines": "261-367",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-18",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 14,
+  "operational": 13,
+  "definition": 0,
+  "context": 5
+ },
+ "scope": {
+  "population": "Intubated extremely preterm (ELGAN, <28 weeks' gestation) and extremely low birth weight (ELBW, <1000 g) infants in the NICU being assessed for and undergoing extubation",
+  "topic": "Extubation readiness, timing, peri-extubation preparation and technique, choice of post-extubation non-invasive support, and post-extubation monitoring and reintubation",
+  "basis": "Heading \"Extubation Workflow for ELGAN/ELBW\" (chapter Respiratory); Population context in evidence_sheet.md reads every clinical line for infants <28 weeks or <1000 g",
+  "set_aside": [
+   {
+    "ref": "PosNegPressure2022",
+    "population": "Ventilated neonates of all gestational ages (mean GA about 34 weeks, mean BW about 2300-2400 g), single-centre RCT in Iran",
+    "reason": "Mostly late-preterm and term infants; the <1000 g block is reported separately but holds only 5 infants (2-3 per arm) with no significant differences, too few to inform any claim; its suction, T-piece PEEP and reintubation criteria were not used"
+   },
+   {
+    "ref": "PostExtAtelectasis1993",
+    "population": "47 ventilated newborn infants with post-extubation atelectasis and controls, gestational age not reported in the abstract",
+    "reason": "Mixed newborn population without separate results for <28 weeks or <1000 g; not used for the radiographic course (c10)"
+   },
+   {
+    "ref": "PostExtCXR1998",
+    "population": "All infants ventilated in one Australian unit in 1994 (236 extubations), all gestational ages",
+    "reason": "Mixed population without separate results for <28 weeks or <1000 g; not used for post-extubation x-ray (c10, c12)"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Timing of successful extubation in ELGAN/ELBW from Different Studies. Values: PMA (weeks), median [IQR]. | GA | APEX Study | Norway Study | Canada Study | Iowa City, USA | Kanagawa, Japan | Uppsala, Sweden | 22-23 weeks | 28 [27-29.3] | 28 [27-29] | 29.4 [27.4-31.1] | 31 [29-33] | 36.1 [35-37.2] | 29 | 24 weeks | 27 [25-29] | 27 [25-29] | 29.1 [26.9-31.0] | N/A | N/A | N/A | 25 weeks | 27 [25-29] | 26 [26-28] | 28.1 [25.9-30.3] | N/A | N/A | N/A | 26 weeks | 27 [26-29] | N/A | 27.3 [26.3-29.7] | N/A | N/A | N/A | 27 weeks | 27 [27-28] | N/A | 27.6 [27.3-29.1] | N/A | N/A | N/A | Seminars in Fetal and Neonatal Medicine, 2023-10-01, Vol 28, Issue 5, Article 101489",
+   "verdict": "insufficient",
+   "summary": "The cited source is a 2023 review of extubation timing with a focus on extremely preterm infants [Shalish2023Timing], but its full text was not available, so none of the table's values could be checked, and studies define successful extubation with observation windows ranging from 12 to 168 h [Giaccone2014Definitions].",
+   "evidence": [
+    {
+     "ref": "Shalish2023Timing",
+     "quote": "In this review, we will appraise the evidence for existing predictors of extubation readiness and provide patient-specific, pathophysiology-derived strategies to optimize the timing and success of extubation in neonates, with a focus on extremely preterm infants.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Giaccone2014Definitions",
+     "quote": "Of the 44 eligible studies, 31 defined a window of observation that ranged from 12 to 168 h (7 days).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Giaccone2014Definitions",
+     "quote": "In infants with BW ≤1000 g, even a week of observation may fail to identify some who will require reintubation.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Adhere to the respiratory protocol for infants on invasive NAVA, testing for up to 24 hours before extubation.",
+   "verdict": "insufficient",
+   "summary": "The European guideline lists NAVA as a ventilation option, describes extubation readiness as depending on several factors and finds trials of spontaneous breathing on ET-CPAP not helpful [Sweet2026RDS], and such trials had low accuracy in infants ≤28 weeks [Shalish2020SBT]; no source tested a NAVA-based readiness test or a testing period of up to 24 hours before extubation.",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Factors determining extubation readiness are complex but include infant’s weight, presence or absence of growth restriction, postnatal age, oxygen requirements, and blood gases [178]. Mathematical models for predicting extubation readiness have not been successful [179], nor has lung ultrasound [180], and impedance tomography only shows differences once extubation has already occurred [181]. Trials of spontaneous breathing through the ET tube on CPAP are also not helpful [182].",
+     "location": "Section \"Extubation\", paragraph 1"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "NAVA ventilation and, if necessary, HFOV may be considered (C2).",
+     "location": "Recommendations on mechanical ventilation, item 2"
+    },
+    {
+     "ref": "Shalish2020SBT",
+     "quote": "The findings suggest that extremely preterm neonates commonly show signs of clinical instability during ET-CPAP and that the accuracy of multiple clinical event combinations to define SBTs is low. Thus, SBTs may provide little added value in the assessment of extubation readiness.",
+     "location": "Abstract, Conclusions and Relevance"
+    },
+    {
+     "ref": "CochraneNAVA2017",
+     "quote": "Risks and benefits of NAVA compared to other forms of ventilation for neonates are uncertain. Well-designed trials are required to evaluate this new form of triggered ventilation.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Maintain a low threshold for reintubation and restarting HFOV.",
+   "verdict": "insufficient",
+   "summary": "In infants 24-27 weeks, failed extubation was associated with higher adjusted mortality and BPD, without showing cause and effect [Chawla2017Markers], and the European guideline frames extubation as a balance against the risks of repeated intubation and lists HFOV only as a mode that may be considered if necessary [Sweet2026RDS]; no source tested a low threshold for reintubation or HFOV as the mode after reintubation.",
+   "evidence": [
+    {
+     "ref": "Chawla2017Markers",
+     "quote": "Infants who failed extubation had higher adjusted rates of mortality (OR 2.89), bronchopulmonary dysplasia (OR 3.06), and death/ bronchopulmonary dysplasia (OR 3.27).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Chawla2017Markers",
+     "quote": "Whether failed extubation produces a respiratory setback because of ineffective breathing that causes lung atelectasis or is just a marker of an inherent baseline difference in the groups of failed and successful infants cannot be determined from our data.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Clinicians need to balance the benefits of getting off the ventilator more quickly versus the risks of repeated intubations with ventilation.",
+     "location": "Section \"Extubation\", paragraph 1"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "NAVA ventilation and, if necessary, HFOV may be considered (C2).",
+     "location": "Recommendations on mechanical ventilation, item 2"
+    },
+    {
+     "ref": "Survey2015Periextubation",
+     "quote": "Reintubation was mainly based on clinical judgement of the responsible physician (88%).",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Consider administering a loading dose of caffeine (20 mg/kg) prior to extubation.",
+   "verdict": "concordant",
+   "summary": "The European guideline recommends caffeine citrate with a 20 mg/kg loading dose to facilitate weaning from MV (A1) [Sweet2026RDS], and methylxanthines reduce extubation failure within one week in preterm infants [CochraneMethylxanthineExt2010]; the guideline states the dose as caffeine citrate, which the manual does not name, and no source tested an extra load before extubation in infants already on caffeine.",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Caffeine citrate (20 mg/kg loading, 5–10 mg/kg maintenance) should be used to facilitate weaning from MV and prevent BPD (A1).",
+     "location": "Recommendations on mechanical ventilation, item 4"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Caffeine is a well-established aspect of newborn respiratory care [183], with strong evidence that when used for apnoea, or before extubation that it will reduce time on respiratory support and reduce BPD, and thereby improve neurodevelopmental outcome [184, 185].",
+     "location": "Section \"Caffeine Therapy\""
+    },
+    {
+     "ref": "CochraneMethylxanthineExt2010",
+     "quote": "Methylxanthine treatment results in a reduction in failure of extubation within one week (summary RR 0.48, 95%CI 0.32 to 0.71; summary RD -0.27, 95%CI -0.39 to -0.15; NNT 4, 95%CI 3 to 7; six trials, 172 infants).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "CochraneCaffeineDose2023",
+     "quote": "Standard-dose strategies were defined as a standard-loading dose (20 mg or less of caffeine citrate/kg) or a standard-maintenance dose (10 mg or less of caffeine citrate/kg/day).",
+     "location": "Abstract, Selection criteria"
+    },
+    {
+     "ref": "SeminMedications2023",
+     "quote": "Overall, caffeine is the only drug with a substantial evidence base, proven to increase the likelihood of successful extubation in preterm infants; no drugs are needed to facilitate extubation in most term infants.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Interface choice: Fisher & Paykel Flexitrunk interface - Prong / mask - Bonnet / Tortle cap",
+   "verdict": "concordant",
+   "summary": "The European guideline recommends short binasal prongs or a nasal mask as the interface for NIPPV or nCPAP (A2) [Sweet2026RDS]; low-certainty evidence, mostly from preterm infants of 26 to 34 weeks on primary CPAP rather than after extubation, suggests masks may reduce treatment failure and nasal injury [CochraneMaskProng2022].",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "The interface for providing NIPPV or nCPAP should be short binasal prongs or nasal mask (A2).",
+     "location": "Recommendations on non-invasive respiratory support, item 5"
+    },
+    {
+     "ref": "CochraneMaskProng2022",
+     "quote": "The available trial data provide low-certainty evidence that use of masks compared with prongs as the nasal CPAP interface may reduce treatment failure and nasal injury, and may have little or no effect on mortality or the risk of pneumothorax in newborn preterm infants with or at risk of respiratory distress.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "CochraneMaskProng2022",
+     "quote": "Most participants were preterm infants of 26 to 34 weeks' gestation who received nasal CPAP as the primary form of respiratory support after birth.",
+     "location": "Abstract, Main results"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Non-invasive mode selection: Bubble CPAP, pressure level: ________ / Non-invasive NAVA (e.g., high MAP, high NAVA level, etc.) / even if extubating to Non-Invasive NAVA, Fisher & Paykel interface should still be used, with the goal of weaning to bubble CPAP as soon as the infant is ready",
+   "verdict": "concordant",
+   "summary": "After extubation the European guideline favours synchronised NIPPV over CPAP (A2), reports that NIV-NAVA reduced reintubation compared with CPAP or NIPPV in a small evidence base, finds no striking advantage of any CPAP system, and supports moving infants between non-invasive modes according to clinical need [Sweet2026RDS]; in analyses restricted to infants <28 weeks the evidence was very uncertain or showed little to no difference in critical outcomes, from very few studies [CochranePostExtNMA2025], and no source tested a planned step-down from NIV-NAVA to bubble CPAP.",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Following extubation synchronised NIPPV can reduce need for re-ventilation and may reduce BPD (A2).",
+     "location": "Recommendations on non-invasive respiratory support, item 4"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "A recent systematic review of five studies shows no advantage over CPAP when used as the primary mode of support, but when used following extubation, NAVA reduced need for re-intubation compared to CPAP or NIPPV, although more data from larger studies are needed before firm recommendations can be made [156].",
+     "location": "Section \"Support when Extubating\", paragraph 3"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Until such evidence is available, it may be best to have access to several NRS modes so that the most appropriate can be chosen, and infants can be smoothly moved between NIPPV, CPAP, and HFNC, according to gestation and clinical need.",
+     "location": "Section \"Support when Extubating\", paragraph 2"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "There are no striking advantages with any particular CPAP generating system [141] but being able to change quickly among the various other potentially more efficacious methods of providing non-invasive support needs to be considered.",
+     "location": "Section on CPAP, paragraph 2"
+    },
+    {
+     "ref": "NIVNAVAMeta2024",
+     "quote": "The reintubation rate in neonates previously invasively ventilated was 8% in the NIV-NAVA group and 29% in the nCPAP/NIPPV group (RR 0.29, 95%CI: 0.10-0.81). Evidence certainty was rated as low for all outcomes.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "CochranePostExtNMA2025",
+     "quote": "2. Analyses restricted to preterm infants less than 28 weeks' gestational age: the evidence is very uncertain or there may have been little to no difference in any of the critical outcomes. However, very few studies and participants contributed to these analyses.",
+     "location": "Abstract, Synthesis of results"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "T-piece set to 20/5 cmH2O",
+   "verdict": "partly_concordant",
+   "summary": "For stabilising preterm infants at birth, the European RDS guideline's expert consensus starts T-piece support with CPAP of at least 6 cm H2O and a PIP of 25 cm H2O (D2), and, citing the 2025 European resuscitation guideline, notes that 25 rather than 20 cm H2O is more likely to achieve the desired tidal volume [Sweet2026RDS]; the ERC 2025 newborn guideline covers preterm and term infants at birth [ERC2025Newborn], but its pressure values could not be read from the guideline itself (abstract only); these are delivery-room values, and no source addressed T-piece settings for re-ventilation after extubation in the NICU.",
+   "note": "Current evidence suggests that, when T-piece ventilation is used to stabilise preterm infants at birth, expert consensus starts with a CPAP of at least 6 cm H2O and a PIP of 25 cm H2O, and that a peak pressure of 25 rather than 20 cm H2O is more likely to achieve the desired tidal volume, with adjustment by the infant's response [Sweet2026RDS]. This guidance comes from the delivery room, not from the NICU after extubation, and the 25 cm H2O figure is cited from the 2025 European resuscitation guideline [Sweet2026RDS].",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "T-piece devices should be used rather than self-inflating or flow-inflating bag and mask (B1).",
+     "location": "Delivery room recommendations, item 2"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Expert consensus is to start with CPAP pressure at least 6 cm H2O and peak inspiratory pressures (PIPs) 25 cm H2O (D2).",
+     "location": "Delivery room recommendations, item 3"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "If lung inflation is needed, a peak pressure of 25 rather than 20 cm/H2O is most likely to achieve the desired tidal volume [38]. Peak pressure may require adjustment depending on the infant’s response, as recognised by HR increase and SpO2 trajectory.",
+     "location": "Delivery room section, paragraph on CPAP/PEEP"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "European Resuscitation Guidelines [38] focus on strategies for how to intervene when infants are born in poor condition secondary to hypoxia, with emphasis on airway opening and lung inflation.",
+     "location": "Delivery Room Stabilisation, \"Resuscitation versus Stabilisation\", paragraph 1 (ref [38] = Hogeveen 2025, ERC Guidelines 2025)"
+    },
+    {
+     "ref": "ERC2025Newborn",
+     "quote": "These Guidelines present a logical approach to resuscitation and support of transition to extra-uterine life, for both preterm and term newborn infants.",
+     "location": "Abstract (full text not retrieved; the abstract gives no inflation pressure or PEEP)"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "2. Attach non-invasive interface to the infant. ... 4. Untape and remove the ET tube while connecting the previously disconnected limb to the bubble CPAP device, or switching the vent mode to NON-INVASIVE NAVA",
+   "verdict": "concordant",
+   "summary": "In a published minimal-handling protocol in very preterm infants (born <32 weeks), pre-securing the non-invasive interface before tube removal cut the interval between tube removal and NIV to 2 s, although lung volume was still lost, most during tape removal, and a stabilisation period of at least 60 s before tube removal allowed partial recovery [VolumeLoss2025]; this was a 15-extubation observational study without clinical outcome comparison.",
+   "evidence": [
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "This was a prospective observational study including preterm infants born before 32 weeks’ gestation who underwent elective extubation without conditions negatively impacting lung aeration or perfusion.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "By pre-securing the NIV interface on one side of the infant’s head, handling during extubation was minimized, thereby reducing interruptions in positive-end-expiratory pressure (PEEP) application.",
+     "location": "Methods, Intervention bundle"
+    },
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "The interval between pulling the endotracheal tube and placing the interface for NIV was 2 s (IQR: 1–4), representing a 90% reduction from 19 s (IQR: 16–27) in the conventional protocol",
+     "location": "Results"
+    },
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "The tube was then held in place for at least 60 s without infant handling, while invasive ventilation continued without any changes to ventilator settings.",
+     "location": "Methods, Intervention bundle"
+    },
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "The greatest EELI loss occurred during tape removal (-0.24 AU/kg, padj = 0.025), whereas the greatest recovery occurred during stabilization (0.31 AU/kg, padj = 0.025).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "Fifteen extubations were analysed.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "While minimal handling did not prevent lung volume loss during extubation, a stabilization period preceding extubation facilitated partial lung volume restoration.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "3. Suction the ET tube",
+   "verdict": "insufficient",
+   "summary": "In a minimal-handling extubation protocol in very preterm infants (median GA 26.9 weeks), suctioning was limited to nasal or oral suction as needed, and only 2 of 15 infants had superficial nasal suctioning, with no oral or deep suction, versus deep suction in 5 of 12 under the conventional protocol [VolumeLoss2025]; no guideline or trial in this population addressed routine ETT suctioning before extubation (the only related trial studied mostly late-preterm and term neonates and was set aside).",
+   "evidence": [
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "Nasal or oral suctioning was performed as needed based on clinical judgement.",
+     "location": "Methods, Intervention bundle"
+    },
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "Two out of fifteen infants (13%) underwent superficial nasal suctioning.",
+     "location": "Results, \"Timing of extubation procedure and comparison with the conventional protocol\""
+    },
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "No oral or deep suction procedures were performed, whereas in the conventional protocol, 5 of the 12 patients (41.7%) underwent deep suction.",
+     "location": "Results, \"Timing of extubation procedure and comparison with the conventional protocol\""
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "Due to fluid shift, the lung fields are expected to white out following extubation for up to 24-48 hrs.",
+   "verdict": "insufficient",
+   "summary": "In very preterm infants, end-expiratory lung volume fell at extubation and stayed below pre-extubation values over the first 20 minutes on nCPAP [EIT2022Extubation], and volume was lost most during tape removal [VolumeLoss2025]; no source in this population described diffuse white-out for 24-48 hours after extubation or attributed it to fluid shift.",
+   "evidence": [
+    {
+     "ref": "EIT2022Extubation",
+     "quote": "EELV was lower at all points after extubation compared with SIPPV, and EELV loss was primarily in the ventral lung (p=0.04).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "EIT2022Extubation",
+     "quote": "EIT was able to describe the complex lung conditions occurring during extubation to nCPAP, specifically lung volume loss and greater use of the dorsal lung.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "VolumeLoss2025",
+     "quote": "The greatest EELI loss occurred during tape removal (-0.24 AU/kg, padj = 0.025), whereas the greatest recovery occurred during stabilization (0.31 AU/kg, padj = 0.025).",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "Adjust pressure and FiO2 accordingly to compensate during fluid shift, allowing time to recover.",
+   "verdict": "concordant",
+   "summary": "The European guideline leaves the CPAP level to individual clinical judgement [Sweet2026RDS], and in infants <28 weeks extubation to higher nCPAP (9-11 vs 6-8 cmH2O, kept for at least 24 h) reduced extubation failure (35% vs 57%) [ECLAT2023]; oxygenation falls after extubation [EIT2022Extubation], and the guideline sets an SpO2 target of 90-94% for infants <28 weeks receiving oxygen (B2) [Sweet2026RDS], and no source addressed fluid shift as the reason for adjustment.",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Higher pressure improves oxygenation but has the potential to risk air leaks or cause gastric over-distension, and clinicians need to make judgements as to how much pressure is needed for an individual infant at any given stage of their RDS journey.",
+     "location": "Section on CPAP, paragraph 1"
+    },
+    {
+     "ref": "ECLAT2023",
+     "quote": "Infants were maintained within an assigned nCPAP range for a minimum of 24 h after extubation (higher nCPAP group 9-11 cmH2O and standard nCPAP group 6-8 cmH2O).",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "ECLAT2023",
+     "quote": "Extubation failure occurred in 24 (35%) of 69 infants in the higher nCPAP group and in 39 (57%) of 69 infants in the standard nCPAP group (risk difference -21·7%, 95% CI -38·5% to -3·7%).",
+     "location": "Abstract, Findings"
+    },
+    {
+     "ref": "EIT2022Extubation",
+     "quote": "SpO2/FiO2 ratio was a mean (95% CI) 50 (35, 65) lower 20 min after nCPAP compared with SIPPV.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "In preterm babies <28 weeks of GA receiving oxygen, the saturation target should be between 90 and 94% (B2).",
+     "location": "Oxygen Supplementation beyond Stabilisation, Recommendations, item 1"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "Serial chest x-ray and blood gas assessment as needed. / Fluid management.",
+   "verdict": "insufficient",
+   "summary": "The European guideline calls for access to blood gas measurement in the NICU and for individually tailored fluids in general [Sweet2026RDS], but no source in this population addressed chest x-rays, blood gases or fluid management specifically after extubation (the only post-extubation x-ray study covered all ventilated newborns and was set aside).",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "In the NICU, there needs to be access to continuous pulse oximetry and ECG monitoring and a means of measuring blood pressure and blood gases.",
+     "location": "Section \"Monitoring and Supportive Care\""
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Fluids must be tailored individually according to serum sodium levels, urine output and weight loss (D1).",
+     "location": "Recommendations on fluids and nutrition, item 2"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "Low threshold to reintubate if having significant work of breathing and/or respiratory acidosis (e.g., pCO2 > 75, pH < 7.1, etc.)",
+   "verdict": "insufficient",
+   "summary": "No guideline sets blood-gas thresholds for reintubation: the European guideline's pH floor (above 7.22) applies to tolerating hypercarbia while weaning from MV, and it links severe hypercapnia with IVH, NEC, BPD and ROP [Sweet2026RDS], while reintubation criteria and their cut-offs vary widely across studies of very preterm infants [Giaccone2014Definitions] and are rarely well defined in practice [Survey2015Periextubation].",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "When weaning from MV, it is reasonable to tolerate a modest degree of hypercarbia provided the pH remains above 7.22 (B2).",
+     "location": "Recommendations on mechanical ventilation, item 3"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "there is significant uncertainty about which levels are safest, but CO2 around 5–7 kPa is probably best [194]. Hypocapnia should be avoided because of its association with periventricular leukomalacia and cerebral palsy, and severe hypercapnia is linked with risk of IVH, NEC, BPD, and ROP [194]. The consensus view is that modest hypercarbia is reasonable provided the pH is acceptable.",
+     "location": "Section \"Permissive Hypercapnia\""
+    },
+    {
+     "ref": "Giaccone2014Definitions",
+     "quote": "Apnea, FiO2, and the development of respiratory acidosis were the most commonly cited reintubation criteria. The cutoff values for these criteria also ranged widely.",
+     "location": "Results"
+    },
+    {
+     "ref": "Survey2015Periextubation",
+     "quote": "The definition of EF is variable and well-defined criteria for reintubation are rarely used.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Shalish2023Timing",
+   "role": "source",
+   "authors": "Shalish W, Sant'Anna GM",
+   "title": "Optimal timing of extubation in preterm infants",
+   "journal": "Semin Fetal Neonatal Med",
+   "year": "2023",
+   "volume": "28",
+   "issue": "5",
+   "pages": "101489",
+   "doi": "10.1016/j.siny.2023.101489",
+   "pmid": "37996367",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37996367/",
+    "https://api.crossref.org/works/10.1016/j.siny.2023.101489"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "SeminMedications2023",
+   "role": "source",
+   "authors": "Bruschettini M",
+   "title": "Improving rates of successful extubation: Medications",
+   "journal": "Semin Fetal Neonatal Med",
+   "year": "2023",
+   "volume": "28",
+   "issue": "5",
+   "pages": "101490",
+   "doi": "10.1016/j.siny.2023.101490",
+   "pmid": "38030435",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38030435/",
+    "https://api.crossref.org/works/10.1016/j.siny.2023.101490"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Sweet2026RDS",
+   "role": "source",
+   "authors": "Sweet DG, Carnielli VP, Greisen G, et al.",
+   "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "123",
+   "issue": "4",
+   "pages": "514-539",
+   "doi": "10.1159/000551062",
+   "pmid": "41802129",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41802129/",
+    "https://api.crossref.org/works/10.1159/000551062"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "CochranePostExtNMA2025",
+   "role": "source",
+   "authors": "Razak A, Shah PS, Kadam M, Borhan S, Mukerji A",
+   "title": "Postextubation use of non-invasive respiratory support in preterm infants: a network meta-analysis",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2025",
+   "volume": "7",
+   "issue": "7",
+   "pages": "CD014509",
+   "doi": "10.1002/14651858.CD014509.pub2",
+   "pmid": "40643582",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40643582/",
+    "https://api.crossref.org/works/10.1002/14651858.CD014509.pub2"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Shalish2020SBT",
+   "role": "source",
+   "authors": "Shalish W, Kanbar L, Kovacs L, et al.",
+   "title": "Assessment of Extubation Readiness Using Spontaneous Breathing Trials in Extremely Preterm Neonates",
+   "journal": "JAMA Pediatr",
+   "year": "2020",
+   "volume": "174",
+   "issue": "2",
+   "pages": "178-185",
+   "doi": "10.1001/jamapediatrics.2019.4868",
+   "pmid": "31860014",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31860014/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2019.4868"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "CochraneNAVA2017",
+   "role": "source",
+   "authors": "Rossor TE, Hunt KA, Shetty S, Greenough A",
+   "title": "Neurally adjusted ventilatory assist compared to other forms of triggered ventilation for neonatal respiratory support",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2017",
+   "volume": "10",
+   "issue": "10",
+   "pages": "CD012251",
+   "doi": "10.1002/14651858.CD012251.pub2",
+   "pmid": "29077984",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29077984/",
+    "https://api.crossref.org/works/10.1002/14651858.CD012251.pub2"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "NIVNAVAMeta2024",
+   "role": "source",
+   "authors": "Kuitunen I, Räsänen K",
+   "title": "Non-invasive neurally adjusted ventilatory assist (NIV-NAVA) reduces extubation failures in preterm neonates-A systematic review and meta-analysis",
+   "journal": "Acta Paediatr",
+   "year": "2024",
+   "volume": "113",
+   "issue": "9",
+   "pages": "2003-2010",
+   "doi": "10.1111/apa.17261",
+   "pmid": "38703014",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38703014/",
+    "https://api.crossref.org/works/10.1111/apa.17261"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "CochraneCaffeineDose2023",
+   "role": "source",
+   "authors": "Bruschettini M, Brattström P, Russo C, Onland W, Davis PG, Soll R",
+   "title": "Caffeine dosing regimens in preterm infants with or at risk for apnea of prematurity",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2023",
+   "volume": "4",
+   "issue": "4",
+   "pages": "CD013873",
+   "doi": "10.1002/14651858.CD013873.pub2",
+   "pmid": "37040532",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37040532/",
+    "https://api.crossref.org/works/10.1002/14651858.CD013873.pub2"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "CochraneMethylxanthineExt2010",
+   "role": "source",
+   "authors": "Henderson-Smart DJ, Davis PG",
+   "title": "Prophylactic methylxanthines for endotracheal extubation in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2010",
+   "volume": "2010",
+   "issue": "12",
+   "pages": "CD000139",
+   "doi": "10.1002/14651858.CD000139.pub2",
+   "pmid": "21154342",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21154342/",
+    "https://api.crossref.org/works/10.1002/14651858.CD000139.pub2"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "CochraneMaskProng2022",
+   "role": "source",
+   "authors": "Prakash R, De Paoli AG, Oddie SJ, Davis PG, McGuire W",
+   "title": "Masks versus prongs as interfaces for nasal continuous positive airway pressure in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2022",
+   "volume": "11",
+   "issue": "11",
+   "pages": "CD015129",
+   "doi": "10.1002/14651858.CD015129",
+   "pmid": "36374241",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36374241/",
+    "https://api.crossref.org/works/10.1002/14651858.CD015129"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "ECLAT2023",
+   "role": "source",
+   "authors": "Kidman AM, Manley BJ, Boland RA, et al.",
+   "title": "Higher versus lower nasal continuous positive airway pressure for extubation of extremely preterm infants in Australia (ÉCLAT): a multicentre, randomised, superiority trial",
+   "journal": "Lancet Child Adolesc Health",
+   "year": "2023",
+   "volume": "7",
+   "issue": "12",
+   "pages": "844-851",
+   "doi": "10.1016/S2352-4642(23)00235-3",
+   "pmid": "38240784",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38240784/",
+    "https://api.crossref.org/works/10.1016/S2352-4642(23)00235-3"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Giaccone2014Definitions",
+   "role": "source",
+   "authors": "Giaccone A, Jensen E, Davis P, Schmidt B",
+   "title": "Definitions of extubation success in very premature infants: a systematic review",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2014",
+   "volume": "99",
+   "issue": "2",
+   "pages": "F124-127",
+   "doi": "10.1136/archdischild-2013-304896",
+   "pmid": "24249694",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24249694/",
+    "https://api.crossref.org/works/10.1136/archdischild-2013-304896"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Chawla2017Markers",
+   "role": "source",
+   "authors": "Chawla S, Natarajan G, Shankaran S, et al.",
+   "title": "Markers of Successful Extubation in Extremely Preterm Infants, and Morbidity After Failed Extubation",
+   "journal": "J Pediatr",
+   "year": "2017",
+   "volume": "189",
+   "issue": "",
+   "pages": "113-119.e2",
+   "doi": "10.1016/j.jpeds.2017.04.050",
+   "pmid": "28600154",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28600154/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2017.04.050"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "EIT2022Extubation",
+   "role": "source",
+   "authors": "Bhatia R, Carlisle HR, Armstrong RK, Kamlin COF, Davis PG, Tingay DG",
+   "title": "Extubation generates lung volume inhomogeneity in preterm infants",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2022",
+   "volume": "107",
+   "issue": "1",
+   "pages": "82-86",
+   "doi": "10.1136/archdischild-2021-321788",
+   "pmid": "34162692",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34162692/",
+    "https://api.crossref.org/works/10.1136/archdischild-2021-321788"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "VolumeLoss2025",
+   "role": "source",
+   "authors": "Plastina L, Gähwiler K, Gaertner VD, et al.",
+   "title": "Preventing volume loss during extubation in preterm infants: a prospective observational study",
+   "journal": "BMC Pediatr",
+   "year": "2025",
+   "volume": "25",
+   "issue": "1",
+   "pages": "728",
+   "doi": "10.1186/s12887-025-06104-7",
+   "pmid": "41039417",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41039417/",
+    "https://api.crossref.org/works/10.1186/s12887-025-06104-7"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Survey2015Periextubation",
+   "role": "source",
+   "authors": "Al-Mandari H, Shalish W, Dempsey E, Keszler M, Davis PG, Sant'Anna G",
+   "title": "International survey on periextubation practices in extremely preterm infants",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2015",
+   "volume": "100",
+   "issue": "5",
+   "pages": "F428-431",
+   "doi": "10.1136/archdischild-2015-308549",
+   "pmid": "26063193",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26063193/",
+    "https://api.crossref.org/works/10.1136/archdischild-2015-308549"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "ERC2025Newborn",
+   "role": "source",
+   "authors": "Hogeveen M, Monnelly V, Binkhorst M, et al.",
+   "title": "European Resuscitation Council Guidelines 2025 Newborn Resuscitation and Support of Transition of Infants at Birth",
+   "journal": "Resuscitation",
+   "year": "2025",
+   "volume": "215 Suppl 1",
+   "issue": "",
+   "pages": "110766",
+   "doi": "10.1016/j.resuscitation.2025.110766",
+   "pmid": "41117576",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41117576/",
+    "https://api.crossref.org/works/10.1016/j.resuscitation.2025.110766"
+   ],
+   "verified_date": "2026-11-18"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-18",
+  "quotes_checked": 141,
+  "references_verified": 17,
+  "known_limitations": [
+   "The ERC 2025 Newborn Life Support guideline (Hogeveen 2025) and the AHA/AAP 2025 neonatal resuscitation guideline were available as abstracts only (not open access; a publisher page download was refused by the run's permission rules), so their inflation pressure and PEEP values could not be quoted; the ERC 25 cmH2O figure is cited as reported in the European RDS guideline.",
+   "The Seminars in Fetal and Neonatal Medicine 2023 review cited for the extubation timing table is not open access and its primary studies were not identified, so the table's values could not be checked.",
+   "Several Cochrane reviews were abstract only (Europe PMC returned HTTP 500)."
+  ]
+ }
+}

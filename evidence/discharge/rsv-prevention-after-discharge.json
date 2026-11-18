@@ -1,0 +1,922 @@
+{
+ "chapter": "discharge",
+ "section": "RSV Prevention after Discharge",
+ "anchor": "discharge.html#rsv-prevention-after-discharge",
+ "source": {
+  "file": "site/src/content/docs/discharge.mdx",
+  "lines": "171-254",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-18",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 18,
+  "operational": 8,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "Infants in the NICU (all gestational ages, including preterm infants with prolonged birth hospitalization) and in the FCC newborn nursery approaching discharge, in their first RSV season; for the listed high-risk subgroups, children up to 24 months in their second RSV season.",
+  "topic": "RSV immunoprophylaxis at and after hospital discharge: nirsevimab counseling, consent, timing and observation, and palivizumab eligibility, dosing and timing.",
+  "basis": "Chapter \"Discharge\", heading \"RSV Prevention after Discharge\", with subheadings \"nirsevimab (Beyfortus®) information\" and \"Criteria for Synagis\" (AAP 2014 first- and second-year criteria).",
+  "set_aside": [
+   {
+    "ref": "CDC2024GBPAdverseReactions",
+    "population": "Vaccine recipients of all ages; its only routine observation advice (consider observing for 15 minutes) is framed around syncope, particularly in adolescents.",
+    "reason": "Addresses vaccines, not RSV monoclonal antibodies, and its observation advice is not directed at infants; the CDC RSV page and Jones2023ACIP apply the General Best Practice Guidelines to RSV antibody only for deferral in acute illness, coadministration, bleeding risk and use of chronologic age, not for post-dose observation. Its several-hour monitoring applies only after anaphylaxis has occurred. Not used for c4 or c5."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "It is an injection that protects from an infection, it is NOT technically a vaccine, because it does not provoke a response from the immune system:\n  - Down side: the protection is not durable\n  - Up side: side effects are very few - no fevers have been reported from nirsevimab, nor have any severe reactions been seen",
+   "verdict": "partly_concordant",
+   "summary": "Long-acting RSV antibodies are not vaccines and give passive protection that lasts through about 5 months [CDC2025RSVInfants; BeyfortusLabel]; trial adverse reactions were uncommon and mostly mild, with only rash and injection-site reactions listed above placebo [BeyfortusLabel], but serious hypersensitivity reactions have since been reported after nirsevimab [BeyfortusLabel] and antidrug antibodies developed in about 6% of recipients [Hammitt2022].",
+   "note": "Current evidence suggests nirsevimab is not a vaccine and its protection lasts through about 5 months [CDC2025RSVInfants; BeyfortusLabel], and side effects in trials were uncommon and mostly mild [BeyfortusLabel]. The current US label, however, reports serious hypersensitivity reactions (urticaria, dyspnea, cyanosis, hypotonia) after nirsevimab [BeyfortusLabel], and antidrug antibodies were detected in 6.1% of recipients by day 361 [Hammitt2022].",
+   "evidence": [
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Monoclonal antibodies are not vaccines. They do not activate the immune system. Rather, the antibodies themselves protect against disease.",
+     "location": "Overview"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "Based on clinical data, the duration of protection offered by a single dose of BEYFORTUS extends through 5 months.",
+     "location": "12.2 Pharmacodynamics"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "Most common adverse reactions were rash (0.9%) and injection site reactions (0.3%).",
+     "location": "Highlights, 6 Adverse Reactions"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "Adverse reactions were reported in 1.2% of subjects who received BEYFORTUS; most (97%) of adverse reactions were mild to moderate in intensity.",
+     "location": "6.1 Clinical Trials Experience"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "Serious hypersensitivity reactions have been reported following BEYFORTUS administration. These reactions included urticaria, dyspnea, cyanosis, and/or hypotonia.",
+     "location": "5.1 Warnings and Precautions"
+    },
+    {
+     "ref": "Hammitt2022",
+     "quote": "Among infants with data available to day 361, antidrug antibodies after baseline were detected in 58 of 951 (6.1%) in the nirsevimab group and in 5 of 473 (1.1%) in the placebo group.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "It is NOT a human blood product like IVIG. It is produced in Chinese Hamster ovary cells. This should be acceptable to Jehovah’s Witnesses.",
+   "verdict": "concordant",
+   "summary": "Nirsevimab is a recombinant human IgG1 kappa monoclonal antibody produced in Chinese hamster ovary cells [BeyfortusLabel]; no retrieved source addresses its acceptability to Jehovah's Witnesses.",
+   "evidence": [
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "Nirsevimab-alip, a respiratory syncytial virus F protein-directed fusion inhibitor, is a human immunoglobulin G1 kappa (IgG1κ) monoclonal antibody produced in Chinese hamster ovary (CHO) cells by recombinant DNA technology.",
+     "location": "11 Description"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "NICU - In general, administer within 24 h of discharge.",
+   "verdict": "concordant",
+   "summary": "ACIP advises that infants with prolonged birth hospitalizations receive nirsevimab shortly before or promptly after discharge [Jones2023ACIP], and the 2026 AAP guidance as summarized by AAFP keeps this timing while allowing in-hospital dosing by clinical judgment [AAFP2026RSV], as do ACIP 2025 and CDC [ACIP2025Clesrovimab; CDC2025RSVInfants]; no source gives a specific 24-hour window.",
+   "evidence": [
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "Infants with prolonged birth hospitalizations related to prematurity or other causes should receive nirsevimab shortly before or promptly after hospital discharge.",
+     "location": "Clinical Guidance, Timing of Nirsevimab Administration"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "For eligible infants with prolonged birth hospitalization, RSV immunization should ideally be administered shortly before or promptly after discharge during RSV season. Administration during the hospitalization may be considered based on local activity and clinical judgment.",
+     "location": "p. 3, Recommendation for infants (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "To prevent health care–associated RSV disease, providers may consider administering RSV antibody to eligible hospitalized infants during their hospitalization.",
+     "location": "Administration to hospitalized infants"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "For infants eligible for RSV antibody with prolonged hospitalizations shortly before or during the RSV season, providers may consider administering RSV antibody during the hospitalization to prevent healthcare-associated RSV disease.",
+     "location": "Recommendation for infants"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "NICU - If given on the day of NICU discharge, monitor for 2 hrs prior to discharge.",
+   "verdict": "insufficient",
+   "summary": "No retrieved RSV guideline or label sets a post-dose observation period for RSV antibodies; in the licensing trials infants were monitored for at least 60 minutes after the dose [BeyfortusLabel], and the label advises treatment if anaphylaxis or other clinically significant hypersensitivity occurs [BeyfortusLabel].",
+   "evidence": [
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "In both trials, infants received a single dose of IM BEYFORTUS or placebo on Study Day 1 and were monitored for at least 60 minutes post-dose.",
+     "location": "6.1 Clinical Trials Experience (Trials 03 and 04)"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "All subjects were monitored for at least 60 minutes post-dose.",
+     "location": "6.1 Clinical Trials Experience (Trial 05)"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "If signs and symptoms of anaphylaxis or other clinically significant hypersensitivity reactions occur, initiate appropriate treatment.",
+     "location": "5.1 Warnings and Precautions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "FCC - Administer on the day of FCC discharge. No observation required after administration.",
+   "verdict": "concordant",
+   "summary": "CDC and ACIP advise that infants born during the season receive an RSV antibody within 1 week of birth, ideally during the birth hospitalization [CDC2025RSVInfants; Jones2023ACIP]; no retrieved RSV guideline or label requires a post-dose observation period, and trial infants were monitored for at least 60 minutes [BeyfortusLabel].",
+   "evidence": [
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Infants born during the seasonal administration window (October 1 through March 31) should get an infant RSV antibody within one week after birth – ideally during the birth hospitalization.",
+     "location": "Seasonal administration"
+    },
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "Infants born shortly before or during the RSV season should receive nirsevimab within 1 week of birth. Nirsevimab administration can occur during the birth hospitalization or in the outpatient setting.",
+     "location": "Clinical Guidance, Timing of Nirsevimab Administration"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "In both trials, infants received a single dose of IM BEYFORTUS or placebo on Study Day 1 and were monitored for at least 60 minutes post-dose.",
+     "location": "6.1 Clinical Trials Experience"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "In the first year of life, palivizumab prophylaxis is recommended for infants born before 29 weeks, 0 days’ gestation.",
+   "verdict": "discordant",
+   "summary": "AAP reaffirmed its 2014 palivizumab guidance in 2023 [AAP2023Palivizumab], but palivizumab is no longer routinely recommended and is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants], and AAP 2026 recommends RSV immunization for all infants under 8 months entering their first season [AAP2026Policy]; the 2014 wording could not be checked against the AAP 2014 full text, which was not retrieved.",
+   "note": "Current evidence suggests palivizumab is no longer routinely recommended by AAP and has not been available in the US since December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]. AAP 2026 recommends RSV immunization for all infants under 8 months entering their first RSV season, unless protected by maternal vaccination [AAP2026Policy], and nirsevimab or clesrovimab are the infant products [AAFP2026RSV].",
+   "evidence": [
+    {
+     "ref": "AAP2023Palivizumab",
+     "quote": "Review of publications since 2014 did not support a change in recommendations for palivizumab prophylaxis and continues to endorse the guidance provided in the 2021 Red Book.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Starting December 31, 2025, palivizumab will no longer be available.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Palivizumab (Synagis®) has been discontinued. Nirsevimab replaces the former monthly palivizumab strategy for eligible children who need second-season protection.",
+     "location": "p. 3, Recommendation for some young children (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAP2026Policy",
+     "quote": "The AAP recommends RSV immunization for all infants under 8 months of age born during or entering their first RSV season, unless the infant has documented protection from vaccination of their pregnant parent",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Palivizumab prophylaxis is not recommended for otherwise healthy infants born at or after 29 weeks, 0 days’ gestation.",
+   "verdict": "concordant",
+   "summary": "Palivizumab is no longer routinely recommended for any group and is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab]; otherwise healthy infants are instead covered by the universal first-season recommendation for a long-acting antibody [AAP2026Policy; Jones2023ACIP], which reduced medically attended RSV lower respiratory tract infection and RSV hospitalization in trials [Hammitt2022; Drysdale2023; Zar2025Clesrovimab].",
+   "evidence": [
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    },
+    {
+     "ref": "AAP2026Policy",
+     "quote": "The AAP recommends RSV immunization for all infants under 8 months of age born during or entering their first RSV season, unless the infant has documented protection from vaccination of their pregnant parent",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "ACIP recommends 1 dose of nirsevimab for all infants aged <8 months born during or entering their first RSV season (50 mg for infants weighing <5 kg [<11 lb] and 100 mg for infants weighing ≥5 kg [≥11 lb]).",
+     "location": "Recommendations for Use of Nirsevimab"
+    },
+    {
+     "ref": "Hammitt2022",
+     "quote": "Medically attended RSV-associated lower respiratory tract infection occurred in 12 infants (1.2%) in the nirsevimab group and in 25 infants (5.0%) in the placebo group; these findings correspond to an efficacy of 74.5% (95% confidence interval [CI], 49.6 to 87.1; P<0.001) for nirsevimab.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Drysdale2023",
+     "quote": "Eleven infants (0.3%) in the nirsevimab group and 60 (1.5%) in the standard-care group were hospitalized for RSV-associated lower respiratory tract infection, which corresponded to a nirsevimab efficacy of 83.2% (95% confidence interval [CI], 67.8 to 92.0; P<0.001).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Zar2025Clesrovimab",
+     "quote": "RSV-associated hospitalization within 150 days was reported in 9 of 2398 infants in the clesrovimab group and in 28 of 1201 infants in the placebo group, for an efficacy of 84.2% (95% CI, 66.6 to 92.6; P<0.001).",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "In the first year of life, palivizumab prophylaxis is recommended for preterm infants with CLD of prematurity, defined as birth at <32 weeks, 0 days’ gestation and a requirement for >21% oxygen for at least 28 days after birth.",
+   "verdict": "discordant",
+   "summary": "Palivizumab is no longer routinely recommended and is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]; infants with CLD of prematurity are covered in the first season by the universal long-acting antibody recommendation [AAP2026Policy], and nirsevimab had a safety profile similar to palivizumab in higher-risk infants [Simoes2023].",
+   "note": "Current evidence suggests palivizumab is no longer routinely recommended by AAP and has not been available in the US since December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]. In the first RSV season, infants with chronic lung disease of prematurity fall under the recommendation of RSV immunization for all infants under 8 months [AAP2026Policy].",
+   "evidence": [
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Starting December 31, 2025, palivizumab will no longer be available.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "AAP2026Policy",
+     "quote": "The AAP recommends RSV immunization for all infants under 8 months of age born during or entering their first RSV season, unless the infant has documented protection from vaccination of their pregnant parent",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Simoes2023",
+     "quote": "In the MEDLEY phase 2-3 trial in infants at higher risk for severe RSV infection, nirsevimab showed a similar safety profile to that of palivizumab.",
+     "location": "Abstract, Background"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "Clinicians may administer palivizumab prophylaxis in the first year of life to certain infants with hemodynamically significant heart disease.",
+   "verdict": "discordant",
+   "summary": "Palivizumab is no longer routinely recommended and is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]; for infants with hemodynamically significant heart disease, the nirsevimab label adds a dose after cardiopulmonary bypass [BeyfortusLabel], CDC names it among the rare circumstances in which an antibody may be considered despite maternal vaccination [CDC2025RSVInfants], and clesrovimab performed similarly to palivizumab in a trial in high-risk infants [Clesrovimab2026HighRisk].",
+   "note": "Current evidence suggests palivizumab is no longer routinely recommended by AAP and has not been available in the US since December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]. Infants with hemodynamically significant heart disease are covered by the first-season recommendation for all infants under 8 months [AAP2026Policy], with an additional nirsevimab dose after cardiopulmonary bypass [BeyfortusLabel].",
+   "evidence": [
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Starting December 31, 2025, palivizumab will no longer be available.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "AAP2026Policy",
+     "quote": "The AAP recommends RSV immunization for all infants under 8 months of age born during or entering their first RSV season, unless the infant has documented protection from vaccination of their pregnant parent",
+     "location": "Abstract"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "For children undergoing cardiac surgery with cardiopulmonary bypass, an additional dose of BEYFORTUS is recommended as soon as the child is stable after surgery to ensure adequate nirsevimab-alip serum levels.",
+     "location": "2.1 Recommended Dosage"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Infants with substantial increased risk for severe RSV disease (e.g., hemodynamically significant congenital heart disease, intensive care admission with a requirement of oxygen at discharge)",
+     "location": "When infant RSV antibodies can be considered for infants born to vaccinated mothers"
+    },
+    {
+     "ref": "Clesrovimab2026HighRisk",
+     "quote": "Incidence rates of RSV-associated medically attended lower respiratory infection (MALRI) were comparable between clesrovimab and palivizumab (3.2% [95% CI, 1.8%-5.2%] and 3.4% [95% CI, 2.0%-5.6%], respectively) through day 150 in season 1",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "Clinicians may administer up to a maximum of 5 monthly doses of palivizumab (15 mg/kg per dose) during the RSV season to infants who qualify for prophylaxis in the first year of life. Qualifying infants born during the RSV season may require fewer doses. For example, infants born in January would receive their last dose in March.",
+   "verdict": "discordant",
+   "summary": "Monthly palivizumab 15 mg/kg for up to 5 doses was the comparator regimen in recent trials [BeyfortusLabel; Clesrovimab2026HighRisk], but palivizumab is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab], and current products need a single dose per season (nirsevimab 50 mg if <5 kg or 100 mg if ≥5 kg; clesrovimab 105 mg) [ACIP2025Clesrovimab; CDC2025RSVInfants]; no source addresses the January-to-March example.",
+   "note": "Current evidence suggests palivizumab is no longer routinely recommended by AAP and has not been available in the US since December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]. Long-acting antibodies need one dose per season [ACIP2025Clesrovimab]: nirsevimab 50 mg (<5 kg) or 100 mg (≥5 kg), or clesrovimab 105 mg [CDC2025RSVInfants].",
+   "evidence": [
+    {
+     "ref": "Clesrovimab2026HighRisk",
+     "quote": "monthly palivizumab (15 mg/kg) up to 5 doses (1 dose per month)",
+     "location": "Abstract, Interventions"
+    },
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    },
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "Long-acting monoclonal antibodies for RSV require only 1 dose for protection during an RSV season. This differs from palivizumab, a monoclonal antibody that requires regular dosing throughout the season.",
+     "location": "Footnote *"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Nirsevimab Age less than 8 months 50 mg for infants weighing <5 kg [<11 lb] 100 mg for infants weighing ≥5 kg [≥11 lb] Age 8 months through 19 months: 200 mg, administered as two 100-mg injections Clesrovimab 105 mg for all eligible infants",
+     "location": "Dosage"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "Infants received a single IM dose of BEYFORTUS (50 mg if less than 5 kg body weight or 100 mg if greater than 5 kg body weight at the time of dosing), followed by 4 once-monthly IM doses of placebo, or 5 once-monthly IM doses of 15 mg/kg palivizumab, respectively.",
+     "location": "14.4 Clinical Studies (Trial 05)"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Starting December 31, 2025, palivizumab will no longer be available.",
+     "location": "Recommendations"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "Palivizumab prophylaxis is not recommended in the second year of life except for children who required at least 28 days of supplemental oxygen after birth and who continue to require medical intervention (supplemental oxygen, chronic corticosteroid, or diuretic therapy).",
+   "verdict": "discordant",
+   "summary": "Second-season protection now uses nirsevimab 200 mg for children 8–19 months [CDC2025RSVInfants], with CLD of prematurity qualifying when medical support was needed any time in the 6 months before the second season [CDC2025RSVInfants; Jones2023ACIP]; AAP 2026 expanded the second-season groups [AAP2026Policy], which per the AAFP secondary summary include birth before 32 weeks regardless of ongoing medication [AAFP2026RSV], and palivizumab has been discontinued [AAFP2026RSV].",
+   "note": "Current evidence suggests second-season protection now uses nirsevimab for children 8 through 19 months [CDC2025RSVInfants], with chronic lung disease qualifying when medical support was needed in the 6 months before the second season [CDC2025RSVInfants]. AAP 2026 expanded the second-season groups [AAP2026Policy]; per a secondary summary these include birth before 32 weeks regardless of ongoing medication [AAFP2026RSV]. Palivizumab has been discontinued [AAFP2026RSV].",
+   "evidence": [
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "The following children ages 8–19 months are recommended to get nirsevimab shortly before or as early as possible during their second RSV season:",
+     "location": "Recommendation for some young children"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Children with chronic lung disease of prematurity who required medical support (chronic corticosteroid therapy, diuretic therapy, or supplemental oxygen) any time during the 6-month period before the start of the second RSV season",
+     "location": "Recommendation for some young children"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Age 8 months through 19 months: 200 mg, administered as two 100-mg injections",
+     "location": "Dosage"
+    },
+    {
+     "ref": "AAP2026Policy",
+     "quote": "A review of evidence supports expanding the high-risk criteria for administration of RSV immunization in infants and children 8 through 19 months of age entering their second RSV season.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Second-season nirsevimab is recommended for children 8 through 19 months who have the following high-risk conditions or circumstances:",
+     "location": "p. 3, Recommendation for some young children (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Birth before 32 weeks, 0 days' gestation, regardless of need for ongoing medication",
+     "location": "p. 3 (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Palivizumab (Synagis®) has been discontinued. Nirsevimab replaces the former monthly palivizumab strategy for eligible children who need second-season protection.",
+     "location": "p. 3, Recommendation for some young children (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "Children with chronic lung disease of prematurity who required medical support (chronic corticosteroid therapy, diuretic therapy, or supplemental oxygen) any time during the 6-month period before the start of the second RSV season",
+     "location": "Recommendations for Use of Nirsevimab, Box"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "Monthly prophylaxis should be discontinued in any child who experiences a breakthrough RSV hospitalization.",
+   "verdict": "discordant",
+   "summary": "Current long-acting antibodies are given as a single dose per RSV season, unlike monthly palivizumab [ACIP2025Clesrovimab; Jones2023ACIP], and palivizumab is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab]; no retrieved source addresses breakthrough RSV hospitalization, and the AAP 2014 rationale was not retrieved.",
+   "note": "Current evidence suggests monthly RSV prophylaxis is no longer used: palivizumab is no longer routinely recommended and has not been available in the US since December 31, 2025 [ACIP2025Clesrovimab], and long-acting antibodies need only one dose per season [ACIP2025Clesrovimab; Jones2023ACIP].",
+   "evidence": [
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "Long-acting monoclonal antibodies for RSV require only 1 dose for protection during an RSV season. This differs from palivizumab, a monoclonal antibody that requires regular dosing throughout the season.",
+     "location": "Footnote *"
+    },
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "Only a single dose of nirsevimab is recommended for an RSV season.",
+     "location": "Clinical Guidance, Timing of Nirsevimab Administration"
+    },
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "Children with pulmonary abnormality or neuromuscular disease that impairs the ability to clear secretions from the upper airways may be considered for prophylaxis in the first year of life.",
+   "verdict": "discordant",
+   "summary": "Palivizumab is no longer routinely recommended and is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]; in the first season these children are covered by the universal recommendation [AAP2026Policy], and per the AAFP secondary summary AAP 2026 adds anatomic pulmonary abnormalities or neuromuscular disorders that impair airway clearance as a second-season group [AAFP2026RSV], a group not listed by CDC [CDC2025RSVInfants].",
+   "note": "Current evidence suggests palivizumab is no longer routinely recommended by AAP and has not been available in the US since December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]. In the first season these children fall under the recommendation for all infants under 8 months [AAP2026Policy]; per a secondary summary, AAP 2026 also lists them for second-season nirsevimab [AAFP2026RSV].",
+   "evidence": [
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Starting December 31, 2025, palivizumab will no longer be available.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "AAP2026Policy",
+     "quote": "The AAP recommends RSV immunization for all infants under 8 months of age born during or entering their first RSV season, unless the infant has documented protection from vaccination of their pregnant parent",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Second-season nirsevimab is recommended for children 8 through 19 months who have the following high-risk conditions or circumstances:",
+     "location": "p. 3, Recommendation for some young children (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Anatomic pulmonary abnormalities or neuromuscular disorders that impair airway clearance",
+     "location": "p. 3 (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "The following children ages 8–19 months are recommended to get nirsevimab shortly before or as early as possible during their second RSV season: Children with chronic lung disease of prematurity who required medical support (chronic corticosteroid therapy, diuretic therapy, or supplemental oxygen) any time during the 6-month period before the start of the second RSV season Children with severe immunocompromise Children with cystic fibrosis who have either 1) manifestations of severe lung disease (previous hospitalization for pulmonary exacerbation in the first year of life or abnormalities on chest imaging that persist when stable), or 2) weight-for-length <10th percentile American Indian or Alaska Native children",
+     "location": "Recommendation for some young children"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "Children younger than 24 months who will be profoundly immunocompromised during the RSV season may be considered for prophylaxis.",
+   "verdict": "discordant",
+   "summary": "Palivizumab is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]; severe immunocompromise is a second-season nirsevimab group for ages 8–19 months [CDC2025RSVInfants; AAFP2026RSV], and CDC does not recommend nirsevimab at 20 months or older [CDC2025RSVInfants], although the label indication extends to 24 months [BeyfortusLabel].",
+   "note": "Current evidence suggests palivizumab is no longer routinely recommended by AAP and has not been available in the US since December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]. Severe immunocompromise is a second-season nirsevimab group for children 8–19 months, and CDC does not recommend nirsevimab at 20 months or older [CDC2025RSVInfants].",
+   "evidence": [
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Starting December 31, 2025, palivizumab will no longer be available.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "The following children ages 8–19 months are recommended to get nirsevimab shortly before or as early as possible during their second RSV season:",
+     "location": "Recommendation for some young children"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Children with severe immunocompromise",
+     "location": "Recommendation for some young children"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "CDC does not currently recommend nirsevimab for anyone aged 20 months or older.",
+     "location": "Recommendation for some young children"
+    },
+    {
+     "ref": "BeyfortusLabel",
+     "quote": "Children up to 24 months of age who remain vulnerable to severe RSV disease through their second RSV season.",
+     "location": "1 Indications and Usage"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Second-season nirsevimab is recommended for children 8 through 19 months who have the following high-risk conditions or circumstances:",
+     "location": "p. 3, Recommendation for some young children (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Severe immunocompromise",
+     "location": "p. 3 (secondary summary of AAP 2026)"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "Insufficient data are available to recommend palivizumab prophylaxis for children with cystic fibrosis or Down syndrome.",
+   "verdict": "discordant",
+   "summary": "ACIP and CDC list children with cystic fibrosis with severe lung disease or weight-for-length <10th percentile for second-season nirsevimab [Jones2023ACIP; CDC2025RSVInfants], and per the AAFP secondary summary AAP 2026 adds Down syndrome or other chromosomal differences [AAFP2026RSV]; in the first season both groups fall under the universal recommendation [AAP2026Policy].",
+   "note": "Current evidence suggests children with cystic fibrosis and severe lung disease or weight-for-length <10th percentile are recommended second-season nirsevimab [CDC2025RSVInfants], and per a secondary summary AAP 2026 adds Down syndrome or other chromosomal differences [AAFP2026RSV]. In the first season, all infants under 8 months are recommended RSV immunization [AAP2026Policy].",
+   "evidence": [
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Children with cystic fibrosis who have either 1) manifestations of severe lung disease (previous hospitalization for pulmonary exacerbation in the first year of life or abnormalities on chest imaging that persist when stable), or 2) weight-for-length <10th percentile",
+     "location": "Recommendation for some young children"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Second-season nirsevimab is recommended for children 8 through 19 months who have the following high-risk conditions or circumstances:",
+     "location": "p. 3, Recommendation for some young children (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Down syndrome or other chromosomal differences that predispose to severe RSV disease",
+     "location": "p. 3 (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Cystic fibrosis with severe or rapidly progressing lung disease or weight-for-length <10th percentile",
+     "location": "p. 3 (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAP2026Policy",
+     "quote": "The AAP recommends RSV immunization for all infants under 8 months of age born during or entering their first RSV season, unless the infant has documented protection from vaccination of their pregnant parent",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "Children with cystic fibrosis who have either 1) manifestations of severe lung disease (previous hospitalization for pulmonary exacerbation in the first year of life or abnormalities on chest imaging that persist when stable), or 2) weight-for-length <10th percentile",
+     "location": "Recommendations for Use of Nirsevimab, Box"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "The burden of RSV disease and costs associated with transport from remote locations may result in a broader use of palivizumab for RSV prevention in Alaska Native populations and possibly in selected other American Indian populations.",
+   "verdict": "discordant",
+   "summary": "ACIP cites RSV hospitalization rates among some AI/AN children aged 12–23 months 4 to 10 times those of other children [Jones2023ACIP], and American Indian or Alaska Native children aged 8–19 months are a named second-season nirsevimab group [CDC2025RSVInfants; AAFP2026RSV]; palivizumab is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab].",
+   "note": "Current evidence suggests palivizumab is no longer routinely recommended by AAP and has not been available in the US since December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]. American Indian and Alaska Native children aged 8–19 months are recommended nirsevimab for their second RSV season [Jones2023ACIP; CDC2025RSVInfants].",
+   "evidence": [
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "A recent study found that incidence of RSV-associated hospitalization among some AI/AN children aged 12–23 months was four to 10 times that of similar-aged children across seven sites in the United States (28).",
+     "location": "Infants and children aged 8–19 months"
+    },
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "Given the available evidence, ACIP also recommends nirsevimab for AI/AN children entering their second RSV season.",
+     "location": "Infants and children aged 8–19 months"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "The following children ages 8–19 months are recommended to get nirsevimab shortly before or as early as possible during their second RSV season:",
+     "location": "Recommendation for some young children"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "American Indian or Alaska Native children",
+     "location": "Recommendation for some young children"
+    },
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Second-season nirsevimab is recommended for children 8 through 19 months who have the following high-risk conditions or circumstances:",
+     "location": "p. 3, Recommendation for some young children (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "American Indian or Alaska Native children",
+     "location": "p. 3 (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Starting December 31, 2025, palivizumab will no longer be available.",
+     "location": "Recommendations"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "Palivizumab prophylaxis is not recommended for prevention of health care-associated RSV disease.",
+   "verdict": "concordant",
+   "summary": "ACIP 2023 did not recommend nirsevimab for hospital-acquired RSV [Jones2023ACIP], but ACIP 2025 and CDC now allow providers to consider giving a long-acting antibody to eligible hospitalized infants to prevent health care-associated RSV [ACIP2025Clesrovimab; CDC2025RSVInfants]; palivizumab itself is unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab].",
+   "evidence": [
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "No evidence is available to support use of nirsevimab for prevention of hospital-acquired RSV infection, and nirsevimab is not recommended for this indication.",
+     "location": "Clinical Guidance, Timing of Nirsevimab Administration"
+    },
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "To prevent health care–associated RSV disease, providers may consider administering RSV antibody to eligible hospitalized infants during their hospitalization. This decision should be based on clinical judgment, considering the potential risks and benefits, as well as local RSV activity.",
+     "location": "Administration to hospitalized infants"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "For infants eligible for RSV antibody with prolonged hospitalizations shortly before or during the RSV season, providers may consider administering RSV antibody during the hospitalization to prevent healthcare-associated RSV disease.",
+     "location": "Recommendation for infants"
+    },
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "Administration: When an infant who met criteria is expected to be discharged from the NICU within the next 72 hrs.",
+   "verdict": "discordant",
+   "summary": "Read with the palivizumab criteria above, this timing applies to a product unavailable in the US after December 31, 2025 [ACIP2025Clesrovimab]; for long-acting antibodies, infants with prolonged birth hospitalizations are dosed shortly before or promptly after discharge [Jones2023ACIP; AAFP2026RSV], and no retrieved source gives a 72-hour window.",
+   "note": "Current evidence suggests palivizumab is no longer routinely recommended by AAP and has not been available in the US since December 31, 2025 [ACIP2025Clesrovimab; CDC2025RSVInfants]. For long-acting antibodies, infants with prolonged birth hospitalizations are dosed shortly before or promptly after discharge [Jones2023ACIP; AAFP2026RSV], with in-hospital dosing allowed by clinical judgment [CDC2025RSVInfants].",
+   "evidence": [
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    },
+    {
+     "ref": "Jones2023ACIP",
+     "quote": "Infants with prolonged birth hospitalizations related to prematurity or other causes should receive nirsevimab shortly before or promptly after hospital discharge.",
+     "location": "Clinical Guidance, Timing of Nirsevimab Administration"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "For eligible infants with prolonged birth hospitalization, RSV immunization should ideally be administered shortly before or promptly after discharge during RSV season.",
+     "location": "p. 3, Recommendation for infants (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "Starting December 31, 2025, palivizumab will no longer be available.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "For infants eligible for RSV antibody with prolonged hospitalizations shortly before or during the RSV season, providers may consider administering RSV antibody during the hospitalization to prevent healthcare-associated RSV disease.",
+     "location": "Recommendation for infants"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c5",
+   "topic": "Maternal RSV vaccination status",
+   "note": "Current evidence suggests an infant RSV antibody is recommended in the first season when the mother did not receive RSV vaccine in pregnancy, her status is unknown, or the infant was born within 14 days of maternal vaccination [CDC2025RSVInfants]; AAP 2026 makes the same exception for infants with documented protection from maternal vaccination [AAP2026Policy].",
+   "evidence": [
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "An infant RSV antibody is recommended for infants younger than 8 months of age who are born during or are entering their first RSV season (typically fall through spring) if: The mother did not receive RSV vaccine during pregnancy, or The mother's RSV vaccination status is unknown, or The infant was born within 14 days of maternal RSV vaccination.",
+     "location": "Recommendation for infants"
+    },
+    {
+     "ref": "AAP2026Policy",
+     "quote": "The AAP recommends RSV immunization for all infants under 8 months of age born during or entering their first RSV season, unless the infant has documented protection from vaccination of their pregnant parent",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c7",
+   "topic": "Universal first-season long-acting antibody, including clesrovimab",
+   "note": "Current evidence suggests all infants under 8 months entering their first RSV season are recommended a long-acting RSV antibody unless protected by maternal vaccination [AAP2026Policy], with nirsevimab or clesrovimab as the options and no preference between them [AAFP2026RSV].",
+   "evidence": [
+    {
+     "ref": "AAP2026Policy",
+     "quote": "The AAP recommends RSV immunization for all infants under 8 months of age born during or entering their first RSV season, unless the infant has documented protection from vaccination of their pregnant parent",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "Nirsevimab or clesrovimab is recommended for infants <8 months who are born during or entering their first RSV season when they are not adequately protected by maternal vaccination.",
+     "location": "p. 3, Recommendation for infants (secondary summary of AAP 2026)"
+    },
+    {
+     "ref": "AAFP2026RSV",
+     "quote": "The AAP does not prefer one first-season product over the other",
+     "location": "p. 3, Recommendation for infants (secondary summary of AAP 2026)"
+    }
+   ]
+  },
+  {
+   "id": "o3",
+   "related_claim": "c17",
+   "topic": "In-hospital RSV antibody to prevent health care-associated RSV",
+   "note": "Current evidence suggests palivizumab is no longer available in the US [ACIP2025Clesrovimab], and that since 2025 providers may consider a long-acting RSV antibody for eligible infants during a prolonged hospitalization to prevent health care-associated RSV, based on clinical judgment and local RSV activity [ACIP2025Clesrovimab; CDC2025RSVInfants].",
+   "evidence": [
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "To prevent health care–associated RSV disease, providers may consider administering RSV antibody to eligible hospitalized infants during their hospitalization. This decision should be based on clinical judgment, considering the potential risks and benefits, as well as local RSV activity.",
+     "location": "Administration to hospitalized infants"
+    },
+    {
+     "ref": "CDC2025RSVInfants",
+     "quote": "For infants eligible for RSV antibody with prolonged hospitalizations shortly before or during the RSV season, providers may consider administering RSV antibody during the hospitalization to prevent healthcare-associated RSV disease.",
+     "location": "Recommendation for infants"
+    },
+    {
+     "ref": "ACIP2025Clesrovimab",
+     "quote": "AAP no longer routinely recommends palivizumab, and palivizumab will no longer be available in the United States as of December 31, 2025.",
+     "location": "Footnote ***"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "AAP2023Palivizumab",
+   "role": "source",
+   "authors": "Caserta MT, O'Leary ST, Munoz FM, Ralston SL",
+   "title": "Palivizumab Prophylaxis in Infants and Young Children at Increased Risk of Hospitalization for Respiratory Syncytial Virus Infection",
+   "journal": "Pediatrics",
+   "year": "2023",
+   "volume": "152",
+   "issue": "1",
+   "pages": "e2023061803",
+   "doi": "10.1542/peds.2023-061803",
+   "pmid": "37357729",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37357729/",
+    "https://api.crossref.org/works/10.1542/peds.2023-061803"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "AAP2026Policy",
+   "role": "source",
+   "authors": "Committee on Infectious Diseases",
+   "title": "Recommendations for the Prevention of Respiratory Syncytial Virus Disease in Infants and Children: Policy Statement",
+   "journal": "Pediatrics",
+   "year": "2026",
+   "volume": "158",
+   "issue": "5",
+   "pages": "e2026079047",
+   "doi": "10.1542/peds.2026-079047",
+   "pmid": "42683691",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42683691/",
+    "https://api.crossref.org/works/10.1542/peds.2026-079047"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Jones2023ACIP",
+   "role": "source",
+   "authors": "Jones JM, Fleming-Dutra KE, Prill MM, et al.",
+   "title": "Use of Nirsevimab for the Prevention of Respiratory Syncytial Virus Disease Among Infants and Young Children: Recommendations of the Advisory Committee on Immunization Practices - United States, 2023",
+   "journal": "MMWR Morb Mortal Wkly Rep",
+   "year": "2023",
+   "volume": "72",
+   "issue": "34",
+   "pages": "920-925",
+   "doi": "10.15585/mmwr.mm7234a4",
+   "pmid": "37616235",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37616235/",
+    "https://api.crossref.org/works/10.15585/mmwr.mm7234a4"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "ACIP2025Clesrovimab",
+   "role": "source",
+   "authors": "Moulia DL, Link-Gelles R, Chu HY, et al.",
+   "title": "Use of Clesrovimab for Prevention of Severe Respiratory Syncytial Virus-Associated Lower Respiratory Tract Infections in Infants: Recommendations of the Advisory Committee on Immunization Practices - United States, 2025",
+   "journal": "MMWR Morb Mortal Wkly Rep",
+   "year": "2025",
+   "volume": "74",
+   "issue": "32",
+   "pages": "508-514",
+   "doi": "10.15585/mmwr.mm7432a3",
+   "pmid": "40880502",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40880502/",
+    "https://api.crossref.org/works/10.15585/mmwr.mm7432a3"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Hammitt2022",
+   "role": "source",
+   "authors": "Hammitt LL, Dagan R, Yuan Y, et al.",
+   "title": "Nirsevimab for Prevention of RSV in Healthy Late-Preterm and Term Infants",
+   "journal": "N Engl J Med",
+   "year": "2022",
+   "volume": "386",
+   "issue": "9",
+   "pages": "837-846",
+   "doi": "10.1056/NEJMoa2110275",
+   "pmid": "35235726",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35235726/",
+    "https://api.crossref.org/works/10.1056/NEJMoa2110275"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Drysdale2023",
+   "role": "source",
+   "authors": "Drysdale SB, Cathie K, Flamein F, et al.",
+   "title": "Nirsevimab for Prevention of Hospitalizations Due to RSV in Infants",
+   "journal": "N Engl J Med",
+   "year": "2023",
+   "volume": "389",
+   "issue": "26",
+   "pages": "2425-2435",
+   "doi": "10.1056/NEJMoa2309189",
+   "pmid": "38157500",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38157500/",
+    "https://api.crossref.org/works/10.1056/NEJMoa2309189"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Simoes2023",
+   "role": "source",
+   "authors": "Simões EAF, Madhi SA, Muller WJ, et al.",
+   "title": "Efficacy of nirsevimab against respiratory syncytial virus lower respiratory tract infections in preterm and term infants, and pharmacokinetic extrapolation to infants with congenital heart disease and chronic lung disease: a pooled analysis of randomised controlled trials",
+   "journal": "Lancet Child Adolesc Health",
+   "year": "2023",
+   "volume": "7",
+   "issue": "3",
+   "pages": "180-189",
+   "doi": "10.1016/S2352-4642(22)00321-2",
+   "pmid": "36634694",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36634694/",
+    "https://api.crossref.org/works/10.1016/S2352-4642(22)00321-2"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Zar2025Clesrovimab",
+   "role": "source",
+   "authors": "Zar HJ, Simões EAF, Madhi SA, et al.",
+   "title": "Clesrovimab for Prevention of RSV Disease in Healthy Infants",
+   "journal": "N Engl J Med",
+   "year": "2025",
+   "volume": "393",
+   "issue": "13",
+   "pages": "1292-1303",
+   "doi": "10.1056/NEJMoa2502984",
+   "pmid": "40961446",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40961446/",
+    "https://api.crossref.org/works/10.1056/NEJMoa2502984"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "Clesrovimab2026HighRisk",
+   "role": "source",
+   "authors": "Zar HJ, Bont LJ, Manzoni P, et al.",
+   "title": "Clesrovimab in Infants at Increased Risk For Severe Disease During 2 RSV Seasons: A Randomized Clinical Trial",
+   "journal": "JAMA Pediatr",
+   "year": "2026",
+   "volume": "180",
+   "issue": "9",
+   "pages": "951-960",
+   "doi": "10.1001/jamapediatrics.2026.2760",
+   "pmid": "42475081",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42475081/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2026.2760"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "CDC2025RSVInfants",
+   "role": "context",
+   "citation": "Centers for Disease Control and Prevention. RSV Immunization Guidance for Infants and Young Children. Updated August 18, 2025. Accessed November 18, 2026.",
+   "url": "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html",
+   "doi": null,
+   "verified_against": [
+    "https://www.cdc.gov/rsv/hcp/vaccine-clinical-guidance/infants-young-children.html"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "AAFP2026RSV",
+   "role": "context",
+   "citation": "American Academy of Family Physicians. Respiratory syncytial virus: 2026-27 recommendations (summarizes the 2026 AAP policy statement). 2026. Accessed November 18, 2026.",
+   "url": "https://www.aafp.org/assets/image/upload/v1791920857/pdf_2026_through_2027_rsv_guidance.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.aafp.org/assets/image/upload/v1791920857/pdf_2026_through_2027_rsv_guidance.pdf"
+   ],
+   "verified_date": "2026-11-18"
+  },
+  {
+   "key": "BeyfortusLabel",
+   "role": "context",
+   "citation": "Sanofi Vaccines US Inc. BEYFORTUS (nirsevimab-alip) injection, for intramuscular use. US Prescribing Information (DailyMed SPL, set ID 2f08fa60-f674-432d-801b-1f9514bd9b39, version 32, published August 21, 2026). Accessed November 18, 2026.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f08fa60-f674-432d-801b-1f9514bd9b39",
+   "doi": null,
+   "verified_against": [
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2f08fa60-f674-432d-801b-1f9514bd9b39"
+   ],
+   "verified_date": "2026-11-18"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-18",
+  "quotes_checked": 190,
+  "references_verified": 12,
+  "known_limitations": [
+   "The AAP 2014 palivizumab policy statement and technical report, the AAP 2023 reaffirmation and the AAP November 2026 RSV policy statement and technical report were available as abstracts only (publications.aap.org returned 403); the manual's \"direct copy/paste\" of the AAP 2014 criteria could therefore be judged only on whether the criteria are still current, not word for word.",
+   "The detailed AAP 2026 second-season high-risk list is cited from the AAFP 2026-27 summary, a secondary source."
+  ]
+ }
+}
