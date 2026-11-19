@@ -1,0 +1,1507 @@
+{
+ "chapter": "endocrine",
+ "section": "Ambiguous Genitalia",
+ "anchor": "endocrine.html#sec-ambiguous-genitalia",
+ "source": {
+  "file": "site/src/content/docs/endocrine.mdx",
+  "lines": "248-346",
+  "manual_commit": "f112cde"
+ },
+ "checked": "2026-11-19",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 29,
+  "operational": 6,
+  "definition": 0,
+  "context": 24
+ },
+ "scope": {
+  "population": "Newborn infants, term and preterm (the micropenis line gives separate full-term and preterm criteria), with atypical genitalia or suspected difference of sex development, from the first days of life through mini-puberty (up to 6-9 months), including neonates with congenital adrenal hyperplasia needing initial treatment.",
+  "topic": "Recognition of atypical genitalia that should trigger a DSD workup, the staged laboratory, genetic and imaging workup (first days of life and mini-puberty), and initial fluid, glucocorticoid, mineralocorticoid and salt treatment of neonatal CAH.",
+  "basis": "Heading \"Ambiguous Genitalia\" in the chapter \"Endocrinology\" and its subheadings \"Physical findings to trigger workup\" (Full-term / Preterm), \"Workup\" (\"First days of life\"; \"After 1 week of age and before 6-9 months of age (mini-puberty)\") and \"Congenital adrenal hyperplasia (CAH) treatment\".",
+  "set_aside": [
+   {
+    "ref": "Ronn2022",
+    "population": "Healthy community children and adolescents (the quoted reference interval is for females aged 6-<19 years)",
+    "reason": "Not an infant cohort; cited by the Researcher only because it reports AMH in ng/mL, so it cannot inform infant AMH ranges."
+   },
+   {
+    "ref": "Bornstein2016",
+    "population": "Patients with primary adrenal insufficiency (adults and children; abstract only)",
+    "reason": "The retrieved abstract gives a childhood maintenance hydrocortisone dose for primary adrenal insufficiency, not neonatal CAH or adrenal crisis dosing; its crisis dosing appears only within Mushtaq2023 Table 1, which is cited instead."
+   },
+   {
+    "ref": "Speiser2018",
+    "population": "Patients with CAH due to 21-hydroxylase deficiency (all ages)",
+    "reason": "Abstract only, with no recommendation content; its recommendations are used only as reported by Nokoff2025 and cited as Nokoff2025."
+   },
+   {
+    "ref": "McKenna2024",
+    "population": "Children and young people with adrenal insufficiency",
+    "reason": "Retrieved record has no abstract text; the BSPED guidance it summarises is cited from the full text of Mushtaq2023."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "#### Frankly atypical genital appearance",
+   "verdict": "concordant",
+   "summary": "Consensus and guidance state that any individual with suspected DSD needs a thorough diagnostic evaluation discussed in a multidisciplinary team [Cools2018] and assessment by an experienced clinician with discussion with the regional DSD service [Ahmed2021], and DSD most commonly presents in the newborn period with atypical genitalia [LucasHerald2022]; no source gives a numeric definition of frankly atypical genitalia.",
+   "evidence": [
+    {
+     "ref": "Cools2018",
+     "quote": "All individuals with a suspected DSD need a thorough diagnostic evaluation, including an extensive whole-body and genital physical exam, biochemical and genetic investigations and imaging studies, with results discussed in the multidisciplinary team10.",
+     "location": "Diagnostic evaluation"
+    },
+    {
+     "ref": "Ahmed2021",
+     "quote": "It is paramount that any child or adolescent with a suspected difference or disorder of sex development (DSD) is assessed by an experienced clinician with adequate knowledge about the range of conditions associated with DSD and is discussed with the regional DSD service.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "LucasHerald2022",
+     "quote": "Differences or disorders of sex development are a group of heterogeneous conditions, which most commonly present in the newborn period, with the appearance of atypical genitalia on newborn examination.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Grimstad2026",
+     "quote": "tasks for the neonatal team include monitoring for hypoglycemia, determining the sex-chromosome complement, testing for congenital adrenal hyperplasia (and if appropriate, initiating treatment), and starting the diagnostic evaluation",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "- micropenis: - Full-term: stretched penile length < 2.5cm",
+   "verdict": "concordant",
+   "summary": "A neonatal hypopituitarism review defines micropenis by a −2.5 SD cut-off and gives under 2.5 cm in term infants [Kurtoglu2019]; normative studies differ between populations (−2.5 SD values of 2.9 cm and 2.19 cm in two Turkish term cohorts) [Hatipoglu2013], and a systematic review found significant discrepancies between studies, with ethnic group and gestational age as the main variables, and suggests population-specific charts [LopezSoto2021].",
+   "evidence": [
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "Micropenis is defined according to a -2.5 standard deviation cut-off from the mean value. Values under 1.5 cm at gestational age 30 weeks, 2 cm at 34 weeks and under 2.5 cm in term infants are defined as micropenis (30).",
+     "location": "Clinical findings"
+    },
+    {
+     "ref": "Hatipoglu2013",
+     "quote": "In a recent study by Kutlu (19) investigating normal penis lengths in 514 Turkish newborns, measurements were taken within the first 24 hours after birth, and the results showed that the mean±SD value was 3.77±0.35 cm. The penile length corresponding to the -2.5 SD value was 2.9 cm. In a second study on 1217 Turkish healthy term newborns (20), the mean stretched penile length was reported as 3.16±0.39 cm, the value corresponding to -2.5 SD was 2.19, and the value corresponding to +2.5 SD was 4.14 cm.",
+     "location": "Diagnosis"
+    },
+    {
+     "ref": "LopezSoto2021",
+     "quote": "We identified 49 studies comprising 21,399 children. Significant discrepancies are observed between the different studies.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "LopezSoto2021",
+     "quote": "It seems advisable to suggest the creation of customized reference charts for each specific population instead of resorting to the classic cut-off points.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "- micropenis: - Preterm: normal stretched penile length (cm) = -2.27 + 0.16 x GA in weeks",
+   "verdict": "partly_concordant",
+   "summary": "A cohort of 188 preterm boys examined in the first week of life describes mean stretched penile length with 95% confidence intervals for 24-36 weeks and a linear relationship with gestational age, printed in the retrieved abstract as \"PL=2.27+0.16 GA\" (full text not available to confirm the sign of the constant) [Tuladhar1998]; micropenis is defined by a −2.5 SD cut-off, with values under 1.5 cm at 30 weeks and 2 cm at 34 weeks [Kurtoglu2019].",
+   "note": "Current evidence suggests that preterm penile length rises linearly with gestational age; the only retrieved source prints the regression as \"PL=2.27+0.16 GA\" in its abstract, and its full text was not available to confirm the constant [Tuladhar1998]. Such a regression gives the mean length [Tuladhar1998], whereas micropenis is defined by a −2.5 SD cut-off (under 1.5 cm at 30 weeks, 2 cm at 34 weeks) [Kurtoglu2019].",
+   "evidence": [
+    {
+     "ref": "Tuladhar1998",
+     "quote": "188 consecutive male infants, inborn and outborn, with gestational age <37 completed weeks were examined in the first week of life.",
+     "location": "Abstract, Subjects"
+    },
+    {
+     "ref": "Tuladhar1998",
+     "quote": "A mean penile length with associated 95% confidence intervals is described for infants between 24 and 36 weeks inclusive. The relationship between penile length (PL, cm) and gestational age (GA, weeks) was: PL=2.27+0.16 GA.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "Micropenis is defined according to a -2.5 standard deviation cut-off from the mean value. Values under 1.5 cm at gestational age 30 weeks, 2 cm at 34 weeks and under 2.5 cm in term infants are defined as micropenis (30).",
+     "location": "Clinical findings"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "- severe hypospadias (with or without cryptorchidism or micropenis)",
+   "verdict": "partly_concordant",
+   "summary": "A review of 46,XY DSD in the newborn notes that few signs, such as mild hypospadias or micropenis associated with undescended testes, may be the only manifestations and that the position of the urethral opening must be identified [Bertelloni2021], and DSD guidance for pediatricians covers newborns with hypospadias [vanderStraaten2025]; the retrieved texts give no hypospadias severity threshold for starting a DSD workup [Bertelloni2021; vanderStraaten2025].",
+   "note": "Current evidence suggests that mild hypospadias or micropenis together with undescended testes may be the only sign of 46,XY DSD in a newborn [Bertelloni2021]. The retrieved sources give no hypospadias severity threshold for starting a DSD evaluation [Bertelloni2021; vanderStraaten2025].",
+   "evidence": [
+    {
+     "ref": "Bertelloni2021",
+     "quote": "In some instances, few clinical signs, such as mono- or bilateral inguinal herniae or mild hypospadias or micropenis associated with undescended testes, may be the only manifestations (4–6) (Table 2).",
+     "location": "Clinical presentation"
+    },
+    {
+     "ref": "Bertelloni2021",
+     "quote": "Accurate phenotypic examination (appearance of the external genitalia, presence or absence of palpable gonads, measurement of the phallus or clitoral length, identification of the position of the urethral opening, presence or absence of a vagina or urogenital sinus) must be made (4, 6, 8, 15).",
+     "location": "Clinical presentation"
+    },
+    {
+     "ref": "vanderStraaten2025",
+     "quote": "This document provides a structured approach to conduct a comprehensive physical examination, evaluate the external genitalia, and initiate appropriate biochemical, hormonal and genetic investigations.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "- clitoromegaly: width > 6mm or length > 9mm",
+   "verdict": "partly_concordant",
+   "summary": "A clitoral width > 6 mm is probably based on the upper limits reported by Riley and Rosenbloom (1980) and Oberfield et al. (1989) in newborns, but 5.1% of apparently well Ghanaian term newborns, who remained healthy on follow-up, exceeded it [AsafoAgyei2017]; length limits differ by population (traditional < 1.0 cm [AsafoAgyei2017]; mean + 2 SD of 9.9 mm in Nigerian term newborns [Adekoya2019]; cut-offs of > 5 mm width and 7 mm length in Iranian term newborns, with gestational-age-specific values in preterm infants [Alaei2020]); no guideline-level threshold was retrieved.",
+   "note": "Current evidence suggests that the 6 mm width limit is probably based on earlier newborn studies (1980, 1989), and that 5.1% of apparently well term newborns in a Ghanaian cohort, who remained healthy on follow-up, exceeded it [AsafoAgyei2017]. Normative length limits vary by population, from < 1.0 cm traditionally [AsafoAgyei2017] to 9.9 mm in Nigerian [Adekoya2019] and 7 mm in Iranian term newborns, with gestational-age-specific values for preterm infants [Alaei2020].",
+   "evidence": [
+    {
+     "ref": "AsafoAgyei2017",
+     "quote": "This was a cross-sectional study of all apparently well full-term newborns of postnatal age < 48 h and birth weight between 2.5 and 4.0 kg delivered at Komfo Anokye Teaching Hospital between May and September, 2014.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "AsafoAgyei2017",
+     "quote": "A clitoral width > 6 mm has been said to suggest virilization [22], probably based on earlier studies by Riley and Rosenbloom (1980) [13] and Oberfield et al. (1989) [17]; who both reported an upper limit of 6 mm for clitoral width range in newborns. However, the range for clitoral width is not well established as fewer studies have reported clitoral width. In this study, as many as 31 / 612 newborns (5.1%) had a clitoral width greater than 6 mm. These patients were followed up and they remained healthy.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "AsafoAgyei2017",
+     "quote": "Traditionally, normal clitoral length is accepted as < 1.0 cm, although rare variations exist [16].",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Adekoya2019",
+     "quote": "Using the definition of mean + 2 SD, we define clitoromegaly as a clitoris greater than 9.9 mm in length.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Alaei2020",
+     "quote": "Mean + 2 SD values of CW and CL were 5.07 and 6.87 mm, respectively, in term newborn infants with GA of 38 weeks or greater. Authors defined CW and CL of >5 or 7 mm as cutoff values suggesting clitoromegaly in Iranian term newborns.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Alaei2020",
+     "quote": "On the other hand, apparently prominent clitoris in newborns, especially in premature infants, may lead to overdiagnosis.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Alaei2020",
+     "quote": "| 28–30 | Width | 30 | 3.28 | 3.87 | 4.46 | 5.05 |",
+     "location": "Table 1, Mean and SD of clitoral width and length by gestational age"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "- posterior labial fusion, with anogenital ratio > 0.5",
+   "verdict": "concordant",
+   "summary": "In 115 female infants of 25-42 weeks the anogenital ratio (AF/AC) was 0.37 ± 0.07, independent of body size and gestational age, and a ratio greater than 0.50 fell outside the 95% limits and indicated a need for further evaluation [Callegari1987]; the mean ratio was 0.48 in Nigerian term newborns [Adekoya2019], and standardisation of anogenital measurement is not yet established [Cools2018].",
+   "evidence": [
+    {
+     "ref": "Callegari1987",
+     "quote": "Mean (+/- SD) value in infants was 0.37 +/- 0.07, and in adults, 0.36 +/- 0.07. An anogenital ratio greater than 0.50 falls outside the 95% confidence limits, suggests labioscrotal fusion, and indicates a need for further evaluation. Because it is independent of body size and gestational age, the anogenital ratio should be useful in diagnosing androgen-induced labioscrotal fusion in both premature and full-term female infants.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Adekoya2019",
+     "quote": "A value greater than 0.5 suggests posterior labial fusion and virilization [16]. Consistent with this data, the ratio observed in this study was 0.48, slightly higher than the ratio observed in American (0.37 ± 0.07) [14] and Indian infants (0.34 ± 0.07) [19].",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Cools2018",
+     "quote": "The anogenital distance correlates with prenatal androgen exposure, but standardization of this measurement is yet to be established59.",
+     "location": "Genital assessment"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "- gonads palpable in the labioscrotal folds or the inguinal region",
+   "verdict": "concordant",
+   "summary": "An inguinal hernia containing a gonad in an apparent female newborn is listed among findings that must raise suspicion of DSD [Alaei2020], and newborns with 46,XY DSD may present as girls with inguinal herniae [Bertelloni2021]; by contrast, 46,XX CAH usually presents without palpable gonads [Kulle2017].",
+   "evidence": [
+    {
+     "ref": "Alaei2020",
+     "quote": "Clinical findings in an apparent female newborn infant that raise the possibility of disorder of sex development (DSD) include clitoral hypertrophy of any degree or clitoromegaly which defied clitoral length (CL) or clitoral width (CW) above mean + 2 SD, foreshortened vulva with single opening, and inguinal hernia containing a gonad. All of these findings in apparent female infant must raise suspicion to ambiguous genitalia.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Bertelloni2021",
+     "quote": "Newborns with 46,XY DSD may present with several phenotypes ranging from babies with atypical genitalia or girls with inguinal herniae to boys with micropenis and cryptorchidism.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Kulle2017",
+     "quote": "Due to overproduction of androgens, 46,XX individuals usually present with ambiguous genitalia without palpable gonads.",
+     "location": "CAH"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "- Serum electrolytes",
+   "verdict": "concordant",
+   "summary": "In 21-hydroxylase deficiency, salt loss usually causes hyperkalaemia and hyponatraemia at around 5-7 days of life, mandating urgent monitoring [Buonocore2020]; electrolytes are part of the diagnostic sample before hydrocortisone in a new presentation of adrenal insufficiency [Mushtaq2023], and a laboratory scheme in the first 24-48 h of life is described as appropriate to avoid a salt-losing crisis [Bertelloni2021].",
+   "evidence": [
+    {
+     "ref": "Buonocore2020",
+     "quote": "Progressive salt loss usually results in hyperkalemia and hyponatremia at around 5–7 days of life, mandating urgent monitoring and treatment once the diagnosis is made.",
+     "location": "CAH"
+    },
+    {
+     "ref": "Mushtaq2023",
+     "quote": "For a new presentation of AI or AC, diagnostic investigations should be taken prior to the administration of hydrocortisone where possible (urea and electrolytes, glucose, ACTH, cortisol, renin, aldosterone, 17OHP, urine steroid profile).",
+     "location": "Adrenal crisis"
+    },
+    {
+     "ref": "Bertelloni2021",
+     "quote": "Balsamo et al. (19) proposed an extensive diagnostic scheme of laboratory assessment in the first 24–48 h of life (Figure 2, left panel). Such a scheme is still appropriate to avoid a salt-losing crisis, caused by rare forms of adrenal insufficiency (Table 1).",
+     "location": "Diagnostic Procedures"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "- Serum glucose level",
+   "verdict": "concordant",
+   "summary": "Monitoring for hypoglycaemia is a task of the neonatal team for a newborn with suspected DSD [Grimstad2026], neonates with CAH are vulnerable to hypoglycaemia [Nokoff2025], and glucose is part of the pre-treatment sample in suspected adrenal insufficiency [Mushtaq2023].",
+   "evidence": [
+    {
+     "ref": "Grimstad2026",
+     "quote": "tasks for the neonatal team include monitoring for hypoglycemia, determining the sex-chromosome complement, testing for congenital adrenal hyperplasia (and if appropriate, initiating treatment), and starting the diagnostic evaluation",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Neonates are vulnerable to hypovolemia, hypoglycemia, hyponatremia, and hyperkalemia (15, 16). About 8% of infants and children with CAH have hypoglycemia in the first few years of life (15, 16).",
+     "location": "Clinical Manifestations"
+    },
+    {
+     "ref": "Mushtaq2023",
+     "quote": "For a new presentation of AI or AC, diagnostic investigations should be taken prior to the administration of hydrocortisone where possible (urea and electrolytes, glucose, ACTH, cortisol, renin, aldosterone, 17OHP, urine steroid profile).",
+     "location": "Adrenal crisis"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "- Random cortisol",
+   "verdict": "concordant",
+   "summary": "Cortisol is part of the diagnostic sample before hydrocortisone in suspected adrenal insufficiency [Mushtaq2023]; cortisol circadian rhythm does not mature in the first six postnatal months, multiple random cortisol measurements are not suitable for premature and ill infants, and cortisol may be useful in infants with hypoglycaemia [Kurtoglu2019], while immunoassays may cross-react with adrenal metabolites and LC-MS/MS is recommended (Endocrine Society guideline, Speiser2018, as reported by Nokoff2025) [Nokoff2025].",
+   "evidence": [
+    {
+     "ref": "Mushtaq2023",
+     "quote": "For a new presentation of AI or AC, diagnostic investigations should be taken prior to the administration of hydrocortisone where possible (urea and electrolytes, glucose, ACTH, cortisol, renin, aldosterone, 17OHP, urine steroid profile).",
+     "location": "Adrenal crisis"
+    },
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "Circadian rhythm in cortisol secretion does not mature in the first six postnatal months.",
+     "location": "Pituitary-adrenal axis"
+    },
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "Multiple random cortisol measurements are not suitable for premature and ill infants and cortisol measurement by induced hypoglycemia is not recommended. However, cortisol measurement may be useful in addition to insulin and GH measurement in infants with hypoglycemia at presentation.",
+     "location": "Pituitary-adrenal axis"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Commonly available assays for the measurements of critical hormone levels such as cortisol and testosterone may cross react with adrenal metabolites, leading to falsely increased levels in measured cortisol and testosterone in the immunoassays. To avoid this issue, measurement of hormones in the LC-MS/MS assays is recommended (1).",
+     "location": "Diagnosis"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "- 17-OHP: value affected by prematurity, maternal steroid intake",
+   "verdict": "concordant",
+   "summary": "17-OHP is the indicative diagnostic analyte for 21-hydroxylase deficiency [Kulle2017]; preterm, and particularly sick preterm, infants have higher 17-OHP with gestational-age-dependent norms [Nokoff2025], and in infants of 25-35 weeks only multiple antenatal steroid courses lowered filter-paper 17-OHP (by about 30%), with no significant difference after a single course [Gatelais2004].",
+   "evidence": [
+    {
+     "ref": "Kulle2017",
+     "quote": "In serum/plasma, 17-hydroxyprogesterone and 21-deoxycortisol with or without ACTH stimulation (adrenocorticotropic hormone) are the indicative diagnostic parameters for 21OHD.",
+     "location": "CAH"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Compared to term infants, preterm infants (and particularly sick preterm infants) have higher 17-OHP and other adrenal androgens and steroid precursors (10). Laboratory and newborn screening norms for adrenal steroidogenic precursors vary by gestational age.",
+     "location": "Fetal adrenal steroidogenesis"
+    },
+    {
+     "ref": "Gatelais2004",
+     "quote": "However, only infants who were treated with multiple antenatal courses of steroids had lower blood 17-OHP than those who were untreated (p <0.05 with the Mann-Whitney U test).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Gatelais2004",
+     "quote": "Multiple courses of steroids in preterm infants decrease 17-OHP values by approximately 30% in filter-paper blood, thus raising the risk of false-negative results in screening programs for CAH.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "- Renin",
+   "verdict": "concordant",
+   "summary": "Renin is part of the diagnostic sample before hydrocortisone in a new presentation of adrenal insufficiency [Mushtaq2023], and renin/PRA normative values are higher in infancy because of relative aldosterone resistance [Nokoff2025].",
+   "evidence": [
+    {
+     "ref": "Mushtaq2023",
+     "quote": "For a new presentation of AI or AC, diagnostic investigations should be taken prior to the administration of hydrocortisone where possible (urea and electrolytes, glucose, ACTH, cortisol, renin, aldosterone, 17OHP, urine steroid profile).",
+     "location": "Adrenal crisis"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Renin/PRA normative values are higher in infancy due to relative aldosterone resistance",
+     "location": "Table 2"
+    }
+   ]
+  },
+  {
+   "id": "c13",
+   "manual_text": "- Karyotyping",
+   "verdict": "concordant",
+   "summary": "Determining the sex-chromosome complement is a task of the neonatal team [Grimstad2026], and advanced genetic tests are proposed as the first-line test after karyotyping [Bertelloni2021]; the retrieved texts do not specify which rapid method is preferred.",
+   "evidence": [
+    {
+     "ref": "Grimstad2026",
+     "quote": "tasks for the neonatal team include monitoring for hypoglycemia, determining the sex-chromosome complement, testing for congenital adrenal hyperplasia (and if appropriate, initiating treatment), and starting the diagnostic evaluation",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Bertelloni2021",
+     "quote": "This approach suggests the use of advanced genetic technologies (i.e., next generation sequencing, whole exome sequencing, targeted CGH array) as the first-line test after karyotyping (24) which may result in a molecular diagnosis.",
+     "location": "Diagnostic Procedures"
+    }
+   ]
+  },
+  {
+   "id": "c14",
+   "manual_text": "- Ultrasound of the abdomen/pelvis",
+   "verdict": "concordant",
+   "summary": "A European paediatric radiology consensus places ultrasound at the centre of neonatal DSD imaging, with transabdominal and transperineal approaches covering the pelvis, genital folds, inguinal areas, adrenals and the rest of the abdomen [Avni2019].",
+   "evidence": [
+    {
+     "ref": "Avni2019",
+     "quote": "Ultrasound plays the central role in assessing the genital anatomy. The examination must be conducted in a detailed and systematic way. It must include transabdominal and transperineal approaches with adapted high-resolution transducers. The pelvic cavity, the genital folds, the inguinal areas and the adrenals must be evaluated as well as the rest of the abdominal cavity.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c15",
+   "manual_text": "- Growth hormone level (in the first 15 days of life)",
+   "verdict": "partly_concordant",
+   "summary": "A single random GH level below 7 µg/L confirmed severe neonatal GH deficiency during the first week of life (samples from days 3-5) [Binder2010], 7 µg/L was confirmed as the term cut-off with a preterm reference range of 7.6-47.1 µg/L [Binder2020], and random GH is reported as useful in the first 14 days [Kurtoglu2019]; this evidence concerns newborns with clinical suspicion of hypopituitarism rather than all newborns with atypical genitalia.",
+   "note": "Current evidence suggests that a random GH level is validated for severe GH deficiency in the first week of life, with a 7 µg/L cut-off [Binder2010; Binder2020], and is reported as useful up to the first 14 days [Kurtoglu2019]. The studies concern newborns with clinical evidence of hypopituitarism [Binder2010].",
+   "evidence": [
+    {
+     "ref": "Binder2010",
+     "quote": "In the presence of clinical evidence, the diagnosis of neonatal GHD can be confirmed during the first week of life by a single randomly taken GH level less than 7 microg/liter with 100% sensitivity and 98% specificity on the basis of our assay method.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Binder2010",
+     "quote": "Here we provide for the first time sound reference values and a diagnostic cutoff for the GH levels in newborns at the age between d 3 and 5.",
+     "location": "Abstract, Objective"
+    },
+    {
+     "ref": "Binder2010",
+     "quote": "We provide the first rational approach to the diagnosis of severe GHD in the newborn and evidence for gender dichotomy of the neonatal GH axis.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Binder2020",
+     "quote": "A GH concentration of 7 µg/L was confirmed as the cut-off for term newborns with the best accuracy (90.0% sensitivity and 98.7% specificity). The 95% reference range for healthy preterm newborns (n = 151) was 7.6-47.1 µg/L (median: 20.3 µg/L).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "It has also been reported that random GH measurement may be useful in the first 14 days in newborns (56).",
+     "location": "GH deficiency"
+    }
+   ]
+  },
+  {
+   "id": "c16",
+   "manual_text": "- Prolactin (can help diagnose growth hormone deficiency)",
+   "verdict": "partly_concordant",
+   "summary": "A neonatal hypopituitarism review describes low prolactin in specific gene mutations (POU1F1, LHX3, OTX2) and panhypopituitarism, with neonatal cut-offs and confounders such as dopamine [Kurtoglu2019]; the retrieved texts do not describe prolactin as a test for GH deficiency itself.",
+   "note": "Current evidence suggests that low prolactin marks panhypopituitarism and certain genetic forms of pituitary deficiency, with neonatal cut-offs of 31 ng/mL in the first 30 days and 24 ng/mL at 30-60 days, and that dopamine can lower it [Kurtoglu2019]. The retrieved source does not describe prolactin as a test for GH deficiency alone [Kurtoglu2019].",
+   "evidence": [
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "PRL deficiency: PRL concentration is low in cases with POU1F1, LHX3, OTX2 and IGFSF-1 gene mutations and in cases of panhypopituitarism. Values below 31 ng/mL in the first 30 postnatal days and 24 ng/mL between the 30th-60th days are accepted as hypoprolactinemia (60).",
+     "location": "PRL deficiency"
+    },
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "PRL levels may be low in infants given dopamine as an inotropic agent in the neonatal period (61).",
+     "location": "PRL deficiency"
+    }
+   ]
+  },
+  {
+   "id": "c17",
+   "manual_text": "- Free T4, free T4 by dialysis (can help diagnose hypopituitarism)",
+   "verdict": "concordant",
+   "summary": "In neonatal hypopituitarism, central hypothyroidism is diagnosed by a low free T4 (below 0.8 ng/dL) with normal or slightly elevated TSH, and other pituitary deficiencies coexist in up to 78% of cases [Kurtoglu2019]; no retrieved source addresses the equilibrium-dialysis free T4 method.",
+   "evidence": [
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "TSH deficiency: In cases of central hypothyroidism, low or normal TSH level despite a low FT4 level is striking. Central hypothyroidism is diagnosed if the free T4 level is below 0.8 ng/dL and TSH is normal or slightly elevated (38).",
+     "location": "TSH deficiency"
+    },
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "Early diagnosis is important in central hypothyroidism cases since other hormone deficiencies may be concurrent in as high as 78% of cases (1).",
+     "location": "TSH deficiency"
+    }
+   ]
+  },
+  {
+   "id": "c18",
+   "manual_text": "*Assess pituitary gonadotropin function* - Pediatric LH - FSH",
+   "verdict": "partly_concordant",
+   "summary": "LH and FSH are used to diagnose central hypogonadism from postnatal day 15 (to six months in boys, to two years in girls) [Kurtoglu2019], mini-puberty re-evaluation is placed at 15-90 days after birth [Bertelloni2021], and in infants aged 2-5 months the LH/FSH ratio separated boys from girls at a cut-off of 0.32 [Johannsen2018]; sex- and age-related reference values are mandatory [Johannsen2020], and no preterm-specific norms were retrieved.",
+   "note": "Current evidence suggests that gonadotropin testing in mini-puberty is interpreted from about postnatal day 15 [Kurtoglu2019; Bertelloni2021], with one review placing the window at 15-90 days [Bertelloni2021]. Sex-classifying LH/FSH data come from infants aged 2-5 months, where the LH/FSH ratio separated the sexes [Johannsen2018].",
+   "evidence": [
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "If LH is <0.8 IU/L and total testosterone is <30 ng/dL in male infants between postnatal day 15 and six months, central hypogonadism is diagnosed (43). In female infants, central hypogonadism is diagnosed if FSH is <1.0 IU/L between day 15 and two years (44,45,46,47).",
+     "location": "Gonadotropin deficiency"
+    },
+    {
+     "ref": "Bertelloni2021",
+     "quote": "During minipuberty (15–90 days after birth), hormonal status should be re-evaluated (8).",
+     "location": "Diagnostic Procedures"
+    },
+    {
+     "ref": "Johannsen2018",
+     "quote": "Healthy infants (1840) and patients with DSD (27), aged 2 to 5 months.",
+     "location": "Abstract, Patients or other participants"
+    },
+    {
+     "ref": "Johannsen2018",
+     "quote": "The LH/FSH ratio separated infant boys from girls with minimal overlap at a cutoff value of 0.32.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Johannsen2020",
+     "quote": "sex- and age-related reference values are mandatory in the evaluation of these hormones",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c19",
+   "manual_text": "*Assess gonadal function* - Estradiol - Testosterone - Dihydrotestosterone",
+   "verdict": "partly_concordant",
+   "summary": "Testosterone peaks at 4-10 weeks and, with LH, defines central hypogonadism in boys from day 15 to six months [Kurtoglu2019] and is among the best sex classifiers in mini-puberty [Johannsen2018]; the testosterone to DHT ratio for 5α-reductase deficiency is described before and after hCG stimulation [Kulle2017], immunoassays are unreliable in neonates [Kulle2017], and no retrieved text gives a specific diagnostic role for estradiol in this window.",
+   "note": "Current evidence suggests that testosterone in mini-puberty is interpreted from about postnatal day 15, peaking at 4-10 weeks [Kurtoglu2019]. Dihydrotestosterone is used as a testosterone/DHT ratio before and after hCG stimulation for 5α-reductase deficiency [Kulle2017]; no retrieved source gives estradiol a specific role in this window.",
+   "evidence": [
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "Secretion of postnatal FSH and LH occurs in normal male newborns and testosterone levels increase with a peak in the 4-10th weeks and start to decrease around the sixth month.",
+     "location": "Gonadotropin deficiency"
+    },
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "If LH is <0.8 IU/L and total testosterone is <30 ng/dL in male infants between postnatal day 15 and six months, central hypogonadism is diagnosed (43).",
+     "location": "Gonadotropin deficiency"
+    },
+    {
+     "ref": "Johannsen2018",
+     "quote": "The classifiers that best separated sex in mini-puberty were AMH, LH/FSH ratio, and T.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Kulle2017",
+     "quote": "Diagnosis can be established using the ratio of testosterone to dihydrotestosterone in serum/plasma before and after hCG (human chorionic gonadotropin) stimulation (48, 49).",
+     "location": "5α-reductase type 2 deficiency"
+    },
+    {
+     "ref": "Kulle2017",
+     "quote": "Therefore, tests evaluated in serum/plasma from healthy adults do not necessarily produce reliable values in neonates or pregnant women (22)",
+     "location": "Immunoassays"
+    }
+   ]
+  },
+  {
+   "id": "c20",
+   "manual_text": "- Anti-Müllerian hormone - reference range: boys > 30ng/mL; girls < 10ng/mL",
+   "verdict": "partly_concordant",
+   "summary": "AMH in infancy is markedly higher in boys than girls with minimal or no overlap [Johannsen2018], but reference intervals are age-, sex- and assay-specific and are reported in pmol/L (for example, female 97.5th percentile 4.08 pmol/L at 0-28 days and 38.58 pmol/L at 29-364 days; male 2.5th percentile 72.73 pmol/L at 0-2 days and 287.97 pmol/L at 29-364 days) [Jopling2018], and sex- and age-related reference values are mandatory [Johannsen2020]; no retrieved source reports infant values in ng/mL or a conversion, so the stated numbers cannot be checked.",
+   "note": "Current evidence suggests that infant AMH is strongly sexually dimorphic [Johannsen2018], but that reference intervals change with age across infancy and depend on the assay, and are reported in pmol/L [Jopling2018; Hagen2010]. A position paper states that sex- and age-related reference values are mandatory [Johannsen2020]; no retrieved infant data are in ng/mL.",
+   "evidence": [
+    {
+     "ref": "Johannsen2018",
+     "quote": "Inhibin B and AMH concentrations were markedly higher in boys compared with girls, with minimal or no overlap.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Jopling2018",
+     "quote": "| 0‐28 d | 24 | 0.002 (0‐0.0037) | 0.37 | 4.08 (0‐7.57) |",
+     "location": "Table 1, Female AMH (pmol/L)"
+    },
+    {
+     "ref": "Jopling2018",
+     "quote": "| 29‐364 d | 17 | 0.05 (0‐0.10) | 7.36 | 38.58 (19.97‐64.21) |",
+     "location": "Table 1, Female AMH (pmol/L)"
+    },
+    {
+     "ref": "Jopling2018",
+     "quote": "| 0‐2 d | 51 | 72.73 (39.9‐96.67) | 258.1 | 628.54 (485.27‐752.02) |",
+     "location": "Table 1, Male AMH (pmol/L)"
+    },
+    {
+     "ref": "Jopling2018",
+     "quote": "| 29‐364 d | 66 | 287.97 (245.28‐400.50) | 662.9 | 1242.42 (775.52‐1462.13) |",
+     "location": "Table 1, Male AMH (pmol/L)"
+    },
+    {
+     "ref": "Jopling2018",
+     "quote": "with the IOT kit consistently reporting statistically significant higher values than the DSL kit.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Johannsen2020",
+     "quote": "sex- and age-related reference values are mandatory in the evaluation of these hormones",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Hagen2010",
+     "quote": "AMH was undetectable in 54% (38 of 71) of cord blood samples (<2; <2-15 pmol/liter) (median; 2.5th to 97.5th percentile) and increased in all (37 of 37) infants from birth to 3 months (15; 4.5-29.5 pmol/liter).",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c21",
+   "manual_text": "- Higher AMH than female range (XX individual) indicates Sertoli cells present (ovotesticular DSD)",
+   "verdict": "partly_concordant",
+   "summary": "AMH is secreted by immature Sertoli cells and is a testis-specific marker in infants with ambiguous genitalia [Aksglaede2010], and values above the upper female limit are discriminatory for testicular tissue or an ovarian tumour [Lee1996]; the sources do not limit this finding to ovotesticular DSD.",
+   "note": "Current evidence suggests that AMH above the female range indicates testicular (Sertoli-cell) tissue [Aksglaede2010; Lee1996], and that an AMH-secreting ovarian tumour is the named alternative [Lee1996]. The retrieved sources do not tie the finding to ovotesticular DSD specifically [Lee1996].",
+   "evidence": [
+    {
+     "ref": "Aksglaede2010",
+     "quote": "Anti-Müllerian hormone (AMH), which is secreted by immature Sertoli cells, triggers the involution of the fetal Müllerian ducts. AMH is a testis-specific marker used for diagnosis in infants with ambiguous genitalia or bilateral cryptorchidism.",
+     "location": "Abstract, Context"
+    },
+    {
+     "ref": "Lee1996",
+     "quote": "MIS values that are above the upper limits for females are discriminatory for the presence of testicular tissue or ovarian tumor",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Lee1996",
+     "quote": "These data reveal an easily discernible sexually dimorphic pattern of expression and confirm that MIS can be used as a testis-specific marker during infancy and early childhood.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c22",
+   "manual_text": "- AMH below typical male range (XY individual) indicates defect in testicular function",
+   "verdict": "concordant",
+   "summary": "AMH values below the lower male limit are consistent with dysgenetic or absent testes or the presence of ovarian tissue [Lee1996], and AMH is a Sertoli-cell, testis-specific marker in infancy [Aksglaede2010]; low AMH also occurs in hypogonadotropic hypogonadism because of decreased FSH stimulation [Jopling2018].",
+   "evidence": [
+    {
+     "ref": "Lee1996",
+     "quote": "those below the lower limits for males are consistent with dysgenetic or absent testes or the presence of ovarian tissue.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Aksglaede2010",
+     "quote": "Anti-Müllerian hormone (AMH), which is secreted by immature Sertoli cells, triggers the involution of the fetal Müllerian ducts. AMH is a testis-specific marker used for diagnosis in infants with ambiguous genitalia or bilateral cryptorchidism.",
+     "location": "Abstract, Context"
+    },
+    {
+     "ref": "Jopling2018",
+     "quote": "In cases of hypogonadotropic hypogonadism, both prepubertal and pubertal males are likely to have low AMH levels due to decreased FSH stimulation, although AMH increases in response to FSH treatment.",
+     "location": "Introduction"
+    }
+   ]
+  },
+  {
+   "id": "c23",
+   "manual_text": "- Skeletal survey",
+   "verdict": "insufficient",
+   "summary": "Consensus advises a physical examination for anomalies of other organ systems including the skeleton and syndromic features [Cools2018], and bone age is assessed by knee radiograph in neonatal hypopituitarism [Kurtoglu2019], but no retrieved guideline or review recommends a skeletal survey in the neonatal DSD workup.",
+   "evidence": [
+    {
+     "ref": "Cools2018",
+     "quote": "A detailed physical examination should be aimed at excluding anomalies of other organ systems, such as heart, lungs, kidneys or the skeleton, and of syndromic features, such as short fourth metacarpal or metatarsal in individuals who have 45,X/46,XY DSD or large uplifted earlobes as seen in children who have Mowat-Wilson syndrome6,84.",
+     "location": "Somatic assessment"
+    },
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "Radiological examinations: In newborns, bone age is assessed with knee radiography.",
+     "location": "Radiological examinations"
+    }
+   ]
+  },
+  {
+   "id": "c24",
+   "manual_text": "- MRI of the Sella with and without contrast",
+   "verdict": "concordant",
+   "summary": "Brain and pituitary imaging is recommended in infants suspected of hypopituitarism, assessing pituitary height, posterior pituitary position, infundibulum and midline structures [Kurtoglu2019]; no retrieved source addresses contrast use, and the recommendation applies to suspected hypopituitarism rather than to all newborns with DSD.",
+   "evidence": [
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "Brain and hypophysis imaging should be done in infants suspected of having hypopituitarism.",
+     "location": "Radiological examinations"
+    },
+    {
+     "ref": "Kurtoglu2019",
+     "quote": "All newborns suspected of hypopituitarism must be assessed for optic nerve hypoplasia, midline defects or syndromes; even those in whom the initial endocrine evaluations are normal (17,18,19).",
+     "location": "Clinical findings"
+    }
+   ]
+  },
+  {
+   "id": "c25",
+   "manual_text": "- Fluid: - D5NS without K at 1-2x maintenance",
+   "verdict": "partly_concordant",
+   "summary": "In paediatric adrenal crisis (BSPED guidance for children and neonates), 0.9% sodium chloride/5% glucose is the usual starting maintenance fluid at 100 mL/kg/day for the first 10 kg, and intravenous glucocorticoids with 0.9% sodium chloride reduce potassium in hyperkalaemia [Mushtaq2023]; no retrieved source addresses rates above maintenance or states potassium-free fluid as a rule, and the guidance is not CAH- or neonate-specific for fluids.",
+   "note": "Current evidence suggests that 0.9% sodium chloride/5% glucose is the usual starting fluid in salt-wasting adrenal crisis, given at maintenance volumes (100 mL/kg/day for the first 10 kg) [Mushtaq2023]. The retrieved guidance gives no rate above maintenance [Mushtaq2023].",
+   "evidence": [
+    {
+     "ref": "Mushtaq2023",
+     "quote": "0.9% sodium chloride/5% glucose is usually an appropriate starting point: 100 mL/kg/day for first 10 kg, 50 mL/kg/day for second 10 kg, 20 mL/kg/day>20 kg",
+     "location": "Table 3, Maintenance fluids type and amount"
+    },
+    {
+     "ref": "Mushtaq2023",
+     "quote": "Sodium chloride 0.9%/5% glucose is usually a good starting point for initial fluid management if the clinical and biochemical pictures suggest that the low sodium has arisen primarily because of salt wasting.",
+     "location": "Hyponatraemia and fluids"
+    },
+    {
+     "ref": "Mushtaq2023",
+     "quote": "Children with primary AI can be hyperkalaemic at presentation or in an AC because of mineralocorticoid deficiency. Emergency management of AC with intravenous glucocorticoids and intravenous fluids (0.9% sodium chloride) will reduce potassium levels.",
+     "location": "Hyperkalaemia"
+    }
+   ]
+  },
+  {
+   "id": "c26",
+   "manual_text": "- Fluid: - consider 10mL/kg NS bolus if dehydrated",
+   "verdict": "concordant",
+   "summary": "BSPED adrenal-crisis guidance gives 10 mL/kg of 0.9% sodium chloride as a bolus, repeated if necessary, for shock or moderate to severe dehydration, with electrolytes checked at presentation [Mushtaq2023].",
+   "evidence": [
+    {
+     "ref": "Mushtaq2023",
+     "quote": "Give 10 mL/kg of 0.9% sodium chloride as a bolus and repeat if necessary (table 3).",
+     "location": "Fluids"
+    },
+    {
+     "ref": "Mushtaq2023",
+     "quote": "| Blood glucose <3 mmol/L | Shock or moderate to severe dehydration | Maintenance fluids type and amount |",
+     "location": "Table 3, column headings"
+    },
+    {
+     "ref": "Mushtaq2023",
+     "quote": "Give 10 mL/kg of 0.9% sodium chloride as a bolusRepeat if necessaryCheck electrolytes immediately at presentation to inform fluid usage",
+     "location": "Table 3, Shock or moderate to severe dehydration"
+    }
+   ]
+  },
+  {
+   "id": "c27",
+   "manual_text": "- Glucocorticoids (hydrocortisone): - Start at 50mg/m2/day IV divided q4-6 hrs",
+   "verdict": "partly_concordant",
+   "summary": "BSPED guidance doses IV hydrocortisone for neonatal adrenal crisis by weight (4 mg/kg bolus then 6-hourly, 2 mg/kg 6-hourly once stable, with 4-hourly dosing or an infusion as options), while other guidance it summarises gives 50–100 mg/m2 initially followed by 50–100 mg/m2 per day by infusion or 6-hourly doses [Mushtaq2023]; Endocrine Society CAH maintenance dosing is 10-15 mg/m2/day, with oral stress doses of 30-50 mg/m2/day (Speiser2018 as reported by Nokoff2025) [Nokoff2025].",
+   "note": "Current evidence suggests that IV hydrocortisone in neonatal adrenal crisis begins with a bolus (4 mg/kg for neonates in BSPED guidance) followed by 6-hourly doses or an infusion [Mushtaq2023]. Other, non-neonate-specific guidance that BSPED summarises gives 50–100 mg/m2 initially, then 50–100 mg/m2 per day [Mushtaq2023]; CAH maintenance doses are lower, at 10-15 mg/m2/day (Endocrine Society guideline, Speiser2018, as reported by Nokoff2025) [Nokoff2025].",
+   "evidence": [
+    {
+     "ref": "Mushtaq2023",
+     "quote": "Children (>28 days CGA) 2 mg/kg (max 100 mg) intravenous bolus initially then bolus dose 6 hourly Neonates (<28 days CGA ) 4 mg/kg intravenous bolus initially then bolus dose 6 hourly",
+     "location": "Table 3, Paediatric adrenal crisis"
+    },
+    {
+     "ref": "Mushtaq2023",
+     "quote": "Can consider giving 4 hourly hydrocortisone or an infusion (table 4) if needed.",
+     "location": "Table 3, Paediatric adrenal crisis"
+    },
+    {
+     "ref": "Mushtaq2023",
+     "quote": "1 mg/kg (max 50 mg) intravenously 6 hourly. Neonates: 2 mg/kg intravenously 6 hourly (can consider giving 4 hourly or an infusion (table 4) if needed)",
+     "location": "Table 3, Stable and improving"
+    },
+    {
+     "ref": "Mushtaq2023",
+     "quote": "50–100 mg/m2 intravenously or intramuscularly initiallyFollowed by 50–100 mg/m2 per day either as a continuous infusion or in four divided doses given every 6 hours intravenously (or intramuscularly)24–26",
+     "location": "Table 1, Adrenal crisis (other guidance)"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Hydrocortisone: 10-15 mg/m2/day (divided 3 times/day)",
+     "location": "Table 1, Medication"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Oral stress-dose hydrocortisone: 30-50 mg/m2/day (divided q6 hours)Parenteral stress-dose hydrocortisone: 25 mg for infants and preschool children, 50 mg for school-age children",
+     "location": "Table 1, Medication"
+    }
+   ]
+  },
+  {
+   "id": "c28",
+   "manual_text": "- Mineralocorticoids: - Start fludrocortisone at 0.1mg qDay",
+   "verdict": "concordant",
+   "summary": "Endocrine Society guidelines (Speiser2018 as reported by Nokoff2025) recommend fludrocortisone for all infants with classic CAH at 0.05 to 0.2 mg/day given once or twice daily, with higher needs in infancy and blood pressure and renin monitoring because of hypertension risk [Nokoff2025]; in an international registry the mean dose in the first 4.5 months was 114.3 ± 61.0 µg/day [Neumann2022].",
+   "evidence": [
+    {
+     "ref": "Nokoff2025",
+     "quote": "Therefore, the Endocrine Society guidelines recommend that all infants with classic CAH (salt-wasting and simple virilizing) receive fludrocortisone and adequate dietary sodium (Table 1).",
+     "location": "Mineralocorticoid deficiency"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Guidelines recommend fludrocortisone doses of 0.05 to 0.2 mg/day given 1 to 2 times per day, and for infants, sodium chloride 1 to 2 g/day (17-34 mEq/day) (1).",
+     "location": "Mineralocorticoid deficiency"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Neonates and young infants are relatively mineralocorticoid resistant and consume low-sodium diets (29). Therefore, they require higher doses of fludrocortisone in infancy and sodium chloride supplementation.",
+     "location": "Mineralocorticoid deficiency"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Therefore, careful monitoring of blood pressure and serum plasma renin activity can aid in the titration of sodium chloride and fludrocortisone dosing (Table 2).",
+     "location": "Mineralocorticoid deficiency"
+    },
+    {
+     "ref": "Neumann2022",
+     "quote": "In the whole cohort, FC dosage was highest in the first 4.5 months of age (114.3 ± 61.0 µg/day, n =228)",
+     "location": "Results"
+    }
+   ]
+  },
+  {
+   "id": "c29",
+   "manual_text": "- NaCl supplement: Start at 3-4 mEq/kg/day (4mEq/mL solution)",
+   "verdict": "partly_concordant",
+   "summary": "Endocrine Society guidelines (Speiser2018 as reported by Nokoff2025) recommend a fixed infant sodium chloride dose of 1 to 2 g/day, given in the review's text as 17-34 mEq/day and in its Table 1 as 17-24 mEq/d [Nokoff2025]; in an international registry of salt-wasting CAH (children 0-3 years, 92% starting salt in the first 6 weeks) the mean documented dose was 0.81-1.03 g/day (3.3–4.7 mmol/kg/day) [Neumann2022]; no source addresses the 4 mEq/mL product.",
+   "note": "Current evidence suggests that guidelines (Endocrine Society, Speiser2018, as reported by Nokoff2025) give infant sodium chloride as a fixed daily dose of 1 to 2 g/day, divided several times per day, rather than per kilogram [Nokoff2025]. A registry reported observed doses of 3.3–4.7 mmol/kg/day [Neumann2022]; the retrieved sources do not state how mmol of sodium chloride relate to mEq of sodium.",
+   "evidence": [
+    {
+     "ref": "Nokoff2025",
+     "quote": "Infants without CAH require about 1 mmol/kg/day of sodium chloride, which is the amount in breast milk (1). However, infants with classic CAH require additional sodium chloride supplementation (1).",
+     "location": "Mineralocorticoid deficiency"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Guidelines recommend fludrocortisone doses of 0.05 to 0.2 mg/day given 1 to 2 times per day, and for infants, sodium chloride 1 to 2 g/day (17-34 mEq/day) (1).",
+     "location": "Mineralocorticoid deficiency"
+    },
+    {
+     "ref": "Nokoff2025",
+     "quote": "Sodium chloride: 1-2 g/d (17-24 mEq/d) in infancy (divided several times per day)",
+     "location": "Table 1, Medication"
+    },
+    {
+     "ref": "Neumann2022",
+     "quote": "In 92% of ST children, salt supplementation started within the first 6 weeks of life, and in 15% of ST-children, salt supplementation remained after 2 years of age. The mean dose of salt documented in 151 children at different time points lay between 0.81 and 1.03 g/day (3.3–4.7 mmol/kg/day).",
+     "location": "Results"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c25",
+   "topic": "Hypoglycaemia bolus in adrenal crisis",
+   "note": "Current evidence suggests that BSPED adrenal-crisis fluid guidance pairs the sodium chloride bolus and maintenance fluid with treatment of blood glucose < 3 mmol/L by 2 mL/kg of 10% glucose as an intravenous bolus, rechecked after 15 minutes [Mushtaq2023].",
+   "evidence": [
+    {
+     "ref": "Mushtaq2023",
+     "quote": "2 mL/kg of 10% glucose as intravenous bolus Recheck blood glucose after 15 min and repeat bolus if necessary.",
+     "location": "Table 3, Blood glucose <3 mmol/L"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Speiser2018",
+   "role": "source",
+   "authors": "Speiser PW, Arlt W, Auchus RJ, et al.",
+   "title": "Congenital Adrenal Hyperplasia Due to Steroid 21-Hydroxylase Deficiency: An Endocrine Society Clinical Practice Guideline",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2018",
+   "volume": "103",
+   "issue": "11",
+   "pages": "4043-4088",
+   "doi": "10.1210/jc.2018-01865",
+   "pmid": "30272171",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30272171/",
+    "https://api.crossref.org/works/10.1210/jc.2018-01865"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Lee2016",
+   "role": "source",
+   "authors": "Lee PA, Nordenström A, Houk CP, et al.",
+   "title": "Global Disorders of Sex Development Update since 2006: Perceptions, Approach and Care",
+   "journal": "Horm Res Paediatr",
+   "year": "2016",
+   "volume": "85",
+   "issue": "3",
+   "pages": "158-180",
+   "doi": "10.1159/000442975",
+   "pmid": "26820577",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26820577/",
+    "https://api.crossref.org/works/10.1159/000442975"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Cools2018",
+   "role": "source",
+   "authors": "Cools M, Nordenström A, Robeva R, et al.",
+   "title": "Caring for individuals with a difference of sex development (DSD): a Consensus Statement",
+   "journal": "Nat Rev Endocrinol",
+   "year": "2018",
+   "volume": "14",
+   "issue": "7",
+   "pages": "415-429",
+   "doi": "10.1038/s41574-018-0010-8",
+   "pmid": "29769693",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29769693/",
+    "https://api.crossref.org/works/10.1038/s41574-018-0010-8"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Ahmed2021",
+   "role": "source",
+   "authors": "Ahmed SF, Achermann J, Alderson J, et al.",
+   "title": "Society for Endocrinology UK Guidance on the initial evaluation of a suspected difference or disorder of sex development (Revised 2021)",
+   "journal": "Clin Endocrinol (Oxf)",
+   "year": "2021",
+   "volume": "95",
+   "issue": "6",
+   "pages": "818-840",
+   "doi": "10.1111/cen.14528",
+   "pmid": "34031907",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34031907/",
+    "https://api.crossref.org/works/10.1111/cen.14528"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "LucasHerald2022",
+   "role": "source",
+   "authors": "Lucas-Herald AK, Rodie ME, Ahmed SF",
+   "title": "Update on the management of a newborn with a suspected difference of sex development",
+   "journal": "Arch Dis Child",
+   "year": "2022",
+   "volume": "107",
+   "issue": "10",
+   "pages": "866-871",
+   "doi": "10.1136/archdischild-2020-320872",
+   "pmid": "34772663",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34772663/",
+    "https://api.crossref.org/works/10.1136/archdischild-2020-320872"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Grimstad2026",
+   "role": "source",
+   "authors": "Grimstad F, Keays M, Schmedding A, Schmedding R, Chan YM",
+   "title": "The Newborn With a Suspected Difference of Sex Development",
+   "journal": "Neoreviews",
+   "year": "2026",
+   "volume": "27",
+   "issue": "4",
+   "pages": "e222-e234",
+   "doi": "10.1542/neo.27-4-003",
+   "pmid": "41916579",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41916579/",
+    "https://api.crossref.org/works/10.1542/neo.27-4-003"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "vanderStraaten2025",
+   "role": "source",
+   "authors": "van der Straaten S, Syryn H, Dessens A, Cools M, Tack L",
+   "title": "Role of the pediatrician in the initial management of a newborn with Differences of Sex Development or hypospadias",
+   "journal": "Eur J Pediatr",
+   "year": "2025",
+   "volume": "184",
+   "issue": "5",
+   "pages": "307",
+   "doi": "10.1007/s00431-025-06140-6",
+   "pmid": "40261419",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40261419/",
+    "https://api.crossref.org/works/10.1007/s00431-025-06140-6"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Kulle2017",
+   "role": "source",
+   "authors": "Kulle A, Krone N, Holterhus PM, et al.",
+   "title": "Steroid hormone analysis in diagnosis and treatment of DSD: position paper of EU COST Action BM 1303 'DSDnet'",
+   "journal": "Eur J Endocrinol",
+   "year": "2017",
+   "volume": "176",
+   "issue": "5",
+   "pages": "P1-P9",
+   "doi": "10.1530/EJE-16-0953",
+   "pmid": "28188242",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28188242/",
+    "https://api.crossref.org/works/10.1530/EJE-16-0953"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Johannsen2020",
+   "role": "source",
+   "authors": "Johannsen TH, Andersson AM, Ahmed SF, et al.",
+   "title": "Peptide hormone analysis in diagnosis and treatment of Differences of Sex Development: joint position paper of EU COST Action 'DSDnet' and European Reference Network on Rare Endocrine Conditions",
+   "journal": "Eur J Endocrinol",
+   "year": "2020",
+   "volume": "182",
+   "issue": "6",
+   "pages": "P1-P15",
+   "doi": "10.1530/EJE-19-0831",
+   "pmid": "32268295",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32268295/",
+    "https://api.crossref.org/works/10.1530/EJE-19-0831"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Avni2019",
+   "role": "source",
+   "authors": "Avni FE, Lerisson H, Lobo ML, et al.",
+   "title": "Plea for a standardized imaging approach to disorders of sex development in neonates: consensus proposal from European Society of Paediatric Radiology task force",
+   "journal": "Pediatr Radiol",
+   "year": "2019",
+   "volume": "49",
+   "issue": "9",
+   "pages": "1240-1247",
+   "doi": "10.1007/s00247-019-04414-4",
+   "pmid": "31123767",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31123767/",
+    "https://api.crossref.org/works/10.1007/s00247-019-04414-4"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Tuladhar1998",
+   "role": "source",
+   "authors": "Tuladhar R, Davis PG, Batch J, Doyle LW",
+   "title": "Establishment of a normal range of penile length in preterm infants",
+   "journal": "J Paediatr Child Health",
+   "year": "1998",
+   "volume": "34",
+   "issue": "5",
+   "pages": "471-473",
+   "doi": "10.1046/j.1440-1754.1998.00278.x",
+   "pmid": "9767514",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/9767514/",
+    "https://api.crossref.org/works/10.1046/j.1440-1754.1998.00278.x"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "LopezSoto2021",
+   "role": "source",
+   "authors": "López-Soto Á, Bueno-González M, Urbano-Reyes M, et al.",
+   "title": "Stretched penile length at birth: a systematic review",
+   "journal": "J Pediatr Endocrinol Metab",
+   "year": "2021",
+   "volume": "34",
+   "issue": "10",
+   "pages": "1211-1223",
+   "doi": "10.1515/jpem-2021-0189",
+   "pmid": "34323056",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34323056/",
+    "https://api.crossref.org/works/10.1515/jpem-2021-0189"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Oberfield1989",
+   "role": "source",
+   "authors": "Oberfield SE, Mondok A, Shahrivar F, Klein JF, Levine LS",
+   "title": "Clitoral size in full-term infants",
+   "journal": "Am J Perinatol",
+   "year": "1989",
+   "volume": "6",
+   "issue": "4",
+   "pages": "453-454",
+   "doi": "10.1055/s-2007-999638",
+   "pmid": "2789544",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/2789544/",
+    "https://api.crossref.org/works/10.1055/s-2007-999638"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Callegari1987",
+   "role": "source",
+   "authors": "Callegari C, Everett S, Ross M, Brasel JA",
+   "title": "Anogenital ratio: measure of fetal virilization in premature and full-term newborn infants",
+   "journal": "J Pediatr",
+   "year": "1987",
+   "volume": "111",
+   "issue": "2",
+   "pages": "240-243",
+   "doi": "10.1016/s0022-3476(87)80075-6",
+   "pmid": "3612396",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/3612396/",
+    "https://api.crossref.org/works/10.1016/s0022-3476(87)80075-6"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Johannsen2018",
+   "role": "source",
+   "authors": "Johannsen TH, Main KM, Ljubicic ML, et al.",
+   "title": "Sex Differences in Reproductive Hormones During Mini-Puberty in Infants With Normal and Disordered Sex Development",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2018",
+   "volume": "103",
+   "issue": "8",
+   "pages": "3028-3037",
+   "doi": "10.1210/jc.2018-00482",
+   "pmid": "29917083",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29917083/",
+    "https://api.crossref.org/works/10.1210/jc.2018-00482"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Ronn2022",
+   "role": "source",
+   "authors": "Ronn R, Bohn MK, Greenblatt EM, Hoffman B, Adeli K",
+   "title": "Anti-mullerian hormone (AMH) reference values in the CALIPER cohort of healthy community children and adolescents",
+   "journal": "Clin Biochem",
+   "year": "2022",
+   "volume": "108",
+   "issue": "",
+   "pages": "63-66",
+   "doi": "10.1016/j.clinbiochem.2022.06.005",
+   "pmid": "35760370",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35760370/",
+    "https://api.crossref.org/works/10.1016/j.clinbiochem.2022.06.005"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Kurtoglu2019",
+   "role": "source",
+   "authors": "Kurtoğlu S, Özdemir A, Hatipoğlu N",
+   "title": "Neonatal Hypopituitarism: Approaches to Diagnosis and Treatment",
+   "journal": "J Clin Res Pediatr Endocrinol",
+   "year": "2019",
+   "volume": "11",
+   "issue": "1",
+   "pages": "4-12",
+   "doi": "10.4274/jcrpe.galenos.2018.2018.0036",
+   "pmid": "29739730",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29739730/",
+    "https://api.crossref.org/works/10.4274/jcrpe.galenos.2018.2018.0036"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Binder2020",
+   "role": "source",
+   "authors": "Binder G, Weber K, Rieflin N, et al.",
+   "title": "Diagnosis of severe growth hormone deficiency in the newborn",
+   "journal": "Clin Endocrinol (Oxf)",
+   "year": "2020",
+   "volume": "93",
+   "issue": "3",
+   "pages": "305-311",
+   "doi": "10.1111/cen.14264",
+   "pmid": "32521075",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32521075/",
+    "https://api.crossref.org/works/10.1111/cen.14264"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "McKenna2024",
+   "role": "source",
+   "authors": "McKenna M, McBay-Doherty R, Heffernan E",
+   "title": "Emergency and perioperative management of adrenal insufficiency in children and young people: BSPED consensus guidelines",
+   "journal": "Arch Dis Child Educ Pract Ed",
+   "year": "2024",
+   "volume": "109",
+   "issue": "3",
+   "pages": "127-130",
+   "doi": "10.1136/archdischild-2023-325725",
+   "pmid": "38307712",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38307712/",
+    "https://api.crossref.org/works/10.1136/archdischild-2023-325725"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Neumann2022",
+   "role": "source",
+   "authors": "Neumann U, van der Linde A, Krone RE, et al.",
+   "title": "Treatment of congenital adrenal hyperplasia in children aged 0-3 years: a retrospective multicenter analysis of salt supplementation, glucocorticoid and mineralocorticoid medication, growth and blood pressure",
+   "journal": "Eur J Endocrinol",
+   "year": "2022",
+   "volume": "186",
+   "issue": "5",
+   "pages": "587-596",
+   "doi": "10.1530/EJE-21-1085",
+   "pmid": "35290211",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35290211/",
+    "https://api.crossref.org/works/10.1530/EJE-21-1085"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Nokoff2025",
+   "role": "source",
+   "authors": "Nokoff NJ, Buchanan C, Barker JM",
+   "title": "Clinical Manifestations and Treatment Challenges in Infants and Children With Classic Congenital Adrenal Hyperplasia Due to 21-Hydroxylase Deficiency",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2025",
+   "volume": "110",
+   "issue": "Supplement_1",
+   "pages": "S13-S24",
+   "doi": "10.1210/clinem/dgae563",
+   "pmid": "39836622",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39836622/",
+    "https://api.crossref.org/works/10.1210/clinem/dgae563"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Gatelais2004",
+   "role": "source",
+   "authors": "Gatelais F, Berthelot J, Beringue F, et al.",
+   "title": "Effect of single and multiple courses of prenatal corticosteroids on 17-hydroxyprogesterone levels: implication for neonatal screening of congenital adrenal hyperplasia",
+   "journal": "Pediatr Res",
+   "year": "2004",
+   "volume": "56",
+   "issue": "5",
+   "pages": "701-705",
+   "doi": "10.1203/01.PDR.0000142733.50918.6E",
+   "pmid": "15371568",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/15371568/",
+    "https://api.crossref.org/works/10.1203/01.PDR.0000142733.50918.6E"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Hatipoglu2013",
+   "role": "source",
+   "authors": "Hatipoğlu N, Kurtoğlu S",
+   "title": "Micropenis: etiology, diagnosis and treatment approaches",
+   "journal": "J Clin Res Pediatr Endocrinol",
+   "year": "2013",
+   "volume": "5",
+   "issue": "4",
+   "pages": "217-223",
+   "doi": "10.4274/Jcrpe.1135",
+   "pmid": "24379029",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24379029/",
+    "https://api.crossref.org/works/10.4274/Jcrpe.1135"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Aksglaede2010",
+   "role": "source",
+   "authors": "Aksglaede L, Sørensen K, Boas M, et al.",
+   "title": "Changes in anti-Müllerian hormone (AMH) throughout the life span: a population-based study of 1027 healthy males from birth (cord blood) to the age of 69 years",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2010",
+   "volume": "95",
+   "issue": "12",
+   "pages": "5357-5364",
+   "doi": "10.1210/jc.2010-1207",
+   "pmid": "20843948",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20843948/",
+    "https://api.crossref.org/works/10.1210/jc.2010-1207"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Hagen2010",
+   "role": "source",
+   "authors": "Hagen CP, Aksglaede L, Sørensen K, et al.",
+   "title": "Serum levels of anti-Müllerian hormone as a marker of ovarian function in 926 healthy females from birth to adulthood and in 172 Turner syndrome patients",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2010",
+   "volume": "95",
+   "issue": "11",
+   "pages": "5003-5010",
+   "doi": "10.1210/jc.2010-0930",
+   "pmid": "20719830",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20719830/",
+    "https://api.crossref.org/works/10.1210/jc.2010-0930"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Lee1996",
+   "role": "source",
+   "authors": "Lee MM, Donahoe PK, Hasegawa T, et al.",
+   "title": "Mullerian inhibiting substance in humans: normal levels from infancy to adulthood",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "1996",
+   "volume": "81",
+   "issue": "2",
+   "pages": "571-576",
+   "doi": "10.1210/jcem.81.2.8636269",
+   "pmid": "8636269",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/8636269/",
+    "https://api.crossref.org/works/10.1210/jcem.81.2.8636269"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Jopling2018",
+   "role": "source",
+   "authors": "Jopling H, Yates A, Burgoyne N, Hayden K, Chaloner C, Tetlow L",
+   "title": "Paediatric Anti-Müllerian Hormone measurement: Male and female reference intervals established using the automated Beckman Coulter Access AMH assay",
+   "journal": "Endocrinol Diabetes Metab",
+   "year": "2018",
+   "volume": "1",
+   "issue": "4",
+   "pages": "e00021",
+   "doi": "10.1002/edm2.21",
+   "pmid": "30815559",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30815559/",
+    "https://api.crossref.org/works/10.1002/edm2.21"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Indyk2017",
+   "role": "source",
+   "authors": "Indyk JA",
+   "title": "Disorders/differences of sex development (DSDs) for primary care: the approach to the infant with ambiguous genitalia",
+   "journal": "Transl Pediatr",
+   "year": "2017",
+   "volume": "6",
+   "issue": "4",
+   "pages": "323-334",
+   "doi": "10.21037/tp.2017.10.03",
+   "pmid": "29184813",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29184813/",
+    "https://api.crossref.org/works/10.21037/tp.2017.10.03"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Bertelloni2021",
+   "role": "source",
+   "authors": "Bertelloni S, Tyutyusheva N, Valiani M, et al.",
+   "title": "Disorders/Differences of Sex Development Presenting in the Newborn With 46,XY Karyotype",
+   "journal": "Front Pediatr",
+   "year": "2021",
+   "volume": "9",
+   "issue": "",
+   "pages": "627281",
+   "doi": "10.3389/fped.2021.627281",
+   "pmid": "33968844",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33968844/",
+    "https://api.crossref.org/works/10.3389/fped.2021.627281"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Buonocore2020",
+   "role": "source",
+   "authors": "Buonocore F, McGlacken-Byrne SM, Del Valle I, Achermann JC",
+   "title": "Current Insights Into Adrenal Insufficiency in the Newborn and Young Infant",
+   "journal": "Front Pediatr",
+   "year": "2020",
+   "volume": "8",
+   "issue": "",
+   "pages": "619041",
+   "doi": "10.3389/fped.2020.619041",
+   "pmid": "33381483",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33381483/",
+    "https://api.crossref.org/works/10.3389/fped.2020.619041"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Binder2010",
+   "role": "source",
+   "authors": "Binder G, Weidenkeller M, Blumenstock G, Langkamp M, Weber K, Franz AR",
+   "title": "Rational approach to the diagnosis of severe growth hormone deficiency in the newborn",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2010",
+   "volume": "95",
+   "issue": "5",
+   "pages": "2219-2226",
+   "doi": "10.1210/jc.2009-2692",
+   "pmid": "20332247",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20332247/",
+    "https://api.crossref.org/works/10.1210/jc.2009-2692"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Bornstein2016",
+   "role": "source",
+   "authors": "Bornstein SR, Allolio B, Arlt W, et al.",
+   "title": "Diagnosis and Treatment of Primary Adrenal Insufficiency: An Endocrine Society Clinical Practice Guideline",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2016",
+   "volume": "101",
+   "issue": "2",
+   "pages": "364-389",
+   "doi": "10.1210/jc.2015-1710",
+   "pmid": "26760044",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26760044/",
+    "https://api.crossref.org/works/10.1210/jc.2015-1710"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Mushtaq2023",
+   "role": "source",
+   "authors": "Mushtaq T, Ali SR, Boulos N, et al.",
+   "title": "Emergency and perioperative management of adrenal insufficiency in children and young people: British Society for Paediatric Endocrinology and Diabetes consensus guidance",
+   "journal": "Arch Dis Child",
+   "year": "2023",
+   "volume": "108",
+   "issue": "11",
+   "pages": "871-878",
+   "doi": "10.1136/archdischild-2022-325156",
+   "pmid": "37045585",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37045585/",
+    "https://api.crossref.org/works/10.1136/archdischild-2022-325156"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Davies2017",
+   "role": "source",
+   "authors": "Davies JH, Cheetham T",
+   "title": "Recognition and assessment of atypical and ambiguous genitalia in the newborn",
+   "journal": "Arch Dis Child",
+   "year": "2017",
+   "volume": "102",
+   "issue": "10",
+   "pages": "968-974",
+   "doi": "10.1136/archdischild-2016-311270",
+   "pmid": "28442467",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28442467/",
+    "https://api.crossref.org/works/10.1136/archdischild-2016-311270"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "AsafoAgyei2017",
+   "role": "source",
+   "authors": "Asafo-Agyei SB, Ameyaw E, Chanoine JP, Zacharin M, Nguah SB",
+   "title": "Clitoral size in term newborns in Kumasi, Ghana",
+   "journal": "Int J Pediatr Endocrinol",
+   "year": "2017",
+   "volume": "2017",
+   "issue": "",
+   "pages": "6",
+   "doi": "10.1186/s13633-017-0045-y",
+   "pmid": "28592974",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28592974/",
+    "https://api.crossref.org/works/10.1186/s13633-017-0045-y"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Adekoya2019",
+   "role": "source",
+   "authors": "Adekoya AO, Fetuga MB, Jarrett OO, Ogunlesi TA, Chanoine JP, Adekoya AO",
+   "title": "Clitoral sizes and anogenital distances in term newborns in Nigeria",
+   "journal": "Int J Pediatr Endocrinol",
+   "year": "2019",
+   "volume": "2019",
+   "issue": "",
+   "pages": "5",
+   "doi": "10.1186/s13633-019-0069-6",
+   "pmid": "31827538",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31827538/",
+    "https://api.crossref.org/works/10.1186/s13633-019-0069-6"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Alaei2020",
+   "role": "source",
+   "authors": "Alaei M, Rohani F, Norouzi E, et al.",
+   "title": "The Nomogram of Clitoral Length and Width in Iranian Term and Preterm Neonates",
+   "journal": "Front Endocrinol (Lausanne)",
+   "year": "2020",
+   "volume": "11",
+   "issue": "",
+   "pages": "297",
+   "doi": "10.3389/fendo.2020.00297",
+   "pmid": "32582020",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32582020/",
+    "https://api.crossref.org/works/10.3389/fendo.2020.00297"
+   ],
+   "verified_date": "2026-11-19"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-19",
+  "quotes_checked": 245,
+  "references_verified": 37,
+  "known_limitations": [
+   "The Endocrine Society CAH guideline (Speiser 2018) was abstract only (academic.oup.com 403); its dosing content is cited only as reported by Nokoff 2025.",
+   "The Society for Endocrinology UK DSD guidance (Ahmed 2021) was abstract only (Wiley 403), so its full hypospadias and referral criteria could not be read.",
+   "The Tuladhar 1998 abstract prints the preterm penile-length formula as PL=2.27+0.16 GA; the full text was not available to confirm the sign.",
+   "Infant AMH reference data retrieved are in pmol/L and assay-specific; no conversion to the manual's ng/mL was made."
+  ]
+ }
+}

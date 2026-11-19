@@ -1,0 +1,415 @@
+{
+ "chapter": "hemonc",
+ "section": "Alpha-fetoprotein (AFP) Reference Range",
+ "anchor": "hemonc.html#alpha-fetoprotein-afp-reference-range",
+ "source": {
+  "file": "site/src/content/docs/hemonc.mdx",
+  "lines": "86-139",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-19",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 2,
+  "operational": 0,
+  "definition": 2,
+  "context": 2
+ },
+ "scope": {
+  "population": "Term (GA ≥37 wk) and preterm (GA <37 wk) infants from birth to 720 days of age without additional risk factors for AFP elevation (per Population context: Blohm's reference cohort excluded infants with factors associated with AFP elevation); the preterm table covers all GA <37 wk, including ELBW/extremely preterm infants.",
+  "topic": "Age-specific serum AFP reference values (mean and 95.5% reference interval) for interpreting serum AFP in term and preterm infants.",
+  "basis": "Heading \"Alpha-fetoprotein (AFP) Reference Range\" (Hematology & Oncology chapter) and subheadings \"Term infants (GA ≥ 37wks) without additional risk factors for AFP elevation\" and \"Preterm infants (GA < 37wks) without additional risk factors for AFP elevation\".",
+  "set_aside": [
+   {
+    "ref": "Bevilacqua2014",
+    "population": "Healthy community children from birth to 18 years (CALIPER), not partitioned by gestational age; AFP partitions 0–1, 1–6, 6–12 months and 1–19 years",
+    "reason": "Does not report term and preterm infants separately and its infant partitions are too wide to compare with day-level rows (Ferraro2019 excluded it from its Table 3 for this reason)."
+   },
+   {
+    "ref": "Bader2004",
+    "population": "260 term and near-term newborns, GA ≥34 wk, BW ≥1700 g, cord blood and 60±24 h",
+    "reason": "Mixes 34–36-week preterm with term infants without reporting them separately; covers only the first 3 days, so it gives no separate preterm data and no postnatal decline."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "| Age (days) | AFP mean (ng/mL) | AFP 95.5% reference interval (ng/mL) |\n|------------|------------------|-------------------------------------|\n| 0 | 41,687 | 9,120-190,546 |\n| 1 | 36,391 | 7,943-165,959 |\n| 2 | 31,769 | 6,950-144,544 |\n| 3 | 27,733 | 6,026-125,893 |\n| 4 | 24,210 | 5,297-109,648 |\n| 5 | 21,135 | 4,624-96,605 |\n| 6 | 18,450 | 4,037-84,334 |\n| 7 | 16,107 | 3,524-73,621 |\n| 8-14 | 9,333 | 1,480-58,887 |\n| 15-21 | 3,631 | 575-22,910 |\n| 22-28 | 1,396 | 316-6,310 |\n| 29-45 | 417 | 30-5,754 |\n| 46-60 | 178 | 16-1,995 |\n| 61-90 | 80 | 6-1,045 |\n| 91-120 | 36 | 3-417 |\n| 121-150 | 20 | 2-216 |\n| 151-180 | 13 | 1.25-129 |\n| 181-720 | 8 | 0.8-87 |",
+   "verdict": "concordant",
+   "summary": "The cited source reports a mean of 41,687 ng/ml at birth in 256 term babies and a 95.5% interval up to 87 ng/ml with a mean of 8 ng/ml at 180–720 days [Blohm1998], and a review that retained Blohm among six usable studies reproduces its term intervals from birth to 2 months with 10–13 infants per partition, which match the table within 2%, with small differences in the day-0 and day-6 lower bounds and the day-4 upper bound [Ferraro2019]; the means from day 1 to day 180, the 61–180-day intervals and the 181–720-day lower bound could not be checked against any retrieved source, the review judges upper limits up to 4 months unreliable for ruling out malignancy [Ferraro2019], other authors call for updated reference ranges [GlowskaCiemny2023], and a study of 3,680 children (gestational age not reported) gives continuous percentiles whose values were not retrievable [Tran2026].",
+   "evidence": [
+    {
+     "ref": "Blohm1998",
+     "quote": "At birth mean serum AFP levels were 41,687 ng/ml in 256 term babies and 158,125 ng/ml in 90 premature babies born before the 37th gestational week, excluding samples from children with factors known to be associated with AFP elevation.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Blohm1998",
+     "quote": "Between day 180 and 720 of life, AFP levels up to 87 ng/ml were within the 95.5% interval (assumed logarithmic normal distribution) with a mean of 8 ng/ml without a further decline.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "Birth [21] 13 EIA Abbott 95.5% central range 9000–191,000",
+     "location": "Table 3, Term infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "6 days [21] 13 EIA Abbott 95.5% central range 4100–84,300",
+     "location": "Table 3, Term infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "7–14 days [21] 13 EIA Abbott 95.5% central range 1500–59,000",
+     "location": "Table 3, Term infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "22–28 days [21] 13 EIA Abbott 95.5% central range 316–6300",
+     "location": "Table 3, Term infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "1 month–6 weeks [21] 10 EIA Abbott 95.5% central range 30–5800",
+     "location": "Table 3, Term infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "6 weeks–2 months [21] 10 EIA Abbott 95.5% central range 16–2000",
+     "location": "Table 3, Term infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "we summarized in Table 3 data from the remaining articles [21, 22, 32, 35, 36, 38], which provide some evidence about RI for age partitions of clinical relevance in pediatric oncology.",
+     "location": "Summarizing evidence, p. 7"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "In general, there is an agreement about the low capability of AFP to rule out malignancy in preterm and term infants up to 4 months of age, as available upper reference limits (URL) look unreliable and unsuitable for clinical application [1, 11].",
+     "location": "Introduction, p. 1"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "The inability of defining robust RI in the first months of life made difficult, if not impossible, using upper reference limits for ruling out malignancies with a single AFP result.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "Overall, the wide variability of RI prevents the estimation of pooled URL partitioned for ages, which may enter in the laboratory report. Furthermore, no study is completely free of methodological limitations to provide stronger evidence than others are.",
+     "location": "Statistical drawbacks, p. 7"
+    },
+    {
+     "ref": "GlowskaCiemny2023",
+     "quote": "To address these issues, it is essential to establish updated reference ranges for AFP in this specific age group.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Tran2026",
+     "quote": "For ages 0-3 years, continuous age-specific reference intervals were modeled using GAMLSS (generalized additive model for location, scale, and shape), and age-specific percentile tables were generated from fitted curves.",
+     "location": "Abstract, Methods"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "| Age (days) | AFP mean (ng/mL) | AFP 95.5% reference interval (ng/mL) |\n|------------|------------------|-------------------------------------|\n| 0          | 158,125          | 31,261-799,834                      |\n| 1          | 140,605          | 27,797-711,214                      |\n| 2          | 125,026          | 24,717-632,412                      |\n| 3          | 111,173          | 21,979-562,341                      |\n| 4          | 98,855           | 19,543-500,035                      |\n| 5          | 87,902           | 17,378-444,631                      |\n| 6          | 77,625           | 15,346-392,645                      |\n| 7          | 69,183           | 12,589-349,945                      |\n| 8-14       | 43,401           | 6,039-311,889                       |\n| 15-21      | 19,230           | 2,667-151,356                       |\n| 22-28      | 12,246           | 1,164-118,850                       |\n| 29-45      | 5,129            | 389-79,433                          |\n| 46-60      | 2,443            | 91-39,084                           |\n| 61-90      | 1,047            | 19-21,878                           |\n| 91-120     | 398              | 9-18,620                            |\n| 121-150    | 193              | 4-8,318                             |\n| 151-180    | 108              | 3-4,365                             |\n| 181-270    | 47               | 8-2,630                             |\n| 271-360    | 18               | 4-832                               |\n| 361-720    | 4                | 0-372                               |",
+   "verdict": "partly_concordant",
+   "summary": "The cited source reports a mean of 158,125 ng/ml at birth in 90 babies born before 37 weeks [Blohm1998], and a critical review reproduces its preterm intervals from birth to 6 weeks with only 4–5 infants per partition, which match the table within about 3%, with small differences in both day-6 bounds [Ferraro2019]; the rows from 46 days on and the means after day 0 could not be checked against any retrieved source, the first postnatal decline of AFP is related to the degree of prematurity [Lahdenne1991] and GA is needed to adjust AFP up to about 1 year of age [Ferraro2019], and a regression in 23 ELBW infants of 24–32 weeks aged 30–730 days (log10 AFP = 11.063 − 3.752 log10 age in days) gives a 95% CI for ELBW infants up to 2 years after birth [Maruyama2017].",
+   "note": "Current evidence suggests that postnatal AFP decline in preterm infants depends on the degree of prematurity [Lahdenne1991], and that GA is needed to adjust AFP up to about 1 year of age [Ferraro2019]. A separate regression and 95% CI have been derived for ELBW infants of 24–32 weeks up to 2 years of age [Maruyama2017], and the pooled preterm intervals rest on 4–5 infants per age band [Ferraro2019].",
+   "evidence": [
+    {
+     "ref": "Blohm1998",
+     "quote": "At birth mean serum AFP levels were 41,687 ng/ml in 256 term babies and 158,125 ng/ml in 90 premature babies born before the 37th gestational week, excluding samples from children with factors known to be associated with AFP elevation.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "Birth [21] 4 EIA Abbott 95.5% central range 31,300–799,800",
+     "location": "Table 3, Preterm infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "6 days [21] 4 EIA Abbott 95.5% central range 15,400–392,700",
+     "location": "Table 3, Preterm infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "1 week [21] 4 EIA Abbott 95.5% central range 12,600–350,000",
+     "location": "Table 3, Preterm infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "1 month [21] 4 EIA Abbott 95.5% central range 1200–118,900",
+     "location": "Table 3, Preterm infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "1 month–6 weeks [21] 5 EIA Abbott 95.5% central range 389–79,400",
+     "location": "Table 3, Preterm infants, p. 8"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "Other authors accounted for ≤5 infants for each age interval [21, 27], while some studies did not report the sample size at all [42].",
+     "location": "Statistical drawbacks, p. 7"
+    },
+    {
+     "ref": "Ferraro2019",
+     "quote": "Prematurity is widely recognized as a cause for raised AFP concentrations in serum, due to the liver and gut growth [21], so that knowledge of GA is required for adjusting AFP concentrations in infants up to ~1 year of age.",
+     "location": "Effect of sex, gestational age and birth weight, p. 2"
+    },
+    {
+     "ref": "Lahdenne1991",
+     "quote": "The first declining phase continued for approximately 4 months in preterm and for 2 months in term infants, and was related to the degree of prematurity.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Maruyama2017",
+     "quote": "Overall, 95 serum AFP measurements were obtained from 23 infants 30-730 days of age, with gestational age 24-32 weeks, and birthweight 498-982 g.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Maruyama2017",
+     "quote": "log10 (AFP [ng/mL]) = 11.063 - 3.752 log10 (age [days]) (adjusted R2  = 0.923, n = 95).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Maruyama2017",
+     "quote": "the 95%CI of serum AFP concentration was determined for ELBWI up to 2 years after birth",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Blohm1998",
+   "role": "source",
+   "authors": "Blohm ME, Vesterling-Hörner D, Calaminus G, Göbel U",
+   "title": "Alpha 1-fetoprotein (AFP) reference values in infants up to 2 years of age",
+   "journal": "Pediatr Hematol Oncol",
+   "year": "1998",
+   "volume": "15",
+   "issue": "2",
+   "pages": "135-142",
+   "doi": "10.3109/08880019809167228",
+   "pmid": "9592840",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/9592840/",
+    "https://api.crossref.org/works/10.3109/08880019809167228"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Tran2026",
+   "role": "source",
+   "authors": "Tran DM, Phan PH, Cao TV, et al.",
+   "title": "Improving clinical interpretation of serum alpha-fetoprotein in children: using continuous and discrete reference intervals",
+   "journal": "Clin Chem Lab Med",
+   "year": "2026",
+   "volume": "64",
+   "issue": "8",
+   "pages": "1838-1848",
+   "doi": "10.1515/cclm-2026-0262",
+   "pmid": "41996693",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41996693/",
+    "https://api.crossref.org/works/10.1515/cclm-2026-0262"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Ferraro2019",
+   "role": "source",
+   "authors": "Ferraro S, Panzeri A, Braga F, Panteghini M",
+   "title": "Serum α-fetoprotein in pediatric oncology: not a children's tale",
+   "journal": "Clin Chem Lab Med",
+   "year": "2019",
+   "volume": "57",
+   "issue": "6",
+   "pages": "783-797",
+   "doi": "10.1515/cclm-2018-0803",
+   "pmid": "30367785",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30367785/",
+    "https://api.crossref.org/works/10.1515/cclm-2018-0803"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Maruyama2017",
+   "role": "source",
+   "authors": "Maruyama K",
+   "title": "Serum α-fetoprotein concentration in extremely low-birthweight infants",
+   "journal": "Pediatr Int",
+   "year": "2017",
+   "volume": "59",
+   "issue": "2",
+   "pages": "159-162",
+   "doi": "10.1111/ped.13090",
+   "pmid": "27400853",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27400853/",
+    "https://api.crossref.org/works/10.1111/ped.13090"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Bader2004",
+   "role": "source",
+   "authors": "Bader D, Riskin A, Vafsi O, et al.",
+   "title": "Alpha-fetoprotein in the early neonatal period--a large study and review of the literature",
+   "journal": "Clin Chim Acta",
+   "year": "2004",
+   "volume": "349",
+   "issue": "1-2",
+   "pages": "15-23",
+   "doi": "10.1016/j.cccn.2004.06.020",
+   "pmid": "15469851",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/15469851/",
+    "https://api.crossref.org/works/10.1016/j.cccn.2004.06.020"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Bevilacqua2014",
+   "role": "source",
+   "authors": "Bevilacqua V, Chan MK, Chen Y, Armbruster D, Schodin B, Adeli K",
+   "title": "Pediatric population reference value distributions for cancer biomarkers and covariate-stratified reference intervals in the CALIPER cohort",
+   "journal": "Clin Chem",
+   "year": "2014",
+   "volume": "60",
+   "issue": "12",
+   "pages": "1532-1542",
+   "doi": "10.1373/clinchem.2014.229799",
+   "pmid": "25261558",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25261558/",
+    "https://api.crossref.org/works/10.1373/clinchem.2014.229799"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Lahdenne1991",
+   "role": "source",
+   "authors": "Lahdenne P, Kuusela P, Siimes MA, Rönnholm KA, Salmenperä L, Heikinheimo M",
+   "title": "Biphasic reduction and concanavalin A binding properties of serum alpha-fetoprotein in preterm and term infants",
+   "journal": "J Pediatr",
+   "year": "1991",
+   "volume": "118",
+   "issue": "2",
+   "pages": "272-276",
+   "doi": "10.1016/s0022-3476(05)80501-3",
+   "pmid": "1704432",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/1704432/",
+    "https://api.crossref.org/works/10.1016/s0022-3476(05)80501-3"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Lee1989",
+   "role": "source",
+   "authors": "Lee PI, Chang MH, Chen DS, Lee CY",
+   "title": "Serum alpha-fetoprotein levels in normal infants: a reappraisal of regression analysis and sex difference",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "1989",
+   "volume": "8",
+   "issue": "1",
+   "pages": "19-25",
+   "doi": "10.1097/00005176-198901000-00005",
+   "pmid": "2471821",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/2471821/",
+    "https://api.crossref.org/works/10.1097/00005176-198901000-00005"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Murray2011",
+   "role": "source",
+   "authors": "Murray MJ, Nicholson JC",
+   "title": "α-Fetoprotein",
+   "journal": "Arch Dis Child Educ Pract Ed",
+   "year": "2011",
+   "volume": "96",
+   "issue": "4",
+   "pages": "141-147",
+   "doi": "10.1136/adc.2011.213181",
+   "pmid": "21613305",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21613305/",
+    "https://api.crossref.org/works/10.1136/adc.2011.213181"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Tan1987",
+   "role": "source",
+   "authors": "Tan KL, Loganath A, Mylvaganam A, Karim SM, Kottegoda SR, Ratnam SS",
+   "title": "alpha-Fetoprotein levels in fullterm and very low birthweight infants",
+   "journal": "Aust Paediatr J",
+   "year": "1987",
+   "volume": "23",
+   "issue": "5",
+   "pages": "285-287",
+   "doi": "10.1111/j.1440-1754.1987.tb00273.x",
+   "pmid": "2449887",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/2449887/",
+    "https://api.crossref.org/works/10.1111/j.1440-1754.1987.tb00273.x"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "GlowskaCiemny2023",
+   "role": "source",
+   "authors": "Głowska-Ciemny J, Szymanski M, Kuszerska A, Rzepka R, von Kaisenberg CS, Kocyłowski R",
+   "title": "Role of Alpha-Fetoprotein (AFP) in Diagnosing Childhood Cancers and Genetic-Related Chronic Diseases",
+   "journal": "Cancers (Basel)",
+   "year": "2023",
+   "volume": "15",
+   "issue": "17",
+   "pages": "4302",
+   "doi": "10.3390/cancers15174302",
+   "pmid": "37686577",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37686577/",
+    "https://api.crossref.org/works/10.3390/cancers15174302"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Blair1987",
+   "role": "source",
+   "authors": "Blair JI, Carachi R, Gupta R, Sim FG, McAllister EJ, Weston R",
+   "title": "Plasma alpha fetoprotein reference ranges in infancy: effect of prematurity",
+   "journal": "Arch Dis Child",
+   "year": "1987",
+   "volume": "62",
+   "issue": "4",
+   "pages": "362-369",
+   "doi": "10.1136/adc.62.4.362",
+   "pmid": "2439023",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/2439023/",
+    "https://api.crossref.org/works/10.1136/adc.62.4.362"
+   ],
+   "verified_date": "2026-11-19"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-19",
+  "quotes_checked": 132,
+  "references_verified": 12,
+  "known_limitations": [
+   "Blohm 1998, the source of both tables, is not open access (abstract only), so most row values were checked only against the rounded reproduction in Ferraro 2019 Table 3 (term rows to 46-60 days, preterm rows to 29-45 days); later rows and most means could not be checked.",
+   "Ferraro 2019 was read from the 2018 advance-online PDF (pages 1-15); its page locations follow that pagination.",
+   "Tran 2026 (continuous infant AFP percentiles) and Blair 1987 were abstract only (publisher bot check / 403)."
+  ]
+ }
+}

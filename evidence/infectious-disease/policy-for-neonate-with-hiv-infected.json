@@ -1,0 +1,508 @@
+{
+ "chapter": "infectious-disease",
+ "section": "Policy for neonate with HIV-infected mother",
+ "anchor": "infectious-disease.html#sec-hiv-management",
+ "source": {
+  "file": "site/src/content/docs/infectious-disease.mdx",
+  "lines": "229-253",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-19",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 8,
+  "operational": 2,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Neonates of any gestational age born to a mother (pregnant person) with HIV, from birth through the birth hospitalization at KP Riverside / Moreno Valley NICUs; the infant-feeding counseling line (c4) addresses the pregnant person with HIV before delivery. No gestational-age or weight limit is stated; US risk categories in the retrieved evidence are stated for term infants.",
+  "topic": "Handling of the HIV-exposed neonate at delivery (precautions, bathing, injection timing), prenatal infant-feeding counseling and breastfeeding support, and newborn HIV virologic testing and antiretroviral prophylaxis by maternal viral load.",
+  "basis": "Heading \"Policy for neonate with HIV-infected mother\" (line 229) and subheadings \"Neonate handling\", \"Breastfeeding\", \"Neonate HIV screening and prophylaxis\" (lines 233, 239, 249).",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Universal precautions including eye covers/face shields",
+   "verdict": "concordant",
+   "summary": "The CDC/HICPAC isolation guideline lists HIV under Standard Precautions (which incorporate Universal Precautions) and calls for eye protection or a face shield during care likely to generate splashes of blood or body fluids [Siegel2007]; no retrieved HIV-newborn guideline addresses staff protective equipment at delivery.",
+   "evidence": [
+    {
+     "ref": "Siegel2007",
+     "quote": "Standard Precautions combine the major features of Universal Precautions779, 895 and Body Substance Isolation639 and are based on the principle that all blood, body fluids, secretions, excretions except sweat, nonintact skin, and mucous membranes may contain transmissible infectious agents.",
+     "location": "Part III, Standard Precautions, para 1"
+    },
+    {
+     "ref": "Siegel2007",
+     "quote": "These include hand hygiene; use of gloves, gown, mask, eye protection, or face shield, depending on the anticipated exposure; and safe injection practices.",
+     "location": "Part III, Standard Precautions, para 1"
+    },
+    {
+     "ref": "Siegel2007",
+     "quote": "During procedures and patient care activities likely to generate splashes or sprays of blood, body fluids, secretions, especially suctioning, endotracheal intubation",
+     "location": "Table 4, Mask, eye protection (goggles), face shield row"
+    },
+    {
+     "ref": "Siegel2007",
+     "quote": "Human immunodeficiency virus (HIV)SPostexposure chemoprophylaxis for some blood exposures.",
+     "location": "Appendix A, HIV row (precaution type S = Standard)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Do NOT handle unwashed neonate \\*Wash neonate immediately after initial stabilization",
+   "verdict": "partly_concordant",
+   "summary": "A 2026 regional UK guideline advises cleaning the face and eyes at delivery and bathing as soon as practical while avoiding hypothermia [SPN2026], a 2021 US review advises bathing at birth [Vijayan2021], and US perinatal HIV hotline clinicians state there is no clear evidence that early bathing is indicated and cite the benefits of delayed bathing [Pecci2022]; no retrieved source restricts handling before the bath, no trial or cohort data were found, and the current HHS guideline could not be retrieved.",
+   "note": "Current evidence suggests cleaning the face and eyes at delivery and bathing as soon as practical while avoiding hypothermia [SPN2026]. US perinatal HIV hotline clinicians state there is no clear evidence that early bathing is indicated, citing the benefits of delayed bathing for preventing hypothermia and hypoglycemia [Pecci2022].",
+   "evidence": [
+    {
+     "ref": "SPN2026",
+     "quote": "The baby’s face and eyes should be cleaned at delivery and the baby bathed as soon as is practical while taking care to avoid hypothermia",
+     "location": "Section 3, Management at Birth, p. 6"
+    },
+    {
+     "ref": "Vijayan2021",
+     "quote": "The newborn infant should be bathed and cleansed of maternal secretions at the time of birth.",
+     "location": "Care of the HIV-Exposed Infant After Delivery"
+    },
+    {
+     "ref": "Pecci2022",
+     "quote": "There is no clear evidence that early bathing is indicated in infants exposed to HIV; therefore, caution should be used before changing routine bathing practices because of the known benefits of delayed bathing in the prevention of newborn hypothermia and hypoglycemia.",
+     "location": "Letter, para 3"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Hold all injections until infant is bathed",
+   "verdict": "insufficient",
+   "summary": "No retrieved guideline or study addresses the timing of intramuscular injections relative to bathing in HIV-exposed newborns; UK guidance states only that immunisations follow the national schedule [Byrne2025], and US hotline clinicians state there is no clear evidence that early bathing is indicated [Pecci2022].",
+   "evidence": [
+    {
+     "ref": "Byrne2025",
+     "quote": "We recommend that immunisations should be given as per the national schedule outlined in the Green Book [62] (Grade 1C).",
+     "location": "Summary of recommendations, from Section 11.2 Immunisation, p. 30"
+    },
+    {
+     "ref": "Pecci2022",
+     "quote": "There is no clear evidence that early bathing is indicated in infants exposed to HIV",
+     "location": "Letter, para 3"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "All pregnant persons with HIV will be referred to Pediatric Infectious Disease for counseling about breast/chestfeeding option, ideally prior to the third trimester.",
+   "verdict": "concordant",
+   "summary": "UK guidance recommends a proactive infant-feeding discussion by the HIV multidisciplinary team by the end of the second trimester at the latest [Byrne2025], US reviews describe counseling beginning before pregnancy with a feeding plan in place by the third trimester [Short2025, Unwala2026], and a US multidisciplinary model includes Pediatrics or Pediatric Infectious Diseases in an early third-trimester (28–30 weeks) consultation [Powell2023]; the evidence describes a multidisciplinary team rather than a single referral service.",
+   "evidence": [
+    {
+     "ref": "Byrne2025",
+     "quote": "Where possible, we recommend that infant feeding should be discussed proactively by the HIV MDT by the end of the second trimester at the latest, and revisited in the third trimester, with the decision documented in the antenatal notes and birth plan (Grade 1D).",
+     "location": "Summary of recommendations, from Section 12.1 Infant feeding decision-making, p. 32"
+    },
+    {
+     "ref": "Short2025",
+     "quote": "Counseling should begin prior to pregnancy, and be reviewed throughout pregnancy, again at delivery, and throughout the periods when breast/chestfeeding occurs.",
+     "location": "Abstract, Recent Findings"
+    },
+    {
+     "ref": "Short2025",
+     "quote": "Ideally a multi-disciplinary health care team including adult and pediatric HIV specialists, obstetric clinicians, inpatient obstetric nurses, general pediatricians, and lactation specialists jointly working together should provide pregnant and postpartum individuals with consistent information to support shared decision-making.",
+     "location": "Updated Infant Feeding Guidelines, para 2"
+    },
+    {
+     "ref": "Unwala2026",
+     "quote": "There is consensus that infant feeding counseling should be ongoing, evidence-based, and patient-centered (17, 21–23), with the goal of having an infant feeding plan in place by the third trimester",
+     "location": "Results, Domestic responses in practice guidelines and institutional practices, para 3"
+    },
+    {
+     "ref": "Powell2023",
+     "quote": "Our team aims for a single multi-disciplinary consultation to occur in the early third trimester (ideally 28–30 weeks); the core group of consultants who should be present include the obstetrician/HIV specialist, a representative from Paediatrics or Paediatric Infectious Diseases and the lactation consultant.",
+     "location": "The multi-disciplinary consultation, para 1"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "While avoidance of breastfeeding is the only infant feeding option with 0% risk of HIV transmission, the AAP acknowledges that people with HIV may express a desire to breastfeed, and pediatricians should be prepared to offer a family-centered, nonjudgmental, harm reduction approach to support people with HIV *on ART* with *sustained viral suppression below 50 copies per mL* who desire to breastfeed.",
+   "verdict": "concordant",
+   "summary": "The 2024 AAP clinical report states this position, including the threshold of sustained viral suppression below 50 copies per mL on ART, and recommends against breastfeeding for people not on ART or without viral suppression [Abuogi2024]; the AAP and CDC formally supported this approach after the 2023 HHS revision, which replaced earlier US advice of formula feeding [Short2025] that the 2020 AAP report reflected [Chadwick2020], and UK guidance likewise supports breast/chestfeeding with a viral load <50 copies/mL on ART with good adherence [Byrne2025].",
+   "evidence": [
+    {
+     "ref": "Abuogi2024",
+     "quote": "The American Academy of Pediatrics recommends that for people with HIV in the United States, avoidance of breastfeeding is the only infant feeding option with 0% risk of HIV transmission. However, people with HIV may express a desire to breastfeed, and pediatricians should be prepared to offer a family-centered, nonjudgmental, harm reduction approach to support people with HIV on ART with sustained viral suppression below 50 copies per mL who desire to breastfeed.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Abuogi2024",
+     "quote": "Pediatric health care professionals who counsel people with HIV who are not on ART or who are on ART but without viral suppression should recommend against breastfeeding.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Short2025",
+     "quote": "In early 2023, U.S. Department of Health and Human Services (DHHS) Guidelines revised its recommendations around infant feeding practices for PLWH [66]. Prior to this change, formula feeding was recommended to prevent any chance of transmission through human milk [7]. The American Academy of Pediatrics and the US Centers for Disease Control and Prevention soon after the DHHS guidelines were revised formally supported this approach [67, 68].",
+     "location": "Updated Infant Feeding Guidelines, para 1"
+    },
+    {
+     "ref": "Byrne2025",
+     "quote": "We recommend that women/birthing parents with a viral load <50 copies/mL on ART with good adherence, and who choose to breast/chestfeed, should be supported to do so by the HIV MDT (Grade 1D).",
+     "location": "Summary of recommendations, from Section 12.5, p. 33"
+    },
+    {
+     "ref": "Chadwick2020",
+     "quote": "Pediatricians promote avoidance of postnatal HIV transmission by advising mothers with HIV not to breastfeed.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Send off HIV PCR from baby’s blood",
+   "verdict": "practice_varies",
+   "summary": "UK guidelines test every exposed infant by HIV PCR after birth and before discharge [Byrne2025, SPN2026], using infant rather than cord blood [SPN2026], whereas the US schedule adapted from the 2020 HHS pediatric guideline lists a birth nucleic acid test for high-risk infants only, with low-risk infants first tested at 2–3 weeks, and also excludes cord blood [Vijayan2021]; the current HHS testing schedule could not be retrieved.",
+   "evidence": [
+    {
+     "ref": "Byrne2025",
+     "quote": "As soon as possible after birth, during the first 24 hours, prior to hospital discharge by HIV RNA PCR (or DNA PCR; only one test needed);",
+     "location": "Summary of recommendations, from Section 11.3 Diagnosing or excluding HIV, p. 31 (low-risk infants)"
+    },
+    {
+     "ref": "Byrne2025",
+     "quote": "As soon as possible after birth, during the first 24 hours, prior to hospital discharge by HIV RNA and DNA PCR;",
+     "location": "Summary of recommendations, from Section 11.3, p. 30 (high-risk infants)"
+    },
+    {
+     "ref": "SPN2026",
+     "quote": "Take 1.5-3mls of blood for HIV RNA PCR (HIV RNA viral load) in to EDTA tube after birth (within 48 hours) and always before discharge",
+     "location": "Section 3.1 Diagnosis (Blood Sampling), p. 6"
+    },
+    {
+     "ref": "SPN2026",
+     "quote": "Do not take cord blood (as contamination from maternal blood may occur)",
+     "location": "Section 3.1 Diagnosis (Blood Sampling), p. 6"
+    },
+    {
+     "ref": "Vijayan2021",
+     "quote": "Blood samples from the umbilical cord should not be used for diagnostic evaluation because of potential contamination with maternal blood.",
+     "location": "Assessing HIV Infection Status in Exposed Infants"
+    },
+    {
+     "ref": "Vijayan2021",
+     "quote": "Two to three weeks",
+     "location": "Table 1, NAT intervals for low-risk infants (adapted from HHS pediatric guideline updated April 14, 2020); high-risk row begins \"Birth\""
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "start on retrovir to administer by 6-8hrs of life.",
+   "verdict": "partly_concordant",
+   "summary": "Zidovudine monoprophylaxis for 2 weeks is the US regimen for low-risk term infants [Short2025], with prophylaxis started ideally within the first six hours after birth [Short2025, Vijayan2021], although the 2021 review elsewhere gives a window of six to 12 hours [Vijayan2021]; UK guidelines start prophylaxis at the latest within 4 hours [Byrne2025, SPN2026]; a New York cohort reported transmission of 9.3% when zidovudine began within 48 hours and 18.4% when begun on day 3 or later [Wade1998].",
+   "note": "Current evidence suggests starting newborn prophylaxis as soon as possible, ideally within the first six hours after birth in US guidance [Short2025] and at the latest within 4 hours in UK guidance [Byrne2025]. Zidovudine alone for 2 weeks is the US regimen for low-risk term infants [Short2025].",
+   "evidence": [
+    {
+     "ref": "Short2025",
+     "quote": "Appropriate prophylaxis or presumptive HIV therapy of a newborn whose birthing parent is living with HIV is determined based on assessment of the infant’s risk of HIV acquisition, with initiation occurring ideally within the first six hours after birth.",
+     "location": "Infant Prophylaxis/Treatment, para 1"
+    },
+    {
+     "ref": "Short2025",
+     "quote": "Zidovudine monoprophylaxis",
+     "location": "Table 2, low-risk term infants row (duration 2 weeks)"
+    },
+    {
+     "ref": "Vijayan2021",
+     "quote": "All infants born to mothers with HIV infection should receive antiretroviral postexposure prophylaxis as soon as possible, ideally within six hours of delivery.",
+     "location": "Management of the Infant After Delivery, para 1"
+    },
+    {
+     "ref": "Vijayan2021",
+     "quote": "Antiretroviral prophylaxis should be initiated within six to 12 hours of delivery.",
+     "location": "Care of the HIV-Exposed Infant After Delivery"
+    },
+    {
+     "ref": "Byrne2025",
+     "quote": "We recommend that PNP should be commenced as soon as possible after birth, and at the latest within 4 hours (Grade 1D).",
+     "location": "Summary of recommendations, from Section 11.1 Infant PNP, p. 29"
+    },
+    {
+     "ref": "SPN2026",
+     "quote": "Antiretroviral prophylaxis for baby should be commenced within the first 4 hours after delivery",
+     "location": "Section 4, p. 8"
+    },
+    {
+     "ref": "Wade1998",
+     "quote": "when begun within the first 48 hours of life, the rate was 9.3 percent (4.1 to 17.5 percent); and when begun on day 3 of life or later, the rate was 18.4 percent (7.7 to 34.3 percent).",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "Depending on mother’s viral load, if uncontrolled, will add nevirapine and lamivudine (details available in the order set)",
+   "verdict": "partly_concordant",
+   "summary": "For high-risk term infants (maternal HIV RNA ≥ 50 copies/mL in the 4 weeks before delivery, incident HIV infection during pregnancy, or no ART), US guidance recommends nevirapine or raltegravir plus zidovudine and lamivudine or emtricitabine [Short2025], and UK guidance uses nevirapine, zidovudine and lamivudine when the viral load is >50 copies/mL at delivery or unknown [Byrne2025]; in a trial of formula-fed infants in the Americas and South Africa whose mothers had no antenatal ART, adding nevirapine or nelfinavir plus lamivudine to zidovudine reduced intrapartum transmission [NielsenSaines2012].",
+   "note": "Current evidence suggests three-drug therapy for infants at high risk, defined in US guidance as maternal HIV RNA ≥ 50 copies/mL in the 4 weeks before delivery, incident HIV infection during pregnancy, or no maternal ART, with nevirapine or raltegravir as the third drug [Short2025]. UK guidance also includes unknown viral load or uncertain adherence [Byrne2025]. Infants who meet neither low- nor high-risk criteria are managed case by case [Short2025].",
+   "evidence": [
+    {
+     "ref": "Short2025",
+     "quote": "For infants at high risk for HIV acquisition under US guidelines (defined born to a pregnant person with HIV RNA ≥ 50 copies/mL in the 4 weeks prior to delivery, incident HIV infection during pregnancy, or not receiving ART), presumptive HIV therapy with three effective ARV medications is recommended",
+     "location": "Infant Prophylaxis/Treatment, para 2"
+    },
+    {
+     "ref": "Short2025",
+     "quote": "Nevirapine + zidovudine + (lamivudine or emtricitabine)",
+     "location": "Table 2, high-risk term newborns row"
+    },
+    {
+     "ref": "Short2025",
+     "quote": "Raltegravir + zidovudine + (lamivudine or emtricitabine)",
+     "location": "Table 2, high-risk term newborns row"
+    },
+    {
+     "ref": "Short2025",
+     "quote": "Infants with in utero or perinatal HIV exposure who do not meet low- or high- risk criteria require consideration of case-specific factors, with selection of the number of ARVs used and duration of use tailored to the level and timing of HIV viremia during the pregnancy.",
+     "location": "Infant Prophylaxis/Treatment, para 2"
+    },
+    {
+     "ref": "Byrne2025",
+     "quote": "In infants at high risk of acquiring HIV, we recommend use of combination PNP if the above criteria for low-risk infants are not met, especially if the mother/birthing parent is known or likely to have a viral load >50 copies/mL on the day of delivery, if there is uncertainty about recent adherence or if the viral load is unknown (Grade 1C).",
+     "location": "Summary of recommendations, from Section 11.1 Infant PNP, p. 29"
+    },
+    {
+     "ref": "Byrne2025",
+     "quote": "We recommend that standard combination PNP should consist of nevirapine for 2 weeks with zidovudine and lamivudine for 4 weeks (Grade 1D).",
+     "location": "Summary of recommendations, from Section 11.1 Infant PNP, p. 29"
+    },
+    {
+     "ref": "NielsenSaines2012",
+     "quote": "In neonates whose mothers did not receive ART during pregnancy, prophylaxis with a two- or three-drug ART regimen is superior to zidovudine alone for the prevention of intrapartum HIV transmission; the two-drug regimen has less toxicity than the three-drug regimen.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "NielsenSaines2012",
+     "quote": "A total of 1684 infants were enrolled in the Americas and South Africa",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "NielsenSaines2012",
+     "quote": "we randomly assigned formula-fed infants born to women with a peripartum diagnosis of HIV type 1 (HIV-1) infection to one of three regimens: zidovudine for 6 weeks (zidovudine-alone group), zidovudine for 6 weeks plus three doses of nevirapine during the first 8 days of life (two-drug group), or zidovudine for 6 weeks plus nelfinavir and lamivudine for 2 weeks (three-drug group).",
+     "location": "Abstract, Methods"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Abuogi2024",
+   "role": "source",
+   "authors": "Abuogi L, Noble L, Smith C",
+   "title": "Infant Feeding for Persons Living With and at Risk for HIV in the United States: Clinical Report",
+   "journal": "Pediatrics",
+   "year": "2024",
+   "volume": "153",
+   "issue": "6",
+   "pages": "e2024066843",
+   "doi": "10.1542/peds.2024-066843",
+   "pmid": "38766700",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38766700/",
+    "https://api.crossref.org/works/10.1542/peds.2024-066843"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Chadwick2020",
+   "role": "source",
+   "authors": "Chadwick EG, Ezeanolue EE",
+   "title": "Evaluation and Management of the Infant Exposed to HIV in the United States",
+   "journal": "Pediatrics",
+   "year": "2020",
+   "volume": "146",
+   "issue": "5",
+   "pages": "e2020029058",
+   "doi": "10.1542/peds.2020-029058",
+   "pmid": "33077537",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33077537/",
+    "https://api.crossref.org/works/10.1542/peds.2020-029058"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Byrne2025",
+   "role": "source",
+   "authors": "Byrne L, Short CE, Bamford A, et al.",
+   "title": "BHIVA guidelines on the management of HIV in pregnancy and the postpartum period 2025",
+   "journal": "HIV Med",
+   "year": "2025",
+   "volume": "26",
+   "issue": "11",
+   "pages": "1757-1880",
+   "doi": "10.1111/hiv.70091",
+   "pmid": "41201115",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41201115/",
+    "https://api.crossref.org/works/10.1111/hiv.70091"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Short2025",
+   "role": "source",
+   "authors": "Short WR, Lowenthal ED, Momplaisir F, et al.",
+   "title": "HIV and Pregnancy: Navigating Complex Decision Making and Preventing Perinatal Transmission",
+   "journal": "Curr HIV/AIDS Rep",
+   "year": "2025",
+   "volume": "22",
+   "issue": "1",
+   "pages": "36",
+   "doi": "10.1007/s11904-025-00745-0",
+   "pmid": "40481940",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40481940/",
+    "https://api.crossref.org/works/10.1007/s11904-025-00745-0"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Powell2023",
+   "role": "source",
+   "authors": "Powell AM, Knott-Grasso MA, Anderson J, et al.",
+   "title": "Infant feeding for people living with HIV in high resource settings: a multi-disciplinary approach with best practices to maximise risk reduction",
+   "journal": "Lancet Reg Health Am",
+   "year": "2023",
+   "volume": "22",
+   "issue": "",
+   "pages": "100509",
+   "doi": "10.1016/j.lana.2023.100509",
+   "pmid": "37287494",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37287494/",
+    "https://api.crossref.org/works/10.1016/j.lana.2023.100509"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Unwala2026",
+   "role": "source",
+   "authors": "Unwala N, Simmons P, Dorris CS, Scott RK",
+   "title": "Breastfeeding practices and perspectives in the setting of maternal HIV in high-income countries since the shift in the United States national guidelines: a scoping review",
+   "journal": "Front Reprod Health",
+   "year": "2026",
+   "volume": "8",
+   "issue": "",
+   "pages": "1864784",
+   "doi": "10.3389/frph.2026.1864784",
+   "pmid": "42434615",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42434615/",
+    "https://api.crossref.org/works/10.3389/frph.2026.1864784"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "NielsenSaines2012",
+   "role": "source",
+   "authors": "Nielsen-Saines K, Watts DH, Veloso VG, et al.",
+   "title": "Three postpartum antiretroviral regimens to prevent intrapartum HIV infection",
+   "journal": "N Engl J Med",
+   "year": "2012",
+   "volume": "366",
+   "issue": "25",
+   "pages": "2368-2379",
+   "doi": "10.1056/NEJMoa1108275",
+   "pmid": "22716975",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22716975/",
+    "https://api.crossref.org/works/10.1056/NEJMoa1108275"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Wade1998",
+   "role": "source",
+   "authors": "Wade NA, Birkhead GS, Warren BL, et al.",
+   "title": "Abbreviated regimens of zidovudine prophylaxis and perinatal transmission of the human immunodeficiency virus",
+   "journal": "N Engl J Med",
+   "year": "1998",
+   "volume": "339",
+   "issue": "20",
+   "pages": "1409-1414",
+   "doi": "10.1056/NEJM199811123392001",
+   "pmid": "9811915",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/9811915/",
+    "https://api.crossref.org/works/10.1056/NEJM199811123392001"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Vijayan2021",
+   "role": "context",
+   "citation": "Vijayan V, Naeem F, Veesenmeyer AF. Management of Infants Born to Mothers with HIV Infection. Am Fam Physician. 2021;104(1):58-62. PMID: 34264604.",
+   "url": "https://www.aafp.org/pubs/afp/issues/2021/0700/p58.html",
+   "doi": null,
+   "verified_against": [
+    "https://www.aafp.org/pubs/afp/issues/2021/0700/p58.html"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Pecci2022",
+   "role": "context",
+   "citation": "Pecci CC, Pollock L, Mittal P. Additional Information on the Management of Infants Born to Mothers With HIV Infection [letter]. Am Fam Physician. 2022;106(2):121A.",
+   "url": "https://www.aafp.org/pubs/afp/issues/2022/0800/letter-infants-born-to-mothers-with-hiv.html",
+   "doi": null,
+   "verified_against": [
+    "https://www.aafp.org/pubs/afp/issues/2022/0800/letter-infants-born-to-mothers-with-hiv.html"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "SPN2026",
+   "role": "context",
+   "citation": "Scottish Perinatal Network. Neonatal Guideline: Blood Borne Virus during pregnancy. Management of Infants exposed to HIV in pregnancy (NSD611-005.03, V3). NHS Scotland; 2026.",
+   "url": "https://www.clinicalguidelines.scot.nhs.uk/media/o53j10km/2026-04-21-management-of-infants-exposed-to-hiv-in-pregnancy.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.clinicalguidelines.scot.nhs.uk/media/o53j10km/2026-04-21-management-of-infants-exposed-to-hiv-in-pregnancy.pdf"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Siegel2007",
+   "role": "source",
+   "authors": "Siegel JD, Rhinehart E, Jackson M, Chiarello L",
+   "title": "2007 Guideline for Isolation Precautions: Preventing Transmission of Infectious Agents in Health Care Settings",
+   "journal": "Am J Infect Control",
+   "year": "2007",
+   "volume": "35",
+   "issue": "10 Suppl 2",
+   "pages": "S65-164",
+   "doi": "10.1016/j.ajic.2007.10.007",
+   "pmid": "18068815",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18068815/",
+    "https://api.crossref.org/works/10.1016/j.ajic.2007.10.007"
+   ],
+   "verified_date": "2026-11-19"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-19",
+  "quotes_checked": 109,
+  "references_verified": 12,
+  "known_limitations": [
+   "The HHS/NIH Perinatal HIV Clinical Guidelines (clinicalinfo.hiv.gov) returned 403 for every page and PDF, so the current US text was not read; US guidance comes from the AAP 2024 and 2020 abstracts and from Short 2025 Table 2 (the HHS newborn antiretroviral table as of April 2025).",
+   "The AAP 2024 clinical report (Abuogi 2024) was abstract only (publisher page 403).",
+   "No retrieved guideline or study addresses holding injections until the infant is bathed (c3)."
+  ]
+ }
+}

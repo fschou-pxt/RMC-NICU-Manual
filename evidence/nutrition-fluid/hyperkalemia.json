@@ -1,0 +1,559 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Hyperkalemia",
+ "anchor": "nutrition-fluid.html#hyperkalemia",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "90-100",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-19",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 4,
+  "operational": 1,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Neonates in the NICU with hyperkalemia, term and preterm; the section gives no gestational-age, weight or potassium limit (most cases are extremely preterm or VLBW infants in the first days of life).",
+  "topic": "Drug treatment options for neonatal hyperkalemia: nebulized albuterol (with dose and interval), calcium gluconate, furosemide and insulin.",
+  "basis": "Heading \"Hyperkalemia\" › \"Treatment\" in the chapter \"Nutrition, Fluid and Electrolytes\".",
+  "set_aside": [
+   {
+    "ref": "Jessen_2025",
+    "population": "Patients of all ages with hyperkalaemia; salbutamol results pooled for \"neonatal and paediatric populations\", insulin-glucose estimate from adults (abstract only)",
+    "reason": "The abstract does not report neonates separately, so it cannot inform any line for this section's infants."
+   },
+   {
+    "ref": "Mahoney_2005",
+    "population": "Non-neonatal humans with hyperkalaemia",
+    "reason": "Excludes neonates."
+   },
+   {
+    "ref": "Janjua_2024",
+    "population": "Children (narrative review; abstract only)",
+    "reason": "Paediatric review with no neonatal-specific content in the abstract."
+   },
+   {
+    "ref": "Masilamani_2012",
+    "population": "Neonates and children (narrative review; abstract only)",
+    "reason": "The abstract gives no drug, dose or neonatal-specific statements."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Treatment: - Albuterol - 0.4mg/kg/dose via nebulizer q2hrs.",
+   "verdict": "partly_concordant",
+   "summary": "Nebulized albuterol lowered serum potassium versus saline in ventilated preterm infants <2000 g using a fixed 400 microgram dose every 2 hours [Singh_2002][Vemgal_2012], a second preterm trial used the same fixed dose [Saw_2019], and one neonatal guideline gives a fixed 2.5 mg dose [BWC_2022]; no retrieved source gives a mg/kg nebulized dose, the Cochrane review makes no firm recommendation [Vemgal_2012], and no trial in term neonates was found.",
+   "note": "Current evidence suggests nebulized albuterol (salbutamol) lowers serum potassium in preterm infants, with treatment repeated every 2 hours in the neonatal RCT [Singh_2002][Vemgal_2012], and neonatal guidelines include it [BWC_2022][CAHS_2024]. The nebulized doses in these sources are fixed rather than weight-based: 400 microgram in the preterm trials [Singh_2002][Saw_2019] and 2.5 mg in one neonatal guideline [BWC_2022].",
+   "evidence": [
+    {
+     "ref": "Singh_2002",
+     "quote": "Albuterol (400 microg) or saline was given by nebulization. The dose was repeated every 2 hours until the potassium level fell below 5 mmol/L (maximum 12 doses) or there were signs of toxicity.",
+     "location": "Abstract, Study design"
+    },
+    {
+     "ref": "Singh_2002",
+     "quote": "Serum potassium levels declined rapidly in the first 4 hours in the albuterol group, from 7.06 +/- 0.23 mmol/L to 6.34 +/- 0.24 mmol/L (P =.003) versus no significant change in the saline group",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Vemgal_2012",
+     "quote": "Albuterol inhalation versus saline inhalation changed serum K+ from baseline at four hours [WMD -0.69 mmol/L (95% CI -0.87 to -0.51)] and at eight hours [WMD -0.59 mmol/L (95% CI -0.78 to -0.40)] after initiation of treatment. No differences noted in mortality or other clinical outcomes (Singh 2002).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Vemgal_2012",
+     "quote": "In view of the limited information from small studies of uncertain quality no firm recommendations for clinical practice can be made.",
+     "location": "Implications for practice"
+    },
+    {
+     "ref": "Vemgal_2012",
+     "quote": "Treatment was given every 2 hours until serum K+ levels fell below 5 mmol/L or if the maximum of 12 doses was reached",
+     "location": "Characteristics of included studies, Singh 2002"
+    },
+    {
+     "ref": "Saw_2019",
+     "quote": "Salbutamol (400 μg in 2 ml saline solution) was administered as an aerosol using an endotracheal tube.",
+     "location": "Methods 2.3"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "STEP 3: Give SALBUTAMOL to move extracellular potassium into cells Neonate Nebulised Salbutamol 2.5mg",
+     "location": "Section 2.3, p7"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "Nebulised salbutamol maybe repeated as needed",
+     "location": "Section 2.3, p7"
+    },
+    {
+     "ref": "CAHS_2024",
+     "quote": "IV or nebulised salbutamol, repeat in 2 hours if required",
+     "location": "Quick Reference Guide, p4"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Treatment: - Calcium gluconate",
+   "verdict": "concordant",
+   "summary": "Neonatal guidelines include calcium gluconate to stabilise the myocardium [WoS_2026][CAHS_2024][BWC_2022], two state it does not lower potassium [WoS_2026][BWC_2022], and calcium has not been tested in neonatal RCTs [Vemgal_2012].",
+   "evidence": [
+    {
+     "ref": "WoS_2026",
+     "quote": "10% Calcium Gluconate Within 5 mins Repeat dose if ECG changes persist after 10 mins Max total 3 doses Use ECG monitoring.",
+     "location": "Drug dosing table, p5"
+    },
+    {
+     "ref": "WoS_2026",
+     "quote": "*This will not reduce K+ concentration*",
+     "location": "Drug dosing table, p5"
+    },
+    {
+     "ref": "CAHS_2024",
+     "quote": "Stabilise the myocardium: o Prevent or treat myocardial excitability by giving calcium gluconate, which can be repeated after 10 minutes if ongoing ECG changes.",
+     "location": "Management, p2"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "STEP 1: Give CALCIUM to stabilise cardiac membrane Neonate Calcium gluconate 10% 0.5ml/kg over 10 minutes",
+     "location": "Section 2.1, p5"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "Calcium does not affect potassium levels.",
+     "location": "Section 4.1"
+    },
+    {
+     "ref": "Vemgal_2012",
+     "quote": "The effectiveness of other potentially effective interventions for non-oliguric hyperkalaemia (diuretics, exchange transfusion, peritoneal dialysis and calcium) have not been tested in randomised controlled trials.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Treatment: - Lasix",
+   "verdict": "concordant",
+   "summary": "Neonatal guidelines include furosemide to increase potassium removal, as an adjunct whose effect depends on renal function [BWC_2022][WoS_2026], with one guideline using it when the infant is oliguric or fluid overloaded [CAHS_2024]; diuretics have not been tested in neonatal RCTs [Vemgal_2012].",
+   "evidence": [
+    {
+     "ref": "BWC_2022",
+     "quote": "STEP 3: Give FUROSEMIDE to remove potassium from the body Neonate IV Furosemide 1mg/kg/dose over 5 minutes",
+     "location": "Section 2.3, p7"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "The extent of potassium excreted is unreliable and therefore cannot be assumed to be a dose related effect and therefore furosemide use is an adjunct to above therapies.",
+     "location": "Section 4.4"
+    },
+    {
+     "ref": "WoS_2026",
+     "quote": "Furosemide 10mg in 1ml 1-2 hours Monitor fluid balance Effect dependent upon adequate renal function Risk of ototoxicity with rapid administration",
+     "location": "Drug dosing table, p5"
+    },
+    {
+     "ref": "CAHS_2024",
+     "quote": "Removal of excess potassium: o Furosemide (Frusemide) if infant oliguric, or in fluid overload",
+     "location": "Management, p3"
+    },
+    {
+     "ref": "Vemgal_2012",
+     "quote": "The effectiveness of other potentially effective interventions for non-oliguric hyperkalaemia (diuretics, exchange transfusion, peritoneal dialysis and calcium) have not been tested in randomised controlled trials.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Treatment: - Insulin",
+   "verdict": "concordant",
+   "summary": "In preterm trials and neonatal guidelines insulin is always given together with glucose, with glucose monitoring [Vemgal_2012][Saw_2019][BWC_2022][CAHS_2024][WoS_2026]; the Cochrane review found insulin plus glucose preferable to rectal cation-exchange resin in preterm infants on small trials [Vemgal_2012], and one guideline prefers salbutamol first because insulin-glucose is equally effective but more complex to prepare [BWC_2022].",
+   "evidence": [
+    {
+     "ref": "Vemgal_2012",
+     "quote": "Until further evidence is ascertained from larger well designed and executed randomised controlled trials, it appears that the combination of insulin and glucose is preferred over treatment with rectal cation‐resin intervention for hyperkalaemia in preterm infants.",
+     "location": "Implications for practice"
+    },
+    {
+     "ref": "Vemgal_2012",
+     "quote": "The ratio of infused glucose to regular insulin was 10‐15 g of glucose to 1 unit of regular insulin, and the total glucose infusion rate of each infant was maintained at greater than 6 mg/kg/min.",
+     "location": "Characteristics of included studies, Hu 1999"
+    },
+    {
+     "ref": "Saw_2019",
+     "quote": "The degree of the mean blood glucose fluctuation in the nebulized salbutamol group was significantly lower than that in the glucose-insulin infusion group (42.3 ± 3.70 mg/dL and 105.35 ± 14.05 mg/dL, respectively, p < 0.001",
+     "location": "Results 3.2"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "Neonate Add 0.1 units/kg soluble insulin (actrapid) to 1g/kg of glucose Give over 10 minutes.",
+     "location": "Section 2.2, p6"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "Glucose does not have an effect on potassium, but is given to combat the hypoglycaemic actions of the insulin.",
+     "location": "Section 4.3"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "Insulin/Glucose is as effective as Salbutamol (in terms of speed of onset and expected drop in potassium), but takes longer and is more complex to prepare. Therefore, use of Salbutamol is preferred over Insulin/Glucose in the first instance.",
+     "location": "Section 2.2, p6"
+    },
+    {
+     "ref": "CAHS_2024",
+     "quote": "Insulin and glucose infusion: This is a high-risk infusion for causing hypo- or hyperglycaemia.",
+     "location": "Management, p3"
+    },
+    {
+     "ref": "WoS_2026",
+     "quote": "ACTRAPID Insulin & 10% dextrose Within 15 mins Risk of hypoglycaemia- monitor blood glucose levels every 15-30mins for at least 6 hours after starting infusions",
+     "location": "Drug dosing table, p5"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c2",
+   "topic": "Calcium: ECG monitoring and ECG-guided use",
+   "note": "Current evidence suggests calcium gluconate is given under continuous ECG monitoring to stabilise the myocardium, with repeat doses guided by persisting ECG changes [WoS_2026][CAHS_2024], and one neonatal guideline gives it first when the infant is unstable or symptomatic, the ECG is abnormal or serum potassium is 7.6 mmol/L or higher [BWC_2022].",
+   "evidence": [
+    {
+     "ref": "WoS_2026",
+     "quote": "10% Calcium Gluconate Within 5 mins Repeat dose if ECG changes persist after 10 mins Max total 3 doses Use ECG monitoring.",
+     "location": "Drug dosing table, p5"
+    },
+    {
+     "ref": "CAHS_2024",
+     "quote": "Stabilise the myocardium: o Prevent or treat myocardial excitability by giving calcium gluconate, which can be repeated after 10 minutes if ongoing ECG changes.",
+     "location": "Management, p2"
+    },
+    {
+     "ref": "CAHS_2024",
+     "quote": "Ensure continuous ECG monitoring is in place and review 12 lead ECG for abnormalities.",
+     "location": "Treating Hyperkalemia, p2"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "Start therapy here if the patient is unstable/symptomatic, the ECG is abnormal or the serum potassium is greater than or equal to 7.1mmol/L (over 1 month age) or 7.6mmol/L (neonates).",
+     "location": "Section 2.1, p5"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c4",
+   "topic": "Insulin: always given with glucose, with glucose monitoring",
+   "note": "Current evidence suggests insulin for neonatal hyperkalemia is given only together with glucose, as a bolus or an infusion, with frequent blood glucose monitoring [BWC_2022][CAHS_2024][WoS_2026].",
+   "evidence": [
+    {
+     "ref": "BWC_2022",
+     "quote": "Neonate Add 0.1 units/kg soluble insulin (actrapid) to 1g/kg of glucose Give over 10 minutes.",
+     "location": "Section 2.2, p6"
+    },
+    {
+     "ref": "BWC_2022",
+     "quote": "Glucose does not have an effect on potassium, but is given to combat the hypoglycaemic actions of the insulin.",
+     "location": "Section 4.3"
+    },
+    {
+     "ref": "CAHS_2024",
+     "quote": "Blood glucose level should be monitored every 30 minutes, infuse insulin and glucose via the same central line.",
+     "location": "Management, p3"
+    },
+    {
+     "ref": "WoS_2026",
+     "quote": "ACTRAPID Insulin & 10% dextrose Within 15 mins Risk of hypoglycaemia- monitor blood glucose levels every 15-30mins for at least 6 hours after starting infusions",
+     "location": "Drug dosing table, p5"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Vemgal_2012",
+   "role": "source",
+   "authors": "Vemgal P, Ohlsson A",
+   "title": "Interventions for non-oliguric hyperkalaemia in preterm neonates",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2012",
+   "volume": "2012",
+   "issue": "5",
+   "pages": "CD005257",
+   "doi": "10.1002/14651858.CD005257.pub3",
+   "pmid": "22592703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22592703/",
+    "https://api.crossref.org/works/10.1002/14651858.CD005257.pub3"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Singh_2002",
+   "role": "source",
+   "authors": "Singh BS, Sadiq HF, Noguchi A, Keenan WJ",
+   "title": "Efficacy of albuterol inhalation in treatment of hyperkalemia in premature neonates",
+   "journal": "J Pediatr",
+   "year": "2002",
+   "volume": "141",
+   "issue": "1",
+   "pages": "16-20",
+   "doi": "10.1067/mpd.2002.125229",
+   "pmid": "12091845",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/12091845/",
+    "https://api.crossref.org/works/10.1067/mpd.2002.125229"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Yaseen_2008",
+   "role": "source",
+   "authors": "Yaseen H, Khalaf M, Dana A, Yaseen N, Darwich M",
+   "title": "Salbutamol versus cation-exchange resin (kayexalate) for the treatment of nonoliguric hyperkalemia in preterm infants",
+   "journal": "Am J Perinatol",
+   "year": "2008",
+   "volume": "25",
+   "issue": "3",
+   "pages": "193-197",
+   "doi": "10.1055/s-2008-1061501",
+   "pmid": "18425722",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18425722/",
+    "https://api.crossref.org/works/10.1055/s-2008-1061501"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Saw_2019",
+   "role": "source",
+   "authors": "Saw HP, Chiu CD, Chiu YP, Ji HR, Chen JY",
+   "title": "Nebulized salbutamol diminish the blood glucose fluctuation in the treatment of non-oliguric hyperkalemia of premature infants",
+   "journal": "J Chin Med Assoc",
+   "year": "2019",
+   "volume": "82",
+   "issue": "1",
+   "pages": "55-59",
+   "doi": "10.1016/j.jcma.2018.04.002",
+   "pmid": "30839405",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30839405/",
+    "https://api.crossref.org/works/10.1016/j.jcma.2018.04.002"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Mildenberger_2002",
+   "role": "source",
+   "authors": "Mildenberger E, Versmold HT",
+   "title": "Pathogenesis and therapy of non-oliguric hyperkalaemia of the premature infant",
+   "journal": "Eur J Pediatr",
+   "year": "2002",
+   "volume": "161",
+   "issue": "8",
+   "pages": "415-422",
+   "doi": "10.1007/s00431-002-0986-9",
+   "pmid": "12172823",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/12172823/",
+    "https://api.crossref.org/works/10.1007/s00431-002-0986-9"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "OHare_2008",
+   "role": "source",
+   "authors": "O'Hare FM, Molloy EJ",
+   "title": "What is the best treatment for hyperkalaemia in a preterm infant?",
+   "journal": "Arch Dis Child",
+   "year": "2008",
+   "volume": "93",
+   "issue": "2",
+   "pages": "174-176",
+   "doi": "10.1136/adc.2007.127266",
+   "pmid": "17660213",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17660213/",
+    "https://api.crossref.org/works/10.1136/adc.2007.127266"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "BonillaFelix_2017",
+   "role": "source",
+   "authors": "Bonilla-Félix M",
+   "title": "Potassium regulation in the neonate",
+   "journal": "Pediatr Nephrol",
+   "year": "2017",
+   "volume": "32",
+   "issue": "11",
+   "pages": "2037-2049",
+   "doi": "10.1007/s00467-017-3635-2",
+   "pmid": "28378030",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28378030/",
+    "https://api.crossref.org/works/10.1007/s00467-017-3635-2"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Masilamani_2012",
+   "role": "source",
+   "authors": "Masilamani K, van der Voort J",
+   "title": "The management of acute hyperkalaemia in neonates and children",
+   "journal": "Arch Dis Child",
+   "year": "2012",
+   "volume": "97",
+   "issue": "4",
+   "pages": "376-380",
+   "doi": "10.1136/archdischild-2011-300623",
+   "pmid": "21920871",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21920871/",
+    "https://api.crossref.org/works/10.1136/archdischild-2011-300623"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Janjua_2024",
+   "role": "source",
+   "authors": "Janjua H",
+   "title": "Management of hyperkalemia in children",
+   "journal": "Curr Opin Pediatr",
+   "year": "2024",
+   "volume": "36",
+   "issue": "2",
+   "pages": "204-210",
+   "doi": "10.1097/MOP.0000000000001321",
+   "pmid": "38001558",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38001558/",
+    "https://api.crossref.org/works/10.1097/MOP.0000000000001321"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Jessen_2025",
+   "role": "source",
+   "authors": "Jessen MK, Andersen LW, Djakow J, et al.",
+   "title": "Pharmacological interventions for the acute treatment of hyperkalaemia: A systematic review and meta-analysis",
+   "journal": "Resuscitation",
+   "year": "2025",
+   "volume": "208",
+   "issue": "",
+   "pages": "110489",
+   "doi": "10.1016/j.resuscitation.2025.110489",
+   "pmid": "39761907",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39761907/",
+    "https://api.crossref.org/works/10.1016/j.resuscitation.2025.110489"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Mahoney_2005",
+   "role": "source",
+   "authors": "Mahoney BA, Smith WA, Lo DS, Tsoi K, Tonelli M, Clase CM",
+   "title": "Emergency interventions for hyperkalaemia",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2005",
+   "volume": "2005",
+   "issue": "2",
+   "pages": "CD003235",
+   "doi": "10.1002/14651858.CD003235.pub2",
+   "pmid": "15846652",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/15846652/",
+    "https://api.crossref.org/works/10.1002/14651858.CD003235.pub2"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Bockenhauer_2014",
+   "role": "source",
+   "authors": "Bockenhauer D, Zieg J",
+   "title": "Electrolyte disorders",
+   "journal": "Clin Perinatol",
+   "year": "2014",
+   "volume": "41",
+   "issue": "3",
+   "pages": "575-590",
+   "doi": "10.1016/j.clp.2014.05.007",
+   "pmid": "25155728",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25155728/",
+    "https://api.crossref.org/works/10.1016/j.clp.2014.05.007"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "Greenough_1992",
+   "role": "source",
+   "authors": "Greenough A, Emery EF, Brooker R, Gamsu HR",
+   "title": "Salbutamol infusion to treat neonatal hyperkalaemia",
+   "journal": "J Perinat Med",
+   "year": "1992",
+   "volume": "20",
+   "issue": "6",
+   "pages": "437-441",
+   "doi": "10.1515/jpme.1992.20.6.437",
+   "pmid": "1293269",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/1293269/",
+    "https://api.crossref.org/works/10.1515/jpme.1992.20.6.437"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "WoS_2026",
+   "role": "context",
+   "citation": "MacLaren A, Hodgson S. Hyperkalaemia: A Guideline for Management in Neonates. West of Scotland Managed Clinical Network for Neonatology (NHS Scotland); latest review 17 May 2026.",
+   "url": "https://www.perinatalnetwork.nhs.scot/wp-content/uploads/2026/05/Hyperkalaemia_WoS-170526.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.perinatalnetwork.nhs.scot/wp-content/uploads/2026/05/Hyperkalaemia_WoS-170526.pdf"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "CAHS_2024",
+   "role": "context",
+   "citation": "Child and Adolescent Health Service (Western Australia), Neonatology. Hyperkalaemia Management. Neonatal Guideline; last reviewed November 2024.",
+   "url": "https://cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Hyperkalaemia-Management.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Hyperkalaemia-Management.pdf"
+   ],
+   "verified_date": "2026-11-19"
+  },
+  {
+   "key": "BWC_2022",
+   "role": "context",
+   "citation": "Isaac R, Tajik M, Martin J. Hyperkalaemia Management Guideline for Neonates, Children and Adults, v1.1. Birmingham Women's and Children's NHS Foundation Trust; approved Feb 2022.",
+   "url": "https://kids.bwc.nhs.uk/wp-content/uploads/2023/10/Hyperkalaemia-Management-Guidelines-for-BWC.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://kids.bwc.nhs.uk/wp-content/uploads/2023/10/Hyperkalaemia-Management-Guidelines-for-BWC.pdf"
+   ],
+   "verified_date": "2026-11-19"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-19",
+  "quotes_checked": 119,
+  "references_verified": 16,
+  "known_limitations": [
+   "Jessen 2025 (ILCOR systematic review) was abstract only (ScienceDirect 403) and pools neonatal with paediatric patients, so it was set aside.",
+   "The Birmingham Women's and Children's guideline (v1.1, Feb 2022) is past its stated review date (Jun 2022).",
+   "All neonatal trials retrieved enrolled preterm infants; no trial in term neonates was found."
+  ]
+ }
+}
