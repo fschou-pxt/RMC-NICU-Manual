@@ -1,0 +1,712 @@
+{
+ "chapter": "respiratory",
+ "section": "Cardiopulmonary Events - Spells",
+ "anchor": "respiratory.html#cardiopulmonary-events---spells",
+ "source": {
+  "file": "site/src/content/docs/respiratory.mdx",
+  "lines": "369-512",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-20",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 12,
+  "operational": 3,
+  "definition": 2,
+  "context": 4
+ },
+ "scope": {
+  "population": "Preterm infants in the NICU with apnea, bradycardia or desaturation events; the monitoring algorithm covers preterm infants with normal baseline SpO2 on no respiratory support, taking full or near-full oral feeds and close to NICU discharge (not term infants, and not events in the delivery room or around admission)",
+  "topic": "Local definitions of apnea, bradycardia and desaturation spells, bedside response and documentation, spell-free observation periods before discharge for sleep and feeding spells, caregiver readiness, pre-discharge SpO2 readings and spell monitoring after hepatitis B vaccine",
+  "basis": "Heading \"Cardiopulmonary Events - Spells\" (chapter Respiratory) and the Tip stating the algorithm is for preterm infants with normal baseline SpO2 on no respiratory support, on full or near-full oral feeds and close to NICU discharge; Population context in evidence_sheet.md",
+  "set_aside": [
+   {
+    "ref": "Macias2023Feeding",
+    "population": "308 bottle-fed infants born at 32 to 44 weeks' gestation in a level II nursery in Southern California",
+    "reason": "Mixed preterm and term sample without preterm results reported separately in the abstract; not used for the feeding-spell claims (c8, c12)"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Pause in breathing for 20 seconds, or\nPause in breathing with heart rate < 80bpm and/or SpO2 < 80% for ≥ 10 seconds.",
+   "verdict": "concordant",
+   "summary": "The Canadian Paediatric Society statement defines apnea of prematurity as cessation of breathing for ≥20 s, or 10 to 20 s if accompanied by heart rate <80 beats/min or SaO2 <80%, and a published unit protocol, citing the AAP clinical report, states that apnea of prematurity is most widely defined as a pause of more than 20 seconds or a shorter pause with desaturation and/or bradycardia (the AAP report itself was available only as its abstract, which notes inconsistent definitions across units) [CPS2014GoingHome; Chandrasekharan2018Protocol; Eichenwald2016AOP].",
+   "evidence": [
+    {
+     "ref": "CPS2014GoingHome",
+     "quote": "Apnea of prematurity is defined as cessation of breathing for ≥20 s or 10 s to 20 s if accompanied by bradycardia (heart rate <80 beats/min) or oxygen saturation (SaO 2 ) <80% in infants <37 weeks’ PMA.( 15 )",
+     "location": "Section on apnea and bradycardia, paragraph 1"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "It is most widely defined as cessation of breathing for more than 20 seconds or a shorter respiratory pause associated with oxygen desaturation and/or bradycardia in infants who are younger than 37 weeks’ postmenstrual age (PMA) at birth 1.",
+     "location": "Introduction, paragraph 1 (cites reference 1, the AAP clinical report)"
+    },
+    {
+     "ref": "Eichenwald2016AOP",
+     "quote": "However, the lack of consistent definitions, monitoring practices, and consensus about clinical significance leads to significant variation in practice.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Does not meet criteria for Apnea;\nAny drift in HR < 80bpm for ≥ 10 sec requiring intervention other than removing the bottle if during feeding.",
+   "verdict": "partly_concordant",
+   "summary": "Heart rate <80/min is the most common clinical definition of bradycardia and ≥10 s is the duration used in a research definition in extremely preterm infants and in a published unit protocol (where duration varied with color change), and that protocol did not count feeding spells that resolved on removing the nipple, but none of these definitions requires an intervention, and a KP cohort counted any drift below 80/min [Bohnhorst2021VaxMonitoring; Poets2015IH; Chandrasekharan2018Protocol; Lorch2011Resolution].",
+   "note": "Current evidence suggests bradycardia is most commonly defined as a heart rate below 80/min, with ≥10 s used in research and in a published unit protocol [Bohnhorst2021VaxMonitoring; Poets2015IH; Chandrasekharan2018Protocol]. These definitions rest on heart rate and duration (adjusted for color change in one protocol) rather than on whether an intervention was needed, and one KP cohort counted any drift below 80/min [Chandrasekharan2018Protocol; Lorch2011Resolution]. The same protocol did not count feeding spells that resolved when the nipple was removed [Chandrasekharan2018Protocol].",
+   "evidence": [
+    {
+     "ref": "Bohnhorst2021VaxMonitoring",
+     "quote": "In clinical practice, the most common definition of bradycardia is a drop of HR to less than 80 bpm.",
+     "location": "Discussion, paragraph 1"
+    },
+    {
+     "ref": "Poets2015IH",
+     "quote": "Episodes of hypoxemia (pulse oximeter oxygen saturation <80%) or bradycardia (pulse rate <80/min) for 10 seconds or longer.",
+     "location": "Abstract, Exposures"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "Bradycardia was defined as a drop in heart rate of < 80/minute and desaturations as a drop in oxygen saturation < 85%. The duration of isolated bradycardia and desaturation was ≥ 10 seconds but this period varied based on associated events such as color change and rapidity of decline in heart rate and oxygen saturation.",
+     "location": "Methods, Definitions"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "Spells associated with feeds that resolved when the nipple was taken out of the mouth were not considered significant 12, 13.",
+     "location": "Methods, Protocol"
+    },
+    {
+     "ref": "Lorch2011Resolution",
+     "quote": "A bradycardia episode was defined as any heart rate drift below 80 beats per minute.",
+     "location": "Methods, data sources"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Does not meet criteria for Apnea or Bradycardia;\nSpO2 < 80% for ≥ 10 sec requiring intervention other than removing the bottle if during feeding.",
+   "verdict": "partly_concordant",
+   "summary": "SpO2 <80% is the most common hypoxemia threshold, also used by the German guideline as reported in a cohort study, and a research definition in extremely preterm infants used <80% for ≥10 s, while one US unit protocol used <85%; none of these definitions requires an intervention, and in extremely preterm infants only hypoxemic episodes of at least 1 minute were associated with late death or disability [Bohnhorst2021VaxMonitoring; Poets2015IH; Chandrasekharan2018Protocol].",
+   "note": "Current evidence suggests desaturation (hypoxemia) is most commonly defined as SpO2 below 80%, with ≥10 s used in research in extremely preterm infants, while one US unit protocol used <85% [Bohnhorst2021VaxMonitoring; Poets2015IH; Chandrasekharan2018Protocol]. These definitions rest on saturation and duration rather than on whether an intervention was needed [Poets2015IH; Chandrasekharan2018Protocol].",
+   "evidence": [
+    {
+     "ref": "Bohnhorst2021VaxMonitoring",
+     "quote": "Hypoxemia is most commonly defined as a drop of SpO 2 below 80%. These definitions are also applied by the German guidelines on the therapy of idiopathic apnea, bradycardia and hypoxemia [ 32 ].",
+     "location": "Discussion, paragraph 1"
+    },
+    {
+     "ref": "Poets2015IH",
+     "quote": "Episodes of hypoxemia (pulse oximeter oxygen saturation <80%) or bradycardia (pulse rate <80/min) for 10 seconds or longer.",
+     "location": "Abstract, Exposures"
+    },
+    {
+     "ref": "Poets2015IH",
+     "quote": "This association was significant only for prolonged hypoxemic episodes lasting at least 1 minute (relative risk, 1.66; 95% CI, 1.35-2.05 vs for shorter episodes, relative risk, 1.01; 95% CI, 0.77-1.32).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "Bradycardia was defined as a drop in heart rate of < 80/minute and desaturations as a drop in oxygen saturation < 85%.",
+     "location": "Methods, Definitions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Do not intervene in the first 10 sec of a spell, unless:\nLife-threatening (e.g. aspiration, airway compromise, etc.).\nHeart rate progresses to < 60/min.",
+   "verdict": "insufficient",
+   "summary": "No guideline, trial or protocol tests a 10-second wait before intervening or a heart rate <60/min trigger; a systematic review of tactile stimulation notes that a longer nurse response time lengthens apnea and lowers SpO2, that stimulation carries infection risk and interrupts sleep, and that the effectiveness of different techniques was not studied, and one trial used bradycardia <60/min for more than 10 seconds to define a severe event [Cramer2018Tactile; Greenberg2025VaxApnea].",
+   "evidence": [
+    {
+     "ref": "Cramer2018Tactile",
+     "quote": "The longer the delay in response time, the longer the total duration of apnea and the lower the peripheral oxygen saturation (SpO2) values (19). Also, administration of tactile stimulation increases the risks of infection due to cross-contamination and will interrupt sleep, which can be disadvantageous for the growth and development of the infant (20).",
+     "location": "Introduction, paragraph 2"
+    },
+    {
+     "ref": "Cramer2018Tactile",
+     "quote": "Although manual tactile stimulation is the most common intervention for interruption of apnea, the effectiveness of different techniques were not studied.",
+     "location": "Conclusion"
+    },
+    {
+     "ref": "Greenberg2025VaxApnea",
+     "quote": "severe cardiorespiratory event, defined as a respiratory pause greater than 30 seconds or bradycardia less than 60 beats per minute for more than 10 seconds",
+     "location": "Methods, clinically important adverse events"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Sleep spells monitoring table 'Requiring intervention': SpO2 ≥ 80% and HR ≥ 80/min: Not a spell; HR < 80/min (any SpO2): 3 days; SpO2 < 80% with HR ≥ 80/min: 1 day.",
+   "verdict": "discordant",
+   "summary": "The Canadian statement suggests an apnea-free period of at least 5 to 7 days before discharge, noting there are no data to support a specific period, and defines apnea as a pause of ≥20 s without a heart rate or SaO2 condition [CPS2014GoingHome]; a secondary report states that the AAP clinical report describes 5 to 7 days as commonly used [Chandrasekharan2018Protocol]; a KP cohort reached a 95% success threshold 1 to 3 days after the last apnea at ≥30 weeks but only after 9 days at 27 to 28 weeks and 13 days below 26 weeks [Lorch2011Resolution]; and a VLBW protocol watched apnea requiring stimulation for 7 (6-8) days, isolated bradycardia for 5 (5-7) days and isolated desaturation for an average of 3 days, noting that shorter observation (< 3-5 days) may be adequate [Chandrasekharan2018Protocol].",
+   "note": "Current evidence suggests an apnea-free period of at least 5 to 7 days before discharge, although no data support a specific period [CPS2014GoingHome]. In a KP cohort, 1 to 3 days sufficed for infants born at 30 weeks or more, but 9 to 13 days were needed below 29 weeks [Lorch2011Resolution]. A VLBW protocol watched apnea needing stimulation for about 7 days, isolated bradycardia 5 days and isolated desaturation 3 days, noting shorter watches may suffice for the latter two, and CPS counts a pause of 20 s or more as apnea whatever the heart rate or SpO2 [Chandrasekharan2018Protocol; CPS2014GoingHome].",
+   "evidence": [
+    {
+     "ref": "CPS2014GoingHome",
+     "quote": "Apnea of prematurity is defined as cessation of breathing for ≥20 s or 10 s to 20 s if accompanied by bradycardia (heart rate <80 beats/min) or oxygen saturation (SaO 2 ) <80% in infants <37 weeks’ PMA.( 15 )",
+     "location": "Section on apnea and bradycardia, paragraph 1"
+    },
+    {
+     "ref": "CPS2014GoingHome",
+     "quote": "an apnea-free period of sufficient duration (at least five to seven days is suggested);",
+     "location": "Recommendations, discharge readiness list"
+    },
+    {
+     "ref": "CPS2014GoingHome",
+     "quote": "Practices regarding a ‘safe’ apnea-free period before cessation of cardiorespiratory monitoring and discharge home vary among nurseries, likely because there are no data to support a specific period of time; such variation is one reason for differences in discharge timing.",
+     "location": "Section on apnea and bradycardia, paragraph 2"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "The Clinical Report from the American Academy of Pediatrics (AAP) Committee on Fetus and Newborn (COFN) 1 states that a clinically significant apnea event-free period before discharge of 5 to 7 days is commonly used. This report also suggests that individual NICUs should develop their own protocols for management of preterm infants with such spells before discharge.",
+     "location": "Introduction, paragraph 1 (secondary report of the AAP clinical report)"
+    },
+    {
+     "ref": "Lorch2011Resolution",
+     "quote": "A 95% success rate apnea threshold was not reached until 13 days for infants with a gestational age of less than 26 weeks and 9 days for infants with a gestational age of 27 to 28 weeks. In contrast, infants of a gestational age of 30 weeks or more reached this threshold between 1 and 3 days after the last apnea event. Bradycardia showed similar trends.",
+     "location": "Results, stratified by gestational age"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "Apneic spells requiring stimulation: Out of 426 infants discharged between 2011 and 2013, 42 (10%) infants were observed on an apnea (with or without bradycardia) spell count for 8 (6-10) days. During the 2014-16 epoch, 32 out of 368 infants (9%) were observed on an “apnea spell watch” for 7 (6-8) days.",
+     "location": "Results, Observation period just before discharge"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "79 (21%) infants had isolated “bradycardia spell watch” observation for 5 (5-7) days before discharge after the implementation of the protocol.",
+     "location": "Results, Observation period just before discharge"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "Isolated bradycardia or isolated desaturations: 17 (5%) infants between 2014-2016 were observed for isolated desaturations for an average of 3 days.",
+     "location": "Results, Observation period just before discharge"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "It is also possible that shorter duration of observation (< 3-5 days) – especially for isolated bradycardia spells and desaturation spells may be adequate and were not investigated in this study.",
+     "location": "Discussion, limitations paragraph"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Sleep spells monitoring table 'Self-resolved': SpO2 ≥ 80% and HR ≥ 80/min: Not a spell; HR < 80/min with SpO2 ≥ 80%: No color change: insignificant / With color change: 1 day; SpO2 < 80% with HR ≥ 80/min: No color change: insignificant / With color change: 1 day; SpO2 < 80% and HR < 80/min: 1 day.",
+   "verdict": "insufficient",
+   "summary": "No source grades self-resolved bradycardia or desaturation by color change or tests these observation periods; one published protocol still observed self-resolved apnea without bradycardia, desaturation or color change for 5 days, did not study isolated desaturation with color change in detail, and noted that shorter observation (< 3-5 days) for isolated bradycardia and desaturation spells may be adequate but was not investigated, and a KP cohort found similar results when it counted only events needing intervention as when it counted all events [Chandrasekharan2018Protocol; Lorch2011Resolution].",
+   "evidence": [
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "Self-resolved apnea, without bradycardia (HR<85/m) and without desaturations (<85%) and no color change: Twenty infants (5%) were observed for a 5-day period between 2014-2016.",
+     "location": "Results, Observation period just before discharge"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "We have several limitations: The adherence to the protocol and variation in special scenarios such as isolated desaturation associated with color change were not studied in detail due to documentation variability among nurses.",
+     "location": "Discussion, limitations"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "It is also possible that shorter duration of observation (< 3-5 days) – especially for isolated bradycardia spells and desaturation spells may be adequate and were not investigated in this study.",
+     "location": "Discussion, limitations paragraph"
+    },
+    {
+     "ref": "Lorch2011Resolution",
+     "quote": "Nursing records should, however, capture all events that required respiratory intervention by a health care provider. When we only examined these events, we found similar results to the data that used all events.",
+     "location": "Discussion, limitations"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Isolated SpO2 in the 80-89% range on the day of hospital discharge, although not a spell by definition, is equal to a failed CCHD screening, and therefore should not be ignored if occurred within 1 day of discharge.",
+   "verdict": "partly_concordant",
+   "summary": "In a 2012-2014 NICU screening program using the AAP-endorsed algorithm of that time, a failed CCHD screen included SpO2 <90% in any extremity on a screen done 24 to 48 hours before discharge, each attempt taken over three minutes with a stable plethysmograph [Manja2015NICUCCHD]; the 2020 update of the algorithm requires at least 95% in both upper and lower extremities to pass (its abstract does not state the fail criterion) [Martin2020CCHD]; and the Canadian statement lists SaO2 >90% to 95% in room air as a discharge criterion, but no source equates an incidental monitor reading of 80-89% with a failed screen [CPS2014GoingHome].",
+   "note": "Current evidence suggests that, under the AAP-endorsed algorithm as applied in a 2012-2014 NICU screening program, SpO2 below 90% in any extremity failed the CCHD screen, a timed measurement done 24 to 48 hours before discharge over three minutes with a stable waveform [Manja2015NICUCCHD]. The 2020 update requires at least 95% in both upper and lower extremities to pass [Martin2020CCHD]. No source treats an incidental monitor reading as a screen result [Manja2015NICUCCHD; Martin2020CCHD; CPS2014GoingHome].",
+   "evidence": [
+    {
+     "ref": "Manja2015NICUCCHD",
+     "quote": "The screen was performed 24–48 hours prior to discharge from the NICU and at least 24 hours after weaning to room air (if the infant required supplemental oxygen).",
+     "location": "Methods, screening"
+    },
+    {
+     "ref": "Manja2015NICUCCHD",
+     "quote": "Failed CCHD screen was defined as an SpO 2 <90% in any extremity, a persistent SpO 2 of 90–94% in both preductal and postductal sites on three attempts or a persistent preductal to postductal SpO 2 difference > 3% 7 , 8 ,",
+     "location": "Methods, screening (2012-2014 programme; refs 7-8 are the AAP-endorsed algorithm of that time)"
+    },
+    {
+     "ref": "Manja2015NICUCCHD",
+     "quote": "Each screening attempt was conducted over a three minute period with the infant in the supine position. The pulse oximetry measure was considered complete once the wave form on the plethysmograph was stable 7 .",
+     "location": "Methods, screening"
+    },
+    {
+     "ref": "Martin2020CCHD",
+     "quote": "The expert panel concluded that sufficient evidence exists to recommend modifying the current American Academy of Pediatrics algorithm by (1) requiring an oxygen saturation of at least 95% in both (formerly either) the upper and lower extremities to pass and (2) requiring only 1 repeat screen instead of 2 for cases that neither pass nor fail initially.",
+     "location": "Abstract (abstract only)"
+    },
+    {
+     "ref": "CPS2014GoingHome",
+     "quote": "maintenance of SaO 2 >90% to 95% in room air;",
+     "location": "Recommendations, discharge readiness list"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "Feeding spells monitoring table: Remove bottle only, no color change: insignificant; Remove bottle only, with color change: 1 day; Stimulation and/or flow/O2: 1 day.",
+   "verdict": "concordant",
+   "summary": "The Canadian statement says feeding-associated cardiorespiratory events should be graded individually by bradycardia, colour change and intervention needed, with significant events resolved before discharge, and a published unit protocol did not count spells that resolved when the nipple was removed; no source specifies the length of the watch for significant feeding events [CPS2014GoingHome; Chandrasekharan2018Protocol].",
+   "evidence": [
+    {
+     "ref": "CPS2014GoingHome",
+     "quote": "Cardiorespiratory events associated with feeding are common in preterm infants due to incoordination of sucking, swallowing and breathing. The severity of these events (ie, bradycardia, colour change, intervention needed) should be assessed individually and events that are considered to be significant should be resolved before discharge.",
+     "location": "Section on apnea and bradycardia, paragraph 4"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "Spells associated with feeds that resolved when the nipple was taken out of the mouth were not considered significant 12, 13.",
+     "location": "Methods, Protocol"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "Before discharge, designated primary home caregiver should be competent in identifying feeding-related distress and knowledge of timely intervention.",
+   "verdict": "concordant",
+   "summary": "The Canadian statement says parents should be able to recognize signs and symptoms of illness and respond appropriately and to provide their infant's special care, and that health care providers are responsible for ensuring these competencies, although it does not name feeding-related distress specifically [CPS2014GoingHome].",
+   "evidence": [
+    {
+     "ref": "CPS2014GoingHome",
+     "quote": "Parents should be able to: ○ independently and confidently care for their infant; ○ provide medications, nutritional supplements and any special medical care; ○ recognize signs and symptoms of illness and respond appropriately, especially in emergency situations;",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "CPS2014GoingHome",
+     "quote": "Health care providers are responsible for ensuring that the family achieves these competencies along the continuum from NICU to home.",
+     "location": "Discharge planning section, last paragraph"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "If Hepatitis B vaccine is administered during spell watch, the spell watch period will be modified to include 48 hrs of monitoring following vaccine administration.\nExample: if baby is being monitored from 2/10 to 2/13 (72 hrs), and Hepatitis B vaccine is administered on 2/12, the monitoring period will be extended to 2/14.",
+   "verdict": "insufficient",
+   "summary": "A systematic review found no studies specifically focusing on single-antigen hepatitis B vaccine in preterm infants and that the hepatitis B antigen was almost always given within combination vaccines [Tee2024HepB]; for combination 2-month vaccines that include hepatitis B, a randomized trial in infants born <33 weeks found higher odds of apnea within 48 hours [Greenberg2025VaxApnea]; a German cohort of preterm infants selected for a rise in events after the first immunization advised at least 48 hours of monitoring for infants still hospitalized at the second [Bohnhorst2021VaxMonitoring]; and in a KP cohort pre-immunization apnea was the most important predictor of post-immunization apnea [Klein2008PostVaxApnea].",
+   "evidence": [
+    {
+     "ref": "Tee2024HepB",
+     "quote": "Further to this, there were no studies specifically focusing on the single-antigen hepatitis B vaccine on premature infants.",
+     "location": "Results, 3.3. Safety of Hepatitis B Vaccine Administration in Preterm Infants"
+    },
+    {
+     "ref": "Tee2024HepB",
+     "quote": "The hepatitis B antigen was almost always part of a multi-antigen (combination) vaccine preparation. Moreover, most studies did not include the birth dose, but commenced monitoring from the 6 week-time point onwards.",
+     "location": "Discussion, paragraph 3"
+    },
+    {
+     "ref": "Greenberg2025VaxApnea",
+     "quote": "In hospitalized preterm infants, the odds of apnea within 48 hours were higher after 2-month vaccinations vs after no vaccinations. The similar number and duration of apneic events and lack of serious adverse events suggest that current vaccination recommendations for hospitalized preterm infants are appropriate.",
+     "location": "Abstract, Conclusions and Relevance"
+    },
+    {
+     "ref": "Greenberg2025VaxApnea",
+     "quote": "Eligible infants randomized to the vaccinated group received the 13-valent pneumococcal conjugate vaccine (PCV13), diphtheria and tetanus toxoids and acellular pertussis vaccine (DTaP), hepatitis B vaccine (HBV), inactivated poliovirus vaccine (IPV), and Haemophilus influenzae type b vaccine (Hib) within 12 hours of randomization.",
+     "location": "Methods, intervention"
+    },
+    {
+     "ref": "Greenberg2025VaxApnea",
+     "quote": "Participating sites primarily used Prevnar 13 (Pfizer), Pediarix (GlaxoSmithKline), and ActHib (Sanofi Pasteur).",
+     "location": "Methods, Study Intervention"
+    },
+    {
+     "ref": "Bohnhorst2021VaxMonitoring",
+     "quote": "In contrast, infants presenting with relevant CREs during the first 24 h or who were still hospitalized prior to the second rIM should be monitored for at least 48 h after immunization.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Bohnhorst2021VaxMonitoring",
+     "quote": "Preterm infants with a 50% increase in frequency of CREs measured by a routinely applied scoring system adopted from Poets CF [ 20 ] or a CRE that required a medical intervention (CPAP and/or nasal cannula and/or caffeine therapy and/or doxapram therapy) following the 1st rIM qualified for monitoring during the 2nd rIM.",
+     "location": "2. Materials and Methods, 2.1. Recruitment"
+    },
+    {
+     "ref": "Klein2008PostVaxApnea",
+     "quote": "Multivariate analyses revealed preimmunization apnea as the most important predictor of postimmunization apnea, although higher 12-hour Score for Neonatal Acute Physiology II and age of < 67 days (mean cohort age) were also associated.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "No need to monitor for spells after vaccine administration.",
+   "verdict": "insufficient",
+   "summary": "A systematic review found no studies specifically focusing on single-antigen hepatitis B vaccine in preterm infants and minimal safety data for it [Tee2024HepB]; after NICU immunizations (vaccines not specified in the abstract), a KP cohort found that infants without apnea before immunization could still have apnea afterward when younger, smaller (<2000 g) or sicker at birth, with 2 of 49 such infants discharged within 48 hours readmitted for apnea [Klein2008PostVaxApnea].",
+   "evidence": [
+    {
+     "ref": "Tee2024HepB",
+     "quote": "Further to this, there were no studies specifically focusing on the single-antigen hepatitis B vaccine on premature infants.",
+     "location": "Results, 3.3. Safety of Hepatitis B Vaccine Administration in Preterm Infants"
+    },
+    {
+     "ref": "Tee2024HepB",
+     "quote": "There is minimal published information available on the safety of the birth dose of single-antigen (monovalent) hepatitis B vaccines in preterm infants, especially in terms of prematurity-related morbidities.",
+     "location": "Discussion, summary paragraph"
+    },
+    {
+     "ref": "Klein2008PostVaxApnea",
+     "quote": "Multivariate analysis exclusively among infants without preimmunization apnea similarly found elevated Score for Neonatal Acute Physiology II, age of < 67 days, and weight of < 2000 g to be associated with postimmunization apnea. Forty-nine infants without preimmunization apnea and with > or = 1 apnea predictor were discharged within 48 hours after immunization; 2 were subsequently readmitted because of apnea.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "Apnea or bradycardia occurred during oral feeding and/or up to 30 min after completion of feeding.",
+   "verdict": "insufficient",
+   "summary": "No retrieved guideline or protocol sets a 30-minute, or any, post-feed window for classifying feeding-related spells: a study of oral bottle feeding in preterm infants switched to thickened formula because of feeding-associated desaturation or bradycardia counted events during or immediately after feeding without a stated time limit [Lee2023ThickenedFormula], a study of tube feeds in infants born <30 weeks analyzed alarms in a 15-minute post-feed window chosen from unit experience [Joshi2017FeedAlarms], one study of 36 inpatient preterm infants referred for a clinical apnea and impedance-pH study at 34 to 48 weeks post-conceptional age compared 1-hour windows before and after feeds and found apnea, bradycardia and desaturation rates not altered by feeding [Slocum2009PrePostFeed], and the Canadian statement and a published unit protocol address feeding-associated events without a time window [CPS2014GoingHome; Chandrasekharan2018Protocol].",
+   "evidence": [
+    {
+     "ref": "Lee2023ThickenedFormula",
+     "quote": "Desaturation and bradycardia were defined as SpO2 <85% and heart rate <100 beats/min during or immediately after oral bottle feeding, respectively.",
+     "location": "Methods, 2. Data collection"
+    },
+    {
+     "ref": "Lee2023ThickenedFormula",
+     "quote": "Among infants admitted to the NICU from October 2018 to December 2020, preterm infants born before 37 weeks of gestation and fed a commercial TF (Novalac AR, Novalac United Pharmaceuticals, Paris, France) because of desaturation or bradycardia during or immediately after oral feeding were included.",
+     "location": "Methods, 1. Participants"
+    },
+    {
+     "ref": "Joshi2017FeedAlarms",
+     "quote": "We conducted a prospectively designed observational study with records of all feeding episodes in infants of gestational age less than 30 weeks at birth and with a minimum enteral intake of 100 mL/kg/day.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Joshi2017FeedAlarms",
+     "quote": "As shown in Figure 1, for every feeding episode, alarms in the 15 min before feeding (prefeeding period), the duration of feeding, and 15 min postfeeding were retained for analysis.",
+     "location": "Methods, Patient Monitor Alarms"
+    },
+    {
+     "ref": "Joshi2017FeedAlarms",
+     "quote": "These 15-min time windows were empirical choices based on unit experience.",
+     "location": "Methods, Patient Monitor Alarms"
+    },
+    {
+     "ref": "Slocum2009PrePostFeed",
+     "quote": "This study is a retrospective review of 36 inpatient preterm infants, who were referred, owing to clinical indications, for a 12-h bedside apnea monitoring study with multichannel intraluminal impedance (MII) and pH monitoring at the Rainbow Babies and Children’s Hospital from January to November 2006.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Slocum2009PrePostFeed",
+     "quote": "Inclusion criteria were a gestational age of 23 to 37 weeks and a post-conceptional age of 34 to 48 weeks.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Slocum2009PrePostFeed",
+     "quote": "One-hour windows before and after feeding were identified for each infant and used for the analysis.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Slocum2009PrePostFeed",
+     "quote": "In contrast, the rates of apnea, bradycardia and desaturations were not altered by infant feeding.",
+     "location": "Abstract, Result"
+    },
+    {
+     "ref": "CPS2014GoingHome",
+     "quote": "Cardiorespiratory events associated with feeding are common in preterm infants due to incoordination of sucking, swallowing and breathing.",
+     "location": "Section on apnea and bradycardia, paragraph 4"
+    },
+    {
+     "ref": "Chandrasekharan2018Protocol",
+     "quote": "Spells associated with feeds that resolved when the nipple was taken out of the mouth were not considered significant 12, 13.",
+     "location": "Methods, Protocol"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Eichenwald2016AOP",
+   "role": "source",
+   "authors": "Eichenwald EC",
+   "title": "Apnea of Prematurity",
+   "journal": "Pediatrics",
+   "year": "2016",
+   "volume": "137",
+   "issue": "1",
+   "pages": "e20153757",
+   "doi": "10.1542/peds.2015-3757",
+   "pmid": "26628729",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26628729/",
+    "https://api.crossref.org/works/10.1542/peds.2015-3757"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "CPS2014GoingHome",
+   "role": "source",
+   "authors": "Jefferies AL, Canadian Paediatric Society, Fetus and Newborn Committee",
+   "title": "Going home: Facilitating discharge of the preterm infant",
+   "journal": "Paediatrics &amp; Child Health",
+   "year": "2014",
+   "volume": "19",
+   "issue": "1",
+   "pages": "31-36",
+   "doi": "10.1093/pch/19.1.31",
+   "pmid": null,
+   "verified_against": [
+    "https://api.crossref.org/works/10.1093/pch/19.1.31"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Martin2020CCHD",
+   "role": "source",
+   "authors": "Martin GR, Ewer AK, Gaviglio A, et al.",
+   "title": "Updated Strategies for Pulse Oximetry Screening for Critical Congenital Heart Disease",
+   "journal": "Pediatrics",
+   "year": "2020",
+   "volume": "146",
+   "issue": "1",
+   "pages": "e20191650",
+   "doi": "10.1542/peds.2019-1650",
+   "pmid": "32499387",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32499387/",
+    "https://api.crossref.org/works/10.1542/peds.2019-1650"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Lorch2011Resolution",
+   "role": "source",
+   "authors": "Lorch SA, Srinivasan L, Escobar GJ",
+   "title": "Epidemiology of apnea and bradycardia resolution in premature infants",
+   "journal": "Pediatrics",
+   "year": "2011",
+   "volume": "128",
+   "issue": "2",
+   "pages": "e366-373",
+   "doi": "10.1542/peds.2010-1567",
+   "pmid": "21746726",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21746726/",
+    "https://api.crossref.org/works/10.1542/peds.2010-1567"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Chandrasekharan2018Protocol",
+   "role": "source",
+   "authors": "Chandrasekharan P, Rawat M, Reynolds AM, Phillips K, Lakshminrusimha S",
+   "title": "Apnea, bradycardia and desaturation spells in premature infants: impact of a protocol for the duration of 'spell-free' observation on interprovider variability and readmission rates",
+   "journal": "J Perinatol",
+   "year": "2018",
+   "volume": "38",
+   "issue": "1",
+   "pages": "86-91",
+   "doi": "10.1038/jp.2017.174",
+   "pmid": "29120450",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29120450/",
+    "https://api.crossref.org/works/10.1038/jp.2017.174"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Greenberg2025VaxApnea",
+   "role": "source",
+   "authors": "Greenberg RG, Rountree W, Staat MA, et al.",
+   "title": "Apnea After 2-Month Vaccinations in Hospitalized Preterm Infants: A Randomized Clinical Trial",
+   "journal": "JAMA Pediatr",
+   "year": "2025",
+   "volume": "179",
+   "issue": "3",
+   "pages": "246-254",
+   "doi": "10.1001/jamapediatrics.2024.5311",
+   "pmid": "39761016",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39761016/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2024.5311"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Tee2024HepB",
+   "role": "source",
+   "authors": "Tee QW, Odisho R, Purcell E, et al.",
+   "title": "Safety of Hepatitis B Vaccines (Monovalent or as Part of Combination) in Preterm Infants: A Systematic Review",
+   "journal": "Vaccines (Basel)",
+   "year": "2024",
+   "volume": "12",
+   "issue": "3",
+   "pages": "261",
+   "doi": "10.3390/vaccines12030261",
+   "pmid": "38543895",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38543895/",
+    "https://api.crossref.org/works/10.3390/vaccines12030261"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Poets2015IH",
+   "role": "source",
+   "authors": "Poets CF, Roberts RS, Schmidt B, et al.",
+   "title": "Association Between Intermittent Hypoxemia or Bradycardia and Late Death or Disability in Extremely Preterm Infants",
+   "journal": "JAMA",
+   "year": "2015",
+   "volume": "314",
+   "issue": "6",
+   "pages": "595-603",
+   "doi": "10.1001/jama.2015.8841",
+   "pmid": "26262797",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26262797/",
+    "https://api.crossref.org/works/10.1001/jama.2015.8841"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Cramer2018Tactile",
+   "role": "source",
+   "authors": "Cramer SJE, Dekker J, Dankelman J, Pauws SC, Hooper SB, Te Pas AB",
+   "title": "Effect of Tactile Stimulation on Termination and Prevention of Apnea of Prematurity: A Systematic Review",
+   "journal": "Front Pediatr",
+   "year": "2018",
+   "volume": "6",
+   "issue": "",
+   "pages": "45",
+   "doi": "10.3389/fped.2018.00045",
+   "pmid": "29552548",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29552548/",
+    "https://api.crossref.org/works/10.3389/fped.2018.00045"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Manja2015NICUCCHD",
+   "role": "source",
+   "authors": "Manja V, Mathew B, Carrion V, Lakshminrusimha S",
+   "title": "Critical congenital heart disease screening by pulse oximetry in a neonatal intensive care unit",
+   "journal": "J Perinatol",
+   "year": "2015",
+   "volume": "35",
+   "issue": "1",
+   "pages": "67-71",
+   "doi": "10.1038/jp.2014.135",
+   "pmid": "25058746",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25058746/",
+    "https://api.crossref.org/works/10.1038/jp.2014.135"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Bohnhorst2021VaxMonitoring",
+   "role": "source",
+   "authors": "Bohnhorst B, Weidlich C, Peter C, Böhne C, Kattner E, Pirr S",
+   "title": "Cardiorespiratory Events Following the Second Routine Immunization in Preterm Infants: Risk Assessment and Monitoring Recommendations",
+   "journal": "Vaccines (Basel)",
+   "year": "2021",
+   "volume": "9",
+   "issue": "8",
+   "pages": "909",
+   "doi": "10.3390/vaccines9080909",
+   "pmid": "34452034",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34452034/",
+    "https://api.crossref.org/works/10.3390/vaccines9080909"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Klein2008PostVaxApnea",
+   "role": "source",
+   "authors": "Klein NP, Massolo ML, Greene J, Dekker CL, Black S, Escobar GJ",
+   "title": "Risk factors for developing apnea after immunization in the neonatal intensive care unit",
+   "journal": "Pediatrics",
+   "year": "2008",
+   "volume": "121",
+   "issue": "3",
+   "pages": "463-469",
+   "doi": "10.1542/peds.2007-1462",
+   "pmid": "18310193",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18310193/",
+    "https://api.crossref.org/works/10.1542/peds.2007-1462"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Slocum2009PrePostFeed",
+   "role": "source",
+   "authors": "Slocum C, Arko M, Di Fiore J, Martin RJ, Hibbs AM",
+   "title": "Apnea, bradycardia and desaturation in preterm infants before and after feeding",
+   "journal": "J Perinatol",
+   "year": "2009",
+   "volume": "29",
+   "issue": "3",
+   "pages": "209-212",
+   "doi": "10.1038/jp.2008.226",
+   "pmid": "19148108",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19148108/",
+    "https://api.crossref.org/works/10.1038/jp.2008.226"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Lee2023ThickenedFormula",
+   "role": "source",
+   "authors": "Lee G, Lee J, Jeon GW, Jun YH",
+   "title": "A thickened formula reduces feeding-associated oxygen desaturation and bradycardia in preterm infants",
+   "journal": "Clin Exp Pediatr",
+   "year": "2023",
+   "volume": "66",
+   "issue": "1",
+   "pages": "32-37",
+   "doi": "10.3345/cep.2022.00780",
+   "pmid": "36521453",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36521453/",
+    "https://api.crossref.org/works/10.3345/cep.2022.00780"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Joshi2017FeedAlarms",
+   "role": "source",
+   "authors": "Joshi R, van Pul C, Sanders A, et al.",
+   "title": "A Strategy to Reduce Critical Cardiorespiratory Alarms due to Intermittent Enteral Feeding of Preterm Neonates in Intensive Care",
+   "journal": "Interact J Med Res",
+   "year": "2017",
+   "volume": "6",
+   "issue": "2",
+   "pages": "e20",
+   "doi": "10.2196/ijmr.7756",
+   "pmid": "29054835",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29054835/",
+    "https://api.crossref.org/works/10.2196/ijmr.7756"
+   ],
+   "verified_date": "2026-11-20"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-20",
+  "quotes_checked": 165,
+  "references_verified": 15,
+  "known_limitations": [
+   "The AAP 2016 clinical report on apnea of prematurity could not be retrieved (HTTP 403, not in PMC); its definitions and 5-7 day event-free period are cited only as reported by a published unit protocol, plus its own abstract.",
+   "Eleven of 25 references were abstract only, including the AAP 2008 discharge statement and the 2020 CCHD screening update.",
+   "All post-immunization apnea data retrieved concern combination or unspecified vaccines; no study of single-antigen hepatitis B vaccine in preterm infants was found. The Canadian Immunization Guide page could not be downloaded.",
+   "No source tests the manual's 10-second wait, its 1-day and 3-day monitoring periods, or its 30-minute feeding window."
+  ]
+ }
+}

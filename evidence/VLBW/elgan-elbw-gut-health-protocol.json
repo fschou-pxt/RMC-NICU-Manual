@@ -1,0 +1,269 @@
+{
+ "chapter": "VLBW",
+ "section": "ELGAN/ELBW Gut Health Protocol",
+ "anchor": "VLBW.html#sec-elgan-elbw-gut-health",
+ "source": {
+  "file": "site/src/content/docs/VLBW.mdx",
+  "lines": "63-78",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-20",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 1,
+  "operational": 2,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Preterm ELGAN (gestational age <28 weeks) and ELBW (birth weight <1,000 g) infants in the NICU.",
+  "topic": "Routine gut-health measures for ELGAN/ELBW infants: probiotic status (cross-reference only) and the dose, interval and duration of rectal glycerin to promote meconium passage.",
+  "basis": "Chapter \"VLBW/ELGAN/ELBW Infants\", heading \"## ELGAN/ELBW Gut Health Protocol\" (line 63), subheading \"### Glycerin use\" (line 75).",
+  "set_aside": [
+   {
+    "ref": "Shinde2014",
+    "population": "Preterm infants 28 to 32 weeks' gestation with birth weight 1,000 to 1,500 g",
+    "reason": "Excludes infants <28 weeks and <1,000 g; no overlap with the section's population."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Administer 0.5 mL/kg every 12 hours until meconium is fully passed and stool transitions.",
+   "verdict": "discordant",
+   "summary": "Reviews of rectal glycerin in infants <32 weeks and/or <1,500 g found earlier meconium passage but no shorter time to full enteral feeds [Anabrees2015; Burchard2022], a meta-analysis of glycerin suppositories in preterm infants found no significant effect on days to full enteral feeds [Wen2023], a Cochrane review does not support routine prophylactic use [Anabrees2015], and an ELGAN nutrition protocol does not recommend routine glycerine enemas during feed advancement [Kainth2025], while one before–after observational study in infants <1,500 g reported faster full enteral feeding with routine glycerin enemas, more marked in infants <1,000 g [Shim2007]; a systematic review in preterm infants found no basis for evidence-based recommendations on timing or laxative type [Winters2026], the 0.5 mL/kg dose appears only in one unit's guideline, at 12–24-hour intervals [UWMeriter2021Glycerin], a neonatal formulary gives 0.2 mL of 80% glycerol per dose and notes that 1 mL/kg of 1:4 diluted glycerol at 12–24-hour intervals has been used [ANMF2024Glycerol], and twice-daily dosing until stools turn yellow appears only in one trial protocol, in infants with birth weight 1,000–1,499 g, with no results reported [Li2024].",
+   "note": "Current evidence suggests that routine prophylactic rectal glycerin in infants <32 weeks and/or <1,500 g leads to earlier meconium passage but does not shorten time to full enteral feeds or change mortality [Anabrees2015; Burchard2022], and a Cochrane review and an ELGAN nutrition protocol do not support routine use [Anabrees2015; Kainth2025]. Regimens vary: a neonatal formulary gives 0.2 mL of 80% glycerol per dose, noting that 1 mL/kg of 1:4 diluted glycerol every 12–24 hours has been used [ANMF2024Glycerol], and 0.5 mL/kg appears only in one unit's guideline [UWMeriter2021Glycerin].",
+   "evidence": [
+    {
+     "ref": "Anabrees2015",
+     "quote": "Our review showed that prophylactic administration of glycerin laxatives did not reduce the time required to achieve full enteral feeds and did not influence secondary outcomes, including duration of hospital stay, mortality and weight at discharge. Prophylactic administration of glycerin laxatives resulted in failure of fewer infants to pass stool over the first 48 hours.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Anabrees2015",
+     "quote": "Our review of available evidence for glycerin laxatives does not support the routine use of prophylactic glycerin laxatives in clinical practice.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Burchard2022",
+     "quote": "Mortality rates ranged from 0% to 17%, and the meta-analysis revealed no differences between treatment groups (P = .86). Active treatment was associated with earlier meconium evacuation (mean, 1.5 days; 95% confidence interval, 3.0 to 0.01; P = .05) but not a faster time to enteral feeds (mean, 0.5 days; P = .48).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Wen2023",
+     "quote": "glycerin suppositories demonstrated no significant effect on days to full enteral feeds (mean difference = -0.26; 95% confidence interval [CI] = -1.16 to 0.65; P = .58)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Kainth2025",
+     "quote": "The routine use of abdominal girth, gastric residuals, and glycerine enemas during feed advancement is not recommended.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Winters2026",
+     "quote": "No evidence-based recommendations can be made regarding timing of treatment or laxative type.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "ANMF2024Glycerol",
+     "quote": "Glycerol liquid – 0.2 mL of diluted 80% glycerol*.",
+     "location": "Monograph table, Dose, p1"
+    },
+    {
+     "ref": "ANMF2024Glycerol",
+     "quote": "Dose of 1 mL/kg of 1:4 diluted glycerol at 12–24-hour intervals has been used.",
+     "location": "Monograph table, Maximum dose, p1"
+    },
+    {
+     "ref": "UWMeriter2021Glycerin",
+     "quote": "Glycerin liquid Dose of 0.5 mL/kg at 12–24-hour intervals",
+     "location": "Maximum daily dose row, p1"
+    },
+    {
+     "ref": "Shim2007",
+     "quote": "before (control) and after (study) the induction of early meconium evacuation by routine glycerin enema",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Shim2007",
+     "quote": "this effect was more definite in infants with a birth weight of <1,000 g (HR = 4.6; 95% CI = 1.9-11.1)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Li2024",
+     "quote": "birth weight between 1000 g and 1499 g",
+     "location": "Methods, Participants and eligibility (trial protocol)"
+    },
+    {
+     "ref": "Li2024",
+     "quote": "Enemas will be administered two times per day from 24 to 48 hours after birth until the infant’s stools transition from dark green fetal stools to yellow stools, indicating the elimination of meconium.",
+     "location": "Methods, Interventions (trial protocol)"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Anabrees2015",
+   "role": "source",
+   "authors": "Anabrees J, Shah VS, AlOsaimi A, AlFaleh K",
+   "title": "Glycerin laxatives for prevention or treatment of feeding intolerance in very low birth weight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2015",
+   "volume": "2015",
+   "issue": "9",
+   "pages": "CD010464",
+   "doi": "10.1002/14651858.CD010464.pub2",
+   "pmid": "26421424",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26421424/",
+    "https://api.crossref.org/works/10.1002/14651858.CD010464.pub2"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Burchard2022",
+   "role": "source",
+   "authors": "Burchard PR, Lay R, Ruffolo LI, Ramazani SN, Walton JM, Livingston MH",
+   "title": "Glycerin Suppositories and Enemas in Premature Infants: A Meta-analysis",
+   "journal": "Pediatrics",
+   "year": "2022",
+   "volume": "149",
+   "issue": "4",
+   "pages": "e2021053413",
+   "doi": "10.1542/peds.2021-053413",
+   "pmid": "35332357",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35332357/",
+    "https://api.crossref.org/works/10.1542/peds.2021-053413"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Winters2026",
+   "role": "source",
+   "authors": "Winters DMM, Christmann V, Hogeveen M",
+   "title": "Treatment of Delayed Meconium Passage in Preterm Infants: A Systematic Review of Timing and Effect",
+   "journal": "Acta Paediatr",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "apa.70804",
+   "doi": "10.1111/apa.70804",
+   "pmid": "42954135",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42954135/",
+    "https://api.crossref.org/works/10.1111/apa.70804"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Wen2023",
+   "role": "source",
+   "authors": "Wen L, Xu L",
+   "title": "The efficacy of glycerin suppositories for preterm infants: A meta-analysis of randomized controlled studies",
+   "journal": "Medicine (Baltimore)",
+   "year": "2023",
+   "volume": "102",
+   "issue": "17",
+   "pages": "e32516",
+   "doi": "10.1097/MD.0000000000032516",
+   "pmid": "37115086",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37115086/",
+    "https://api.crossref.org/works/10.1097/MD.0000000000032516"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Shim2007",
+   "role": "source",
+   "authors": "Shim SY, Kim HS, Kim DH, et al.",
+   "title": "Induction of early meconium evacuation promotes feeding tolerance in very low birth weight infants",
+   "journal": "Neonatology",
+   "year": "2007",
+   "volume": "92",
+   "issue": "1",
+   "pages": "67-72",
+   "doi": "10.1159/000100804",
+   "pmid": "17356305",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17356305/",
+    "https://api.crossref.org/works/10.1159/000100804"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Li2024",
+   "role": "source",
+   "authors": "Li X, Liu C, Zhang J, et al.",
+   "title": "Safety of different concentrations of glycerine enema for meconium evacuation in preterm infants: study protocol for a randomised controlled trial",
+   "journal": "BMJ Open",
+   "year": "2024",
+   "volume": "14",
+   "issue": "4",
+   "pages": "e084704",
+   "doi": "10.1136/bmjopen-2024-084704",
+   "pmid": "38658011",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38658011/",
+    "https://api.crossref.org/works/10.1136/bmjopen-2024-084704"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Kainth2025",
+   "role": "source",
+   "authors": "Kainth D, Prakash S, Verma A, Thukral A, Agarwal R, Sankar MJ",
+   "title": "Optimizing Nutrition in Extremely Low Gestational Age Neonates: An Evidence-Based Protocol",
+   "journal": "Indian J Pediatr",
+   "year": "2025",
+   "volume": "92",
+   "issue": "12",
+   "pages": "1328-1336",
+   "doi": "10.1007/s12098-025-05728-y",
+   "pmid": "40906282",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40906282/",
+    "https://api.crossref.org/works/10.1007/s12098-025-05728-y"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "ANMF2024Glycerol",
+   "role": "context",
+   "citation": "Australasian Neonatal Medicines Formulary (ANMF) consensus group. Glycerol (Glycerine): Newborn use only. Version 3.0, 27 June 2024 (review 27 June 2029). Authors: Bolisetty S, Phad N.",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Glycerol%20(Glycerine)_ANMFv3.0_20240627.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Glycerol%20(Glycerine)_ANMFv3.0_20240627.pdf"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "UWMeriter2021Glycerin",
+   "role": "context",
+   "citation": "University of Wisconsin / Meriter NICU. Glycerin Guideline: Newborn use (Glycerin Suppository Meriter Policy, draft, new 11/2021).",
+   "url": "https://nicu.pediatrics.wisc.edu/wp-content/uploads/sites/11/2021/12/Glycerin-Suppository-Meriter-Policy-Draft-11.4.2021.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://nicu.pediatrics.wisc.edu/wp-content/uploads/sites/11/2021/12/Glycerin-Suppository-Meriter-Policy-Draft-11.4.2021.pdf"
+   ],
+   "verified_date": "2026-11-20"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-20",
+  "quotes_checked": 61,
+  "references_verified": 9,
+  "known_limitations": [
+   "The Cochrane review (Anabrees 2015) and most trials and meta-analyses were abstract only; the Cochrane PMC record had no body text and Europe PMC returned HTTP 500.",
+   "No AAP, CPS, ESPGHAN or WHO guideline on prophylactic glycerin was found; evidence specific to infants <1,000 g or <28 weeks comes only from subgroup results.",
+   "The manual does not name the glycerin product or concentration, so its 0.5 mL/kg dose could not be matched to a concentration-specific regimen."
+  ]
+ }
+}

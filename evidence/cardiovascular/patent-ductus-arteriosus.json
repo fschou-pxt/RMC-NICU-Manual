@@ -1,0 +1,460 @@
+{
+ "chapter": "cardiovascular",
+ "section": "Patent Ductus Arteriosus",
+ "anchor": "cardiovascular.html#patent-ductus-arteriosus",
+ "source": {
+  "file": "site/src/content/docs/cardiovascular.mdx",
+  "lines": "217-229",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-20",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 2,
+  "operational": 2,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "Preterm infants in the NICU screened for or treated for a patent ductus arteriosus; the section names no gestational-age or weight limit, and the evidence base (per the evidence sheet's population context) is preterm infants, chiefly extremely preterm infants born before 28-29 weeks",
+  "topic": "Timing of routine PDA screening and pharmacologic treatment of PDA with IV acetaminophen, including repeat courses",
+  "basis": "Chapter \"Cardiovascular\", heading \"Patent Ductus Arteriosus\" with subheadings \"Screening\" and \"Treatment\"; \"Routine screening\" is a broad phrase read as the preterm population described in the evidence sheet",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Routine screening on DOL7, sooner if clinically indicated",
+   "verdict": "insufficient",
+   "summary": "Guidelines require echocardiography to confirm a PDA before treatment [CPS2022PDA][AAP2025PDA], and the full guideline texts reviewed name no routine screening day [CPS2022PDA][ERDS2025]; observational screening before day 3 was associated with lower in-hospital mortality in a national cohort of extremely preterm infants [Roze2015], and screening at 12-18 h with less death before 36 weeks or severe BPD than a historical control at one centre [Giesinger2023], while trials assessed eligibility within 72 hours of birth [Gupta2024] or between 48 hours and 21 days [PDARCT2026], and one enrolled infants only after the first week [Clyman2019].",
+   "evidence": [
+    {
+     "ref": "CPS2022PDA",
+     "quote": "Echocardiography should be used to confirm the presence of a left-to-right PDA shunt before considering treatment (strong recommendation).",
+     "location": "Question 2, Summary"
+    },
+    {
+     "ref": "CPS2022PDA",
+     "quote": "Furthermore, other observational studies have shown that a persistent, symptomatic PDA in extremely preterm infants is associated with increased risk for mortality, while routine early screening echocardiography before day 3 of age is associated with lower in-hospital mortality and a lower likelihood of pulmonary hemorrhage [30]-[32].",
+     "location": "Question 3"
+    },
+    {
+     "ref": "AAP2025PDA",
+     "quote": "Echocardiography is essential for confirming the presence of a PDA and assessing hemodynamic significance.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "ERDS2025",
+     "quote": "Although screening for and treating PDA semi-prophylactically may reduce IVH [228], there is no overall improvement in long-term outcomes for this strategy and the consensus at present is that there is no particular advantage for adopting this approach [229].",
+     "location": "Cardiovascular support (PDA paragraph)"
+    },
+    {
+     "ref": "Roze2015",
+     "quote": "In this national population-based cohort of extremely preterm infants, screening echocardiography before day 3 of life was associated with lower in-hospital mortality and likelihood of pulmonary hemorrhage but not with differences in necrotizing enterocolitis, severe bronchopulmonary dysplasia, or severe cerebral lesions.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Giesinger2023",
+     "quote": "All patients in the HS epoch were evaluated between 12-18h postnatal age and treated based on disease physiology whereas the HC patients underwent echocardiography at the discretion of the clinical team.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Giesinger2023",
+     "quote": "We demonstrate a two-fold reduction in the composite primary outcome of death prior to 36 weeks or severe BPD",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Gupta2024",
+     "quote": "Transthoracic echocardiography was performed to assess eligibility within 72 hours of birth and at 3 weeks postnatal age (18 to 24 days) to assess the patency of the PDA.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Clyman2019",
+     "quote": "Infants were not enrolled until after the first week of life to allow for spontaneous PDA closure.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "PDARCT2026",
+     "quote": "A randomized clinical trial including infants born at 22 to 28 weeks' gestation and diagnosed with a protocol-defined PDA between the age of 48 hours and 21 days at screening.",
+     "location": "Abstract, Design"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "IV acetaminophen (Tylenol) 15mg/kg q6hrs for 3 days. May repeat one course.",
+   "verdict": "partly_concordant",
+   "summary": "Acetaminophen is a guideline option for a hemodynamically significant PDA, with effectiveness similar to NSAIDs [ERDS2025][AAP2025PDA][Jasani2022Cochrane]; the standard dose is 15 mg/kg every 6 h [Gaslini2025][IVDosing2024], for 3 days in one RCT and 5-7 days in other studies [Dani2021][Gaslini2025][IVDosing2024]; a second course should be considered before invasive closure (strong recommendation), and a third enteral course is a conditional option [CPS2022PDA]; however, CPS names ibuprofen as the drug of choice, IV acetaminophen closed the PDA less often than ibuprofen or indomethacin [CPS2022PDA][Dani2021], a network meta-analysis ranked oral above IV acetaminophen (low confidence) [IVvsOralNMA2023], and in a Canadian cohort born before 29 weeks acetaminophen was associated with higher mortality odds than standard-dose ibuprofen (AOR 1.37, 95% CI 1.02-1.85), possibly confounded by indication [JAMANO2026].",
+   "note": "Current evidence suggests IV acetaminophen closes the PDA less often than ibuprofen or indomethacin, although a Cochrane review found little or no difference between paracetamol and ibuprofen [CPS2022PDA][Dani2021][Jasani2022Cochrane]. The Canadian statement names ibuprofen as the drug of choice, whereas European and AAP guidance treat acetaminophen as an option of similar efficacy [CPS2022PDA][ERDS2025][AAP2025PDA]. In a Canadian cohort born before 29 weeks, acetaminophen was associated with higher mortality odds than standard-dose ibuprofen, possibly confounded by indication [JAMANO2026].",
+   "evidence": [
+    {
+     "ref": "ERDS2025",
+     "quote": "When a decision is made to attempt pharmacologic closure of hemodynamically significant PDA, indomethacin, ibuprofen, or paracetamol can be used with a similar efficacy (A2). Paracetamol is preferred when there is thrombocytopaenia or concerns about renal function (B2).",
+     "location": "Recommendations, item 2"
+    },
+    {
+     "ref": "AAP2025PDA",
+     "quote": "Medical closure of a PDA using ibuprofen or acetaminophen is an option for a hemodynamically significant PDA (hsPDA).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Jasani2022Cochrane",
+     "quote": "Moderate-certainty evidence suggests that there is probably little or no difference in effectiveness between paracetamol and ibuprofen; low-certainty evidence suggests that there is probably little or no difference in effectiveness between paracetamol and indomethacin",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "CPS2022PDA",
+     "quote": "Ibuprofen should be considered the pharmacotherapy of choice for symptomatic PDA (strong recommendation).",
+     "location": "Key recommendations"
+    },
+    {
+     "ref": "CPS2022PDA",
+     "quote": "Acetaminophen has also emerged as a potential treatment option for PDA closure, with its enteral formulation being as effective as standard-dose ibuprofen or indomethacin, and a significantly better GI/renal safety profile [13]. However, recent RCTs have suggested that PDA closure with IV acetaminophen is significantly lower than with either indomethacin or ibuprofen [42]-[44].",
+     "location": "Question 4"
+    },
+    {
+     "ref": "IVvsOralNMA2023",
+     "quote": "After one or two courses, both PO and IV acetaminophen were efficacious in closing a PDA with oral ranking higher than IV (low confidence).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Dani2021",
+     "quote": "Paracetamol was less effective in closing hsPDA than ibuprofen (52 vs. 78%; P = 0.026), but the constriction rate of the ductus was similar (81 vs. 90%; P = 0.202), as confirmed by logistic regression analysis.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Dani2021",
+     "quote": "Patients in group I received 15 mg/kg/6 h of i.v. paracetamol (Tachipirina®, Angelini S.p.A., Ancona, Italy) for 3 days [12–14].",
+     "location": "Methods, Study design"
+    },
+    {
+     "ref": "Gaslini2025",
+     "quote": "The standard dosage of acetaminophen is 15 mg/kg every 6 h.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Gaslini2025",
+     "quote": "Acetaminophen was administered 15 mg/kg intravenously four times daily for five days.",
+     "location": "Methods"
+    },
+    {
+     "ref": "IVDosing2024",
+     "quote": "Preterm infants (<32 weeks of gestation) having echocardiographic evidence of hsPDA were given low dose (15 mg/kg initially followed by 7.5 mg/kg every 6 hourly) vs conventional dose (15 mg/kg every 6 hourly) for 5-7 days.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "CPS2022PDA",
+     "quote": "A second course of pharmacotherapy should be considered over invasive management for a persistent, symptomatic PDA if not contraindicated (strong recommendation).",
+     "location": "Key recommendations"
+    },
+    {
+     "ref": "CPS2022PDA",
+     "quote": "The benefit of a third course of pharmacotherapy with enteral acetaminophen is unclear but may be considered after discussion with the infant’s parents or guardians, especially while awaiting invasive PDA closure (conditional recommendation).",
+     "location": "Question 5, Summary"
+    },
+    {
+     "ref": "JAMANO2026",
+     "quote": "With regard to secondary outcomes, compared with the standard-dose ibuprofen arm, mortality odds were higher among infants who received acetaminophen (adjusted odds ratio [AOR], 1.37; 95% CI, 1.02-1.85) and lower among those who received indomethacin (AOR, 0.40; 95% CI, 0.16-0.99)",
+     "location": "Results, Treatment Effectiveness"
+    },
+    {
+     "ref": "JAMANO2026",
+     "quote": "Use of acetaminophen was associated with increased mortality odds, but this result should be interpreted with caution due to potential confounding by indication or contraindication.",
+     "location": "Conclusions"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c2",
+   "topic": "Timing and indication for pharmacologic closure",
+   "note": "Current evidence suggests prophylactic or early (<2 weeks of age) medical closure of a PDA offers no benefit over expectant management and is not recommended [AAP2025PDA]. In a 2026 trial in infants born at 22 to 28 weeks, death or BPD did not differ between expectant management and active treatment, which included acetaminophen, but survival was substantially higher with expectant management [PDARCT2026].",
+   "evidence": [
+    {
+     "ref": "AAP2025PDA",
+     "quote": "Recent data from multiple clinical trials indicate the lack of benefits of prophylactic or early (<2 weeks of age) medical closure of PDA as compared with expectant management, and they are, therefore, not recommended.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "PDARCT2026",
+     "quote": "Infants with PDA were randomized to expectant management (n = 242) or active treatment (n = 240; acetaminophen, ibuprofen, or indomethacin) to close the PDA.",
+     "location": "Abstract, Interventions"
+    },
+    {
+     "ref": "PDARCT2026",
+     "quote": "In extremely preterm infants with a protocol-defined PDA, death or BPD did not differ between the expectant management group and the active treatment group. Survival was substantially higher with expectant management.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "AAP2025PDA",
+   "role": "source",
+   "authors": "Ambalavanan N, Aucott SW, Salavitabar A, Levy VY",
+   "title": "Patent Ductus Arteriosus in Preterm Infants",
+   "journal": "Pediatrics",
+   "year": "2025",
+   "volume": "155",
+   "issue": "5",
+   "pages": "e2025071425",
+   "doi": "10.1542/peds.2025-071425",
+   "pmid": "40288780",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40288780/",
+    "https://api.crossref.org/works/10.1542/peds.2025-071425"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "CPS2022PDA",
+   "role": "source",
+   "authors": "Mitra S, Weisz D, Jain A, Jong G'",
+   "title": "Management of the patent ductus arteriosus in preterm infants",
+   "journal": "Paediatr Child Health",
+   "year": "2022",
+   "volume": "27",
+   "issue": "1",
+   "pages": "63-64",
+   "doi": "10.1093/pch/pxab085",
+   "pmid": "35273674",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35273674/",
+    "https://api.crossref.org/works/10.1093/pch/pxab085"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "ERDS2025",
+   "role": "source",
+   "authors": "Sweet DG, Carnielli VP, Greisen G, et al.",
+   "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "123",
+   "issue": "4",
+   "pages": "514-539",
+   "doi": "10.1159/000551062",
+   "pmid": "41802129",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41802129/",
+    "https://api.crossref.org/works/10.1159/000551062"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Jasani2022Cochrane",
+   "role": "source",
+   "authors": "Jasani B, Mitra S, Shah PS",
+   "title": "Paracetamol (acetaminophen) for patent ductus arteriosus in preterm or low birth weight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2022",
+   "volume": "12",
+   "issue": "12",
+   "pages": "CD010061",
+   "doi": "10.1002/14651858.CD010061.pub5",
+   "pmid": "36519620",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36519620/",
+    "https://api.crossref.org/works/10.1002/14651858.CD010061.pub5"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "PDARCT2026",
+   "role": "source",
+   "authors": "Laughon MM, Thomas SM, Watterberg KL, et al.",
+   "title": "Expectant Management vs Medication for Patent Ductus Arteriosus in Preterm Infants: The PDA Randomized Clinical Trial",
+   "journal": "JAMA",
+   "year": "2026",
+   "volume": "335",
+   "issue": "7",
+   "pages": "588-599",
+   "doi": "10.1001/jama.2025.23330",
+   "pmid": "41364689",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41364689/",
+    "https://api.crossref.org/works/10.1001/jama.2025.23330"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Gupta2024",
+   "role": "source",
+   "authors": "Gupta S, Subhedar NV, Bell JL, et al.",
+   "title": "Trial of Selective Early Treatment of Patent Ductus Arteriosus with Ibuprofen",
+   "journal": "N Engl J Med",
+   "year": "2024",
+   "volume": "390",
+   "issue": "4",
+   "pages": "314-325",
+   "doi": "10.1056/NEJMoa2305582",
+   "pmid": "38265644",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38265644/",
+    "https://api.crossref.org/works/10.1056/NEJMoa2305582"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Roze2015",
+   "role": "source",
+   "authors": "Rozé JC, Cambonie G, Marchand-Martin L, et al.",
+   "title": "Association Between Early Screening for Patent Ductus Arteriosus and In-Hospital Mortality Among Extremely Preterm Infants",
+   "journal": "JAMA",
+   "year": "2015",
+   "volume": "313",
+   "issue": "24",
+   "pages": "2441-2448",
+   "doi": "10.1001/jama.2015.6734",
+   "pmid": "26103028",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26103028/",
+    "https://api.crossref.org/works/10.1001/jama.2015.6734"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Giesinger2023",
+   "role": "source",
+   "authors": "Giesinger RE, Hobson AA, Bischoff AR, Klein JM, McNamara PJ",
+   "title": "Impact of early screening echocardiography and targeted PDA treatment on neonatal outcomes in \"22-23\" week and \"24-26\" infants",
+   "journal": "Semin Perinatol",
+   "year": "2023",
+   "volume": "47",
+   "issue": "2",
+   "pages": "151721",
+   "doi": "10.1016/j.semperi.2023.151721",
+   "pmid": "36882362",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36882362/",
+    "https://api.crossref.org/works/10.1016/j.semperi.2023.151721"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Clyman2019",
+   "role": "source",
+   "authors": "Clyman RI, Liebowitz M, Kaempf J, et al.",
+   "title": "PDA-TOLERATE Trial: An Exploratory Randomized Controlled Trial of Treatment of Moderate-to-Large Patent Ductus Arteriosus at 1 Week of Age",
+   "journal": "J Pediatr",
+   "year": "2019",
+   "volume": "205",
+   "issue": "",
+   "pages": "41-48.e6",
+   "doi": "10.1016/j.jpeds.2018.09.012",
+   "pmid": "30340932",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30340932/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2018.09.012"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "IVDosing2024",
+   "role": "source",
+   "authors": "Goyal N, Haribalakrishna A, Krishnamurthy B",
+   "title": "A comparison of different dosing regimen of intravenous paracetamol for hemodynamically significant patent ductus arteriosus closure in premature neonates <32 weeks: a prospective observational study",
+   "journal": "J Perinatol",
+   "year": "2024",
+   "volume": "44",
+   "issue": "10",
+   "pages": "1463-1469",
+   "doi": "10.1038/s41372-024-01966-8",
+   "pmid": "38622217",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38622217/",
+    "https://api.crossref.org/works/10.1038/s41372-024-01966-8"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Gaslini2025",
+   "role": "source",
+   "authors": "Caruggi S, Calandrino A, Cipresso G, et al.",
+   "title": "Second Attempt for Patent Ductus Arteriosus (PDA) Closure: Room for Acetaminophen? A Retrospective Single-Center Experience at Gaslini Children's Hospital",
+   "journal": "Children (Basel)",
+   "year": "2025",
+   "volume": "12",
+   "issue": "5",
+   "pages": "577",
+   "doi": "10.3390/children12050577",
+   "pmid": "40426756",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40426756/",
+    "https://api.crossref.org/works/10.3390/children12050577"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "JAMANO2026",
+   "role": "source",
+   "authors": "Mitra S, Jain A, Ting JY, et al.",
+   "title": "Pharmacologic Therapies for Patent Ductus Arteriosus in Extremely Preterm Infants",
+   "journal": "JAMA Netw Open",
+   "year": "2026",
+   "volume": "9",
+   "issue": "6",
+   "pages": "e2617477",
+   "doi": "10.1001/jamanetworkopen.2026.17477",
+   "pmid": "42262753",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42262753/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2026.17477"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "IVvsOralNMA2023",
+   "role": "source",
+   "authors": "Olowoyeye A, Nnamdi-Nwosu O, Manalastas M, Okwundu C",
+   "title": "A Network Meta-Analysis of Intravenous Versus Oral Acetaminophen for Patent Ductus Arteriosus",
+   "journal": "Pediatr Cardiol",
+   "year": "2023",
+   "volume": "44",
+   "issue": "4",
+   "pages": "748-756",
+   "doi": "10.1007/s00246-022-03053-1",
+   "pmid": "36422654",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36422654/",
+    "https://api.crossref.org/works/10.1007/s00246-022-03053-1"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Dani2021",
+   "role": "source",
+   "authors": "Dani C, Lista G, Bianchi S, et al.",
+   "title": "Intravenous paracetamol in comparison with ibuprofen for the treatment of patent ductus arteriosus in preterm infants: a randomized controlled trial",
+   "journal": "Eur J Pediatr",
+   "year": "2021",
+   "volume": "180",
+   "issue": "3",
+   "pages": "807-816",
+   "doi": "10.1007/s00431-020-03780-8",
+   "pmid": "32888085",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32888085/",
+    "https://api.crossref.org/works/10.1007/s00431-020-03780-8"
+   ],
+   "verified_date": "2026-11-20"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-20",
+  "quotes_checked": 87,
+  "references_verified": 14,
+  "known_limitations": [
+   "The AAP 2025 clinical report on PDA and the ASE 2024 targeted neonatal echocardiography guideline were read as abstracts only (publisher 403), so any screening schedule in their full texts was not checked.",
+   "The Cochrane reviews (paracetamol; expectant management), BeNeDuctus, EPIPAGE-2 and the Iowa early-echo cohort were abstract only.",
+   "PDFs of the 2026 NICHD PDA trial and the IV-dosing study were saved but their text could not be extracted; both were used as abstracts.",
+   "The Iowa early echo protocol is shown in the manual only as an image and was not checked."
+  ]
+ }
+}

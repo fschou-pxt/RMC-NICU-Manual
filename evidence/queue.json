@@ -841,11 +841,11 @@
    "anchor": "cardiovascular.html#patent-ductus-arteriosus",
    "lines": "217-229",
    "file": "site/src/content/docs/cardiovascular.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "patent-ductus-arteriosus",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-20T00:13:52-08:00",
+   "finished": "2026-11-20T00:38:53-08:00",
+   "result": "APPROVED after 3 reviews (2 revisions). 2 claims: 1 partly_concordant, 1 insufficient; 0 discordant; 1 omission. 87 quotes checked, 14 references published."
   },
   {
    "n": 49,
@@ -854,11 +854,11 @@
    "anchor": "VLBW.html#sec-elgan-elbw-gut-health",
    "lines": "63-78",
    "file": "site/src/content/docs/VLBW.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "elgan-elbw-gut-health-protocol",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-20T00:38:53-08:00",
+   "finished": "2026-11-20T01:00:53-08:00",
+   "result": "APPROVED after 3 reviews (2 revisions). 1 claims: 1 discordant; 0 omissions. 61 quotes checked, 9 references published."
   },
   {
    "n": 50,
@@ -867,11 +867,11 @@
    "anchor": "discharge.html#sec-circumcision",
    "lines": "142-170",
    "file": "site/src/content/docs/discharge.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "circumcision",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-20T01:00:53-08:00",
+   "finished": "2026-11-20T01:24:19-08:00",
+   "result": "APPROVED after 3 reviews (2 revisions). 4 claims: 1 concordant, 1 partly_concordant, 1 practice_varies, 1 insufficient; 0 discordant; 1 omission. 68 quotes checked, 12 references published."
   },
   {
    "n": 51,
@@ -880,11 +880,11 @@
    "anchor": "respiratory.html#cardiopulmonary-events---spells",
    "lines": "369-512",
    "file": "site/src/content/docs/respiratory.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "cardiopulmonary-events-spells",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-20T01:24:19-08:00",
+   "finished": "2026-11-20T02:09:24-08:00",
+   "result": "APPROVED after 3 reviews (2 revisions). 12 claims: 3 concordant, 3 partly_concordant, 1 discordant, 5 insufficient; 0 omissions. 165 quotes checked, 15 references published."
   },
   {
    "n": 52,

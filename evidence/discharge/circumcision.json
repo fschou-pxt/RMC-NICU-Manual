@@ -1,0 +1,424 @@
+{
+ "chapter": "discharge",
+ "section": "Circumcision",
+ "anchor": "discharge.html#sec-circumcision",
+ "source": {
+  "file": "site/src/content/docs/discharge.mdx",
+  "lines": "142-170",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-20",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 4,
+  "operational": 10,
+  "definition": 0,
+  "context": 5
+ },
+ "scope": {
+  "population": "Male infants in the KP Riverside / Moreno Valley NICUs (term and preterm, often older in chronological age at discharge than well-baby newborns) whose families request elective circumcision: done before NICU discharge if < 30 days old, or later as outpatients by urology if >= 30 days old; the requirements on medical clearance and IM vitamin K are sub-items of the >= 30 days / urology branch.",
+  "topic": "Timing (age cut-off for bedside versus outpatient urology circumcision), prerequisites before the procedure, consent workflow, and post-procedure observation before discharge.",
+  "basis": "Chapter \"Discharge\" (discharge.mdx), heading \"## Circumcision\" (line 142) with subheadings \"### Timing\" (line 144), \"### Consultation and consenting\" (line 154), \"### Procedure\" (line 161) and \"### Post-circumcision care\" (line 166); evidence_sheet.md ## Population context.",
+  "set_aside": [
+   {
+    "ref": "ElBcheraoui2014",
+    "population": "Males circumcised in U.S. medical settings, 2001-2010, compared as <1 year vs 1-9 years vs >=10 years",
+    "reason": "Comparison groups beyond infancy are older children and adolescents; the first year is not split at 1 month, so it does not address the manual's 30-day boundary"
+   },
+   {
+    "ref": "HSR2022",
+    "population": "Neonates (mean 19 days) versus children (mean 46 months), surgical dorsal-ventral slit method, Iran",
+    "reason": "Comparator group is older children, not infants after the first month; does not address the 30-day boundary"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "May be performed by the on-call Family Care Center pediatrician if the infant is < 30 days old. / If the infant is ≥ 30 days old, the procedure will be performed by a urologist as outpatient.",
+   "verdict": "practice_varies",
+   "summary": "The AAP describes circumcision as commonly performed in the newborn period [AAP2012TechReport]; in a Kenyan infant-circumcision programme using the Mogen clamp and in one Tanzanian Plastibell series, adverse events were less frequent in the first month than later in infancy [Young2012][Weiss2010], and one US pediatric urologist's Gomco series had no complications in 98 infants aged 4 to 30 days but postoperative bleeding requiring suture repair or fulguration in 30% of infants aged 3 months or older [Horowitz2001], while a NICU guideline and a urology-run clinic use corrected-age cut-offs of 44 weeks corrected gestational age and 8 weeks corrected age [UNCNCCC2025][CUAJ2019].",
+   "evidence": [
+    {
+     "ref": "AAP2012TechReport",
+     "quote": "In the United States, the procedure is commonly performed during the newborn period.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Young2012",
+     "quote": "7/205 babies aged one month or older (3.4%) experienced an adverse event, in comparison to 11/1,007 babies (1.1%) less than one month of age (OR = 3.20, p = 0.02)",
+     "location": "Full text, Results"
+    },
+    {
+     "ref": "Young2012",
+     "quote": "The optimal time for IMC is within the first month of life.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Weiss2010",
+     "quote": "Risks by age at circumcision: 7-14 days: 0.9%; 15 days - 2 months: 4.7%; 2 - 9 months: 11.5%",
+     "location": "Full text, Table 1 footnote e (Manji [25], Tanzania, Plastibell)"
+    },
+    {
+     "ref": "Horowitz2001",
+     "quote": "Ninety-eight patients underwent Gomco circumcision as neonates or during early infancy at a mean age of 17 days (range, 4 to 30 days).",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Horowitz2001",
+     "quote": "None of the 98 patients in the early infancy group had postcircumcision complications. Of the 32 patients in the older group, 12 (30%) had postoperative bleeding requiring suture repair or fulguration.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Horowitz2001",
+     "quote": "use of the Gomco clamp for circumcision beyond early infancy (3 months of age) has substantial morbidity, and alternative methods of circumcision should be sought.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "UNCNCCC2025",
+     "quote": "NCCC guidelines for circumcisions apply to infants </= 44 weeks corrected gestational age, the age cutoff for NCCC providers to perform circumcisions. For circumcisions in older infants contact Pediatric Urology.",
+     "location": "Full text, first paragraph (institutional NICU guideline)"
+    },
+    {
+     "ref": "CUAJ2019",
+     "quote": "Clinic circumcisions were offered to healthy male neonates under 8 weeks of age (corrected for prematurity/ gestational age)",
+     "location": "Full text, Methods"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "There must be a statement stating that the patient is medically cleared for circumcision.",
+   "verdict": "concordant",
+   "summary": "The 2012 AAP technical report recommends elective circumcision only when the infant's condition is stable and healthy [AAP2012TechReport], a current NICU guideline lists any current illness or medical condition that requires monitoring as a contraindication to unit-based circumcision [UNCNCCC2025], a urology-run clinic limited the procedure to healthy infants without significant comorbidities [CUAJ2019], and NICU infants had higher odds of complications than well-baby nursery infants [NICUComplications2015].",
+   "evidence": [
+    {
+     "ref": "AAP2012TechReport",
+     "quote": "Elective circumcision should be performed only if the infant's condition is stable and healthy.",
+     "location": "Abstract, recommendations"
+    },
+    {
+     "ref": "UNCNCCC2025",
+     "quote": "B. Medical Contraindications 1. Any current illness or medical condition that requires monitoring",
+     "location": "Full text, \"Contraindication for routine unit based circumcision\" (institutional NICU guideline)"
+    },
+    {
+     "ref": "CUAJ2019",
+     "quote": "Clinic circumcisions were offered to healthy male neonates under 8 weeks of age (corrected for prematurity/ gestational age) with no significant comorbidities that would deter clinic procedure.",
+     "location": "Full text, Methods"
+    },
+    {
+     "ref": "NICUComplications2015",
+     "quote": "Babies in the NICU/SCN had increased odds of complication (OR 4.00, 95% CI 2.23 to 7.19) compared with those in well-baby nursery.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "The patient must have received IM Vitamin K prior to the procedure. **Oral Vitamin K will not be accepted**.",
+   "verdict": "partly_concordant",
+   "summary": "IM vitamin K is the standard of care for VKDB prophylaxis [AAP2022VitK] and reduced secondary bleeding after circumcision in a neonatal trial [Sankar2016]; a single oral dose carried a higher VKDB risk than IM while multiple oral doses did not differ significantly [Sankar2016], and a 2024 review and a 2025 clinical perspective, centred on neonatal or infant circumcision, describe circumcision without IM vitamin K in selected infants [JPU2024VitKReview][Urology2025VitK]; none of the retrieved vitamin K sources reports on circumcision at 30 days of age or older specifically.",
+   "note": "Current evidence suggests IM vitamin K is the most effective prophylaxis against VKDB and reduces bleeding after neonatal circumcision, and a single oral dose carries a higher VKDB risk than IM [JPU2024VitKReview][Sankar2016]. A 2024 review and a 2025 clinical perspective describe circumcision without IM vitamin K in selected infants, with alternative prophylaxis, timing after the prothrombin nadir, counseling and contingency protocols [JPU2024VitKReview][Urology2025VitK].",
+   "evidence": [
+    {
+     "ref": "AAP2022VitK",
+     "quote": "Intramuscular administration of vitamin K for prevention of vitamin K deficiency bleeding (VKDB) has been a standard of care since the American Academy of Pediatrics recommended it in 1961.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Sankar2016",
+     "quote": "In the study by Vietti et al. vitamin K1 (5 mg IM) was administered to male neonates born on even-numbered days during a trial period of 3 months. There was a significant reduction in the incidence of secondary bleeding after circumcision in neonates who received vitamin K prophylaxis (RR 0.18, 0.08 to 0.42; NNT 9, 6 to 15).",
+     "location": "Full text, Results"
+    },
+    {
+     "ref": "Sankar2016",
+     "quote": "When compared with IM prophylaxis, a single oral dose of vitamin K increased the risk of VKDB (RR 24.5; 95% CI 7.4 to 81.0) but multiple oral doses did not (RR 3.64; CI 0.82 to 16.3).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "JPU2024VitKReview",
+     "quote": "IM vitamin K is the most effective prophylaxis against VKDB, significantly reducing bleeding risk up to sixfold in neonatal circumcision. Oral vitamin K, sometimes used as an alternative in Europe, shows variable effectiveness and lacks standardization in the U.S.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "JPU2024VitKReview",
+     "quote": "IM vitamin K prophylaxis should remain standard care. In cases of refusal, alternative prophylaxis and timing circumcision after the PT nadir may improve safety.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Urology2025VitK",
+     "quote": "When appropriately counseled and with contingency protocols in place, circumcision may be safely performed in select infants without prophylactic IM Vitamin K.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Monitor for 2 hrs before discharge",
+   "verdict": "insufficient",
+   "summary": "One urology clinic observed infants for at least 20 minutes after circumcision for bleeding [CUAJ2019] and a nurse-practitioner-led clinic reported bleeding both during the recovery period and after discharge [Williams2020], but neither source tests or recommends a set observation period [CUAJ2019][Williams2020].",
+   "evidence": [
+    {
+     "ref": "CUAJ2019",
+     "quote": "Every patient was observed in clinic for at least 20 minutes after the ... procedure to monitor for postoperative bleeding.",
+     "location": "Full text, Methods (sentence split by a page header)"
+    },
+    {
+     "ref": "Williams2020",
+     "quote": "Ten patients (4.3%) had bleeding events during the recovery period which were treated with a topical medication (StatSeal). Two patients (0.9%) had bleeding after discharge requiring Emergency Department evaluation and application of a pressure dressing.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c1",
+   "topic": "Analgesia for the procedure",
+   "note": "Current evidence suggests that the 2012 AAP technical report calls for adequate analgesia whenever newborn circumcision is performed, with nonpharmacologic measures used only as adjuncts and penile nerve block chosen for low birth weight infants [AAP2012TechReport].",
+   "evidence": [
+    {
+     "ref": "AAP2012TechReport",
+     "quote": "Analgesia is safe and effective in reducing the procedural pain associated with newborn circumcision; thus, adequate analgesia should be provided whenever newborn circumcision is performed.",
+     "location": "Abstract, recommendations"
+    },
+    {
+     "ref": "AAP2012TechReport",
+     "quote": "Nonpharmacologic techniques (eg, positioning, sucrose pacifiers) alone are insufficient to prevent procedural and postprocedural pain and are not recommended as the sole method of analgesia. They should be used only as analgesic adjuncts to improve infant comfort during circumcision.",
+     "location": "Abstract, recommendations"
+    },
+    {
+     "ref": "AAP2012TechReport",
+     "quote": "If used, topical creams may cause a higher incidence of skin irritation in low birth weight infants, compared with infants of normal weight; penile nerve block techniques should therefore be chosen for this group of newborns.",
+     "location": "Abstract, recommendations (low birth weight infants)"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "AAP2012TechReport",
+   "role": "source",
+   "authors": "American Academy of Pediatrics Task Force on Circumcision",
+   "title": "Male circumcision",
+   "journal": "Pediatrics",
+   "year": "2012",
+   "volume": "130",
+   "issue": "3",
+   "pages": "e756-785",
+   "doi": "10.1542/peds.2012-1990",
+   "pmid": "22926175",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22926175/",
+    "https://api.crossref.org/works/10.1542/peds.2012-1990"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Horowitz2001",
+   "role": "source",
+   "authors": "Horowitz M, Gershbein AB",
+   "title": "Gomco circumcision: When is it safe?",
+   "journal": "J Pediatr Surg",
+   "year": "2001",
+   "volume": "36",
+   "issue": "7",
+   "pages": "1047-1049",
+   "doi": "10.1053/jpsu.2001.24739",
+   "pmid": "11431774",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/11431774/",
+    "https://api.crossref.org/works/10.1053/jpsu.2001.24739"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "AAP2022VitK",
+   "role": "source",
+   "authors": "Hand I, Noble L, Abrams SA",
+   "title": "Vitamin K and the Newborn Infant",
+   "journal": "Pediatrics",
+   "year": "2022",
+   "volume": "149",
+   "issue": "3",
+   "pages": "e2021056036",
+   "doi": "10.1542/peds.2021-056036",
+   "pmid": "35190810",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35190810/",
+    "https://api.crossref.org/works/10.1542/peds.2021-056036"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Sankar2016",
+   "role": "source",
+   "authors": "Sankar MJ, Chandrasekaran A, Kumar P, Thukral A, Agarwal R, Paul VK",
+   "title": "Vitamin K prophylaxis for prevention of vitamin K deficiency bleeding: a systematic review",
+   "journal": "J Perinatol",
+   "year": "2016",
+   "volume": "36 Suppl 1",
+   "issue": "Suppl 1",
+   "pages": "S29-35",
+   "doi": "10.1038/jp.2016.30",
+   "pmid": "27109090",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27109090/",
+    "https://api.crossref.org/works/10.1038/jp.2016.30"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Urology2025VitK",
+   "role": "source",
+   "authors": "Tomlinson A, Wu HY, Wolf LE, Plank R",
+   "title": "Post-Circumcision Bleeding in Male Infants Who Do Not Receive Prophylactic IM Vitamin K",
+   "journal": "Urology",
+   "year": "2025",
+   "volume": "205",
+   "issue": "",
+   "pages": "160-164",
+   "doi": "10.1016/j.urology.2025.06.050",
+   "pmid": "40578445",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40578445/",
+    "https://api.crossref.org/works/10.1016/j.urology.2025.06.050"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "JPU2024VitKReview",
+   "role": "source",
+   "authors": "Mendelson JL, Jacobs A, Vega DA, et al.",
+   "title": "Neonatal circumcisions and parental refusal of intramuscular vitamin K: A review of the literature and current guidelines",
+   "journal": "J Pediatr Urol",
+   "year": "2024",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1016/j.jpurol.2024.12.014",
+   "pmid": "39743430",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39743430/",
+    "https://api.crossref.org/works/10.1016/j.jpurol.2024.12.014"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "NICUComplications2015",
+   "role": "source",
+   "authors": "Srinivasan M, Hamvas C, Coplen D",
+   "title": "Rates of Complications After Newborn Circumcision in a Well-Baby Nursery, Special Care Nursery, and Neonatal Intensive Care Unit",
+   "journal": "Clin Pediatr (Phila)",
+   "year": "2015",
+   "volume": "54",
+   "issue": "12",
+   "pages": "1185-1191",
+   "doi": "10.1177/0009922815573932",
+   "pmid": "25724993",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25724993/",
+    "https://api.crossref.org/works/10.1177/0009922815573932"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "CUAJ2019",
+   "role": "source",
+   "authors": "Kim JK, Koyle MA, Chua ME, et al.",
+   "title": "Assessment of risk factors for surgical complications in neonatal circumcision clinic",
+   "journal": "Can Urol Assoc J",
+   "year": "2019",
+   "volume": "13",
+   "issue": "4",
+   "pages": "E108-E112",
+   "doi": "10.5489/cuaj.5460",
+   "pmid": "30273119",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30273119/",
+    "https://api.crossref.org/works/10.5489/cuaj.5460"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Weiss2010",
+   "role": "source",
+   "authors": "Weiss HA, Larke N, Halperin D, Schenker I",
+   "title": "Complications of circumcision in male neonates, infants and children: a systematic review",
+   "journal": "BMC Urol",
+   "year": "2010",
+   "volume": "10",
+   "issue": "",
+   "pages": "2",
+   "doi": "10.1186/1471-2490-10-2",
+   "pmid": "20158883",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20158883/",
+    "https://api.crossref.org/works/10.1186/1471-2490-10-2"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Young2012",
+   "role": "source",
+   "authors": "Young MR, Bailey RC, Odoyo-June E, et al.",
+   "title": "Safety of over twelve hundred infant male circumcisions using the Mogen clamp in Kenya",
+   "journal": "PLoS One",
+   "year": "2012",
+   "volume": "7",
+   "issue": "10",
+   "pages": "e47395",
+   "doi": "10.1371/journal.pone.0047395",
+   "pmid": "23082162",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23082162/",
+    "https://api.crossref.org/works/10.1371/journal.pone.0047395"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "Williams2020",
+   "role": "source",
+   "authors": "Williams V, Lajoie D, Nelson C, et al.",
+   "title": "Experience with implementation of a nurse practitioner-led newborn circumcision clinic",
+   "journal": "J Pediatr Urol",
+   "year": "2020",
+   "volume": "16",
+   "issue": "5",
+   "pages": "651.e1-651.e7",
+   "doi": "10.1016/j.jpurol.2020.08.008",
+   "pmid": "32928660",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32928660/",
+    "https://api.crossref.org/works/10.1016/j.jpurol.2020.08.008"
+   ],
+   "verified_date": "2026-11-20"
+  },
+  {
+   "key": "UNCNCCC2025",
+   "role": "context",
+   "citation": "UNC Newborn Critical Care Center (NCCC). Clinical Guidelines: Guidelines for Circumcision. Institutional NICU guideline, reviewed March 2025 (Glorioso NNP / McCaffrey MD). Accessed 2026-11-20.",
+   "url": "https://www.mombaby.org/wp-content/uploads/2023/03/Circumcision-Guidelines-2023.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.mombaby.org/wp-content/uploads/2023/03/Circumcision-Guidelines-2023.pdf"
+   ],
+   "verified_date": "2026-11-20"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-20",
+  "quotes_checked": 68,
+  "references_verified": 12,
+  "known_limitations": [
+   "The AAP 2012 circumcision policy statement and technical report were read as abstracts only (publisher 403); whether AAP has since reaffirmed or retired them could not be confirmed, nor could the status of the 2015 CPS statement.",
+   "The AAP 2022 vitamin K statement and most cohort studies were abstract only.",
+   "No guideline, trial or review gives a minimum observation period after circumcision, or sets a 30-day age boundary.",
+   "The UNC Newborn Critical Care Center guideline URL now redirects (HTTP 301) to a 2025 path; the file there is byte-identical to the saved copy."
+  ]
+ }
+}
