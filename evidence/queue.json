@@ -893,11 +893,11 @@
    "anchor": "neurology.html#sec-infant-fall",
    "lines": "614-678",
    "file": "site/src/content/docs/neurology.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "management-of-infant-fall",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-29T12:38:20-08:00",
+   "finished": "2026-11-29T13:04:59-08:00",
+   "result": "APPROVED after 2 reviews (1 revision round): 4 concordant, 3 partly_concordant (c2 24-h NICU observation, c7 MRI in lieu of CT, c8 skeletal x-rays/head US), 6 insufficient; 23 references, 126 quotes checked"
   },
   {
    "n": 53,
@@ -906,11 +906,11 @@
    "anchor": "infectious-disease.html#hepatitis-c-virus",
    "lines": "218-228",
    "file": "site/src/content/docs/infectious-disease.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "hepatitis-c-virus",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-29T12:38:20-08:00",
+   "finished": "2026-11-29T12:56:49-08:00",
+   "result": "APPROVED after 3 reviews (2 revision rounds): 2 concordant, 1 practice_varies (c2 anti-HCV at 18 months: AAP vs CDC/AASLD), 1 omission; 8 references, 64 quotes checked"
   },
   {
    "n": 54,
@@ -919,11 +919,11 @@
    "anchor": "hemonc.html#hypercoagulability-workup",
    "lines": "292-303",
    "file": "site/src/content/docs/hemonc.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "hypercoagulability-workup",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-29T12:38:20-08:00",
+   "finished": "2026-11-29T13:08:44-08:00",
+   "result": "APPROVED after 2 reviews (1 revision round): 4 concordant, 1 insufficient (c3 PT/INR and aPTT), 3 omissions (indication, lupus anticoagulant, prothrombin G20210A); 23 references, 149 quotes checked"
   },
   {
    "n": 55,
@@ -932,11 +932,11 @@
    "anchor": "endocrine.html#sec-undescended-testicle",
    "lines": "347-402",
    "file": "site/src/content/docs/endocrine.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "undescended-testicle",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-29T12:38:21-08:00",
+   "finished": "2026-11-29T13:06:51-08:00",
+   "result": "APPROVED after 2 reviews (1 revision round): 8 concordant, 3 partly_concordant (c4 hypospadias + UDT, c6 ultrasound for unclear exam, c8 lab panel); 22 references, 147 quotes checked"
   },
   {
    "n": 56,
@@ -945,11 +945,11 @@
    "anchor": "nutrition-fluid.html#hypokalemia",
    "lines": "101-106",
    "file": "site/src/content/docs/nutrition-fluid.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "hypokalemia",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-30T00:13:15-08:00",
+   "finished": "2026-11-30T00:45:53-08:00",
+   "result": "APPROVED after 4 reviews (3 revisions, the last text-only): 1 claim (1 practice_varies), 2 omissions; 22 references."
   },
   {
    "n": 57,
@@ -958,11 +958,11 @@
    "anchor": "cardiovascular.html#duct-dependent-cyanotic-chd",
    "lines": "230-237",
    "file": "site/src/content/docs/cardiovascular.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "duct-dependent-cyanotic-chd",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-30T00:13:15-08:00",
+   "finished": "2026-11-30T00:39:02-08:00",
+   "result": "APPROVED after 2 reviews (1 revision): 3 claims (1 concordant, 1 practice_varies, 1 insufficient), 2 omissions; 16 references."
   },
   {
    "n": 58,
@@ -971,11 +971,11 @@
    "anchor": "VLBW.html#prophylaxis",
    "lines": "205-210",
    "file": "site/src/content/docs/VLBW.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "prophylaxis",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-30T00:13:15-08:00",
+   "finished": "2026-11-30T00:38:35-08:00",
+   "result": "APPROVED after 2 reviews (1 revision): 1 claim (1 partly_concordant), 0 omissions; 13 references."
   },
   {
    "n": 59,
@@ -984,11 +984,11 @@
    "anchor": "discharge.html#sec-home-o2",
    "lines": "435-454",
    "file": "site/src/content/docs/discharge.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "discharge-with-home-oxygen-use",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-11-30T00:13:15-08:00",
+   "finished": "2026-11-30T00:38:35-08:00",
+   "result": "APPROVED after 2 reviews (1 revision): 5 claims (1 concordant, 2 partly_concordant, 2 practice_varies), 2 omissions; 17 references."
   },
   {
    "n": 60,

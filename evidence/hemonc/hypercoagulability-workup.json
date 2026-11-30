@@ -1,0 +1,764 @@
+{
+ "chapter": "hemonc",
+ "section": "Hypercoagulability Workup",
+ "anchor": "hemonc.html#hypercoagulability-workup",
+ "source": {
+  "file": "site/src/content/docs/hemonc.mdx",
+  "lines": "292-303",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-29",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 7,
+  "operational": 0,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Neonates in the NICU (term and preterm, no gestational-age or weight limit stated) undergoing a laboratory workup for hypercoagulability (thrombophilia), for example after a thrombotic event",
+  "topic": "Which blood tests make up the hypercoagulability (thrombophilia) workup",
+  "basis": "Chapter \"Hematology & Oncology\", heading \"## Hypercoagulability Workup\", subheading \"### Blood tests\" (no indication, timing or gestational-age limit given)",
+  "set_aside": [
+   {
+    "ref": "Middeldorp2023",
+    "population": "Patients with VTE, their relatives, women considering hormones or pregnancy, and patients with cancer; no neonatal or paediatric recommendations",
+    "reason": "No recommendation addresses neonates; panel content for neonates is taken from the paediatric section of Arachchillage2022 instead."
+   },
+   {
+    "ref": "Chalmers2011",
+    "population": "Children aged 1 month to 16 years with VTE",
+    "reason": "Excludes neonates in the first month."
+   },
+   {
+    "ref": "Young2008",
+    "population": "Children with VTE (meta-analysis, all paediatric ages)",
+    "reason": "Neonates not reported separately."
+   },
+   {
+    "ref": "Kenet2011",
+    "population": "Children up to 18 years with thromboembolism",
+    "reason": "Neonates not reported separately."
+   },
+   {
+    "ref": "NeshatVahid2016",
+    "population": "Children under 21 years with central venous catheters",
+    "reason": "Neonates not reported separately."
+   },
+   {
+    "ref": "NowakGottl2018",
+    "population": "Children (narrative review, all paediatric ages)",
+    "reason": "No neonate-specific statement on testing; the timing statement is not reported for neonates."
+   },
+   {
+    "ref": "Kenet2010",
+    "population": "Neonates to 18 years with first stroke",
+    "reason": "Used only for its separately reported exclusively perinatal arterial ischaemic stroke subgroup; the all-ages ORs are set aside."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "### Blood tests\n- Protein C/S",
+   "verdict": "concordant",
+   "summary": "The current BSH guideline lists protein C and protein S deficiency among the heritable thrombophilias identified in neonates and children and recommends urgent protein C and S testing in neonatal purpura fulminans [Arachchillage2022]; neonatal levels are physiologically lower than adult levels and vary with gestational age, so heterozygous deficiency is hard to diagnose in the neonatal period [vanOmmen2017; Andrew1988], and testing for natural anticoagulant deficiencies is advised only after 3 months of anticoagulation for acute thrombosis, a recommendation that does not address neonates specifically [Arachchillage2022].",
+   "evidence": [
+    {
+     "ref": "Arachchillage2022",
+     "quote": "As for adults, the identified heritable thrombophilic defects include PS deficiency, PC deficiency, AT deficiency, FVL and the F2 G20210A.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "Neonates and children with purpura fulminans should be tested urgently for protein C and S deficiency (Grade 1B).",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children, Recommendations"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "In neonates with multiple unexplained thrombosis, especially with clinical evidence suggestive of CAPS, testing for antiphospholipid antibodies and heritable thrombophilia should be considered (Grade 2D).",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children, Recommendations"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "Testing for deficiencies of physiological anticoagulants should be performed only after 3 months of anticoagulation for acute thrombosis (Grade 2B).",
+     "location": "Deficiency of natural anticoagulants and risk of thrombosis, Recommendations"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "Acquired causes of deficiencies (Table 1) should always be considered before testing and when interpreting results as, if present, it may not be possible to reliably diagnose a heritable deficiency.",
+     "location": "Deficiency of natural anticoagulants and risk of thrombosis"
+    },
+    {
+     "ref": "vanOmmen2017",
+     "quote": "In infancy, diagnosis of homozygous protein C or S deficiency can be made by measuring the functional activity of protein C or S, which will be undetectable.",
+     "location": "Inherited Thrombophilia"
+    },
+    {
+     "ref": "vanOmmen2017",
+     "quote": "Diagnosis of heterozygous protein C, S, or antithrombin deficiency, however, will be challenging as all anticoagulant protein levels are physiologically lower in healthy (preterm) neonates compared to adult levels as result of developmental hemostasis (12). Protein S and antithrombin levels reach adult levels over the first 6 months of life. Protein C levels may remain low until adolescence (13).",
+     "location": "Inherited Thrombophilia"
+    },
+    {
+     "ref": "Andrew1988",
+     "quote": "An effect of gestational age was shown for plasminogen, fibrinogen, factors II, V, VIII, IX, XI, XII, HMWK, and all eight inhibitors.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Monagle2012",
+     "quote": "The presence of very-low levels of protein C/protein S in the absence of clinical manifestations and of a family history cannot be considered diagnostic because physiologic plasma levels can be as low as 0.12 units/mL.",
+     "location": "Section 2.21 Neonates With Purpura Fulminans"
+    },
+    {
+     "ref": "Egami2021",
+     "quote": "Thrombophilia genetic testing should be performed in the setting of neonatal-thromboembolism and low protein C to identify the underlying genetic defect.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "### Blood tests\n- Antithrombin III",
+   "verdict": "concordant",
+   "summary": "The current BSH guideline lists antithrombin (AT) deficiency among the heritable thrombophilias identified in neonates and children and notes that severe AT deficiency requires AT concentrate to prevent further thrombosis and support heparin effect [Arachchillage2022]; neonatal AT levels are physiologically low and reach adult levels over the first 6 months [vanOmmen2017].",
+   "evidence": [
+    {
+     "ref": "Arachchillage2022",
+     "quote": "As for adults, the identified heritable thrombophilic defects include PS deficiency, PC deficiency, AT deficiency, FVL and the F2 G20210A.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "In cases of severe AT deficiency, replacement of AT with AT concentrate is required to prevent further thrombosis and to facilitate appropriate anticoagulant effect of heparin.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "In neonates with multiple unexplained thrombosis, especially with clinical evidence suggestive of CAPS, testing for antiphospholipid antibodies and heritable thrombophilia should be considered (Grade 2D).",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children, Recommendations"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "Testing for deficiencies of physiological anticoagulants should be performed only after 3 months of anticoagulation for acute thrombosis (Grade 2B).",
+     "location": "Deficiency of natural anticoagulants and risk of thrombosis, Recommendations"
+    },
+    {
+     "ref": "vanOmmen2017",
+     "quote": "Diagnosis of heterozygous protein C, S, or antithrombin deficiency, however, will be challenging as all anticoagulant protein levels are physiologically lower in healthy (preterm) neonates compared to adult levels as result of developmental hemostasis (12). Protein S and antithrombin levels reach adult levels over the first 6 months of life. Protein C levels may remain low until adolescence (13).",
+     "location": "Inherited Thrombophilia"
+    },
+    {
+     "ref": "Andrew1988",
+     "quote": "An effect of gestational age was shown for plasminogen, fibrinogen, factors II, V, VIII, IX, XI, XII, HMWK, and all eight inhibitors.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "### Blood tests\n- PT/INR\n- aPTT",
+   "verdict": "insufficient",
+   "summary": "No retrieved neonatal or paediatric guideline lists PT/INR or aPTT as thrombophilia tests or addresses their role in a neonatal hypercoagulability workup [Arachchillage2022]; in infants from 15 days of age the PT is similar to adult values while the aPTT is longer, so age-specific ranges are needed [Toulon2016].",
+   "evidence": [
+    {
+     "ref": "Arachchillage2022",
+     "quote": "As for adults, the identified heritable thrombophilic defects include PS deficiency, PC deficiency, AT deficiency, FVL and the F2 G20210A.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    },
+    {
+     "ref": "Toulon2016",
+     "quote": "PT values were similar in the different age groups to those in adults, whereas longer aPTTs were demonstrated in the younger children.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Toulon2016",
+     "quote": "These data suggest that most coagulation test results are highly dependent on age, mainly during the first year of life, and that age-specific reference ranges must be used to ensure proper evaluation of coagulation in children.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "### Blood tests\n- Anti-cardiolipin IgG/IgM\n- $\\beta_{2}$ Glycoprotein IgG/IgM",
+   "verdict": "concordant",
+   "summary": "IgG and IgM anticardiolipin and anti-β2-glycoprotein I antibodies are two of the three antiphospholipid antibody laboratory criteria, and the BSH guideline suggests antiphospholipid antibody testing in neonates with multiple unexplained thrombosis (Grade 2D) [Arachchillage2022]; about 30% of neonates of aPL-positive mothers carry the antibodies at birth, and maternal testing and serial neonatal measurements are part of the described approach [TzatzadakiAmantou2026], persistence requires positive results at least 12 weeks apart [Arachchillage2022], and aPL normalised within 2.5 years in 10 of 12 infants with persistently elevated aPL after neonatal stroke or CSVT [Berkun2014].",
+   "evidence": [
+    {
+     "ref": "Arachchillage2022",
+     "quote": "The diagnosis of APS is dependent on the presence of at least one clinical feature (thrombosis or pregnancy morbidity) and at least one laboratory feature of antiphospholipid antibodies (aPL) which include lupus anticoagulant (LA), immunoglobulin (Ig) G or IgM anticardiolipin antibodies (aCL) or anti‐β2‐glycoprotein‐I (anti‐β2GPI) antibodies).",
+     "location": "Acquired non-genetic traits, Antiphospholipid syndrome"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "both IgG and IgM aCL and anti‐β2GPI are part of the international consensus on laboratory diagnostic criteria for APS.",
+     "location": "Acquired non-genetic traits, Antiphospholipid syndrome"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "The aPL need to be persistent, that is, present on two or more occasions at least 12 weeks apart.",
+     "location": "Acquired non-genetic traits, Antiphospholipid syndrome"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "In neonates with multiple unexplained thrombosis, especially with clinical evidence suggestive of CAPS, testing for antiphospholipid antibodies and heritable thrombophilia should be considered (Grade 2D).",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children, Recommendations"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "About 30% of children born to mothers with aPL passively acquire these autoantibodies; however, the occurrence of thrombosis seems extremely rare in these neonates.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    },
+    {
+     "ref": "TzatzadakiAmantou2026",
+     "quote": "Although approximately 30% of neonates born to aPL-positive mothers exhibit detectable antibodies at birth, thrombotic complications remain exceedingly uncommon.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "TzatzadakiAmantou2026",
+     "quote": "Current diagnostic approaches rely on clinical suspicion, thrombosis confirmation, maternal antibody testing, serial neonatal aPL measurements, and exclusion of other prothrombotic conditions.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Berkun2014",
+     "quote": "In 10/12 cases aPL decreased to normal range within 2.5 years",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "### Blood tests\n- Factor V Leiden",
+   "verdict": "concordant",
+   "summary": "The BSH guideline lists factor V Leiden among the heritable thrombophilias identified in neonates and children, classes it as a low-risk thrombophilia and describes it as one of the two most commonly tested genetic variants, detected by PCR [Arachchillage2022]; in exclusively perinatal arterial ischaemic stroke studies the summary OR for factor V was 3.56 (95% CI, 2.29 to 5.53) [Kenet2010].",
+   "evidence": [
+    {
+     "ref": "Arachchillage2022",
+     "quote": "As for adults, the identified heritable thrombophilic defects include PS deficiency, PC deficiency, AT deficiency, FVL and the F2 G20210A.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "FVL or F2 G20210A states represent “low‐risk” thrombophilias.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "The FVL and F2 G20210A variants are the most commonly tested genetic variants predisposing to VTE. 29 These are detected using polymerase chain reaction (PCR)‐based methods.",
+     "location": "FV Leiden, prothrombin gene variant and other genetic variants"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "In neonates with multiple unexplained thrombosis, especially with clinical evidence suggestive of CAPS, testing for antiphospholipid antibodies and heritable thrombophilia should be considered (Grade 2D).",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children, Recommendations"
+    },
+    {
+     "ref": "Kenet2010",
+     "quote": "In the 6 exclusively perinatal AIS studies, summary ORs were as follows: factor V, 3.56 (95% CI, 2.29 to 5.53); and factor II, 2.02 (95% CI, 1.02 to 3.99).",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c1",
+   "topic": "Indication for thrombophilia testing in neonates",
+   "note": "Current evidence suggests neonatal thrombophilia testing is selected by presentation: urgent protein C and S testing in purpura fulminans, no routine screening after neonatal stroke, and consideration of antiphospholipid and heritable thrombophilia testing in multiple unexplained thrombosis [Arachchillage2022]. The same guideline states that heritable thrombophilia testing in neonates with VTE does not currently appear to change the type or duration of treatment [Arachchillage2022].",
+   "evidence": [
+    {
+     "ref": "Arachchillage2022",
+     "quote": "Neonates and children with purpura fulminans should be tested urgently for protein C and S deficiency (Grade 1B).",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children, Recommendations"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "Thrombophilia screening is not routinely recommended for neonatal stroke (Grade 2B).",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children, Recommendations"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "In neonates with multiple unexplained thrombosis, especially with clinical evidence suggestive of CAPS, testing for antiphospholipid antibodies and heritable thrombophilia should be considered (Grade 2D).",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children, Recommendations"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "The role of testing for heritable thrombophilia in neonatal VTE is not clear.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "While heritable thrombophilia appears to be present in some neonates with VTE, both central venous catheter (CVC)‐related and not, the role of heritable thrombophilia testing in neonates with VTE does not currently appear to influence the type or duration of treatment.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c4",
+   "topic": "Lupus anticoagulant",
+   "note": "Current evidence suggests the antiphospholipid antibody laboratory criteria comprise lupus anticoagulant together with IgG or IgM anticardiolipin and anti-β2-glycoprotein I antibodies [Arachchillage2022].",
+   "evidence": [
+    {
+     "ref": "Arachchillage2022",
+     "quote": "The diagnosis of APS is dependent on the presence of at least one clinical feature (thrombosis or pregnancy morbidity) and at least one laboratory feature of antiphospholipid antibodies (aPL) which include lupus anticoagulant (LA), immunoglobulin (Ig) G or IgM anticardiolipin antibodies (aCL) or anti‐β2‐glycoprotein‐I (anti‐β2GPI) antibodies).",
+     "location": "Acquired non-genetic traits, Antiphospholipid syndrome"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "In neonates with multiple unexplained thrombosis, especially with clinical evidence suggestive of CAPS, testing for antiphospholipid antibodies and heritable thrombophilia should be considered (Grade 2D).",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children, Recommendations"
+    }
+   ]
+  },
+  {
+   "id": "o3",
+   "related_claim": "c5",
+   "topic": "Prothrombin G20210A variant",
+   "note": "Current evidence suggests the heritable defects identified in neonates and children include the F2 G20210A variant alongside factor V Leiden, and these two are the most commonly tested genetic variants for VTE risk [Arachchillage2022]. In exclusively perinatal arterial ischaemic stroke studies the summary OR for factor II was 2.02 (95% CI, 1.02 to 3.99) [Kenet2010].",
+   "evidence": [
+    {
+     "ref": "Arachchillage2022",
+     "quote": "As for adults, the identified heritable thrombophilic defects include PS deficiency, PC deficiency, AT deficiency, FVL and the F2 G20210A.",
+     "location": "Paediatric thrombosis, neonatal thrombosis, purpura fulminans and stroke in children"
+    },
+    {
+     "ref": "Arachchillage2022",
+     "quote": "The FVL and F2 G20210A variants are the most commonly tested genetic variants predisposing to VTE. 29 These are detected using polymerase chain reaction (PCR)‐based methods.",
+     "location": "FV Leiden, prothrombin gene variant and other genetic variants"
+    },
+    {
+     "ref": "Kenet2010",
+     "quote": "In the 6 exclusively perinatal AIS studies, summary ORs were as follows: factor V, 3.56 (95% CI, 2.29 to 5.53); and factor II, 2.02 (95% CI, 1.02 to 3.99).",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "MancoJohnson2002",
+   "role": "source",
+   "authors": "Manco-Johnson M, Grabowski EF, Hellgreen M, et al.",
+   "title": "Laboratory Testing for Thrombophilia in Pediatric Patients",
+   "journal": "Thromb Haemost",
+   "year": "2002",
+   "volume": "88",
+   "issue": "07",
+   "pages": "155-156",
+   "doi": "10.1055/s-0037-1613169",
+   "pmid": null,
+   "verified_against": [
+    "https://api.crossref.org/works/10.1055/s-0037-1613169"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "NowakGottl2011",
+   "role": "source",
+   "authors": "Nowak-Göttl U, Kurnik K, Manner D, Kenet G",
+   "title": "Thrombophilia testing in neonates and infants with thrombosis",
+   "journal": "Semin Fetal Neonatal Med",
+   "year": "2011",
+   "volume": "16",
+   "issue": "6",
+   "pages": "345-348",
+   "doi": "10.1016/j.siny.2011.07.005",
+   "pmid": "21835708",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21835708/",
+    "https://api.crossref.org/works/10.1016/j.siny.2011.07.005"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "NowakGottl2018",
+   "role": "source",
+   "authors": "Nowak-Göttl U, van Ommen H, Kenet G",
+   "title": "Thrombophilia testing in children: What and when should be tested?",
+   "journal": "Thromb Res",
+   "year": "2018",
+   "volume": "164",
+   "issue": "",
+   "pages": "75-78",
+   "doi": "10.1016/j.thromres.2018.02.136",
+   "pmid": "29518638",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29518638/",
+    "https://api.crossref.org/works/10.1016/j.thromres.2018.02.136"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Young2008",
+   "role": "source",
+   "authors": "Young G, Albisetti M, Bonduel M, et al.",
+   "title": "Impact of inherited thrombophilia on venous thromboembolism in children: a systematic review and meta-analysis of observational studies",
+   "journal": "Circulation",
+   "year": "2008",
+   "volume": "118",
+   "issue": "13",
+   "pages": "1373-1382",
+   "doi": "10.1161/CIRCULATIONAHA.108.789008",
+   "pmid": "18779442",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18779442/",
+    "https://api.crossref.org/works/10.1161/CIRCULATIONAHA.108.789008"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Kenet2010",
+   "role": "source",
+   "authors": "Kenet G, Lütkhoff LK, Albisetti M, et al.",
+   "title": "Impact of thrombophilia on risk of arterial ischemic stroke or cerebral sinovenous thrombosis in neonates and children: a systematic review and meta-analysis of observational studies",
+   "journal": "Circulation",
+   "year": "2010",
+   "volume": "121",
+   "issue": "16",
+   "pages": "1838-1847",
+   "doi": "10.1161/CIRCULATIONAHA.109.913673",
+   "pmid": "20385928",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20385928/",
+    "https://api.crossref.org/works/10.1161/CIRCULATIONAHA.109.913673"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Kenet2011",
+   "role": "source",
+   "authors": "Kenet G, Aronis S, Berkun Y, et al.",
+   "title": "Impact of persistent antiphospholipid antibodies on risk of incident symptomatic thromboembolism in children: a systematic review and meta-analysis",
+   "journal": "Semin Thromb Hemost",
+   "year": "2011",
+   "volume": "37",
+   "issue": "7",
+   "pages": "802-809",
+   "doi": "10.1055/s-0031-1297171",
+   "pmid": "22187403",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22187403/",
+    "https://api.crossref.org/works/10.1055/s-0031-1297171"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Monagle2012",
+   "role": "source",
+   "authors": "Monagle P, Chan AKC, Goldenberg NA, et al.",
+   "title": "Antithrombotic therapy in neonates and children: Antithrombotic Therapy and Prevention of Thrombosis, 9th ed: American College of Chest Physicians Evidence-Based Clinical Practice Guidelines",
+   "journal": "Chest",
+   "year": "2012",
+   "volume": "141",
+   "issue": "2 Suppl",
+   "pages": "e737S-e801S",
+   "doi": "10.1378/chest.11-2308",
+   "pmid": "22315277",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22315277/",
+    "https://api.crossref.org/works/10.1378/chest.11-2308"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Monagle2018",
+   "role": "source",
+   "authors": "Monagle P, Cuello CA, Augustine C, et al.",
+   "title": "American Society of Hematology 2018 Guidelines for management of venous thromboembolism: treatment of pediatric venous thromboembolism",
+   "journal": "Blood Adv",
+   "year": "2018",
+   "volume": "2",
+   "issue": "22",
+   "pages": "3292-3316",
+   "doi": "10.1182/bloodadvances.2018024786",
+   "pmid": "30482766",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30482766/",
+    "https://api.crossref.org/works/10.1182/bloodadvances.2018024786"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Middeldorp2023",
+   "role": "source",
+   "authors": "Middeldorp S, Nieuwlaat R, Baumann Kreuziger L, et al.",
+   "title": "American Society of Hematology 2023 guidelines for management of venous thromboembolism: thrombophilia testing",
+   "journal": "Blood Adv",
+   "year": "2023",
+   "volume": "7",
+   "issue": "22",
+   "pages": "7101-7138",
+   "doi": "10.1182/bloodadvances.2023010177",
+   "pmid": "37195076",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37195076/",
+    "https://api.crossref.org/works/10.1182/bloodadvances.2023010177"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Chalmers2011",
+   "role": "source",
+   "authors": "Chalmers E, Ganesen V, Liesner R, et al.",
+   "title": "Guideline on the investigation, management and prevention of venous thrombosis in children",
+   "journal": "Br J Haematol",
+   "year": "2011",
+   "volume": "154",
+   "issue": "2",
+   "pages": "196-207",
+   "doi": "10.1111/j.1365-2141.2010.08543.x",
+   "pmid": "21595646",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21595646/",
+    "https://api.crossref.org/works/10.1111/j.1365-2141.2010.08543.x"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Baglin2010",
+   "role": "source",
+   "authors": "Baglin T, Gray E, Greaves M, et al.",
+   "title": "Clinical guidelines for testing for heritable thrombophilia",
+   "journal": "Br J Haematol",
+   "year": "2010",
+   "volume": "149",
+   "issue": "2",
+   "pages": "209-220",
+   "doi": "10.1111/j.1365-2141.2009.08022.x",
+   "pmid": "20128794",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20128794/",
+    "https://api.crossref.org/works/10.1111/j.1365-2141.2009.08022.x"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Ferriero2019",
+   "role": "source",
+   "authors": "Ferriero DM, Fullerton HJ, Bernard TJ, et al.",
+   "title": "Management of Stroke in Neonates and Children: A Scientific Statement From the American Heart Association/American Stroke Association",
+   "journal": "Stroke",
+   "year": "2019",
+   "volume": "50",
+   "issue": "3",
+   "pages": "e51-e96",
+   "doi": "10.1161/STR.0000000000000183",
+   "pmid": "30686119",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30686119/",
+    "https://api.crossref.org/works/10.1161/STR.0000000000000183"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Egami2021",
+   "role": "source",
+   "authors": "Egami N, Ochiai M, Ichiyama M, et al.",
+   "title": "Clinical Impact of Heritable Thrombophilia on Neonatal-Onset Thromboembolism: A Nationwide Study in Japan",
+   "journal": "J Pediatr",
+   "year": "2021",
+   "volume": "238",
+   "issue": "",
+   "pages": "259-267.e2",
+   "doi": "10.1016/j.jpeds.2021.07.001",
+   "pmid": "34245770",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34245770/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2021.07.001"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Curtis2017",
+   "role": "source",
+   "authors": "Curtis C, Mineyko A, Massicotte P, et al.",
+   "title": "Thrombophilia risk is not increased in children after perinatal stroke",
+   "journal": "Blood",
+   "year": "2017",
+   "volume": "129",
+   "issue": "20",
+   "pages": "2793-2800",
+   "doi": "10.1182/blood-2016-11-750893",
+   "pmid": "28258054",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28258054/",
+    "https://api.crossref.org/works/10.1182/blood-2016-11-750893"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Berkun2014",
+   "role": "source",
+   "authors": "Berkun Y, Simchen MJ, Strauss T, Menashcu S, Padeh S, Kenet G",
+   "title": "Antiphospholipid antibodies in neonates with stroke--a unique entity or variant of antiphospholipid syndrome?",
+   "journal": "Lupus",
+   "year": "2014",
+   "volume": "23",
+   "issue": "10",
+   "pages": "986-993",
+   "doi": "10.1177/0961203314531842",
+   "pmid": "24729280",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24729280/",
+    "https://api.crossref.org/works/10.1177/0961203314531842"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "TzatzadakiAmantou2026",
+   "role": "source",
+   "authors": "Tzatzadaki-Amantou E, Lianou A, Tsantes AG, et al.",
+   "title": "Neonatal antiphospholipid syndrome-associated thrombosis: Diagnostic pitfalls and therapeutic frontiers",
+   "journal": "Blood Rev",
+   "year": "2026",
+   "volume": "78",
+   "issue": "",
+   "pages": "101433",
+   "doi": "10.1016/j.blre.2026.101433",
+   "pmid": "42731915",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42731915/",
+    "https://api.crossref.org/works/10.1016/j.blre.2026.101433"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "vanOmmen2017",
+   "role": "source",
+   "authors": "van Ommen CH, Nowak-Göttl U",
+   "title": "Inherited Thrombophilia in Pediatric Venous Thromboembolic Disease: Why and Who to Test",
+   "journal": "Front Pediatr",
+   "year": "2017",
+   "volume": "5",
+   "issue": "",
+   "pages": "50",
+   "doi": "10.3389/fped.2017.00050",
+   "pmid": "28352625",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28352625/",
+    "https://api.crossref.org/works/10.3389/fped.2017.00050"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "NeshatVahid2016",
+   "role": "source",
+   "authors": "Neshat-Vahid S, Pierce R, Hersey D, Raffini LJ, Faustino EV",
+   "title": "Association of thrombophilia and catheter-associated thrombosis in children: a systematic review and meta-analysis",
+   "journal": "J Thromb Haemost",
+   "year": "2016",
+   "volume": "14",
+   "issue": "9",
+   "pages": "1749-1758",
+   "doi": "10.1111/jth.13388",
+   "pmid": "27306795",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27306795/",
+    "https://api.crossref.org/works/10.1111/jth.13388"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Andrew1987",
+   "role": "source",
+   "authors": "Andrew M, Paes B, Milner R, et al.",
+   "title": "Development of the human coagulation system in the full-term infant",
+   "journal": "Blood",
+   "year": "1987",
+   "volume": "70",
+   "issue": "1",
+   "pages": "165-172",
+   "doi": "10.1182/blood.V70.1.165.165",
+   "pmid": null,
+   "verified_against": [
+    "https://api.crossref.org/works/10.1182/blood.V70.1.165.165"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Andrew1988",
+   "role": "source",
+   "authors": "Andrew M, Paes B, Milner R, et al.",
+   "title": "Development of the human coagulation system in the healthy premature infant",
+   "journal": "Blood",
+   "year": "1988",
+   "volume": "72",
+   "issue": "5",
+   "pages": "1651-1657",
+   "doi": "10.1182/blood.V72.5.1651.1651",
+   "pmid": null,
+   "verified_against": [
+    "https://api.crossref.org/works/10.1182/blood.V72.5.1651.1651"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Toulon2016",
+   "role": "source",
+   "authors": "Toulon P, Berruyer M, Brionne-François M, et al.",
+   "title": "Age dependency for coagulation parameters in paediatric populations. Results of a multicentre study aimed at defining the age-specific reference ranges",
+   "journal": "Thromb Haemost",
+   "year": "2016",
+   "volume": "116",
+   "issue": "1",
+   "pages": "9-16",
+   "doi": "10.1160/TH15-12-0964",
+   "pmid": "26988943",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26988943/",
+    "https://api.crossref.org/works/10.1160/TH15-12-0964"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Arachchillage2022",
+   "role": "source",
+   "authors": "Arachchillage DJ, Mackillop L, Chandratheva A, Motawani J, MacCallum P, Laffan M",
+   "title": "Thrombophilia testing: A British Society for Haematology guideline",
+   "journal": "Br J Haematol",
+   "year": "2022",
+   "volume": "198",
+   "issue": "3",
+   "pages": "443-458",
+   "doi": "10.1111/bjh.18239",
+   "pmid": "35645034",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35645034/",
+    "https://api.crossref.org/works/10.1111/bjh.18239"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Williams2002",
+   "role": "source",
+   "authors": "Williams MD, Chalmers EA, Gibson BE",
+   "title": "The investigation and management of neonatal haemostasis and thrombosis",
+   "journal": "Br J Haematol",
+   "year": "2002",
+   "volume": "119",
+   "issue": "2",
+   "pages": "295-309",
+   "doi": "10.1046/j.1365-2141.2002.03674.x",
+   "pmid": "12406062",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/12406062/",
+    "https://api.crossref.org/works/10.1046/j.1365-2141.2002.03674.x"
+   ],
+   "verified_date": "2026-11-29"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-29",
+  "quotes_checked": 149,
+  "references_verified": 23,
+  "known_limitations": [
+   "The section lists tests without an indication; no retrieved guideline defines a fixed neonatal thrombophilia panel, and the current BSH 2022 guideline makes neonatal testing depend on the presentation (see omission o1).",
+   "The ISTH SSC 2002 paediatric laboratory statement (MancoJohnson2002) had no abstract and its publisher page returned a bot check; AHA/ASA 2019 (Ferriero2019) returned HTTP 403; neither is quoted.",
+   "The superseded 2002 BCSH neonatal guideline (Williams2002) was retrieved but not cited; its PDF text extraction had ligature and spacing damage.",
+   "Many references were abstract only; ASH 2023 (Middeldorp2023) has no neonatal recommendations and was set aside."
+  ]
+ }
+}

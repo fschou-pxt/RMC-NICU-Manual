@@ -1,0 +1,543 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Hypokalemia",
+ "anchor": "nutrition-fluid.html#hypokalemia",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "101-106",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-30",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 1,
+  "operational": 0,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "NICU infants (neonates) with hypokalemia; the section states no gestational-age, weight or potassium-level limit",
+  "topic": "Treatment of hypokalemia: the potassium chloride correction dose and infusion duration",
+  "basis": "Chapter 'Nutrition, Fluid and Electrolytes'; headings '## Hypokalemia' and '### Treatment' (lines 101-103)",
+  "set_aside": [
+   {
+    "ref": "Schaber_1985",
+    "population": "31 pediatric patients after cardiac surgery, mean age 19 1/2 months",
+    "reason": "Older infants and children; tests the same 0.5 meq/kg over 2 h regimen but reports no neonates separately"
+   },
+   {
+    "ref": "Clouser_2023",
+    "population": "Infants and children, median age 1 year (IQR 0.4-3.9), non-cardiac",
+    "reason": "Mixed pediatric study with no separate neonatal results in the abstract"
+   },
+   {
+    "ref": "Knudson_2013",
+    "population": "Pediatric CICU patients, median age 4 months (10 days-18 years); 19% of doses given to neonates",
+    "reason": "Mixed-age study; the abstract gives no neonatal dose, duration or safety results separately (only that response did not differ between neonates and children), and infusion duration is not stated"
+   },
+   {
+    "ref": "Miller_2024",
+    "population": "PICU patients, mean age 4.79 years",
+    "reason": "Older children"
+   },
+   {
+    "ref": "Singhi_1994",
+    "population": "Twenty children with hypokalemia and ECG changes",
+    "reason": "Children; no neonates reported"
+   },
+   {
+    "ref": "Amirnovin_2020",
+    "population": "Pediatric cardiothoracic ICU patients, median age 3.0 months (IQR 0.23-10.0)",
+    "reason": "Mixed-age study with no separate neonatal results; doses not given in the abstract"
+   },
+   {
+    "ref": "RehmanSiddiqu_2017",
+    "population": "41 patients aged 1 month to 15 years after cardiac surgery",
+    "reason": "Infants beyond the neonatal period and children; neonates not included (arm sizes are also inconsistent between abstract and full text)"
+   },
+   {
+    "ref": "RCH_2024",
+    "population": "Children (pediatric hospital guideline)",
+    "reason": "Pediatric guideline; lists neonates under 'Consider transfer when' rather than giving neonatal dosing"
+   },
+   {
+    "ref": "NHSL_2024",
+    "population": "Paediatric patients with hypokalaemia in secondary care",
+    "reason": "Pediatric guideline, not neonatal"
+   },
+   {
+    "ref": "Jochum_2018",
+    "population": "Neonates, infants and children on parenteral nutrition",
+    "reason": "Population matches, but the retrieved abstract contains no potassium content, so it supplies no evidence for the claim"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Treatment: KCl 0.5mEq/kg over 2 hrs",
+   "verdict": "practice_varies",
+   "summary": "No trials of potassium therapy for neonatal hypokalaemia have been reported [ANMF_oral_2024], and neonatal formularies differ on intermittent IV correction: 0.3 to 0.5 mmol/kg over 2 to 3 hours at no more than 0.2 mmol/kg/hour [ANMF_2020], 0.6 mmol/kg over 4 hours to stay below 0.2 mmol/kg/hr [CDHB_2025], a standard ceiling of 0.25 mEq/kg/hour with faster rates if symptomatic or severe [BWH_2025], up to 0.5 mmol/kg/hour [ScotNPG_nd] and 0.3-1 mEq/kg over 1 hour in emergencies [Sarici_2012], while one NICU manual gives a treatment dose of 2-5 mmol/kg/day by continuous IV infusion or orally and an IV infusion rate of 0.3-0.5 mmol/kg/hr, with no intermittent correction dose stated [LHSC_nd]; a dose of 0.5 mEq/kg over 2 hours (0.25 mEq/kg/hour; 1 mmol potassium = 1 mEq potassium [LHSC_nd]) equals the BWH standard ceiling and is within the Scottish limit but exceeds the ANMF and Canterbury ceilings, and the ANMF IV and Scottish monographs are past their review dates [ANMF_2020] [ScotNPG_nd].",
+   "evidence": [
+    {
+     "ref": "ANMF_oral_2024",
+     "quote": "There are no reported trials on the efficacy and safety of potassium therapy in hypokalaemia in neonates.",
+     "location": "Evidence, Efficacy, p1-2"
+    },
+    {
+     "ref": "ANMF_2020",
+     "quote": "0.3 to 0.5 mmol/kg potassium chloride diluted with 2 mL/kg of sodium chloride 0.9% over 2 to 3 hours. Do not exceed rate of 0.2 mmol/kg/hour",
+     "location": "Dose (severe or symptomatic hypokalaemia), p1-2"
+    },
+    {
+     "ref": "ANMF_2020",
+     "quote": "REVIEW 8/12/2025",
+     "location": "Version, p4"
+    },
+    {
+     "ref": "CDHB_2025",
+     "quote": "0.6 mmol/kg IV over 4 hours To ensure the infusion rate of <0.2mmol/kg/hr is not exceeded this dose cannot be infused faster than over 3 hrs with 4 hrs being the recommendation",
+     "location": "Dosage, Indication 2, p2"
+    },
+    {
+     "ref": "CDHB_2025",
+     "quote": "Hard Alert Max: 0.2 mmol/kg/hr",
+     "location": "Guardrails, p2"
+    },
+    {
+     "ref": "BWH_2025",
+     "quote": "Administration rates should not exceed 0.25 mEq/kg/hour based on a patient’s weight obtained within the last 48 hours (or dosing weight if appropriate based on clinical status).",
+     "location": "Rate of administration, item 1, p1"
+    },
+    {
+     "ref": "BWH_2025",
+     "quote": "An infusion with a potassium concentration of no more than 40 mEq/L is given at a rate not to exceed 0.5 to 1 mEq/kg/hr.",
+     "location": "Rate of administration, item 2a (symptomatic/severe), p1"
+    },
+    {
+     "ref": "LHSC_nd",
+     "quote": "Treatment: 2-5 mmol/kg/day IV continuous infusion or ORAL in divided doses",
+     "location": "Web page, dosing"
+    },
+    {
+     "ref": "LHSC_nd",
+     "quote": "Infuse at a rate of 0.3-0.5 mmol/kg/hr",
+     "location": "Web page, Administration (IV infusion)"
+    },
+    {
+     "ref": "LHSC_nd",
+     "quote": "1 mmol potassium = 1 mEq potassium",
+     "location": "Web page, Comments (note)"
+    },
+    {
+     "ref": "ScotNPG_nd",
+     "quote": "If the clinical situation requires then a more rapid intermittent infusion can be given, although the rate must not exceed 0.5mmol/kg/hour",
+     "location": "Administration, p1"
+    },
+    {
+     "ref": "ScotNPG_nd",
+     "quote": "Due Update 16 5 24",
+     "location": "Header, p1"
+    },
+    {
+     "ref": "Sarici_2012",
+     "quote": "In case of emergency, 0.3–1 mEq/kg of K + may be given intravenously over 1 hour.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c1",
+   "topic": "Indication for intermittent IV correction",
+   "note": "Current evidence suggests intermittent IV potassium correction in neonates is reserved for severe or symptomatic hypokalaemia [CDHB_2025], with rapid correction rarely needed [ANMF_2020], and that enteral potassium or increased potassium in maintenance IV fluid or TPN is usually preferred or sufficient [BWH_2025].",
+   "evidence": [
+    {
+     "ref": "ANMF_2020",
+     "quote": "Severe (Serum potassium <1.5 mmol/L) or symptomatic hypokalaemia with ECG changes",
+     "location": "Dose, p1"
+    },
+    {
+     "ref": "ANMF_2020",
+     "quote": "Rapid correction is rarely needed in neonates.",
+     "location": "When prescribing potassium, p1"
+    },
+    {
+     "ref": "BWH_2025",
+     "quote": "When potassium replacement is necessary, the enteral route of administration is preferred. In neonates, enteral administration is often not possible. For those patients, increasing the potassium concentration of the maintenance IV fluids or TPN is usually sufficient. Rarely, more rapid potassium repletion through IV administration may be necessary.",
+     "location": "Background, p1"
+    },
+    {
+     "ref": "CDHB_2025",
+     "quote": "Symptomatic Hypokalaemia or K+ ≤ 2.0 mmol/L",
+     "location": "Dosage, Indication 2, p2"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c1",
+   "topic": "ECG monitoring during IV potassium",
+   "note": "Current evidence suggests ECG monitoring is mandatory during intravenous potassium chloride infusion in neonates [BWH_2025] [CDHB_2025], and the ANMF monograph lists continuous cardio-respiratory monitoring [ANMF_2020].",
+   "evidence": [
+    {
+     "ref": "BWH_2025",
+     "quote": "Electrocardiographic (ECG) monitoring is mandatory for patients receiving intravenous infusions of KCl.",
+     "location": "Rate of administration, item 3, p1"
+    },
+    {
+     "ref": "CDHB_2025",
+     "quote": "Continuous ECG monitoring is mandatory if administering by the IV route, especially for central infusions.",
+     "location": "Monitoring, p3"
+    },
+    {
+     "ref": "ANMF_2020",
+     "quote": "Continuous cardio-respiratory monitoring",
+     "location": "Monitoring, p2"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Bockenhauer_2014",
+   "role": "source",
+   "authors": "Bockenhauer D, Zieg J",
+   "title": "Electrolyte disorders",
+   "journal": "Clin Perinatol",
+   "year": "2014",
+   "volume": "41",
+   "issue": "3",
+   "pages": "575-590",
+   "doi": "10.1016/j.clp.2014.05.007",
+   "pmid": "25155728",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25155728/",
+    "https://api.crossref.org/works/10.1016/j.clp.2014.05.007"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "SuarezRivera_2014",
+   "role": "source",
+   "authors": "Suarez-Rivera M, Bonilla-Felix M",
+   "title": "Fluid and electrolyte disorders in the newborn: sodium and potassium",
+   "journal": "Curr Pediatr Rev",
+   "year": "2014",
+   "volume": "10",
+   "issue": "2",
+   "pages": "115-122",
+   "doi": "10.2174/157339631002140513102053",
+   "pmid": "25088265",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25088265/",
+    "https://api.crossref.org/works/10.2174/157339631002140513102053"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Fang_2025",
+   "role": "source",
+   "authors": "Fang C, Zhou W",
+   "title": "Genetic background of neonatal hypokalemia",
+   "journal": "Pediatr Nephrol",
+   "year": "2025",
+   "volume": "40",
+   "issue": "2",
+   "pages": "301-317",
+   "doi": "10.1007/s00467-024-06492-5",
+   "pmid": "39283520",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39283520/",
+    "https://api.crossref.org/works/10.1007/s00467-024-06492-5"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Boubred_2015",
+   "role": "source",
+   "authors": "Boubred F, Herlenius E, Bartocci M, Jonsson B, Vanpée M",
+   "title": "Extremely preterm infants who are small for gestational age have a high risk of early hypophosphatemia and hypokalemia",
+   "journal": "Acta Paediatr",
+   "year": "2015",
+   "volume": "104",
+   "issue": "11",
+   "pages": "1077-1083",
+   "doi": "10.1111/apa.13093",
+   "pmid": "26100071",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26100071/",
+    "https://api.crossref.org/works/10.1111/apa.13093"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Spath_2022",
+   "role": "source",
+   "authors": "Späth C, Sjöström ES, Domellöf M",
+   "title": "Higher Parenteral Electrolyte Intakes in Preterm Infants During First Week of Life: Effects on Electrolyte Imbalances",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2022",
+   "volume": "75",
+   "issue": "3",
+   "pages": "e53-e59",
+   "doi": "10.1097/MPG.0000000000003532",
+   "pmid": "35726971",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35726971/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003532"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Jochum_2018",
+   "role": "source",
+   "authors": "Jochum F, Moltu SJ, Senterre T, Nomayo A, Goulet O, Iacobelli S",
+   "title": "ESPGHAN/ESPEN/ESPR/CSPEN guidelines on pediatric parenteral nutrition: Fluid and electrolytes",
+   "journal": "Clin Nutr",
+   "year": "2018",
+   "volume": "37",
+   "issue": "6 Pt B",
+   "pages": "2344-2353",
+   "doi": "10.1016/j.clnu.2018.06.948",
+   "pmid": "30064846",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30064846/",
+    "https://api.crossref.org/works/10.1016/j.clnu.2018.06.948"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Schaber_1985",
+   "role": "source",
+   "authors": "Schaber DE, Uden DL, Stone FM, Singh A, Katkov H, Bessinger FB",
+   "title": "Intravenous KCl supplementation in pediatric cardiac surgical patients",
+   "journal": "Pediatr Cardiol",
+   "year": "1985",
+   "volume": "6",
+   "issue": "1",
+   "pages": "25-28",
+   "doi": "10.1007/BF02265404",
+   "pmid": "4011464",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/4011464/",
+    "https://api.crossref.org/works/10.1007/BF02265404"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Knudson_2013",
+   "role": "source",
+   "authors": "Knudson JD, Lowry AW, Price JF, Moffett BS",
+   "title": "Response to intravenous potassium chloride supplementation in pediatric cardiac intensive care patients",
+   "journal": "Pediatr Cardiol",
+   "year": "2013",
+   "volume": "34",
+   "issue": "4",
+   "pages": "887-892",
+   "doi": "10.1007/s00246-012-0565-4",
+   "pmid": "23124387",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23124387/",
+    "https://api.crossref.org/works/10.1007/s00246-012-0565-4"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Clouser_2023",
+   "role": "source",
+   "authors": "Clouser AA, Merchan CD, Bashqoy F, Tracy JL, Papadopoulos J, Saad A",
+   "title": "Evaluation of Parenteral Potassium Supplementation in Pediatric Patients",
+   "journal": "J Pediatr Pharmacol Ther",
+   "year": "2023",
+   "volume": "28",
+   "issue": "1",
+   "pages": "48-54",
+   "doi": "10.5863/1551-6776-28.1.48",
+   "pmid": "36777979",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36777979/",
+    "https://api.crossref.org/works/10.5863/1551-6776-28.1.48"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Miller_2024",
+   "role": "source",
+   "authors": "Miller J, Dewar A, Wignell A, Davies P",
+   "title": "The effect of pediatric acute potassium chloride correction infusions on the serum potassium concentration",
+   "journal": "Crit Care Sci",
+   "year": "2024",
+   "volume": "36",
+   "issue": "",
+   "pages": "e20240113en",
+   "doi": "10.62675/2965-2774.20240113-en",
+   "pmid": "39442134",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39442134/",
+    "https://api.crossref.org/works/10.62675/2965-2774.20240113-en"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Amirnovin_2020",
+   "role": "source",
+   "authors": "Amirnovin R, Lieu P, Imperial-Perez F, Taketomo C, Markovitz BP, Moromisato DY",
+   "title": "Safety, Efficacy, and Timeliness of Intravenous Potassium Chloride Replacement Protocols in a Pediatric Cardiothoracic Intensive Care Unit",
+   "journal": "J Intensive Care Med",
+   "year": "2020",
+   "volume": "35",
+   "issue": "4",
+   "pages": "371-377",
+   "doi": "10.1177/0885066617752659",
+   "pmid": "29357785",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29357785/",
+    "https://api.crossref.org/works/10.1177/0885066617752659"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "RehmanSiddiqu_2017",
+   "role": "source",
+   "authors": "Rehman Siddiqu NU, Merchant Q, Hasan BS, et al.",
+   "title": "Comparison of enteral versus intravenous potassium supplementation in hypokalaemia in paediatric patients in intensive care post cardiac surgery: open-label randomised equivalence trial (EIPS)",
+   "journal": "BMJ Open",
+   "year": "2017",
+   "volume": "7",
+   "issue": "5",
+   "pages": "e011179",
+   "doi": "10.1136/bmjopen-2016-011179",
+   "pmid": "28495809",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28495809/",
+    "https://api.crossref.org/works/10.1136/bmjopen-2016-011179"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Singhi_1994",
+   "role": "context",
+   "citation": "Singhi S, Gautham KS, Lal A. Safety and efficacy of a concentrated potassium chloride solution infusion for rapid correction of hypokalemia. Indian Pediatr. 1994;31(5):565-569. PMID: 7875888",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7875888/",
+   "doi": null,
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/7875888/"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "ANMF_2020",
+   "role": "context",
+   "citation": "Australasian Neonatal Medicines Formulary (ANMF) consensus group. Potassium chloride - Intravenous. Newborn use only. Abbreviated monograph, original 8 December 2020; review date 8 December 2025. Hosted by South Eastern Sydney Local Health District.",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/neo20potasschlorabb.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/neo20potasschlorabb.pdf"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "BWH_2025",
+   "role": "context",
+   "citation": "Newborn Critical Care Center (NCCC) Clinical Guidelines. Guidelines for the Administration of Intravenous Potassium Chloride. Revised November 2025 (Bonner, Rooney, Good). mombaby.org (Brigham and Women's Hospital).",
+   "url": "https://www.mombaby.org/wp-content/uploads/2020/02/Intravenous-KCl-Administration-2023.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.mombaby.org/wp-content/uploads/2020/02/Intravenous-KCl-Administration-2023.pdf"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "CDHB_2025",
+   "role": "context",
+   "citation": "Health New Zealand - Te Whatu Ora Waitaha Canterbury, Neonatal Services. Potassium Chloride (neonatal drug information sheet), Ref. 2401732, February 2025.",
+   "url": "https://edu.cdhb.health.nz/Hospitals-Services/Health-Professionals/Neonatal-Clinical-Resources/Neonatal-Drug-Information-Sheets/Documents/Potassium-Chloride.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://edu.cdhb.health.nz/Hospitals-Services/Health-Professionals/Neonatal-Clinical-Resources/Neonatal-Drug-Information-Sheets/Documents/Potassium-Chloride.pdf"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "LHSC_nd",
+   "role": "context",
+   "citation": "London Health Sciences Centre (LHSC) NICU. Potassium chloride (neonatal drug information page). Undated; accessed 30 November 2026.",
+   "url": "https://www.lhsc.on.ca/nicu/potassium-chloride",
+   "doi": null,
+   "verified_against": [
+    "https://www.lhsc.on.ca/nicu/potassium-chloride"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "ScotNPG_nd",
+   "role": "context",
+   "citation": "Neonatal Pharmacy Group (NHS Scotland, Right Decisions). Potassium chloride (neonatal monograph). Undated; marked 'Due Update 16 5 24'.",
+   "url": "https://rightdecisions.scot.nhs.uk/media/pbybgfqj/potassium-chloride.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://rightdecisions.scot.nhs.uk/media/pbybgfqj/potassium-chloride.pdf"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "RCH_2024",
+   "role": "context",
+   "citation": "The Royal Children's Hospital Melbourne. Clinical Practice Guidelines: Hypokalaemia. Last updated October 2024.",
+   "url": "https://www.rch.org.au/clinicalguide/guideline_index/Hypokalaemia/",
+   "doi": null,
+   "verified_against": [
+    "https://www.rch.org.au/clinicalguide/guideline_index/Hypokalaemia/"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "NHSL_2024",
+   "role": "context",
+   "citation": "NHS Lanarkshire (University Hospital Wishaw). Paediatric Treatment of Hypokalaemia (Treatment of Hypokalaemia in Children), V1, approved January 2024, review January 2027.",
+   "url": "https://rightdecisions.scot.nhs.uk/media/atijtbt3/paediatric-treatment-of-hypokalaemia.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://rightdecisions.scot.nhs.uk/media/atijtbt3/paediatric-treatment-of-hypokalaemia.pdf"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Sarici_2012",
+   "role": "source",
+   "citation": "Sarici D, Sarici SU. Neonatal hypokalemia. Res Rep Neonatol. 2012;2:15-19. doi:10.2147/RRN.S28457",
+   "url": "https://doi.org/10.2147/RRN.S28457",
+   "doi": null,
+   "verified_against": [
+    "https://doi.org/10.2147/RRN.S28457"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "ANMF_oral_2024",
+   "role": "context",
+   "citation": "Australasian Neonatal Medicines Formulary (ANMF) consensus group. Potassium - ORAL. Newborn use only. Original 3 May 2021; current version 1.0 (minor errata) 18 April 2024; review date 3 May 2026. Hosted by South Eastern Sydney Local Health District.",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Potassium-ORAL_ANMFv1_20240418.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Potassium-ORAL_ANMFv1_20240418.pdf"
+   ],
+   "verified_date": "2026-11-30"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 4,
+  "date": "2026-11-30",
+  "quotes_checked": 121,
+  "references_verified": 22,
+  "known_limitations": [
+   "No trials of potassium therapy for neonatal hypokalaemia have been reported; the evidence is neonatal formularies and hospital guidelines (ANMF, Canterbury, BWH, LHSC, Scottish Neonatal Pharmacy Group), two of which are past their review dates.",
+   "The only study of 0.5 mEq/kg over 2 hours (Schaber 1985) was in post-cardiac-surgery children (mean age 19.5 months) and was set aside.",
+   "Sarici_2012 is a hand-verified entry because its CrossRef record is incomplete; Jochum_2018 lacks et al. (refs.py cannot edit author strings) and is set aside."
+  ]
+ }
+}

@@ -1,0 +1,354 @@
+{
+ "chapter": "VLBW",
+ "section": "Prophylaxis",
+ "anchor": "VLBW.html#prophylaxis",
+ "source": {
+  "file": "site/src/content/docs/VLBW.mdx",
+  "lines": "205-210",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-30",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 1,
+  "operational": 0,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "VLBW (<1,500 g), ELBW (<1,000 g) and ELGAN (<28 weeks' gestation) infants in the NICU; the line names no further birth-weight, gestational-age, unit-incidence or risk-factor limit.",
+  "topic": "Primary antifungal prophylaxis against systemic (invasive) fungal infection: drug, dose, frequency, duration and stopping rule for fluconazole.",
+  "basis": "Chapter \"VLBW/ELGAN/ELBW Infants\", section \"## Prophylaxis\", subheading \"### Systemic fungal infection\" (lines 205-209).",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "### Systemic fungal infection\n\nFluconazole 3mg/kg/dose twice weekly for 6 weeks (42 days) or until central line removed, whichever comes first.",
+   "verdict": "partly_concordant",
+   "summary": "Fluconazole reduced invasive fungal infection in a meta-analysis of trials, in many of which control groups had very high incidence [Cleminson2015], and the IDSA guideline recommends 3–6 mg/kg twice weekly for 6 weeks for birth weights <1000 g in nurseries with invasive candidiasis rates >10% [Pappas2016]; a trial in infants <750 g found no lower incidence of the composite of death or invasive candidiasis, although invasive candidiasis alone was less frequent (3% vs 9%) [Benjamin2014]; both 3 and 6 mg/kg reduced invasive fungal infection compared with placebo [Manzoni2007], and higher doses were not associated with higher efficacy [Leonart2017]; 42-day courses reduced invasive fungal infection while 28-day courses showed no significant reduction (RR 0.80, 95% CI 0.48-1.35) [Che2016]; four trial protocols stopped fluconazole when intravenous access was no longer available, while other trials continued it enterally [Cleminson2015]; no retrieved source reports invasive candidiasis incidence for the KP Riverside or Moreno Valley units.",
+   "note": "Current evidence suggests fluconazole 3–6 mg/kg twice weekly for 6 weeks is recommended for infants <1000 g in nurseries with invasive candidiasis rates >10% [Pappas2016], and at 1000–1500 g only where incidence exceeds 2% in one review [Ferrando2023]. A trial in infants <750 g in low-incidence units found no lower incidence of the composite of death or invasive candidiasis or support for universal use [Benjamin2014]. Four trials stopped it when intravenous access was no longer available, while others continued it enterally [Cleminson2015] and the guideline allows oral dosing [Pappas2016].",
+   "evidence": [
+    {
+     "ref": "Pappas2016",
+     "quote": "51. In nurseries with high rates (>10%) of invasive candidiasis, intravenous or oral fluconazole prophylaxis, 3–6 mg/kg twice weekly for 6 weeks, in neonates with birth weights <1000 g is recommended (strong recommendation; high-quality evidence).",
+     "location": "Section VII, Prophylaxis in the Neonatal Intensive Care Unit Setting, Recommendation 51"
+    },
+    {
+     "ref": "Pappas2016",
+     "quote": "Fluconazole, 3 mg/kg or 6 mg/kg twice weekly, significantly reduced rates of invasive candidiasis in premature neonates weighing <1000 g in nurseries with a very high incidence of Candida infections [300, 302].",
+     "location": "Evidence Summary for Recommendations 51-53"
+    },
+    {
+     "ref": "Ferrando2023",
+     "quote": "Fluconazole prophylaxis in neonates weighing 1000–1500 g can be adopted if the local incidence is higher than 2%",
+     "location": "Section 2, Pharmacological Prophylaxis with Antifungal Drugs"
+    },
+    {
+     "ref": "Ferrando2023",
+     "quote": "Fluconazole, at the dosage of 3–6 mg/kg twice weekly (orally or intravenously) is considered the first choice for very low birth weight neonates [1,18,19].",
+     "location": "Section 2, Pharmacological Prophylaxis with Antifungal Drugs"
+    },
+    {
+     "ref": "Cleminson2015",
+     "quote": "Meta-analysis found a statistically significant reduction in the incidence of invasive fungal infection (typical risk ratio (RR) 0.43, 95% confidence interval (CI) 0.31 to 0.59; risk difference (RD) -0.09, 95% CI -0.12 to -0.06).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Cleminson2015",
+     "quote": "This finding should be interpreted and applied cautiously since the incidence of invasive fungal infection was very high in the control groups of many of the included trials.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Benjamin2014",
+     "quote": "Among infants with a birth weight of less than 750 g, 42 days of fluconazole prophylaxis compared with placebo did not result in a lower incidence of the composite of death or invasive candidiasis. These findings do not support the universal use of prophylactic fluconazole in extremely low-birth-weight infants.",
+     "location": "Abstract, Conclusions and Relevance"
+    },
+    {
+     "ref": "Benjamin2014",
+     "quote": "Invasive candidiasis occurred less frequently in the fluconazole group (3% [95% CI, 1%-6%]) vs the placebo group (9% [95% CI, 5%-14%]; P = .02; treatment difference, -6% [95% CI, -11% to -1%]).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Benjamin2014",
+     "quote": "Based on both the results of our study in NICUs with a low incidence of invasive candidiasis, and previous prophylaxis trials in high-incidence NICUs,3,4 the routine use fluconazole prophylaxis should be limited to units with moderate-to-high incidence of invasive candidiasis.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Manzoni2007",
+     "quote": "The incidence of invasive fungal infection was 2.7% in the 6-mg group and 3.8% in the 3-mg group, as compared with 13.2% in the placebo group (P=0.005 for the 6-mg group and P=0.02 for the 3-mg group vs. the placebo group).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Leonart2017",
+     "quote": "Use of the lowest fluconazole dose (3?mg/kg) should be recommended for Candida prophylaxis in neonates, given that increasing the fluconazole dose is not associated with higher efficacy and has greater potential for toxicity and increased cost.",
+     "location": "Abstract, Conclusions (PubMed renders a thin space as \"?\")"
+    },
+    {
+     "ref": "Che2016",
+     "quote": "Compared with no prophylaxis, the overall combined relative risks (RRs) of invasive fungal infection with the 28- and 42-day durations of prophylactic fluconazole were 0.80 (95 % CI 0.48-1.35, p = 0.4048) and 0.30 (95 % CI 0.15-0.58, p = 0.0004), respectively.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Cleminson2015",
+     "quote": "Regimen B (N = 40): fluconazole 3mg/kg twice weekly for 6 weeks Assigned to intervention for six weeks, or until intravenous access discontinued",
+     "location": "Characteristics of included studies, Kaufman 2005"
+    },
+    {
+     "ref": "Cleminson2015",
+     "quote": "The study drug was given intravenously until the infants tolerated enteral intake and then either administered enterally (Cabrera 2002; Manzoni 2007a; Parikh 2007; Kim 2010; Aydemir 2011a; Benjamin 2014); or discontinued when intravenous access was no longer available (Kaufman 2001; Kaufman 2005; Arrieta 2010; Kirpal 2015).",
+     "location": "Results, Included studies"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Pappas2016",
+   "role": "source",
+   "authors": "Pappas PG, Kauffman CA, Andes DR, et al.",
+   "title": "Clinical Practice Guideline for the Management of Candidiasis: 2016 Update by the Infectious Diseases Society of America",
+   "journal": "Clin Infect Dis",
+   "year": "2016",
+   "volume": "62",
+   "issue": "4",
+   "pages": "e1-50",
+   "doi": "10.1093/cid/civ933",
+   "pmid": "26679628",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26679628/",
+    "https://api.crossref.org/works/10.1093/cid/civ933"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Hope2012",
+   "role": "source",
+   "authors": "Hope WW, Castagnola E, Groll AH, et al.",
+   "title": "ESCMID* guideline for the diagnosis and management of Candida diseases 2012: prevention and management of invasive infections in neonates and children caused by Candida spp",
+   "journal": "Clin Microbiol Infect",
+   "year": "2012",
+   "volume": "18 Suppl 7",
+   "issue": "",
+   "pages": "38-52",
+   "doi": "10.1111/1469-0691.12040",
+   "pmid": "23137136",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23137136/",
+    "https://api.crossref.org/works/10.1111/1469-0691.12040"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Cleminson2015",
+   "role": "source",
+   "authors": "Cleminson J, Austin N, McGuire W",
+   "title": "Prophylactic systemic antifungal agents to prevent mortality and morbidity in very low birth weight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2015",
+   "volume": "2015",
+   "issue": "10",
+   "pages": "CD003850",
+   "doi": "10.1002/14651858.CD003850.pub5",
+   "pmid": "26497056",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26497056/",
+    "https://api.crossref.org/works/10.1002/14651858.CD003850.pub5"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Kaufman2001",
+   "role": "source",
+   "authors": "Kaufman D, Boyle R, Hazen KC, Patrie JT, Robinson M, Donowitz LG",
+   "title": "Fluconazole prophylaxis against fungal colonization and infection in preterm infants",
+   "journal": "N Engl J Med",
+   "year": "2001",
+   "volume": "345",
+   "issue": "23",
+   "pages": "1660-1666",
+   "doi": "10.1056/NEJMoa010494",
+   "pmid": "11759644",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/11759644/",
+    "https://api.crossref.org/works/10.1056/NEJMoa010494"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Manzoni2007",
+   "role": "source",
+   "authors": "Manzoni P, Stolfi I, Pugni L, et al.",
+   "title": "A multicenter, randomized trial of prophylactic fluconazole in preterm neonates",
+   "journal": "N Engl J Med",
+   "year": "2007",
+   "volume": "356",
+   "issue": "24",
+   "pages": "2483-2495",
+   "doi": "10.1056/NEJMoa065733",
+   "pmid": "17568029",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17568029/",
+    "https://api.crossref.org/works/10.1056/NEJMoa065733"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Benjamin2014",
+   "role": "source",
+   "authors": "Benjamin DK Jr, Hudak ML, Duara S, et al.",
+   "title": "Effect of fluconazole prophylaxis on candidiasis and mortality in premature infants: a randomized clinical trial",
+   "journal": "JAMA",
+   "year": "2014",
+   "volume": "311",
+   "issue": "17",
+   "pages": "1742-1749",
+   "doi": "10.1001/jama.2014.2624",
+   "pmid": "24794367",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24794367/",
+    "https://api.crossref.org/works/10.1001/jama.2014.2624"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Kaufman2005",
+   "role": "source",
+   "authors": "Kaufman D, Boyle R, Hazen KC, Patrie JT, Robinson M, Grossman LB",
+   "title": "Twice weekly fluconazole prophylaxis for prevention of invasive Candida infection in high-risk infants of <1000 grams birth weight",
+   "journal": "J Pediatr",
+   "year": "2005",
+   "volume": "147",
+   "issue": "2",
+   "pages": "172-179",
+   "doi": "10.1016/j.jpeds.2005.03.036",
+   "pmid": "16126045",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/16126045/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2005.03.036"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Wade2009",
+   "role": "source",
+   "authors": "Wade KC, Benjamin DK Jr, Kaufman DA, et al.",
+   "title": "Fluconazole dosing for the prevention or treatment of invasive candidiasis in young infants",
+   "journal": "Pediatr Infect Dis J",
+   "year": "2009",
+   "volume": "28",
+   "issue": "8",
+   "pages": "717-723",
+   "doi": "10.1097/INF.0b013e31819f1f50",
+   "pmid": "19593252",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19593252/",
+    "https://api.crossref.org/works/10.1097/INF.0b013e31819f1f50"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Che2016",
+   "role": "source",
+   "authors": "Che D, Zhou H, Li T, Wu B",
+   "title": "Duration and intensity of fluconazole for prophylaxis in preterm neonates: a meta-analysis of randomized controlled trials",
+   "journal": "BMC Infect Dis",
+   "year": "2016",
+   "volume": "16",
+   "issue": "",
+   "pages": "312",
+   "doi": "10.1186/s12879-016-1645-5",
+   "pmid": "27350534",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27350534/",
+    "https://api.crossref.org/works/10.1186/s12879-016-1645-5"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Leonart2017",
+   "role": "source",
+   "authors": "Leonart LP, Tonin FS, Ferreira VL, Tavares da Silva Penteado S, de Araújo Motta F, Pontarolo R",
+   "title": "Fluconazole Doses Used for Prophylaxis of Invasive Fungal Infection in Neonatal Intensive Care Units: A Network Meta-Analysis",
+   "journal": "J Pediatr",
+   "year": "2017",
+   "volume": "185",
+   "issue": "",
+   "pages": "129-135.e6",
+   "doi": "10.1016/j.jpeds.2017.02.039",
+   "pmid": "28285752",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28285752/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2017.02.039"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Xie2023",
+   "role": "source",
+   "authors": "Xie J, Zeng J, Zheng S",
+   "title": "The efficacy and safety of fluconazole in preventing invasive fungal infection in very low birth weight infants: a systematic review and meta-analysis",
+   "journal": "Ital J Pediatr",
+   "year": "2023",
+   "volume": "49",
+   "issue": "1",
+   "pages": "51",
+   "doi": "10.1186/s13052-023-01460-5",
+   "pmid": "37106436",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37106436/",
+    "https://api.crossref.org/works/10.1186/s13052-023-01460-5"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Ferrando2023",
+   "role": "source",
+   "authors": "Ferrando G, Castagnola E",
+   "title": "Prophylaxis of Invasive Fungal Infection in Neonates: A Narrative Review for Practical Purposes",
+   "journal": "J Fungi (Basel)",
+   "year": "2023",
+   "volume": "9",
+   "issue": "2",
+   "pages": "164",
+   "doi": "10.3390/jof9020164",
+   "pmid": "36836279",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36836279/",
+    "https://api.crossref.org/works/10.3390/jof9020164"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Kaufman2025",
+   "role": "source",
+   "authors": "Kaufman DA, Mukhopadhyay S",
+   "title": "Neonatal Invasive Fungal Infections: Epidemiology, Microbiology, and Controversies in Practice",
+   "journal": "Clin Perinatol",
+   "year": "2025",
+   "volume": "52",
+   "issue": "1",
+   "pages": "47-66",
+   "doi": "10.1016/j.clp.2024.10.004",
+   "pmid": "39892954",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39892954/",
+    "https://api.crossref.org/works/10.1016/j.clp.2024.10.004"
+   ],
+   "verified_date": "2026-11-30"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-30",
+  "quotes_checked": 68,
+  "references_verified": 13,
+  "known_limitations": [
+   "No unit incidence of invasive candidiasis for KP Riverside or Moreno Valley was available, so the incidence thresholds in IDSA 2016 and Ferrando 2023 could not be applied to this unit.",
+   "Hope2012 (ESCMID 2012), Kaufman2001, Kaufman2005, Manzoni2007, Leonart2017 and Kaufman2025 were abstract only; the AAP Red Book was not accessible.",
+   "Huang2026 (cohort in low-incidence NICUs) was screened but not kept because its DOI was not yet registered in CrossRef."
+  ]
+ }
+}

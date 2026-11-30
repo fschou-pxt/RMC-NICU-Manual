@@ -1,0 +1,556 @@
+{
+ "chapter": "cardiovascular",
+ "section": "Duct-dependent cyanotic CHD",
+ "anchor": "cardiovascular.html#duct-dependent-cyanotic-chd",
+ "source": {
+  "file": "site/src/content/docs/cardiovascular.mdx",
+  "lines": "230-236",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-30",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 3,
+  "operational": 0,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Neonates with duct-dependent cyanotic congenital heart disease (ductal-dependent pulmonary blood flow or inadequate mixing such as d-TGA) receiving alprostadil in the KP Riverside/Moreno Valley NICUs; no gestational-age or weight limit is stated. Evidence for all duct-dependent CHD (label, ANMF) contains this group; mixed cohorts count only where they report the pulmonary-obstruction or mixing group separately, and the Cochrane review covers infants of 34 weeks or more.",
+  "topic": "Alprostadil (prostaglandin E1) infusion to maintain ductal patency: drug and infusion preparation, starting dose, and minimum infusion rate by line type.",
+  "basis": "Cardiovascular chapter, heading 'Duct-dependent cyanotic CHD' (line 230) with subheading 'Treatment' (line 232), read with '## Population context' of evidence_sheet.md.",
+  "set_aside": [
+   {
+    "ref": "Haughey2023",
+    "population": "50 neonates with prenatally diagnosed ductal-dependent CHD of all lesion types (QI study)",
+    "reason": "Mixed systemic and pulmonary/mixing lesions; the abstract does not report cyanotic lesions separately; not used for c2."
+   },
+   {
+    "ref": "Gordon2024",
+    "population": "75 neonates with ductal-dependent CHD of all lesion types (retrospective cohort)",
+    "reason": "Mixed lesion types not reported separately in the abstract; not used for c2."
+   },
+   {
+    "ref": "Miles2025",
+    "population": "65 neonates with ductal-dependent CHD of all lesion types (single-centre retrospective)",
+    "reason": "Mixed lesion types not reported separately in the abstract; not used for c2."
+   },
+   {
+    "ref": "BrowningCarmo2007",
+    "population": "300 transported newborns with suspected duct-dependent CHD of all lesion types",
+    "reason": "Mixed lesion types not reported separately in the abstract; not used for c2."
+   },
+   {
+    "ref": "Tseng2023",
+    "population": "Neonates and infants aged <4 months with peripheral intravenous catheters (315 catheters)",
+    "reason": "Includes older infants and the abstract does not report newborns separately; not used for c3."
+   },
+   {
+    "ref": "Baeckert2020",
+    "population": "In vitro bench study of syringe infusion pumps at 1 ml/h (no infants)",
+    "reason": "Device bench data with a simulated epinephrine model, not infants and not alprostadil; not used for c3."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Alprostadil (Prostin) 2mcg/mL in D5W 25mL IV Soln",
+   "verdict": "concordant",
+   "summary": "Alprostadil is the labelled therapy and the standard of care for maintaining ductal patency in duct-dependent congenital heart disease, without randomized trials [ProstinVR2026Label; Akkinapally2018Cochrane]; the label allows dilution in 5% dextrose to a volume suited to the pump and lists about 2 micrograms/mL among its sample concentrations [ProstinVR2026Label], and the ANMF standard-concentration monograph lists 2 microgram/mL (suggested for 1 to 2 kg, as a guide only) with glucose 5% as a compatible fluid [ANMF2026AlprostadilStdConc]; no source specifies a 25 mL volume.",
+   "evidence": [
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "PROSTIN VR PEDIATRIC Injection is indicated for palliative, not definitive, therapy to temporarily maintain the patency of the ductus arteriosus until corrective or palliative surgery can be performed in neonates who have congenital heart defects and who depend upon the patent ductus for survival.",
+     "location": "Indications and Usage"
+    },
+    {
+     "ref": "Akkinapally2018Cochrane",
+     "quote": "Our search did not identify any completed or ongoing trials that met our inclusion criteria.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Akkinapally2018Cochrane",
+     "quote": "Evidence from observational trials have informed clinical practice on the use of PGE, which is now considered the standard of care for ductal-dependent cardiac lesions.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "To prepare infusion solutions, dilute 1 mL of PROSTIN VR PEDIATRIC Injection with 0.9% Sodium Chloride Injection, USP or 5% Dextrose Injection, USP.",
+     "location": "Dosage and Administration, Dilution Instructions"
+    },
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "Dilute to volumes appropriate for the pump delivery system available.",
+     "location": "Dosage and Administration, Dilution Instructions"
+    },
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "Sample Dilutions and Infusion Rates to Provide a Dosage of 0.1 Micrograms per Kilogram of Body Weight per Minute",
+     "location": "Dilution table title; the table row for 1 ampule (500 micrograms) added to 250 mL gives an approximate concentration of 2 micrograms/mL"
+    },
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "The preferred route of administration for PROSTIN VR PEDIATRIC Injection is continuous intravenous infusion into a large vein.",
+     "location": "Dosage and Administration"
+    },
+    {
+     "ref": "ANMF2026AlprostadilStdConc",
+     "quote": "Weight suggestions for infusion concentrations below are a guide only. Clinicians may choose infusion concentration different to the suggested based on expected dose and the corresponding 24-hour fluid volumes",
+     "location": "Preparation (table that follows lists 1 to 2 kg: 2 microgram/mL)"
+    },
+    {
+     "ref": "ANMF2026AlprostadilStdConc",
+     "quote": "*Compatible fluid: glucose 5%, glucose 10% or sodium chloride 0.9%",
+     "location": "Preparation, syringe tables"
+    },
+    {
+     "ref": "ANMF2025Alprostadil",
+     "quote": "Hyperosmolar – infuse at concentrations < 20 microgram/mL.",
+     "location": "Precautions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Starting dose: 0.05 mcg/kg/min",
+   "verdict": "practice_varies",
+   "summary": "The US label gives a starting range of 0.05 to 0.1 micrograms/kg/min, with 0.1 recommended from clinical studies and adequate response reported at 0.05, followed by reduction to the lowest effective dose [ProstinVR2026Label], whereas the ANMF consensus monographs give a default start of 10 nanogram/kg/minute (range 5 to 50) with higher starts in hypoxic and haemodynamically unstable infants [ANMF2025Alprostadil; ANMF2026AlprostadilStdConc]; no randomized trial compares doses [Akkinapally2018Cochrane], and in infants with ductal-dependent pulmonary circulation one cohort reports adequate patency with a starting dose of about 20 ng/kg/minute and fewer adverse effects than with higher pre-referral doses [Huang2013], while another links an initial dose above 0.03 mcg/kg/min with higher maintenance doses [Naiyananon2024].",
+   "evidence": [
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "Begin infusion with 0.05 micrograms alprostadil per kilogram of body weight per minute to 0.1 micrograms alprostadil per kilogram of body weight per minute. A starting dose of 0.1 micrograms per kilogram of body weight per minute is the recommended starting dose based on clinical studies; however, adequate clinical response has been reported using a starting dose of 0.05 micrograms per kilogram of body weight per minute.",
+     "location": "Dosage and Administration"
+    },
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "After a therapeutic response is achieved (increased pO2 in infants with restricted pulmonary blood flow or increased systemic blood pressure and blood pH in infants with restricted systemic blood flow), reduce the infusion rate to provide the lowest possible dosage that maintains the response.",
+     "location": "Dosage and Administration"
+    },
+    {
+     "ref": "ANMF2025Alprostadil",
+     "quote": "10 nanogram/kg/minute (range: 5 to 50 nanogram/kg/minute).",
+     "location": "Dose, Starting Dose"
+    },
+    {
+     "ref": "ANMF2025Alprostadil",
+     "quote": "A higher starting dose >10 nanogram/kg/minute is required in hypoxic and haemodynamically unstable infants with CHD.",
+     "location": "Dose, Starting Dose"
+    },
+    {
+     "ref": "ANMF2026AlprostadilStdConc",
+     "quote": "10 nanogram/kg/minute (range: 5 to 50 nanogram/kg/minute).",
+     "location": "Dose, Starting Dose"
+    },
+    {
+     "ref": "ANMF2025Alprostadil",
+     "quote": "There are no randomised controlled trials. Cohort studies report a low starting dose of 10 nanogram/kg/min highly effective in hemodynamically stable infants with an antenatally known duct dependent congenital heart disease when started early and before constriction of the ductus arteriosus.",
+     "location": "Evidence, Efficacy"
+    },
+    {
+     "ref": "Akkinapally2018Cochrane",
+     "quote": "There is insufficient evidence from randomized controlled trials to determine the safety and efficacy of PGE1 in neonates with ductal-dependent cardiac lesions.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Huang2013",
+     "quote": "Twenty-five of our patients were treated with the initial low-dosage regimen of 20.0 ± 7.4 ng/kg/minute in our neonatal intensive care unit. None of these 25 patients with had significant apnea necessitating intubation and none had hypotension, fever, convulsion or cortical hyperostosis.",
+     "location": "Abstract, Results (33 newborns with PDA-dependent pulmonary circulation)"
+    },
+    {
+     "ref": "Huang2013",
+     "quote": "All patients had adequate PDA patency with a low maintenance dose of 10.5 ± 5.3 ng/kg/minute before operation under our protocol.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Huang2013",
+     "quote": "Three of the eight patients who were treated with high-dose PGE1 (39 ± 13.2 ng/kg/minute) before referral to our unit had apnea and intubation after PGE1 use.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Huang2013",
+     "quote": "For early newborns with CHD and PDA-dependent pulmonary circulation, treatment with a lower initial dose of PGE1 of 20 ng/kg/minute and a maintenance dose of 10 ng/kg/minute is recommended.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Naiyananon2024",
+     "quote": "Three factors significantly associated with high maintenance PGE1 doses were patent ductus arteriosus (PDA) size-to-birthweight ratio ≤1.3 mm/kg, initial PGE1 dose >0.03 mcg/kg/min, and preoperative invasive mechanical ventilation.",
+     "location": "Abstract, Results (96 neonates with ductal-dependent pulmonary circulation)"
+    },
+    {
+     "ref": "Vari2021",
+     "quote": "Patients with pulmonary obstruction were more likely to require higher doses than patients with systemic obstruction (15/49, 31% versus 9/88, 10%, p = 0.003).",
+     "location": "Abstract, Results (pulmonary-obstruction subgroup, all started at 0.01 µg/kg/minute)"
+    },
+    {
+     "ref": "Yucel2015",
+     "quote": "When compared with Group 2, the initial, maintenance and lowest efficient doses of prostaglandin E1 treatment were significantly lower and the titrated dose of prostaglandin E1 was significantly higher in Group 1 (p=0.001 for each).",
+     "location": "Abstract, Results (Group 1: inadequate pulmonary blood flow and/or mixing)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Minimum rate: central line 1 mL/hr, peripheral line 2 mL/hr (see @sec-line-kvo)",
+   "verdict": "insufficient",
+   "summary": "No label, guideline or study retrieved sets a minimum alprostadil infusion rate or minimum rates by line type: the label asks only for dilution to volumes suited to the pump and infusion into a large vein [ProstinVR2026Label], the ANMF monographs accept a well-perfused peripheral cannula or UVC [ANMF2025Alprostadil] and tabulate rates of 0.1 to 1 mL/hr without a stated minimum [ANMF2026AlprostadilStdConc], and newborn peripheral-cannula studies compare continuous infusion (2 mL/h saline in one) with intermittent flushing rather than testing a minimum rate [Perez2012; Flint2005Cochrane]; the @sec-line-kvo cross-reference was not checked.",
+   "evidence": [
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "Dilute to volumes appropriate for the pump delivery system available.",
+     "location": "Dosage and Administration, Dilution Instructions"
+    },
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "The preferred route of administration for PROSTIN VR PEDIATRIC Injection is continuous intravenous infusion into a large vein.",
+     "location": "Dosage and Administration"
+    },
+    {
+     "ref": "ANMF2025Alprostadil",
+     "quote": "Ensure administration is via a vein that has a good blood flow. This can be achieved by peripheral cannula if the limb is adequately perfused or via UVC.",
+     "location": "Administration"
+    },
+    {
+     "ref": "ANMF2026AlprostadilStdConc",
+     "quote": "Table 2: Infusion rates when using alprostadil concentration 2 microgram/mL",
+     "location": "Appendix, Table 2 (column header lists rates 0.1 to 1 mL/hr)"
+    },
+    {
+     "ref": "Perez2012",
+     "quote": "received either continuous peripheral infusion with 0.9% saline at an infusion rate of 2 mL/h or an intravenous cannula, which was flushed with 1 mL of 0.9% saline at least once every 24 h.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Perez2012",
+     "quote": "The cannula patency was significantly longer in the intermittent flushing group (mean 62.1 vs. 92.8 h, P=0.01).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Flint2005Cochrane",
+     "quote": "It is difficult to draw reliable conclusions given the way the data were analysed and reported in the two included studies. The reliability of the results is uncertain.",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c2",
+   "topic": "Apnea monitoring and ventilatory support",
+   "note": "Current evidence suggests apnea occurs in about 10 to 12% of treated neonates, most often under 2 kg and in the first hour, and the label pairs alprostadil with respiratory monitoring throughout treatment and immediately available ventilatory assistance [ProstinVR2026Label]. The ANMF monograph likewise lists cardiorespiratory monitoring and resuscitation equipment available for immediate use [ANMF2025Alprostadil].",
+   "evidence": [
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "Apnea is experienced by about 10 to 12% of neonates with congenital heart defects treated with PROSTIN VR PEDIATRIC Injection. Apnea is most often seen in neonates weighing less than 2 kg at birth and usually appears during the first hour of drug infusion. Therefore, respiratory status should be monitored throughout treatment, and PROSTIN VR PEDIATRIC should be used where ventilatory assistance is immediately available.",
+     "location": "Boxed warning"
+    },
+    {
+     "ref": "ANMF2025Alprostadil",
+     "quote": "Ensure adequate cardiorespiratory monitoring and cardiorespiratory resuscitation equipment available for immediate use if necessary.",
+     "location": "Precautions"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c2",
+   "topic": "Down-titration after response",
+   "note": "Current evidence suggests the starting dose is followed by reduction to the lowest dose that maintains the therapeutic response [ProstinVR2026Label], with an ANMF maintenance range of 3-20 nanogram/kg/minute [ANMF2025Alprostadil].",
+   "evidence": [
+    {
+     "ref": "ProstinVR2026Label",
+     "quote": "After a therapeutic response is achieved (increased pO2 in infants with restricted pulmonary blood flow or increased systemic blood pressure and blood pH in infants with restricted systemic blood flow), reduce the infusion rate to provide the lowest possible dosage that maintains the response.",
+     "location": "Dosage and Administration"
+    },
+    {
+     "ref": "ANMF2025Alprostadil",
+     "quote": "3-20 nanogram/kg/minute. Aim to administer the lowest dose that safely maintains ductal patency.",
+     "location": "Dose, Maintenance Dose"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Akkinapally2018Cochrane",
+   "role": "source",
+   "authors": "Akkinapally S, Hundalani SG, Kulkarni M, et al.",
+   "title": "Prostaglandin E1 for maintaining ductal patency in neonates with ductal-dependent cardiac lesions",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2018",
+   "volume": "2",
+   "issue": "2",
+   "pages": "CD011417",
+   "doi": "10.1002/14651858.CD011417.pub2",
+   "pmid": "29486048",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29486048/",
+    "https://api.crossref.org/works/10.1002/14651858.CD011417.pub2"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Vari2021",
+   "role": "source",
+   "authors": "Vari D, Xiao W, Behere S, Spurrier E, Tsuda T, Baffa JM",
+   "title": "Low-dose prostaglandin E1 is safe and effective for critical congenital heart disease: is it time to revisit the dosing guidelines?",
+   "journal": "Cardiol Young",
+   "year": "2021",
+   "volume": "31",
+   "issue": "1",
+   "pages": "63-70",
+   "doi": "10.1017/S1047951120003297",
+   "pmid": "33140712",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33140712/",
+    "https://api.crossref.org/works/10.1017/S1047951120003297"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Huang2013",
+   "role": "source",
+   "authors": "Huang FK, Lin CC, Huang TC, et al.",
+   "title": "Reappraisal of the prostaglandin E1 dose for early newborns with patent ductus arteriosus-dependent pulmonary circulation",
+   "journal": "Pediatr Neonatol",
+   "year": "2013",
+   "volume": "54",
+   "issue": "2",
+   "pages": "102-106",
+   "doi": "10.1016/j.pedneo.2012.10.007",
+   "pmid": "23590954",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23590954/",
+    "https://api.crossref.org/works/10.1016/j.pedneo.2012.10.007"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Yucel2015",
+   "role": "source",
+   "authors": "Yucel IK, Cevik A, Bulut MO, et al.",
+   "title": "Efficacy of very low-dose prostaglandin E1 in duct-dependent congenital heart disease",
+   "journal": "Cardiol Young",
+   "year": "2015",
+   "volume": "25",
+   "issue": "1",
+   "pages": "56-62",
+   "doi": "10.1017/S1047951113001522",
+   "pmid": "24168719",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24168719/",
+    "https://api.crossref.org/works/10.1017/S1047951113001522"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Haughey2023",
+   "role": "source",
+   "authors": "Haughey BS, Elliott MR, Wiggin JY, et al.",
+   "title": "Standardizing Prostaglandin Initiation in Prenatally Diagnosed Ductal-Dependent Neonates; A Quality Initiative",
+   "journal": "Pediatr Cardiol",
+   "year": "2023",
+   "volume": "44",
+   "issue": "6",
+   "pages": "1327-1332",
+   "doi": "10.1007/s00246-022-03075-9",
+   "pmid": "36538050",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36538050/",
+    "https://api.crossref.org/works/10.1007/s00246-022-03075-9"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Gordon2024",
+   "role": "source",
+   "authors": "Gordon CM, Tan JT, Carr RR",
+   "title": "Effectiveness of Alprostadil for Ductal Patency",
+   "journal": "J Pediatr Pharmacol Ther",
+   "year": "2024",
+   "volume": "29",
+   "issue": "1",
+   "pages": "37-44",
+   "doi": "10.5863/1551-6776-29.1.37",
+   "pmid": "38332962",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38332962/",
+    "https://api.crossref.org/works/10.5863/1551-6776-29.1.37"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Miles2025",
+   "role": "source",
+   "authors": "Miles AR, Abel T, Stock A, Smith M, Kiskaddon A",
+   "title": "Dosing of intravenous alprostadil in neonates with ductal-dependent CHD",
+   "journal": "Cardiol Young",
+   "year": "2025",
+   "volume": "35",
+   "issue": "10",
+   "pages": "2067-2070",
+   "doi": "10.1017/S1047951125109542",
+   "pmid": "40931686",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40931686/",
+    "https://api.crossref.org/works/10.1017/S1047951125109542"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Naiyananon2024",
+   "role": "source",
+   "authors": "Naiyananon F, Dissaneevate S, Thatrimontrichai A, et al.",
+   "title": "Predictors of high maintenance prostaglandin E1 doses in neonates with critical congenital heart disease-ductal-dependent pulmonary circulation during preoperative care",
+   "journal": "Pediatr Neonatol",
+   "year": "2024",
+   "volume": "65",
+   "issue": "5",
+   "pages": "464-468",
+   "doi": "10.1016/j.pedneo.2024.01.002",
+   "pmid": "38378302",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38378302/",
+    "https://api.crossref.org/works/10.1016/j.pedneo.2024.01.002"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "BrowningCarmo2007",
+   "role": "source",
+   "authors": "Browning Carmo KA, Barr P, West M, Hopper NW, White JP, Badawi N",
+   "title": "Transporting newborn infants with suspected duct dependent congenital heart disease on low-dose prostaglandin E1 without routine mechanical ventilation",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2007",
+   "volume": "92",
+   "issue": "2",
+   "pages": "F117-119",
+   "doi": "10.1136/adc.2006.096305",
+   "pmid": "16905574",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/16905574/",
+    "https://api.crossref.org/works/10.1136/adc.2006.096305"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Flint2005Cochrane",
+   "role": "source",
+   "authors": "Flint A, McIntosh D, Davies MW",
+   "title": "Continuous infusion versus intermittent flushing to prevent loss of function of peripheral intravenous catheters used for drug administration in newborn infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2005",
+   "volume": "2005",
+   "issue": "4",
+   "pages": "CD004593",
+   "doi": "10.1002/14651858.CD004593.pub2",
+   "pmid": "16235368",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/16235368/",
+    "https://api.crossref.org/works/10.1002/14651858.CD004593.pub2"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Perez2012",
+   "role": "source",
+   "authors": "Perez A, Feuz I, Brotschi B, Bernet V",
+   "title": "Intermittent flushing improves cannula patency compared to continuous infusion for peripherally inserted venous catheters in newborns: results from a prospective observational study",
+   "journal": "J Perinat Med",
+   "year": "2012",
+   "volume": "40",
+   "issue": "3",
+   "pages": "311-314",
+   "doi": "10.1515/jpm-2011-1000",
+   "pmid": "22505510",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22505510/",
+    "https://api.crossref.org/works/10.1515/jpm-2011-1000"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Tseng2023",
+   "role": "source",
+   "authors": "Tseng JH, Elaine Chen YF, Chang SP, Wang HC, Kuo YT",
+   "title": "Factors affecting the patency and complications of peripheral intravenous catheters in newborns",
+   "journal": "Pediatr Neonatol",
+   "year": "2023",
+   "volume": "64",
+   "issue": "3",
+   "pages": "239-246",
+   "doi": "10.1016/j.pedneo.2022.07.011",
+   "pmid": "36396543",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36396543/",
+    "https://api.crossref.org/works/10.1016/j.pedneo.2022.07.011"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Baeckert2020",
+   "role": "source",
+   "authors": "Baeckert M, Batliner M, Grass B, et al.",
+   "title": "Performance of modern syringe infusion pump assemblies at low infusion rates in the perioperative setting",
+   "journal": "Br J Anaesth",
+   "year": "2020",
+   "volume": "124",
+   "issue": "2",
+   "pages": "173-182",
+   "doi": "10.1016/j.bja.2019.10.007",
+   "pmid": "31864721",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31864721/",
+    "https://api.crossref.org/works/10.1016/j.bja.2019.10.007"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "ProstinVR2026Label",
+   "role": "context",
+   "citation": "Pharmacia & Upjohn Company LLC (Pfizer). PROSTIN VR PEDIATRIC (alprostadil injection, USP) 500 micrograms per mL. US prescribing information, LAB-1522-4.0, revised November 2026. DailyMed setid 930f8c02-46a8-4cff-a484-660468ab23c3 (published Nov 19, 2026).",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=930f8c02-46a8-4cff-a484-660468ab23c3",
+   "doi": null,
+   "verified_against": [
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=930f8c02-46a8-4cff-a484-660468ab23c3"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "ANMF2025Alprostadil",
+   "role": "context",
+   "citation": "Australasian Neonatal Medicines Formulary (ANMF) Consensus Group. Alprostadil (Prostaglandin E1). Newborn use only. Version 3.0, 26/09/2025 (review 26/09/2030).",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Alprostadil_ANMFv3.0_20250925.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Alprostadil_ANMFv3.0_20250925.pdf"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "ANMF2026AlprostadilStdConc",
+   "role": "context",
+   "citation": "Australasian Neonatal Medicines Formulary (ANMF). Alprostadil (Prostaglandin E1) – standard concentration. Newborn use only. Version 1.0 (minor errata), 12/02/2026 (original 22/08/2025; review 22/08/2030).",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Alprostadil%20(Prostaglandin%20E1)%20-%20Standard%20Concentration__ANMFv1.0_20260212.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Neomed/Alprostadil%20(Prostaglandin%20E1)%20-%20Standard%20Concentration__ANMFv1.0_20260212.pdf"
+   ],
+   "verified_date": "2026-11-30"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-30",
+  "quotes_checked": 117,
+  "references_verified": 16,
+  "known_limitations": [
+   "No randomized trial compares alprostadil starting doses; the dose evidence is the current FDA label, the ANMF monographs and retrospective cohorts or QI reports.",
+   "All 13 journal sources were abstract only (the Cochrane PDF was blocked, HTTP 412; fetch_fulltext.py stalled on this run); full text was read for the DailyMed label and both ANMF monographs.",
+   "No source sets a minimum alprostadil infusion rate by line type; the cross-reference to the manual section on line KVO rates was not checked.",
+   "The queue listed lines 230-237; the file ends at line 236."
+  ]
+ }
+}

@@ -1,0 +1,752 @@
+{
+ "chapter": "neurology",
+ "section": "Management of Infant Fall",
+ "anchor": "neurology.html#sec-infant-fall",
+ "source": {
+  "file": "site/src/content/docs/neurology.mdx",
+  "lines": "614-677",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-29",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 13,
+  "operational": 3,
+  "definition": 1,
+  "context": 15
+ },
+ "scope": {
+  "population": "Newborns (mostly term and late-preterm, no gestational-age or weight limit stated) who fall or are dropped during the birth hospitalization, mainly on the mother-baby (FCC) unit",
+  "topic": "Evaluation, monitoring, imaging, laboratory work-up and consultation after an in-hospital newborn fall",
+  "basis": "Purpose: \"To apply evidence-based practice and to standardize the process of evaluation and management of neonates who experience a fall or drop to the ground during hospitalization after birth.\"",
+  "set_aside": [
+   {
+    "ref": "Kuppermann2009",
+    "population": "Children <18 years presenting to North American emergency departments within 24 h of head trauma (rule for <2 years)",
+    "reason": "Mixed-age ED cohort; newborns in a birth hospital are not reported separately."
+   },
+   {
+    "ref": "Lindberg2019",
+    "population": "Children <6 years with head CT in one pediatric emergency department",
+    "reason": "Mixed-age study; newborns not reported separately."
+   },
+   {
+    "ref": "Kessler2021",
+    "population": "Systematic review of rapid-sequence MRI in pediatric traumatic brain injury",
+    "reason": "Pediatric studies of all ages; newborns not reported separately."
+   },
+   {
+    "ref": "Lyons2024",
+    "population": "Children <2 years with head injury in emergency departments (youngest group <3 months)",
+    "reason": "Youngest group (<3 months) is not limited to newborns and is not the in-hospital fall population."
+   },
+   {
+    "ref": "Maguire2013",
+    "population": "Children <11 years with abusive or non-abusive head trauma",
+    "reason": "Mixed-age systematic review; newborns not reported separately."
+   },
+   {
+    "ref": "CAHS2024",
+    "population": "Newborns with suspected or confirmed subgaleal haemorrhage after birth",
+    "reason": "Birth-related subgaleal haemorrhage, not falls; its monitoring and laboratory schedules do not address the post-fall population."
+   },
+   {
+    "ref": "NICE2023",
+    "population": "People of all ages with head injury (NICE NG232 summary)",
+    "reason": "No abstract and full guideline not retrievable; no quotable text."
+   },
+   {
+    "ref": "AAPAHT2025",
+    "population": "Infants and children with abusive head trauma",
+    "reason": "No abstract and no open full text; no quotable text."
+   },
+   {
+    "ref": "JC2018QS40",
+    "population": "Newborns in hospital (fall prevention)",
+    "reason": "Addresses fall prevention and the fall definition only, not post-fall clinical management."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Upon discovery of an infant fall: 1. Transfer infant to the nursery radiant warmer and place pulse oximetry on baby to initiate monitoring.",
+   "verdict": "concordant",
+   "summary": "English national guidance on dropped babies in hospital says the local guide should describe moving the baby to a resuscitaire or another safe surface for initial assessment, with spinal as well as head injury in mind, and starting initial nursing observations [NHSE2019]; no source found specifies pulse oximetry as the monitoring method after a newborn fall.",
+   "evidence": [
+    {
+     "ref": "NHSE2019",
+     "quote": "How and where to move the baby for initial assessment, eg to a resuscitaire or another safe surface. Although a parent will typically pick their baby up immediately after dropping them, your guide should detail how a baby can be safely moved, bearing in mind the potential for spinal as well as head injury.",
+     "location": "Section 1, Initial stabilisation and assessment: Assessment"
+    },
+    {
+     "ref": "NHSE2019",
+     "quote": "Initial midwifery/nursing observations.",
+     "location": "Section 1, Assessment"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Upon discovery of an infant fall: 3. Physician on call will decide appropriate level of care (ie, FCC, NICU, Peds) required for infant after obtaining history and physical/neurological exam. Infant may be admitted to NICU for observation for minimum of 24 hours continuous cardiovascular monitoring.",
+   "verdict": "partly_concordant",
+   "summary": "A physician medical and neurological examination after a drop is part of national guidance [NHSE2019], and in one newborn-fall series NICU admission was reserved for the rare baby with abnormal examination or neurological findings [Kahn2017]; no source found sets a 24-hour minimum or continuous cardiovascular monitoring, observation length is left to local guides following NICE [NHSE2019], and in an emergency-department neonatal cohort most were managed by short-term observation (<48 h) [Parri2025].",
+   "note": "Current evidence suggests that, in a single-center series of in-hospital newborn falls, NICU admission was reserved for the rare baby with abnormal examination or neurological findings [Kahn2017]. No source found specifies a 24-hour minimum or continuous cardiovascular monitoring after a newborn fall; English national guidance leaves the observation period to local guides that follow NICE [NHSE2019].",
+   "evidence": [
+    {
+     "ref": "Kahn2017",
+     "quote": "Neonatal intensive care unit admission, head CT, and neurosurgical evaluation are reserved for the rare baby with abnormal physical examination or neurological findings.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "NHSE2019",
+     "quote": "detail of medical and neurological examination required to check for injuries",
+     "location": "Section 1, Assessment"
+    },
+    {
+     "ref": "NHSE2019",
+     "quote": "If radiographic imaging is not performed, your local guide needs to state how long the baby should be observed post-fall before their discharge from hospital can be considered.",
+     "location": "Section 4, Ongoing observation and review"
+    },
+    {
+     "ref": "Parri2025",
+     "quote": "Notably, 286/492 (58.1%) neonates were managed by short-term observation (<48 h), and 126/492 (25.6%) were admitted.",
+     "location": "Abstract, Results (emergency-department neonates <29 days; most falls outside hospital)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Neurological check on admission, every 1 hour x 6 hours, then every 3-4 hours for a minimum of 24 hours.",
+   "verdict": "insufficient",
+   "summary": "English national guidance defers the frequency and duration of neurological observations to the NICE head-injury guideline [NHSE2019], whose text could not be retrieved, and no newborn-fall source specifying a neurological-check schedule was found.",
+   "evidence": [
+    {
+     "ref": "NHSE2019",
+     "quote": "frequency and duration of ongoing regular observations, as set out in the NICE guidelines to detect signs of any evolving brain injury",
+     "location": "Section 4, Ongoing observation and review"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Head circumference measurement hourly x 12-24 hours",
+   "verdict": "insufficient",
+   "summary": "No source on head-circumference monitoring after newborn falls was found; scalp swelling was a poor marker of underlying fracture in one newborn-fall series [Ruddick2010].",
+   "evidence": [
+    {
+     "ref": "Ruddick2010",
+     "quote": "only two babies had scalp swelling. The findings suggest that parietal fractures can result from very low-level falls, and scalp swelling is a poor marker for underlying fracture.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Complete Neurological Examination Encephalopathy",
+   "verdict": "concordant",
+   "summary": "National guidance on dropped babies includes a medical and neurological examination to check for injuries [NHSE2019], and in one newborn-fall series the baby who fell from >1 m developed encephalopathy with skull fracture and cerebral contusion [Ruddick2010].",
+   "evidence": [
+    {
+     "ref": "NHSE2019",
+     "quote": "detail of medical and neurological examination required to check for injuries",
+     "location": "Section 1, Assessment"
+    },
+    {
+     "ref": "Ruddick2010",
+     "quote": "The one baby who fell from >1 m sustained clinical and radiological trauma and encephalopathy, with a skull fracture and cerebral contusion.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Significant abnormal physical exam: STAT Head CT Scan and Neurosurgical consult",
+   "verdict": "concordant",
+   "summary": "For children who need acute imaging, CT is the first-line modality for suspected intracranial injury [ACRHeadTrauma2020]; in newborn falls, head CT and neurosurgical evaluation were reserved for abnormal examination or neurological findings [Kahn2017], national guidance calls for urgent (within one hour) CT by NICE criteria and specialist referral, including neurosurgery, for an abnormal CT [NHSE2019], and one series preferred low-dose rapid-sequence CT when imaging was indicated [Beachy2022].",
+   "evidence": [
+    {
+     "ref": "ACRHeadTrauma2020",
+     "quote": "In those who require acute imaging, CT is considered the first-line imaging modality for suspected intracranial injury because of the short duration of the examination and its high sensitivity for acute hemorrhage.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Kahn2017",
+     "quote": "Neonatal intensive care unit admission, head CT, and neurosurgical evaluation are reserved for the rare baby with abnormal physical examination or neurological findings.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "NHSE2019",
+     "quote": "The NICE guideline gives the criteria to guide decisions on the need for an infant to have an urgent CT scan following a suspected head injury.",
+     "location": "Section 2, Requirements for urgent (within one hour) CT scanning"
+    },
+    {
+     "ref": "NHSE2019",
+     "quote": "Any abnormality identified from a CT scan should be referred for specialist advice as per local protocols, including consideration of neurosurgical referral and ongoing management.",
+     "location": "Section 3"
+    },
+    {
+     "ref": "Beachy2022",
+     "quote": "When indicated, low-dose rapid sequence CT scan rather than X-ray is preferred for evaluation of the neonate after a fall.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Less severe cases, MRI can be attempted in lieu of CT scan to avoid radiation exposure. MRI to be completed within 24 hours (where MRI can be done: see @sec-agreement-radiology).",
+   "verdict": "partly_concordant",
+   "summary": "Paediatric imaging guidance keeps CT first-line when acute imaging is needed and notes MRI often needs sedation, which limits rapid assessment [ACRHeadTrauma2020]; a newborn-fall series preferred low-dose rapid-sequence CT when imaging was indicated [Beachy2022], another found imaging may not be routinely needed [Kahn2017], and no source addresses a 24-hour window for MRI.",
+   "note": "Current evidence suggests that when children need acute imaging for suspected intracranial injury, CT is the first-line study, while MRI often needs sedation, which limits rapid assessment [ACRHeadTrauma2020]. In newborn-fall series, low-dose rapid-sequence CT was preferred when imaging was indicated [Beachy2022], and imaging may not be routinely performed because intracranial injury is uncommon [Kahn2017]; neither these series nor paediatric imaging guidance addresses a 24-hour time frame for MRI [ACRHeadTrauma2020].",
+   "evidence": [
+    {
+     "ref": "ACRHeadTrauma2020",
+     "quote": "In those who require acute imaging, CT is considered the first-line imaging modality for suspected intracranial injury because of the short duration of the examination and its high sensitivity for acute hemorrhage. MRI can accurately detect traumatic complications, but often necessitates sedation in children, owing to the examination length and motion sensitivity, which limits rapid assessment.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Beachy2022",
+     "quote": "When indicated, low-dose rapid sequence CT scan rather than X-ray is preferred for evaluation of the neonate after a fall.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Kahn2017",
+     "quote": "There is a high incidence of nondepressed linear parietal skull fractures associated with NFs. However, since associated intracranial injury is uncommon, imaging studies may not be routinely performed.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "Consider skeletal x-rays and head ultrasound as needed on case by case basis.",
+   "verdict": "partly_concordant",
+   "summary": "\"Skeletal x-rays\" is read two ways: if skull radiographs, skull films at the birth hospital were unreliable for fracture in 23% of neonates referred for possible skull fracture [Merhar2016] and low-dose CT was preferred over X-ray [Beachy2022]; if a skeletal survey, it is first-line imaging when physical abuse is suspected in infants under 24 months [ACRAbuse2025]; head ultrasound was used in 1 of 24 newborn falls [Kahn2017], and no evidence on its role was found.",
+   "note": "Current evidence suggests that skull radiographs taken at the birth hospital were unreliable for fracture in 23% of cases [Merhar2016], and a newborn-fall series preferred low-dose rapid-sequence CT over X-ray when imaging was indicated [Beachy2022]. A radiographic skeletal survey is first-line imaging when physical abuse is suspected in infants under 24 months [ACRAbuse2025]. In one series, head ultrasound was used in 1 of 24 newborn falls, and its yield was not reported [Kahn2017].",
+   "evidence": [
+    {
+     "ref": "Merhar2016",
+     "quote": "Skull films at the birth hospital were unreliable for fracture in 23% of cases.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Beachy2022",
+     "quote": "When indicated, low-dose rapid sequence CT scan rather than X-ray is preferred for evaluation of the neonate after a fall.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "ACRAbuse2025",
+     "quote": "For suspected physical abuse in infants and toddlers (<24 months), a radiographic skeletal survey and noncontrast head CT are usually appropriate first-line imaging, even if no injuries are apparent.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Kahn2017",
+     "quote": "observation only (in 13 cases), skull radiograph (in 7), head CT scan (in 6), bone survey (in 4), and head ultrasound examination (in 1)",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "PO feedings if normal neurological examination and vital signs. / If any alteration in vital signs or neurological exam, IV will be inserted and maintenance IV fluids will be started.",
+   "verdict": "insufficient",
+   "summary": "No source on feeding or intravenous fluids after a newborn fall was found; national guidance on dropped babies does not address feeding [NHSE2019].",
+   "evidence": []
+  },
+  {
+   "id": "c10",
+   "manual_text": "On admission: Type/Screen and CBC / Repeat Hct every 12 hours x 24 hours / Other labs as clinically indicated, i.e., blood gas",
+   "verdict": "insufficient",
+   "summary": "No source on routine blood tests after a newborn fall was found; national guidance lists review of vitamin K history but no routine bloods [NHSE2019].",
+   "evidence": [
+    {
+     "ref": "NHSE2019",
+     "quote": "review of vitamin K history/administration",
+     "location": "Section 1, Assessment"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "Pediatric neurosurgery for abnormal physical findings and/or imaging",
+   "verdict": "concordant",
+   "summary": "Neurosurgical evaluation is reserved for abnormal examination or neurological findings in a newborn-fall series [Kahn2017] and national guidance refers an abnormal CT for specialist advice including neurosurgery [NHSE2019]; most fractures and small haemorrhages after newborn falls did not need neurosurgery [Beachy2022, Corsini2026, Merhar2016]; in other series one baby with a depressed skull fracture was transferred to a regional children's hospital [Monson2008] and one well-appearing newborn had an occult epidural haemorrhage needing emergent surgical drainage [Sato2018].",
+   "evidence": [
+    {
+     "ref": "Kahn2017",
+     "quote": "Neonatal intensive care unit admission, head CT, and neurosurgical evaluation are reserved for the rare baby with abnormal physical examination or neurological findings.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "NHSE2019",
+     "quote": "Any abnormality identified from a CT scan should be referred for specialist advice as per local protocols, including consideration of neurosurgical referral and ongoing management.",
+     "location": "Section 3"
+    },
+    {
+     "ref": "Beachy2022",
+     "quote": "All infants were clinically stable and no neonate required neurosurgical intervention.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Corsini2026",
+     "quote": "Ten neonates (25.6%) had a ciTBI; none required neurosurgery or developed sequelae.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Merhar2016",
+     "quote": "Skull fractures are more common than previously reported in neonates after accidental falls, but few infants with skull fractures require neurosurgical intervention.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Monson2008",
+     "quote": "One patient sustained a depressed skull fracture and was transported to the regional children's hospital.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Sato2018",
+     "quote": "We present a case of a four day old well appearing newborn infant found to have a severe epidural hemorrhage requiring emergent surgical drainage.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "Consider pediatric neurology for non-traumatic MRI findings",
+   "verdict": "insufficient",
+   "summary": "No source on neurology referral for non-traumatic imaging findings after a newborn fall was found; national guidance addresses specialist referral only for abnormal CT [NHSE2019].",
+   "evidence": []
+  },
+  {
+   "id": "c13",
+   "manual_text": "Ophthalmology for retinal exam if concern for non-accidental trauma",
+   "verdict": "insufficient",
+   "summary": "No retrievable guideline text addresses ophthalmology referral after a newborn fall; birth-related retinal haemorrhage occurs in 25.6% of spontaneous vaginal and 42.6% of vacuum deliveries, with 83% resolving within 10 days [Watts2013], which bears on interpreting a retinal exam during the birth hospitalization, and a neonatal head-injury cohort advises vigilance for non-accidental injury [Parri2025]; an erratum to the retinal haemorrhage report exists, but its content could not be retrieved [Watts2013].",
+   "evidence": [
+    {
+     "ref": "Watts2013",
+     "quote": "The studies revealed that 25.6% of newborns born via spontaneous vaginal deliveries had RH. In contrast, infants delivered by vacuum extraction had a 42.6% rate of RH (OR, 2.75; 95% CI, 1.32-5.70)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Watts2013",
+     "quote": "The majority of RH (83%) resolved within 10 days; isolated cases persisted to 58 days.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Parri2025",
+     "quote": "Severe neonatal head injuries are rare, and most neonatal head injuries have a favourable outcome, making observation a suitable approach, while remaining vigilant for signs of non-accidental injuries.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Kahn2017",
+   "role": "source",
+   "authors": "Kahn DJ, Fisher PD, Hertzler DA 2nd",
+   "title": "Variation in management of in-hospital newborn falls: a single-center experience",
+   "journal": "J Neurosurg Pediatr",
+   "year": "2017",
+   "volume": "20",
+   "issue": "2",
+   "pages": "176-182",
+   "doi": "10.3171/2017.3.PEDS16651",
+   "pmid": "28524786",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28524786/",
+    "https://api.crossref.org/works/10.3171/2017.3.PEDS16651"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Loyal2018",
+   "role": "source",
+   "authors": "Loyal J, Pettker CM, Raab CA, O'Mara E, Lipkind HS",
+   "title": "Newborn Falls in a Large Tertiary Academic Center Over 13 Years",
+   "journal": "Hosp Pediatr",
+   "year": "2018",
+   "volume": "8",
+   "issue": "9",
+   "pages": "509-514",
+   "doi": "10.1542/hpeds.2018-0021",
+   "pmid": "30068526",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30068526/",
+    "https://api.crossref.org/works/10.1542/hpeds.2018-0021"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Monson2008",
+   "role": "source",
+   "authors": "Monson SA, Henry E, Lambert DK, Schmutz N, Christensen RD",
+   "title": "In-hospital falls of newborn infants: data from a multihospital health care system",
+   "journal": "Pediatrics",
+   "year": "2008",
+   "volume": "122",
+   "issue": "2",
+   "pages": "e277-280",
+   "doi": "10.1542/peds.2007-3811",
+   "pmid": "18676512",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18676512/",
+    "https://api.crossref.org/works/10.1542/peds.2007-3811"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Beachy2022",
+   "role": "source",
+   "authors": "Beachy J, Perveen S",
+   "title": "Does every newborn need an imaging study after a fall? Case series and literature review",
+   "journal": "J Matern Fetal Neonatal Med",
+   "year": "2022",
+   "volume": "35",
+   "issue": "9",
+   "pages": "1690-1694",
+   "doi": "10.1080/14767058.2020.1767576",
+   "pmid": "32429713",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32429713/",
+    "https://api.crossref.org/works/10.1080/14767058.2020.1767576"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Merhar2016",
+   "role": "source",
+   "authors": "Merhar SL, Kline-Fath BM, Nathan AT, Melton KR, Bierbrauer KS",
+   "title": "Identification and management of neonatal skull fractures",
+   "journal": "J Perinatol",
+   "year": "2016",
+   "volume": "36",
+   "issue": "8",
+   "pages": "640-642",
+   "doi": "10.1038/jp.2016.53",
+   "pmid": "27054839",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27054839/",
+    "https://api.crossref.org/works/10.1038/jp.2016.53"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Ruddick2010",
+   "role": "source",
+   "authors": "Ruddick C, Platt MW, Lazaro C",
+   "title": "Head trauma outcomes of verifiable falls in newborn babies",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2010",
+   "volume": "95",
+   "issue": "2",
+   "pages": "F144-F145",
+   "doi": "10.1136/adc.2008.143131",
+   "pmid": "20231220",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20231220/",
+    "https://api.crossref.org/works/10.1136/adc.2008.143131"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Sato2018",
+   "role": "source",
+   "authors": "Sato R",
+   "title": "Occult large epidural hemorrhage in a newborn infant after in-hospital fall",
+   "journal": "J Neonatal Perinatal Med",
+   "year": "2018",
+   "volume": "11",
+   "issue": "2",
+   "pages": "195-197",
+   "doi": "10.3233/NPM-181752",
+   "pmid": "29843268",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29843268/",
+    "https://api.crossref.org/works/10.3233/NPM-181752"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Mitchell2023",
+   "role": "source",
+   "authors": "Mitchell EA, Rajay A, Freeman L, McIntosh C",
+   "title": "Falls of newborn infants in a New Zealand hospital: A case series",
+   "journal": "J Paediatr Child Health",
+   "year": "2023",
+   "volume": "59",
+   "issue": "2",
+   "pages": "253-257",
+   "doi": "10.1111/jpc.16275",
+   "pmid": "36367052",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36367052/",
+    "https://api.crossref.org/works/10.1111/jpc.16275"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Corsini2026",
+   "role": "source",
+   "authors": "Corsini I, Cecchetti M, Giacalone M, et al.",
+   "title": "In-Hospital Neonatal Head Injury: A Multicenter Retrospective Cohort Study",
+   "journal": "Hosp Pediatr",
+   "year": "2026",
+   "volume": "16",
+   "issue": "6",
+   "pages": "509-515",
+   "doi": "10.1542/hpeds.2025-008952",
+   "pmid": "42134816",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42134816/",
+    "https://api.crossref.org/works/10.1542/hpeds.2025-008952"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Parri2025",
+   "role": "source",
+   "authors": "Parri N, Giacalone M, Greco M, Aceti A, Lucenteforte E, Corsini I",
+   "title": "Management of neonatal head injuries: A retrospective cohort study",
+   "journal": "Acta Paediatr",
+   "year": "2025",
+   "volume": "114",
+   "issue": "1",
+   "pages": "156-163",
+   "doi": "10.1111/apa.17420",
+   "pmid": "39310951",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39310951/",
+    "https://api.crossref.org/works/10.1111/apa.17420"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Lyons2024",
+   "role": "source",
+   "authors": "Lyons TW, Mannix R, Monuteaux MC, Schutzman SA",
+   "title": "Emergency Department Evaluation of Young Infants With Head Injury",
+   "journal": "Pediatrics",
+   "year": "2024",
+   "volume": "153",
+   "issue": "6",
+   "pages": "e2023065037",
+   "doi": "10.1542/peds.2023-065037",
+   "pmid": "38813646",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38813646/",
+    "https://api.crossref.org/works/10.1542/peds.2023-065037"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Kuppermann2009",
+   "role": "source",
+   "authors": "Kuppermann N, Holmes JF, Dayan PS, et al.",
+   "title": "Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study",
+   "journal": "Lancet",
+   "year": "2009",
+   "volume": "374",
+   "issue": "9696",
+   "pages": "1160-1170",
+   "doi": "10.1016/S0140-6736(09)61558-0",
+   "pmid": "19758692",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19758692/",
+    "https://api.crossref.org/works/10.1016/S0140-6736(09)61558-0"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "ACRHeadTrauma2020",
+   "role": "source",
+   "authors": "Ryan ME, Pruthi S, Desai NK, et al.",
+   "title": "ACR Appropriateness Criteria® Head Trauma-Child",
+   "journal": "J Am Coll Radiol",
+   "year": "2020",
+   "volume": "17",
+   "issue": "5S",
+   "pages": "S125-S137",
+   "doi": "10.1016/j.jacr.2020.01.026",
+   "pmid": "32370957",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32370957/",
+    "https://api.crossref.org/works/10.1016/j.jacr.2020.01.026"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "ACRAbuse2025",
+   "role": "source",
+   "authors": "Mirsky DM, Bardo DME, Iyer RS, et al.",
+   "title": "ACR Appropriateness Criteria® Suspected Physical Abuse-Child: Update 2025",
+   "journal": "J Am Coll Radiol",
+   "year": "2026",
+   "volume": "23",
+   "issue": "8",
+   "pages": "1613-1646",
+   "doi": "10.1016/j.jacr.2026.02.017",
+   "pmid": "41860516",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41860516/",
+    "https://api.crossref.org/works/10.1016/j.jacr.2026.02.017"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "AAPAHT2025",
+   "role": "source",
+   "authors": "Narang SK, Haney S, Duhaime AC, et al.",
+   "title": "Abusive Head Trauma in Infants and Children: Technical Report",
+   "journal": "Pediatrics",
+   "year": "2025",
+   "volume": "155",
+   "issue": "3",
+   "pages": "e2024070457",
+   "doi": "10.1542/peds.2024-070457",
+   "pmid": "39992695",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39992695/",
+    "https://api.crossref.org/works/10.1542/peds.2024-070457"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Lindberg2019",
+   "role": "source",
+   "authors": "Lindberg DM, Stence NV, Grubenhoff JA, et al.",
+   "title": "Feasibility and Accuracy of Fast MRI Versus CT for Traumatic Brain Injury in Young Children",
+   "journal": "Pediatrics",
+   "year": "2019",
+   "volume": "144",
+   "issue": "4",
+   "pages": "e20190419",
+   "doi": "10.1542/peds.2019-0419",
+   "pmid": "31533974",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31533974/",
+    "https://api.crossref.org/works/10.1542/peds.2019-0419"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Kessler2021",
+   "role": "source",
+   "authors": "Kessler BA, Goh JL, Pajer HB, et al.",
+   "title": "Rapid-sequence MRI for evaluation of pediatric traumatic brain injury: a systematic review",
+   "journal": "J Neurosurg Pediatr",
+   "year": "2021",
+   "volume": "28",
+   "issue": "3",
+   "pages": "278-286",
+   "doi": "10.3171/2021.2.PEDS20852",
+   "pmid": "34171833",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34171833/",
+    "https://api.crossref.org/works/10.3171/2021.2.PEDS20852"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "NICE2023",
+   "role": "source",
+   "authors": "Rajesh S, Wonderling D, Bernstein I, Balson C, Lecky F",
+   "title": "Head injury: assessment and early management-summary of updated NICE guidance",
+   "journal": "BMJ",
+   "year": "2023",
+   "volume": "381",
+   "issue": "",
+   "pages": "1130",
+   "doi": "10.1136/bmj.p1130",
+   "pmid": "37253484",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37253484/",
+    "https://api.crossref.org/works/10.1136/bmj.p1130"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "JC2018QS40",
+   "role": "source",
+   "citation": "The Joint Commission. Quick Safety Issue 40: Preventing newborn falls and drops. March 2018.",
+   "url": "https://digitalassets.jointcommission.org/api/public/content/663baf3e0c1647358b4e8204b3f7a126",
+   "doi": null,
+   "verified_against": [
+    "https://digitalassets.jointcommission.org/api/public/content/663baf3e0c1647358b4e8204b3f7a126"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "NHSE2019",
+   "role": "source",
+   "citation": "NHS England and NHS Improvement. Supporting information: Creating a local guide for the assessment and management of babies who are accidentally dropped in hospital. December 2019.",
+   "url": "https://www.england.nhs.uk/wp-content/uploads/2019/12/Supporting_information_-_management_of_babies_accidentally_dropped_in_a_hospital_FINAL.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.england.nhs.uk/wp-content/uploads/2019/12/Supporting_information_-_management_of_babies_accidentally_dropped_in_a_hospital_FINAL.pdf"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Watts2013",
+   "role": "source",
+   "authors": "Watts P, Maguire S, Kwok T, et al.",
+   "title": "Newborn retinal hemorrhages: a systematic review",
+   "journal": "J AAPOS",
+   "year": "2013",
+   "volume": "17",
+   "issue": "1",
+   "pages": "70-78",
+   "doi": "10.1016/j.jaapos.2012.07.012",
+   "pmid": "23363882",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23363882/",
+    "https://api.crossref.org/works/10.1016/j.jaapos.2012.07.012"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Maguire2013",
+   "role": "source",
+   "authors": "Maguire SA, Watts PO, Shaw AD, et al.",
+   "title": "Retinal haemorrhages and related findings in abusive and non-abusive head trauma: a systematic review",
+   "journal": "Eye (Lond)",
+   "year": "2013",
+   "volume": "27",
+   "issue": "1",
+   "pages": "28-36",
+   "doi": "10.1038/eye.2012.213",
+   "pmid": "23079748",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23079748/",
+    "https://api.crossref.org/works/10.1038/eye.2012.213"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "CAHS2024",
+   "role": "source",
+   "citation": "Child and Adolescent Health Service (Western Australia), Neonatology. Guideline: Subgaleal Haemorrhage (SGH) Detection and Management in the Newborn. First issued December 2015; last reviewed November 2024.",
+   "url": "https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Subgaleal-Haemorrhage-Detection-and-Management-in-the-Newborn.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Subgaleal-Haemorrhage-Detection-and-Management-in-the-Newborn.pdf"
+   ],
+   "verified_date": "2026-11-29"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-29",
+  "quotes_checked": 126,
+  "references_verified": 23,
+  "known_limitations": [
+   "No guideline specific to in-hospital newborn falls was found; direct evidence is case series and retrospective cohorts, and the English NHS dropped-baby document defers clinical criteria to NICE.",
+   "NICE NG232 (head injury, 2023) returned HTTP 403 and has no abstract, so its observation frequencies and imaging criteria could not be checked; the neuro-check schedule, head-circumference schedule, blood-work schedule, feeding/IV fluid plan, neurology referral and ophthalmology referral lines have no adequate matching evidence.",
+   "The Brigham and Women’s 2016 guideline cited by the manual is no longer available at its URL; the Kahn 2017 publisher PDF returned HTTP 403.",
+   "An erratum to Watts2013 (J AAPOS 2013;17(3):341) could not be retrieved; its content is unknown.",
+   "Most references were abstract only; Parri2025 author list follows PubMed (CrossRef counts the group name)."
+  ]
+ }
+}

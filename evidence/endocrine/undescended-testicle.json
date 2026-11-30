@@ -1,0 +1,826 @@
+{
+ "chapter": "endocrine",
+ "section": "Undescended Testicle",
+ "anchor": "endocrine.html#sec-undescended-testicle",
+ "source": {
+  "file": "site/src/content/docs/endocrine.mdx",
+  "lines": "347-401",
+  "manual_commit": "f112cde"
+ },
+ "checked": "2026-11-29",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 11,
+  "operational": 1,
+  "definition": 0,
+  "context": 4
+ },
+ "scope": {
+  "population": "Male newborns (term and preterm, no gestational-age or weight limit) in the NICU or nursery with unilateral or bilateral undescended or non-palpable testes",
+  "topic": "Initial evaluation of undescended testes in newborns: imaging, examination, endocrine and genetic work-up, specialist referral and its timing, and discharge and sex-assignment hold in bilateral cases",
+  "basis": "Heading \"## Undescended Testicle\" in the Endocrinology chapter, with subheadings \"For unilateral undescended (or non-palpable) testicle\" and \"For bilateral undescended (or non-palpable) testicle\" (lines 347-401)",
+  "set_aside": [
+   {
+    "ref": "Tasian2011",
+    "population": "Children under 18 years with nonpalpable testes having preoperative ultrasound",
+    "reason": "Mixed pediatric ages; newborns not reported separately. The guideline statements on imaging (Kolon2014, Braga2017, Skott2025) are used instead."
+   },
+   {
+    "ref": "Kaefer1999",
+    "population": "Children of any age presenting to one hospital with both hypospadias and undescended testes, 1982-1996",
+    "reason": "Mixed ages with newborns not reported separately; the CUA and EAU/ESPU guidelines cover this subgroup."
+   },
+   {
+    "ref": "Lavoie2025",
+    "population": "Patients evaluated at one institution 2000-2021 with hypospadias and undescended testes, any age",
+    "reason": "Mixed ages with newborns not reported separately."
+   },
+   {
+    "ref": "Wenzler2004",
+    "population": "Infants referred to a pediatric urology clinic before 12 months, re-examined at 1 year or older",
+    "reason": "Referral-clinic infants of mixed ages; newborns at diagnosis not reported separately."
+   },
+   {
+    "ref": "LucasHerald2024",
+    "population": "Boys with bilateral undescended testes after orchidopexy seen by endocrinology at one UK centre; median age at endocrine evaluation 1 year (range 0.1-17)",
+    "reason": "Selected single-centre cohort of mostly older infants and children; newborns not reported separately."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "For unilateral undescended (or non-palpable) testicle: No need to order ultrasound",
+   "verdict": "concordant",
+   "summary": "The AUA, CUA and EAU/ESPU urology guidelines do not recommend imaging before specialist referral for cryptorchidism, the CUA describing ultrasound as unnecessary and potentially misleading and reserving selective imaging for after specialist evaluation (including suspected disorders of sex development) [Kolon2014] [Braga2017] [Skott2025].",
+   "evidence": [
+    {
+     "ref": "Kolon2014",
+     "quote": "Imaging for cryptorchidism is not recommended prior to referral, which should occur by 6 months of age.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Imaging studies, such as ultrasound, computed tomography scan or magnetic resonance imaging, are unnecessary, expensive, potentially misleading, and not warranted. They can be selectively ordered after specialist evaluation, including patients with suspected disorder of sexual development, and prior to surgical intervention at the discretion of the specialist",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "imaging in cryptorchidism is not cost-effective, may delay referral and surgical treatment, and as such cannot be recommended as a standard adjunct to preoperative assessment of these children (Level 3 evidence, Grade B recommendation).",
+     "location": "Evaluation, Imaging studies"
+    },
+    {
+     "ref": "Skott2025",
+     "quote": "Localisation studies using different imaging modalities usually provide no additional benefit.",
+     "location": "Section 3.1, Management of UDT"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "For unilateral undescended (or non-palpable) testicle: Refer to Peds Urology for evaluation",
+   "verdict": "concordant",
+   "summary": "Urology guidelines recommend referral for specialist evaluation by 6 months of age (at or before six months corrected age in the CUA guideline) [Kolon2014] [Braga2017], and the Nordic consensus recommends referral to paediatric surgeons/urologists for a testis still undescended after 6 months [Ritzen2007]; a review adds that isolated unilateral cryptorchidism with a normal penis and no family history does not need hormonal evaluation [KuiriHanninen2019].",
+   "evidence": [
+    {
+     "ref": "Kolon2014",
+     "quote": "Imaging for cryptorchidism is not recommended prior to referral, which should occur by 6 months of age.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "If cryptorchidism is documented on newborn exam, regular monitoring is warranted to assess for spontaneous descent, and appropriate referral for specialized evaluation should be secured at or before six months of corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Ritzen2007",
+     "quote": "If a testis is found to be undescended at any age after 6 months, the patient should be referred for surgery--to paediatric rather than general surgeons/urologists if the boy is less than one year old or if he has bilateral or non-palpable testes, or if he has got relapse of cryptorchidism.",
+     "location": "Abstract, Recommendation 4"
+    },
+    {
+     "ref": "KuiriHanninen2019",
+     "quote": "Infants with normal penile size and anatomy and no family history of reproductive disorders do not need hormonal evaluation for isolated unilateral cryptorchidism.",
+     "location": "Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "May wait until 3 months of age to refer as some will descend by that time",
+   "verdict": "concordant",
+   "summary": "Guidelines set referral by 6 months of age, at or before six months corrected age in the CUA guideline [Kolon2014] [Braga2017], so referral at 3 months falls within that window, and the EAU/ESPU guideline notes undescended testes rarely descend after 6 months [Skott2025]; most spontaneous descent occurs early (82% before 2 months in congenital unilateral cryptorchidism; 72.1% of infants with undescended testes in a cohort of 976 neonates descended by 6 months) [Braga2017] [Kollin2013] [Jeong2026]; no source names 3 months as a referral point, descent after 3 months is more common in preterm boys, and 22% of spontaneously descended testes later re-ascended [KuiriHanninen2019] [Kollin2013].",
+   "evidence": [
+    {
+     "ref": "Kolon2014",
+     "quote": "Imaging for cryptorchidism is not recommended prior to referral, which should occur by 6 months of age.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "appropriate referral for specialized evaluation should be secured at or before six months of corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Following spontaneous decent, often seen in the first 3 ‒6 months of life, prevalence stabilizes at 0.7–1.0% of one-year-old boys.",
+     "location": "Epidemiology"
+    },
+    {
+     "ref": "Kollin2013",
+     "quote": "Eighty-two percent of spontaneous descent occurred before 2 months of age. Twenty-two percent of these descended testes were later again found in a retained position.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Jeong2026",
+     "quote": "Among infants with UDT, 72.1% showed spontaneous descent by 6 months.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "KuiriHanninen2019",
+     "quote": "Indeed, testicular descent after 3 months of age is more common in preterm than in full-term boys (14).",
+     "location": "Postnatal Activation of the HPT Axis, Minipuberty; Gonadotrope (FSH)-Sertoli Cell Axis (paragraph on preterm boys)"
+    },
+    {
+     "ref": "Skott2025",
+     "quote": "Treatment should be started at the age of 6 mo, since UDTs rarely descend after that age [4].",
+     "location": "Section 3.1"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "If there are other malformations of the external genitalia (hypospadias) with undescended testicle(s), obtain labs as below and refer to Peds Urology without waiting until 3 months.",
+   "verdict": "partly_concordant",
+   "summary": "Guidelines support a disorder-of-sex-development work-up when hypospadias and undescended testes coexist, but target proximal hypospadias with at least one undescended testis (CUA karyotype; DSD not observed with distal hypospadias) or hypospadias with bilateral undescended testes (EAU/ESPU genetic and endocrine work-up), and advise multidisciplinary DSD or immediate pediatric endocrine evaluation for severe hypospadias [Braga2017] [Skott2025] [KuiriHanninen2019]; no source addresses the timing of urology referral in this group.",
+   "note": "Current evidence suggests the risk of a disorder of sex development with hypospadias and undescended testes is concentrated in proximal hypospadias, with no DSD observed in distal hypospadias, and guidelines direct karyotype or full genetic and endocrine work-up to proximal hypospadias or to hypospadias with bilateral undescended testes [Braga2017] [Skott2025]. Suspected DSD features, including severe hypospadias, are directed to a multidisciplinary DSD team or immediate pediatric endocrine consultation [Braga2017] [KuiriHanninen2019].",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "Approximately one-third of patients with proximal hypospadias and at least one undescended testicle (particularly if non-palpable) have a DSD.21 DSD has not been observed in patients with the association of distal hypospadias and UDT .22 Therefore, we recommend performing a karyotype in patients with at least one undescended testicle and proximal hypospadias, especially in the setting of non-palpable gonads (Level 4 evidence, Grade D recommendation).",
+     "location": "Need for investigation for DSD"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Features suggestive of a disorder of sexual development (DSD) should trigger appropriate evaluation by a multidisciplinary team with expertise in these conditions",
+     "location": "Evaluation"
+    },
+    {
+     "ref": "Skott2025",
+     "quote": "If hypospadias occurs with bilateral UDT, a complete genetic and endocrine workup to exclude differences of sex development is warranted [52].",
+     "location": "Hypospadias section"
+    },
+    {
+     "ref": "Skott2025",
+     "quote": "Differentiate isolated hypospadias from disorders of sex development at birth.",
+     "location": "Table 1, Hypospadias (Strong)"
+    },
+    {
+     "ref": "KuiriHanninen2019",
+     "quote": "However, boys with bilateral non-palpable testes, palpable testes but other signs of a possible disorders/differences of sex development (DSD) (i.e., severe hypospadias, bifid scrotum) and boys with associated micropenis should immediately be referred for a pediatric endocrine consultation.",
+     "location": "Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "For bilateral undescended (or non-palpable) testicle: Perform exam carefully and repeatedly in a warm, relaxed state",
+   "verdict": "concordant",
+   "summary": "The CUA guideline makes physical examination by an experienced provider in a warm, relaxed or quiet environment the cornerstone of evaluation, covering the inguinal canal, scrotum and ectopic sites, and states that ultrasound is not a substitute for a well-performed exam [Braga2017] [Skott2025]; no source specifies repeated newborn examinations beyond regular monitoring for descent [Braga2017].",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "Physical exam is the cornerstone of cryptorchidism evaluation, and should be conducted by an experienced healthcare provider in a warm, relaxed environment",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "The exam should be performed in a quiet, warm environment, assisted with lubrication if needed, and focus on the inguinal canal and scrotum, along with less common ectopic sites (perineal, femoral, prepubic).",
+     "location": "Physical exam"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Ultrasound evaluation is not a substitute for a well-performed exam and it does not add diagnostic accuracy to an evaluation by a less experienced healthcare provider or a limited exam due to an uncooperative child.",
+     "location": "Physical exam"
+    },
+    {
+     "ref": "Skott2025",
+     "quote": "A medical history and a physical examination are key in evaluating boys with UDT.",
+     "location": "Section 3.1"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "If cryptorchidism is documented on newborn exam, regular monitoring is warranted to assess for spontaneous descent, and appropriate referral for specialized evaluation should be secured at or before six months of corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "If the exam is unclear or uncertain, it is best to obtain ultrasound first, per Peds Endo",
+   "verdict": "partly_concordant",
+   "summary": "Urology guidelines do not recommend imaging before specialist referral and state that ultrasound does not add diagnostic accuracy to a limited exam, while allowing selective imaging after specialist evaluation in suspected disorders of sex development [Kolon2014] [Braga2017] [Skott2025]; the ESPR consensus makes ultrasound central to imaging newborns with DSD, and an endocrine review treats undetectable gonads on palpation or ultrasound as the start of hormonal testing [Avni2019] [Rey2024].",
+   "note": "Current evidence suggests ultrasound does not add diagnostic accuracy when the testicular exam is limited and is not recommended before specialist referral for cryptorchidism [Braga2017] [Kolon2014]. Imaging is accepted selectively after specialist evaluation in suspected disorders of sex development, where ultrasound is the central imaging test in newborns [Braga2017] [Avni2019].",
+   "evidence": [
+    {
+     "ref": "Kolon2014",
+     "quote": "Imaging for cryptorchidism is not recommended prior to referral, which should occur by 6 months of age.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Ultrasound evaluation is not a substitute for a well-performed exam and it does not add diagnostic accuracy to an evaluation by a less experienced healthcare provider or a limited exam due to an uncooperative child.",
+     "location": "Physical exam"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "They can be selectively ordered after specialist evaluation, including patients with suspected disorder of sexual development, and prior to surgical intervention at the discretion of the specialist",
+     "location": "Appendix 1, Summary of recommendations (\"They\" = imaging studies)"
+    },
+    {
+     "ref": "Skott2025",
+     "quote": "Localisation studies using different imaging modalities usually provide no additional benefit.",
+     "location": "Section 3.1, Management of UDT"
+    },
+    {
+     "ref": "Avni2019",
+     "quote": "Ultrasound plays the central role in assessing the genital anatomy.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Avni2019",
+     "quote": "The pelvic cavity, the genital folds, the inguinal areas and the adrenals must be evaluated as well as the rest of the abdominal cavity.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Rey2024",
+     "quote": "When the gonads are not in the scrotum and cannot be detected in the inguinal regions by palpation or by ultrasonography, the first step in the diagnostic process is to establish the existence of functional testicular tissue.",
+     "location": "Boys with nonpalpable gonads"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "If true bilateral undescended testes on ultrasound report, endocrine workup should be ordered next. / If the provider is comfortable in making the clinical assessment without aid of ultrasound, then endocrine workup should be ordered next.",
+   "verdict": "concordant",
+   "summary": "The EAU/ESPU guideline (Strong) and the CUA guideline recommend endocrine work-up for bilateral nonpalpable testes, the CUA before discharge to exclude salt-wasting congenital adrenal hyperplasia [Skott2025] [Braga2017]; for bilateral palpable undescended testes the support is a review stating hormonal evaluation during minipuberty can be useful, while the CUA does not recommend routine karyotype for undescended testes in general (8% genetic abnormality with bilateral UDT) [KuiriHanninen2019] [Braga2017].",
+   "evidence": [
+    {
+     "ref": "Skott2025",
+     "quote": "Perform an endocrinology workup in the setting of bilateral nonpalpable testes.",
+     "location": "Table 1, Undescended testes (Strong)"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Phenotypic males with bilateral non-palpable gonads should raise the index of suspicion of congenital adrenal hyperplasia with a 46XX karyotype (along with other disorders of sexual development), and appropriate workup should be conducted prior to discharge to rule out a salt-wasting condition",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "KuiriHanninen2019",
+     "quote": "However, in boys with bilateral cryptorchidism or micro-orchidism, hormonal evaluation during minipuberty can be useful.",
+     "location": "Conclusions"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "The incidence of karyotype or other genetic abnormalities in boys with cryptorchidism is low (around 5% for those with persistent cryptorchidism after six months and 8% for boys with bilateral UDT).17 Hence, routine karyotype or genetic workup of patients with UDT is NOT recommended (Level 4 evidence, Grade D recommendation).",
+     "location": "Need for investigation for DSD"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "1. Testosterone, pediatric 2. LH, pediatric 3. FSH 4. AMH (anti-Müllerian hormone) 5. Karyotype 6. 17-OH progesterone",
+   "verdict": "partly_concordant",
+   "summary": "The listed tests match those named for bilateral nonpalpable gonads (karyotype, with 17-hydroxyprogesterone if 46,XX, and gonadotropins, testosterone and AMH) [Braga2017], with AMH the most useful marker of testicular tissue in nonpalpable gonads [Rey2024], but a review places LH, FSH and testosterone measurement at 1–2 months of age during minipuberty, with AMH and inhibin B informative later, and endocrine reviews and a cohort with infant-specific cut-offs use inhibin B alongside AMH as a marker of testicular tissue [KuiriHanninen2019] [Rey2024] [Jespersen2020].",
+   "note": "Current evidence suggests LH, FSH and testosterone are most informative when measured during minipuberty at 1–2 months of age, with hormone peaks between 1 and 3 months [KuiriHanninen2019]. AMH and inhibin B are described as direct markers of testicular tissue, with AMH the most useful in nonpalpable gonads [Rey2024] [Jespersen2020].",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "Patients with bilateral non-palpable gonads and a normal phallus with an orthotopic urethral meatus should undergo a karyotype (and further hormonal testing of 17-hydroxy progesterone levels if XX karyotype found) to rule out congenital adrenal hyperplasia.",
+     "location": "Need for investigation for DSD"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "In such patients, the combination of high gonadotropins, low testosterone levels (even after stimulation), and very low or undetectable levels of anti-Mullerian hormone may preclude any surgical intervention.",
+     "location": "Need for investigation for DSD"
+    },
+    {
+     "ref": "KuiriHanninen2019",
+     "quote": "Evaluation should include LH, FSH, and testosterone measurement at 1–2 months of age while AMH and inhibin B level may be informative later.",
+     "location": "Conclusions"
+    },
+    {
+     "ref": "KuiriHanninen2019",
+     "quote": "The peak hormone levels are observed between 1-3 months of age. LH and testosterone levels decrease by 6 months of age, but FSH and inhibin B levels remain elevated longer.",
+     "location": "Figure 2 legend"
+    },
+    {
+     "ref": "Rey2024",
+     "quote": "Especially in boys with nonpalpable gonads, serum AMH is the most useful marker of the existence of testicular tissue.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Rey2024",
+     "quote": "Direct markers of the existence of prepubertal testicular tissue, such as AMH or inhibin B, have become the first choice.",
+     "location": "Boys with nonpalpable gonads"
+    },
+    {
+     "ref": "Jespersen2020",
+     "quote": "Concentrations of AMH in 0-1 year olds: ≥155 pmol/L and >1-15 year olds: ≥19 pmol/L, inhibin B (≥22 pg/mL and ≥4 pg/mL), FSH (≤28.9 IU/L and ≤20.3 IU/L) and hCG-induced testosterone (>1-15 year olds: ≥2 nmol/L) were significantly sensitive and specific markers in predicting the presence of functional testicular tissue in boys with non-palpable testes.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "Call Peds Endo. Do NOT discharge baby or give sex assignment until workup evaluated by Peds Endo.",
+   "verdict": "concordant",
+   "summary": "The CUA guideline recommends endocrinologist consultation and completing the work-up for salt-wasting congenital adrenal hyperplasia before discharge in newborns with bilateral non-palpable gonads, citing gender assignment discussions among the risks of a missed diagnosis, and a review and UK DSD guidance direct these infants to pediatric endocrinology [Braga2017] [KuiriHanninen2019] [Ahmed2021]; no source states a rule on deferring sex assignment specifically for bilateral undescended testes with otherwise male genitalia.",
+   "evidence": [
+    {
+     "ref": "Braga2017",
+     "quote": "In particular, a virilized newborn with bilateral non-palpable gonads should be considered to be 46XX with congenital adrenal hyperplasia until proven otherwise. In these babies, laboratory evaluation to rule out a salt-wasting condition should be expedited (and completed prior to discharge) in order to avoid morbidity and potential mortality.14",
+     "location": "Evaluation"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "Although the yield of such practice is low, we recommend it due to the potential devastating issues (salt-wasting crisis, gender assignment discussions) associated with a missed diagnosis.",
+     "location": "Need for investigation for DSD"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "In this specific scenario, we recommend consultation with an endocrinologist to determine the best management on an individual basis since interpretation of these investigations is complex and sometimes inconclusive.",
+     "location": "Need for investigation for DSD"
+    },
+    {
+     "ref": "KuiriHanninen2019",
+     "quote": "However, boys with bilateral non-palpable testes, palpable testes but other signs of a possible disorders/differences of sex development (DSD) (i.e., severe hypospadias, bifid scrotum) and boys with associated micropenis should immediately be referred for a pediatric endocrine consultation.",
+     "location": "Conclusions"
+    },
+    {
+     "ref": "Ahmed2021",
+     "quote": "It is paramount that any child or adolescent with a suspected difference or disorder of sex development (DSD) is assessed by an experienced clinician with adequate knowledge about the range of conditions associated with DSD and is discussed with the regional DSD service. In most cases, the paediatric endocrinologist within this service acts as the first point of contact",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "If testes are high in the scrotum or low in the inguinal canal, refer to Peds Urology for exam and follow-up.",
+   "verdict": "concordant",
+   "summary": "Guidelines recommend referral of persistent undescended testes for specialist evaluation by 6 months of age [Kolon2014] [Braga2017], and the Nordic consensus recommends referral for a testis still undescended after 6 months, naming bilateral testes for pediatric specialists [Ritzen2007]; the EAU/ESPU Strong endocrine recommendation is worded for nonpalpable testes, and a review notes hormonal evaluation during minipuberty can be useful in bilateral cryptorchidism [Skott2025] [KuiriHanninen2019].",
+   "evidence": [
+    {
+     "ref": "Kolon2014",
+     "quote": "Imaging for cryptorchidism is not recommended prior to referral, which should occur by 6 months of age.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Braga2017",
+     "quote": "If cryptorchidism is documented on newborn exam, regular monitoring is warranted to assess for spontaneous descent, and appropriate referral for specialized evaluation should be secured at or before six months of corrected age",
+     "location": "Appendix 1, Summary of recommendations"
+    },
+    {
+     "ref": "Ritzen2007",
+     "quote": "If a testis is found to be undescended at any age after 6 months, the patient should be referred for surgery--to paediatric rather than general surgeons/urologists if the boy is less than one year old or if he has bilateral or non-palpable testes, or if he has got relapse of cryptorchidism.",
+     "location": "Abstract, Recommendation 4"
+    },
+    {
+     "ref": "Skott2025",
+     "quote": "Perform an endocrinology workup in the setting of bilateral nonpalpable testes.",
+     "location": "Table 1, Undescended testes (Strong)"
+    },
+    {
+     "ref": "KuiriHanninen2019",
+     "quote": "However, in boys with bilateral cryptorchidism or micro-orchidism, hormonal evaluation during minipuberty can be useful.",
+     "location": "Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "Newborn screen for CAH.",
+   "verdict": "concordant",
+   "summary": "Congenital adrenal hyperplasia is on the California newborn screening panel, a screen-positive result is time-critical, and CAH can virilize 46,XX infants [CDPH_NBSPanel2020] [CDPH_CAHActionSheet2025]; California's program states that a negative screen does not rule out a disorder, and no source addresses reliance on the screen in boys with bilateral palpable undescended testes [CDPH_NBSPanel2020].",
+   "evidence": [
+    {
+     "ref": "CDPH_NBSPanel2020",
+     "quote": "Endocrine Disorders Primary Congenital Hypothyroidism Congenital Adrenal Hyperplasia",
+     "location": "Table, RUSP core conditions included in California Newborn Screening"
+    },
+    {
+     "ref": "CDPH_NBSPanel2020",
+     "quote": "While a positive screening result identifies newborns at an increased risk to justify a diagnostic work-up, a negative screening result does not rule out the possibility of a disorder.",
+     "location": "Annotation 2"
+    },
+    {
+     "ref": "CDPH_CAHActionSheet2025",
+     "quote": "Biological females with CAH may exhibit ambiguous genitalia.",
+     "location": "Clinical information"
+    },
+    {
+     "ref": "CDPH_CAHActionSheet2025",
+     "quote": "If the California Newborn Screening (NBS) Program has identified an infant in your care who has a screen-positive result for congenital adrenal hyperplasia (CAH), which is TIME-CRITICAL and requires immediate follow-up.",
+     "location": "Opening statement"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Kolon2014",
+   "role": "source",
+   "authors": "Kolon TF, Herndon CD, Baker LA, et al.",
+   "title": "Evaluation and treatment of cryptorchidism: AUA guideline",
+   "journal": "J Urol",
+   "year": "2014",
+   "volume": "192",
+   "issue": "2",
+   "pages": "337-345",
+   "doi": "10.1016/j.juro.2014.05.005",
+   "pmid": "24857650",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24857650/",
+    "https://api.crossref.org/works/10.1016/j.juro.2014.05.005"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Braga2017",
+   "role": "source",
+   "authors": "Braga LH, Lorenzo AJ, Romao RLP",
+   "title": "Canadian Urological Association-Pediatric Urologists of Canada (CUA-PUC) guideline for the diagnosis, management, and followup of cryptorchidism",
+   "journal": "Can Urol Assoc J",
+   "year": "2017",
+   "volume": "11",
+   "issue": "7",
+   "pages": "E251-E260",
+   "doi": "10.5489/cuaj.4585",
+   "pmid": "28761584",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28761584/",
+    "https://api.crossref.org/works/10.5489/cuaj.4585"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Radmayr2016",
+   "role": "source",
+   "authors": "Radmayr C, Dogan HS, Hoebeke P, et al.",
+   "title": "Management of undescended testes: European Association of Urology/European Society for Paediatric Urology Guidelines",
+   "journal": "J Pediatr Urol",
+   "year": "2016",
+   "volume": "12",
+   "issue": "6",
+   "pages": "335-343",
+   "doi": "10.1016/j.jpurol.2016.07.014",
+   "pmid": "27687532",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27687532/",
+    "https://api.crossref.org/works/10.1016/j.jpurol.2016.07.014"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Skott2025",
+   "role": "source",
+   "authors": "Skott M, Kennedy U, Gnech M, et al.",
+   "title": "European Association of Urology-European Society of Paediatric Urology Guidelines on Paediatric Urology: Summary of 2024 Updates. Part II",
+   "journal": "Eur Urol",
+   "year": "2025",
+   "volume": "88",
+   "issue": "2",
+   "pages": "190-203",
+   "doi": "10.1016/j.eururo.2025.02.022",
+   "pmid": "40118740",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40118740/",
+    "https://api.crossref.org/works/10.1016/j.eururo.2025.02.022"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Ritzen2007",
+   "role": "source",
+   "authors": "Ritzén EM, Bergh A, Bjerknes R, et al.",
+   "title": "Nordic consensus on treatment of undescended testes",
+   "journal": "Acta Paediatr",
+   "year": "2007",
+   "volume": "96",
+   "issue": "5",
+   "pages": "638-643",
+   "doi": "10.1111/j.1651-2227.2006.00159.x",
+   "pmid": "17326760",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17326760/",
+    "https://api.crossref.org/works/10.1111/j.1651-2227.2006.00159.x"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Tasian2011",
+   "role": "source",
+   "authors": "Tasian GE, Copp HL",
+   "title": "Diagnostic performance of ultrasound in nonpalpable cryptorchidism: a systematic review and meta-analysis",
+   "journal": "Pediatrics",
+   "year": "2011",
+   "volume": "127",
+   "issue": "1",
+   "pages": "119-128",
+   "doi": "10.1542/peds.2010-1800",
+   "pmid": "21149435",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21149435/",
+    "https://api.crossref.org/works/10.1542/peds.2010-1800"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Kaefer1999",
+   "role": "source",
+   "authors": "Kaefer M, Diamond D, Hendren WH, et al.",
+   "title": "The incidence of intersexuality in children with cryptorchidism and hypospadias: stratification based on gonadal palpability and meatal position",
+   "journal": "J Urol",
+   "year": "1999",
+   "volume": "162",
+   "issue": "3 Pt 2",
+   "pages": "1003-6; discussion 1006-7",
+   "doi": "10.1016/S0022-5347(01)68048-0",
+   "pmid": "10458421",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/10458421/",
+    "https://api.crossref.org/works/10.1016/S0022-5347(01)68048-0"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Lavoie2025",
+   "role": "source",
+   "authors": "Lavoie C, Chun B, Au M, Do C, Sparks SS, Chang AY",
+   "title": "Prevalence of disorders of sex development in patients with hypospadias and cryptorchidism",
+   "journal": "J Pediatr Urol",
+   "year": "2025",
+   "volume": "21",
+   "issue": "1",
+   "pages": "71-77",
+   "doi": "10.1016/j.jpurol.2024.09.017",
+   "pmid": "39370332",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39370332/",
+    "https://api.crossref.org/works/10.1016/j.jpurol.2024.09.017"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Wenzler2004",
+   "role": "source",
+   "authors": "Wenzler DL, Bloom DA, Park JM",
+   "title": "What is the rate of spontaneous testicular descent in infants with cryptorchidism?",
+   "journal": "J Urol",
+   "year": "2004",
+   "volume": "171",
+   "issue": "2 Pt 1",
+   "pages": "849-851",
+   "doi": "10.1097/01.ju.0000106100.21225.d7",
+   "pmid": "14713841",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/14713841/",
+    "https://api.crossref.org/works/10.1097/01.ju.0000106100.21225.d7"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Kollin2013",
+   "role": "source",
+   "authors": "Kollin C, Granholm T, Nordenskjöld A, Ritzén EM",
+   "title": "Growth of spontaneously descended and surgically treated testes during early childhood",
+   "journal": "Pediatrics",
+   "year": "2013",
+   "volume": "131",
+   "issue": "4",
+   "pages": "e1174-1180",
+   "doi": "10.1542/peds.2012-2902",
+   "pmid": "23530172",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23530172/",
+    "https://api.crossref.org/works/10.1542/peds.2012-2902"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Jeong2026",
+   "role": "source",
+   "authors": "Jeong Y, Lim DG, Yu SH, Chung HS, Kim SO",
+   "title": "Can we predict which cryptorchidism will descend? A cohort study in 976 Korean neonates",
+   "journal": "Investig Clin Urol",
+   "year": "2026",
+   "volume": "67",
+   "issue": "5",
+   "pages": "496-501",
+   "doi": "10.4111/icu.20250660",
+   "pmid": "42683862",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42683862/",
+    "https://api.crossref.org/works/10.4111/icu.20250660"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Sijstermans2008",
+   "role": "source",
+   "authors": "Sijstermans K, Hack WW, Meijer RW, van der Voort-Doedens LM",
+   "title": "The frequency of undescended testis from birth to adulthood: a review",
+   "journal": "Int J Androl",
+   "year": "2008",
+   "volume": "31",
+   "issue": "1",
+   "pages": "1-11",
+   "doi": "10.1111/j.1365-2605.2007.00770.x",
+   "pmid": "17488243",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17488243/",
+    "https://api.crossref.org/works/10.1111/j.1365-2605.2007.00770.x"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Lee2016",
+   "role": "source",
+   "authors": "Lee PA, Nordenström A, Houk CP, et al.",
+   "title": "Global Disorders of Sex Development Update since 2006: Perceptions, Approach and Care",
+   "journal": "Horm Res Paediatr",
+   "year": "2016",
+   "volume": "85",
+   "issue": "3",
+   "pages": "158-180",
+   "doi": "10.1159/000442975",
+   "pmid": "26820577",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26820577/",
+    "https://api.crossref.org/works/10.1159/000442975"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Ahmed2021",
+   "role": "source",
+   "authors": "Ahmed SF, Achermann J, Alderson J, et al.",
+   "title": "Society for Endocrinology UK Guidance on the initial evaluation of a suspected difference or disorder of sex development (Revised 2021)",
+   "journal": "Clin Endocrinol (Oxf)",
+   "year": "2021",
+   "volume": "95",
+   "issue": "6",
+   "pages": "818-840",
+   "doi": "10.1111/cen.14528",
+   "pmid": "34031907",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34031907/",
+    "https://api.crossref.org/works/10.1111/cen.14528"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Avni2019",
+   "role": "source",
+   "authors": "Avni FE, Lerisson H, Lobo ML, et al.",
+   "title": "Plea for a standardized imaging approach to disorders of sex development in neonates: consensus proposal from European Society of Paediatric Radiology task force",
+   "journal": "Pediatr Radiol",
+   "year": "2019",
+   "volume": "49",
+   "issue": "9",
+   "pages": "1240-1247",
+   "doi": "10.1007/s00247-019-04414-4",
+   "pmid": "31123767",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31123767/",
+    "https://api.crossref.org/works/10.1007/s00247-019-04414-4"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Jespersen2020",
+   "role": "source",
+   "authors": "Jespersen K, Ljubicic ML, Johannsen TH, Christiansen P, Skakkebaek NE, Juul A",
+   "title": "Distinguishing between hidden testes and anorchia: the role of endocrine evaluation in infancy and childhood",
+   "journal": "Eur J Endocrinol",
+   "year": "2020",
+   "volume": "183",
+   "issue": "1",
+   "pages": "107-117",
+   "doi": "10.1530/EJE-20-0041",
+   "pmid": "32422605",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32422605/",
+    "https://api.crossref.org/works/10.1530/EJE-20-0041"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "KuiriHanninen2019",
+   "role": "source",
+   "authors": "Kuiri-Hänninen T, Koskenniemi J, Dunkel L, Toppari J, Sankilampi U",
+   "title": "Postnatal Testicular Activity in Healthy Boys and Boys With Cryptorchidism",
+   "journal": "Front Endocrinol (Lausanne)",
+   "year": "2019",
+   "volume": "10",
+   "issue": "",
+   "pages": "489",
+   "doi": "10.3389/fendo.2019.00489",
+   "pmid": "31396156",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31396156/",
+    "https://api.crossref.org/works/10.3389/fendo.2019.00489"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Rey2024",
+   "role": "source",
+   "authors": "Rey RA, Grinspon RP",
+   "title": "Anti-Müllerian hormone, testicular descent and cryptorchidism",
+   "journal": "Front Endocrinol (Lausanne)",
+   "year": "2024",
+   "volume": "15",
+   "issue": "",
+   "pages": "1361032",
+   "doi": "10.3389/fendo.2024.1361032",
+   "pmid": "38501100",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38501100/",
+    "https://api.crossref.org/works/10.3389/fendo.2024.1361032"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Speiser2018",
+   "role": "source",
+   "authors": "Speiser PW, Arlt W, Auchus RJ, et al.",
+   "title": "Congenital Adrenal Hyperplasia Due to Steroid 21-Hydroxylase Deficiency: An Endocrine Society Clinical Practice Guideline",
+   "journal": "J Clin Endocrinol Metab",
+   "year": "2018",
+   "volume": "103",
+   "issue": "11",
+   "pages": "4043-4088",
+   "doi": "10.1210/jc.2018-01865",
+   "pmid": "30272171",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30272171/",
+    "https://api.crossref.org/works/10.1210/jc.2018-01865"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "LucasHerald2024",
+   "role": "source",
+   "authors": "Lucas-Herald AK, Alkanhal KI, Caney E, et al.",
+   "title": "Gonadal Function in Boys with Bilateral Undescended Testes",
+   "journal": "J Endocr Soc",
+   "year": "2024",
+   "volume": "8",
+   "issue": "2",
+   "pages": "bvad153",
+   "doi": "10.1210/jendso/bvad153",
+   "pmid": "38205164",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38205164/",
+    "https://api.crossref.org/works/10.1210/jendso/bvad153"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "CDPH_NBSPanel2020",
+   "role": "context",
+   "citation": "California Department of Public Health, Genetic Disease Screening Program. Recommended Uniform Screening Panel (RUSP) Core Conditions (as of October 2020): conditions included in California Newborn Screening. Accessed 2026-11-29.",
+   "url": "https://www.cdph.ca.gov/Programs/CFH/DGDS/CDPH%20Document%20Library/NBS%20Documents/FINAL_CoreDisordersScreenedCA2020October.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.cdph.ca.gov/Programs/CFH/DGDS/CDPH%20Document%20Library/NBS%20Documents/FINAL_CoreDisordersScreenedCA2020October.pdf"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "CDPH_CAHActionSheet2025",
+   "role": "context",
+   "citation": "California Department of Public Health, Newborn Screening Program. Provider Action Sheet for Congenital Adrenal Hyperplasia (CAH). Genetic Disease Screening Program; June 2025. Accessed 2026-11-29.",
+   "url": "https://www.cdph.ca.gov/Programs/CFH/DGDS/CDPH%20Document%20Library/NBS%20Documents/CAH_Provider_Action_Sheet.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.cdph.ca.gov/Programs/CFH/DGDS/CDPH%20Document%20Library/NBS%20Documents/CAH_Provider_Action_Sheet.pdf"
+   ],
+   "verified_date": "2026-11-29"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-29",
+  "quotes_checked": 147,
+  "references_verified": 22,
+  "known_limitations": [
+   "AUA and EAU web guideline text was not fetched or quoted because earlier runs recorded terms prohibiting use in AI tools; the AUA 2014 guideline is cited through its abstract only (Kolon2014), and the EAU/ESPU position through its published summary (Skott2025), whose publisher reserves text-and-data-mining/AI rights; only short quotes were used.",
+   "The Braga2017 (CUA-PUC) and Skott2025 full texts were reused from the renal-urology cryptorchidism workspace because retrieval failed on this run.",
+   "Most references were abstract only; Speiser2018 (Endocrine Society CAH guideline) has no quotable recommendation text in its abstract and is not quoted.",
+   "No source names 3 months as a referral point or sets a rule for deferring sex assignment in bilateral undescended testes with otherwise male genitalia."
+  ]
+ }
+}

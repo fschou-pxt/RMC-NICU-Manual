@@ -1,0 +1,295 @@
+{
+ "chapter": "infectious-disease",
+ "section": "Hepatitis C Virus",
+ "anchor": "infectious-disease.html#hepatitis-c-virus",
+ "source": {
+  "file": "site/src/content/docs/infectious-disease.mdx",
+  "lines": "218-228",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-29",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 3,
+  "operational": 0,
+  "definition": 0,
+  "context": 0
+ },
+ "scope": {
+  "population": "Infants born to mothers with hepatitis C virus infection (perinatally exposed infants), any gestational age or birth weight; no limit is stated in the section",
+  "topic": "Testing of HCV-exposed infants for vertical transmission and breastfeeding advice for mothers with HCV",
+  "basis": "Heading \"Hepatitis C Virus\" in the Infectious Disease chapter, with subheadings \"Screening for vertical transmission\" and \"Breastfeeding\"",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Screening for vertical transmission: - Hepatitis C RNA at 2-6 months of age",
+   "verdict": "concordant",
+   "summary": "The 2023 CDC recommendations call for a nucleic acid test for HCV RNA at age 2–6 months in all perinatally exposed infants and state that one such test is sufficient to determine perinatal infection, while AAP (2021 Red Book) and NASPGHAN (2020), as summarized by CDC, list RNA testing in infancy as an option to consider [Panagiotakopoulos2023]. The current AASLD-IDSA guidance also recommends an HCV RNA test between 2 and 6 months of age [AASLDIDSA2022]. No retrieved guideline addresses corrected age for preterm infants.",
+   "evidence": [
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "Perinatally exposed infants should receive a NAT for HCV RNA at age 2–6 months to identify children in whom chronic HCV infection might develop.",
+     "location": "Box (CDC recommendations)"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "One NAT for HCV RNA at age 2–6 months is sufficient to determine perinatal infection.",
+     "location": "Rationale for recommendations"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "As of 2023, AASLD-IDSA (15), NASPGHAN (16), and AAP (78) recommend anti-HCV testing at age ≥18 months with reflex to NAT for HCV RNA among perinatally exposed children. These organizations also recommend considering a NAT for HCV RNA at age ≥2 months in certain circumstances.",
+     "location": "Comparison with other organizations"
+    },
+    {
+     "ref": "AASLDIDSA2022",
+     "quote": "Testing is recommended using an HCV RNA test performed between 2 months and 6 months of age.",
+     "location": "Boxed recommendations, HCV testing of perinatally exposed children (web page)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Screening for vertical transmission: - Anti-Hepatitis C Antibody at 18 months of age",
+   "verdict": "practice_varies",
+   "summary": "AAP (2021 Red Book) and AASLD-IDSA, as summarized by CDC in 2023, recommend an anti-HCV test at age ≥18 months regardless of the infant's HCV RNA result, whereas the 2023 CDC recommendations state that infants with undetectable HCV RNA need no further follow-up and reserve anti-HCV (with reflex RNA testing) at ≥18 months for children not previously tested [Panagiotakopoulos2023]. The current AASLD-IDSA guidance recommends an HCV RNA test between 2 and 6 months and an antibody-based test at or after 18 months of age, and states that those who test negative can be reassured with no further follow-up required [AASLDIDSA2022]. The AAP position is available here only as summarized by CDC.",
+   "evidence": [
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "Infants with undetectable HCV RNA do not require further follow-up.§",
+     "location": "Box (CDC recommendations)"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "Children aged ≥18 months who previously have not been tested should receive an anti-HCV test with reflex¶ to NAT for HCV RNA.",
+     "location": "Box, Other considerations"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "AASLD-IDSA and AAP recommend an anti-HCV test ≥18 months, regardless of the exposed child’s HCV RNA result during infancy.",
+     "location": "Comparison with other organizations"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "| CDC (2023) | Yes† | No | If not previously tested | Yes | Yes | | AAP (2021 Red Book) § | Consider | Yes | Yes | NA | NA | | AASLD-IDSA (2020) ¶ | Consider** | Yes | Yes | Yes | Yes |",
+     "location": "Table 2 (column 3: Confirm anti-HCV at age ≥18 months?)"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "Anti-HCV tests should not be performed earlier than age 18 months in perinatally exposed children because of passive transfer of maternal antibody.",
+     "location": "Background, testing paragraph"
+    },
+    {
+     "ref": "AASLDIDSA2022",
+     "quote": "Testing is recommended using an antibody-based test at or after 18 months of age.",
+     "location": "Boxed recommendations (web page)"
+    },
+    {
+     "ref": "AASLDIDSA2022",
+     "quote": "Testing is recommended using an HCV RNA test performed between 2 months and 6 months of age.",
+     "location": "Boxed recommendations, HCV testing of perinatally exposed children (web page)"
+    },
+    {
+     "ref": "AASLDIDSA2022",
+     "quote": "while those who are negative can be reassured with no further follow–up required.",
+     "location": "Boxed recommendations, HCV testing of perinatally exposed children (web page)"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Breastfeeding: - Encouraged provided mother’s nipples do not bleed or become cracked.",
+   "verdict": "concordant",
+   "summary": "SMFM recommends that hepatitis C status not alter standard breastfeeding counseling unless nipples are cracked or bleeding (GRADE 1A) [SMFM2021], and CDC states that breastfeeding does not increase HCV transmission unless nipples are cracked or bleeding [Panagiotakopoulos2023].",
+   "evidence": [
+    {
+     "ref": "SMFM2021",
+     "quote": "we recommend that hepatitis C virus status not alter standard breastfeeding counseling and recommendations unless nipples are cracked or bleeding (GRADE 1A).",
+     "location": "Abstract, recommendation 10"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "After delivery, breastfeeding does not increase HCV transmission unless nipples are cracked or bleeding (36,48).",
+     "location": "Background, perinatal transmission paragraph"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c2",
+   "topic": "Reflex HCV RNA test after a reactive anti-HCV",
+   "note": "Current evidence suggests that anti-HCV testing at age ≥18 months is paired with a reflex nucleic acid test for HCV RNA when the antibody is reactive, in the CDC (for children not previously tested), AAP, AASLD-IDSA and NASPGHAN recommendations [Panagiotakopoulos2023]. A reactive antibody with undetectable RNA at 18 months indicates no current infection and might reflect maternal antibody [Panagiotakopoulos2023].",
+   "evidence": [
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "As of 2023, AASLD-IDSA (15), NASPGHAN (16), and AAP (78) recommend anti-HCV testing at age ≥18 months with reflex to NAT for HCV RNA among perinatally exposed children.",
+     "location": "Comparison with other organizations"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "Children aged ≥18 months who previously have not been tested should receive an anti-HCV test with reflex¶ to NAT for HCV RNA.",
+     "location": "Box, Other considerations"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "Parents or guardians of perinatally exposed children aged ≥18 months with reactive anti-HCV test results and undetectable HCV RNA can be reassured that although there was likely perinatal HCV transmission, the child does not have current HCV infection and does not require further follow-up.",
+     "location": "Recommendations, counseling"
+    },
+    {
+     "ref": "Panagiotakopoulos2023",
+     "quote": "A reactive antibody at age 18 months with an undetectable HCV RNA also might represent presence of maternal antibody (37).",
+     "location": "Recommendations, counseling"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Panagiotakopoulos2023",
+   "role": "source",
+   "authors": "Panagiotakopoulos L, Sandul AL, Conners EE, Foster MA, Nelson NP, Wester C",
+   "title": "CDC Recommendations for Hepatitis C Testing Among Perinatally Exposed Infants and Children - United States, 2023",
+   "journal": "MMWR Recomm Rep",
+   "year": "2023",
+   "volume": "72",
+   "issue": "4",
+   "pages": "1-21",
+   "doi": "10.15585/mmwr.rr7204a1",
+   "pmid": "37906518",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37906518/",
+    "https://api.crossref.org/works/10.15585/mmwr.rr7204a1"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Leung2020",
+   "role": "source",
+   "authors": "Leung DH, Squires JE, Jhaveri R, et al.",
+   "title": "Hepatitis C in 2020: A North American Society for Pediatric Gastroenterology, Hepatology, and Nutrition Position Paper",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2020",
+   "volume": "71",
+   "issue": "3",
+   "pages": "407-417",
+   "doi": "10.1097/MPG.0000000000002814",
+   "pmid": "32826718",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32826718/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000002814"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "SMFM2021",
+   "role": "source",
+   "authors": "Dotters-Katz SK, Kuller JA, Hughes BL",
+   "title": "Society for Maternal-Fetal Medicine Consult Series #56: Hepatitis C in pregnancy-updated guidelines: Replaces Consult Number 43, November 2017",
+   "journal": "Am J Obstet Gynecol",
+   "year": "2021",
+   "volume": "225",
+   "issue": "3",
+   "pages": "B8-B18",
+   "doi": "10.1016/j.ajog.2021.06.008",
+   "pmid": "34116035",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34116035/",
+    "https://api.crossref.org/works/10.1016/j.ajog.2021.06.008"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Benova2014",
+   "role": "source",
+   "authors": "Benova L, Mohamoud YA, Calvert C, Abu-Raddad LJ",
+   "title": "Vertical transmission of hepatitis C virus: systematic review and meta-analysis",
+   "journal": "Clin Infect Dis",
+   "year": "2014",
+   "volume": "59",
+   "issue": "6",
+   "pages": "765-773",
+   "doi": "10.1093/cid/ciu447",
+   "pmid": "24928290",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24928290/",
+    "https://api.crossref.org/works/10.1093/cid/ciu447"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Tajiri2022",
+   "role": "source",
+   "authors": "Tajiri H, Bessho K, Nakayama Y, et al.",
+   "title": "Clinical practice guidelines for the management of children with mother-to-child transmitted hepatitis C virus infection",
+   "journal": "Pediatr Int",
+   "year": "2022",
+   "volume": "64",
+   "issue": "1",
+   "pages": "e14962",
+   "doi": "10.1111/ped.14962",
+   "pmid": "35224815",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35224815/",
+    "https://api.crossref.org/works/10.1111/ped.14962"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "Epstein2026",
+   "role": "source",
+   "authors": "Epstein RL, Munroe S, Erdman EA, et al.",
+   "title": "Hepatitis C Virus Testing in Perinatally Exposed Children",
+   "journal": "JAMA Netw Open",
+   "year": "2026",
+   "volume": "9",
+   "issue": "4",
+   "pages": "e260743",
+   "doi": "10.1001/jamanetworkopen.2026.0743",
+   "pmid": "41996118",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41996118/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2026.0743"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "AASLDIDSA2022",
+   "role": "source",
+   "citation": "AASLD-IDSA. HCV Guidance: Recommendations for Testing, Managing, and Treating Hepatitis C. HCV in Children. Last update October 24, 2022. Accessed 2026-11-29.",
+   "url": "https://www.hcvguidelines.org/unique-populations/children",
+   "doi": null,
+   "verified_against": [
+    "https://www.hcvguidelines.org/unique-populations/children"
+   ],
+   "verified_date": "2026-11-29"
+  },
+  {
+   "key": "CDCBreastfeeding2025",
+   "role": "source",
+   "citation": "Centers for Disease Control and Prevention. Hepatitis B or C Infections and Breastfeeding. Breastfeeding Special Circumstances (for health care providers). Last reviewed September 23, 2025. Accessed 2026-11-29.",
+   "url": "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/hepatitis-b-c.html",
+   "doi": null,
+   "verified_against": [
+    "https://www.cdc.gov/breastfeeding-special-circumstances/hcp/illnesses-conditions/hepatitis-b-c.html"
+   ],
+   "verified_date": "2026-11-29"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-11-29",
+  "quotes_checked": 64,
+  "references_verified": 8,
+  "known_limitations": [
+   "The AAP Red Book (2021 and 2024-2027 editions) could not be accessed; the AAP position is cited only as summarized in the 2023 CDC recommendations [Panagiotakopoulos2023].",
+   "The AASLD-IDSA HCV guidance page (AASLDIDSA2022) and the CDC breastfeeding page were read only through a web fetch, not a saved copy; the AASLD page shows Last update October 24, 2022 but its wording cites the 2023 CDC recommendations.",
+   "SMFM2021, Leung2020 and Tajiri2022 were abstract only (SMFM publisher page returned HTTP 403).",
+   "Panagiotakopoulos2023 author list (6 authors, no et al.) follows PubMed; CrossRef lists 15 contributors."
+  ]
+ }
+}

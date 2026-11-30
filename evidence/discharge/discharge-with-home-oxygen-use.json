@@ -1,0 +1,634 @@
+{
+ "chapter": "discharge",
+ "section": "Discharge with Home Oxygen Use",
+ "anchor": "discharge.html#sec-home-o2",
+ "source": {
+  "file": "site/src/content/docs/discharge.mdx",
+  "lines": "435-454",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-11-30",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 5,
+  "operational": 4,
+  "definition": 0,
+  "context": 1
+ },
+ "scope": {
+  "population": "NICU infants being discharged home on low-flow supplemental oxygen, with no gestational-age or weight limit stated; in practice mostly preterm infants with bronchopulmonary dysplasia (chronic neonatal lung disease) at or beyond 36 weeks postmenstrual age",
+  "topic": "Pre-discharge steps for going home on oxygen: home flow setting, pre-discharge tests, review of inhaled medications, caregiver teaching on equipment, and post-discharge follow-up timing",
+  "basis": "Heading \"Discharge with Home Oxygen Use\" in the chapter on discharging an infant, and line 437: \"The following steps may be followed to complete the process of discharge with home oxygen use\"",
+  "set_aside": [
+   {
+    "ref": "BalfourLynn2009",
+    "population": "children on home oxygen (BTS guideline)",
+    "reason": "No abstract or full text could be retrieved, so no quote is available; not cited for any claim"
+   },
+   {
+    "ref": "AAP2008",
+    "population": "high-risk neonates at hospital discharge in general",
+    "reason": "Abstract gives no content specific to discharge on home oxygen; nothing quoted, not cited"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Dr. McCallin does not like to discharge on lower than 1/8 LPM (125 mL), 100% FiO2",
+   "verdict": "practice_varies",
+   "summary": "No source sets a minimum flow for discharge on home oxygen; the TSANZ position statement lists 0.5, 0.25 and 0.125 L/min as usual prescribing steps while noting that lower flows are used in some centres and home regulators start as low as 0.02 L/min [Kapur2020], and the ATS guideline describes home low-flow meters for 0.1 to 1 L/min and suggests considering a room-air challenge in stable infants under 1 year receiving less than 0.1 L/min [Hayes2019].",
+   "evidence": [
+    {
+     "ref": "Kapur2020",
+     "quote": "Supplemental oxygen for infants is usually prescribed in steps including 0.5 (1/2), 0.25 (1/4) and 0.125 (1/8) L/min.",
+     "location": "Weaning Off Home Supplemental Oxygen, Box 1 item 5"
+    },
+    {
+     "ref": "Kapur2020",
+     "quote": "In some centres, lower flow rates may be available and appropriately utilized.",
+     "location": "Weaning Off Home Supplemental Oxygen, Box 1 item 5"
+    },
+    {
+     "ref": "Kapur2020",
+     "quote": "Low‐flow regulators for home use vary across companies and have variable starting flow rates, some as low as 0.02 L/min.",
+     "location": "Practical Considerations for Home Oxygen"
+    },
+    {
+     "ref": "Hayes2019",
+     "quote": "Low-flow meters should be used to deliver flows ranging from 0.1 to 1 L/min for infants and young children (121).",
+     "location": "Providing HOT, Equipment"
+    },
+    {
+     "ref": "Hayes2019",
+     "quote": "By consensus, the panel recommended that room air challenges be considered for clinically stable children under 1 year of age receiving less than 0.1 L/min and children up to preschool age receiving 0.1–0.25 L/min.",
+     "location": "Discontinuation of HOT, Successful Discontinuation of HOT"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Per Dr. McCallin: obtain baseline gas, +/- repeat CXR if most recent CXR prior was abnormal (air trapping, diaphragmatic flattening, atelectasis, etc.).",
+   "verdict": "partly_concordant",
+   "summary": "A US expert Delphi panel reached consensus on a routine chest radiograph prior to or soon after discharge for infants with BPD on home oxygen [Levin2023], a 2026 expert review recommends a baseline chest x-ray before discharge for comparison during later illness [Dawson2026], and a single-centre QI discharge bundle included a repeat radiograph before discharge [Stephenson2026]; for the blood gas, the same panel did not reach consensus on routine testing and suggested it could be considered on an individualized basis [Levin2023], predischarge pCO2 is used in some centres [Dawson2026], higher capillary PCO2 shortly before or after NICU discharge was associated with severe adverse events and readmission by logistic regression in a retrospective BPD-clinic cohort, with no cutoff clearly distinguishing patients with adverse events [Kovesi2006], predischarge pCO2 was not associated with 1-year respiratory readmissions in a single-centre cohort of infants with BPD on home oxygen [DawsonSK2020], and a 2008 TSANZ statement asks that the effect of oxygen on CO2 retention be considered before choosing a flow [Fitzgerald2008]; no source ties the radiograph to an abnormal earlier film.",
+   "note": "Current evidence suggests a baseline chest radiograph near or soon after discharge for infants going home on oxygen, without a condition on earlier films [Levin2023], performed before discharge as a comparison when infants later present with illness [Dawson2026]; a QI discharge bundle likewise included a repeat radiograph before discharge [Stephenson2026]. A predischarge pCO2, for example from a capillary blood gas, is used in some centres [Dawson2026][DawsonSK2020], while a US expert panel did not reach consensus on a routine blood gas [Levin2023].",
+   "evidence": [
+    {
+     "ref": "Levin2023",
+     "quote": "Consensus was also gained on obtaining an echocardiogram after 36 weeks PMA, prior to discharge, and obtaining a routine chest radiograph prior to or soon after discharge.",
+     "location": "Results, Discharge on home oxygen"
+    },
+    {
+     "ref": "Levin2023",
+     "quote": "4. A baseline chest radiograph should be obtained near discharge or soon after discharge.",
+     "location": "Table 4, Severe BPD discharged on home oxygen"
+    },
+    {
+     "ref": "Levin2023",
+     "quote": "A routine chest radiograph near discharge reached near consensus in infants with severe BPD and reached consensus for infants on home oxygen.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Levin2023",
+     "quote": "There was not consensus (22/30, 73%) on whether a blood gas or chemistry (for bicarbonate) should be obtained; some suggested end-tidal carbon dioxide as a non-invasive alternative.",
+     "location": "Results, Discharge on home oxygen"
+    },
+    {
+     "ref": "Levin2023",
+     "quote": "Other routine tests were suggested by some participants but did not reach consensus, such as blood gas or bicarbonate (on a serum chemistry panel), but could be considered on an individualized basis.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "DawsonSK2020",
+     "quote": "In our NICU, infants anticipating discharge with home oxygen receive a pediatric pulmonary consultation in the NICU, pass an overnight pulse oximetry test on the prescribed liter flow of oxygen, and generally have a capillary blood gas with a PCO2 ≤ 60 mmHg before discharge.",
+     "location": "Methods"
+    },
+    {
+     "ref": "DawsonSK2020",
+     "quote": "Neither predischarge pCO2 nor 36-week pCO2 was associated with 1-year respiratory readmissions.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Dawson2026",
+     "quote": "Predischarge pCO2 has been utilized in some centers to determine appropriateness for discharge, but it may not be as predictive of adverse respiratory outcomes as once thought.",
+     "location": "Preparing For Home Oxygen Prior to Discharge"
+    },
+    {
+     "ref": "Kovesi2006",
+     "quote": "One hundred twelve consecutive patients followed at the BPD clinic were evaluated, and data from 104 subjects were suitable for analysis.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Kovesi2006",
+     "quote": "Mean PCO2, obtained shortly before or after discharge from NICU, was 47.2 mmHg (range, 31-83).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Kovesi2006",
+     "quote": "No cutoff value of PCO2 clearly distinguished patients with subsequent AE.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Kovesi2006",
+     "quote": "PCO2 was not significantly higher in the group of patients who had a severe AE than in the group of patients who did not have a severe AE, but logistic regression showed a significant association between PCO2 and risk of both severe AE (p = 0.018), and readmission to hospital (p = 0.038).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Fitzgerald2008",
+     "quote": "The effect of supplemental oxygen on carbon dioxide retention should be considered before deciding on an oxygen flow.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Dawson2026",
+     "quote": "A baseline chest x-ray should be performed before discharge to serve as a comparison when infants present with an illness.",
+     "location": "Preparing For Home Oxygen Prior to Discharge"
+    },
+    {
+     "ref": "Stephenson2026",
+     "quote": "The \"SAFER\" Discharge Score consists of five criteria: pulmonology consultation during the admission (S - See patient), provision of an action plan with emergency contact information (A - Action Plan), scheduling of pulmonology follow up prior to discharge (F - Follow Up), caregiver education for oxygen equipment (E - Education), and a repeat chest radiograph prior to discharge (R - Radiograph).",
+     "location": "Abstract, Methods"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Inquire if additional meds needed/ recommended (ie., pulmicort, albuterol, etc.)",
+   "verdict": "concordant",
+   "summary": "The line asks the consultant whether medications are needed rather than prescribing them, which fits guidance that neither inhaled bronchodilators nor inhaled corticosteroids be used routinely in preterm-born infants with post-prematurity respiratory disease or BPD [Cristea2021][Duijts2020]; the ATS suggests a monitored trial of either for recurrent symptoms such as cough or wheeze [Cristea2021], whereas the ERS suggests bronchodilators only in a subgroup, for example asthma-like symptoms or reversibility in lung function, and no inhaled corticosteroids [Duijts2020].",
+   "evidence": [
+    {
+     "ref": "Cristea2021",
+     "quote": "For infants, children, and adolescents with PPRD who do not have recurrent respiratory symptoms, we suggest that short-acting inhaled bronchodilator therapy not be routinely prescribed (conditional recommendation, very-low-certainty evidence).",
+     "location": "Recommendation 1a"
+    },
+    {
+     "ref": "Cristea2021",
+     "quote": "For infants, children, and adolescents with PPRD who have recurrent respiratory symptoms (such as cough or wheeze), we suggest a trial of a short-acting inhaled bronchodilator with monitoring to assess for clinical improvement in symptoms (conditional recommendation, very-low-certainty evidence).",
+     "location": "Recommendation 1b"
+    },
+    {
+     "ref": "Cristea2021",
+     "quote": "For infants, children, and adolescents with PPRD who do not have chronic cough and recurrent wheezing, we suggest that inhaled corticosteroids not be routinely prescribed (conditional recommendation, very-low-certainty evidence).",
+     "location": "Recommendation 2a"
+    },
+    {
+     "ref": "Cristea2021",
+     "quote": "For infants, children, and adolescents with PPRD who have chronic cough or recurrent wheezing, we suggest a trial of inhaled corticosteroids with monitoring to assess for clinical improvement in symptoms (conditional recommendation, very-low-certainty evidence).",
+     "location": "Recommendation 2b"
+    },
+    {
+     "ref": "Duijts2020",
+     "quote": "With regards to treatment, we suggest the use of bronchodilators in a subgroup only, for example asthma-like symptoms, or reversibility in lung function; no treatment with inhaled or systemic corticosteroids;",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Ensure RT teaches mother proper usage of the tank or other supplies (ie. nebulizer)",
+   "verdict": "partly_concordant",
+   "summary": "Guidance supports equipment training before discharge on home oxygen but directs it to all home caregivers, with competency documented once all have completed education, and includes home pulse oximeters and fire and smoke safety in the teaching [Hayes2019][Dawson2026][Kapur2020]; no source specifies which discipline teaches.",
+   "note": "Current evidence suggests education for all home caregivers, with competency in delivering home oxygen documented once all of them have completed it [Hayes2019]. The teaching described covers the oxygen delivery equipment [Dawson2026][Hayes2019], and the risks of smoking and open flames near the oxygen source [Hayes2019][Kapur2020].",
+   "evidence": [
+    {
+     "ref": "Hayes2019",
+     "quote": "Home caregiver education should address appropriate management of the equipment and skills to interpret and respond to abnormal SpO2 measurements while applying these data to the clinical status of the child.",
+     "location": "Providing HOT, Home Safety"
+    },
+    {
+     "ref": "Hayes2019",
+     "quote": "The panel recommends documentation of competency in the delivery of HOT to a child once all home caregivers have completed education.",
+     "location": "Providing HOT, Home Safety"
+    },
+    {
+     "ref": "Hayes2019",
+     "quote": "Education regarding the risks of smoking and open flames in the home, as well as the use of oil-based products or other fuels near the oxygen source, should be provided (121, 134, 140).",
+     "location": "Providing HOT, Home Safety"
+    },
+    {
+     "ref": "Dawson2026",
+     "quote": "Caregivers must be trained on the equipment they will be utilizing.",
+     "location": "Preparing For Home Oxygen Prior to Discharge"
+    },
+    {
+     "ref": "Dawson2026",
+     "quote": "This includes both the physical equipment used to deliver home oxygen and pulse oximeters.",
+     "location": "Preparing For Home Oxygen Prior to Discharge"
+    },
+    {
+     "ref": "Kapur2020",
+     "quote": "Home caregiver education should address the risks associated with smoking and open flames near the oxygen source.",
+     "location": "Practical Considerations for Home Oxygen"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Peds pulm generally likes follow up 2-4 weeks post discharge, Dr. McCallin always wants the babies to see their actual PCP first.",
+   "verdict": "practice_varies",
+   "summary": "Recommended follow-up after discharge on home oxygen differs: a US expert Delphi panel reached consensus on in-person pulmonary follow-up within 1 month of discharge for infants discharged on oxygen, while its results also give a 1-2 month window with some suggesting within 2 weeks [Levin2023], the TSANZ position statement gives a 4–6 week window for the first clinical review [Kapur2020], a 2026 expert review recommends regular weekly to monthly visits with a qualified provider during outpatient weaning [Dawson2026], the ATS guideline asks for regular follow-up without a set interval [Hayes2019], and a QI project shortened time to pulmonology follow-up to an average of 25.1 days [Stephenson2026]; no source addresses seeing the primary care provider before the pulmonologist.",
+   "evidence": [
+    {
+     "ref": "Levin2023",
+     "quote": "Consensus was established that infants with moderate-severe BPD (those who remain on respiratory support at 36 weeks) and those discharged on oxygen should be targeted for in-person pulmonary follow-up within 1 month of hospital discharge.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Levin2023",
+     "quote": "There was agreement that infants with BPD discharged on supplemental oxygen should have pulmonary follow-up within 1-2 months (some suggested within 2 weeks) and in-person if able (although telehealth visit may be an acceptable alternative if in-person assessment is delayed).",
+     "location": "Results, Discharge on home oxygen"
+    },
+    {
+     "ref": "Levin2023",
+     "quote": "Expert panelists were in consensus that infants with moderate-severe BPD, who remain on respiratory support at 36 weeks PMA, and those discharged on oxygen should be prioritized for pediatric pulmonary follow-up, which should be within one month of neonatal discharge and in-person to allow for collection of vital signs, weight, and measurements.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Kapur2020",
+     "quote": "SpO2 should be assessed by overnight oximetry in the days prior to discharge and have the first clinical review in a 4–6 week window.",
+     "location": "Weaning Off Home Supplemental Oxygen, Box 1 item 2"
+    },
+    {
+     "ref": "Dawson2026",
+     "quote": "Regular weekly to monthly visits with a qualified provider is also recommended.",
+     "location": "Weaning off home oxygen therapy in the outpatient setting"
+    },
+    {
+     "ref": "Hayes2019",
+     "quote": "Regular follow-up with a healthcare provider is required for children on HOT, because repeated assessment of oxygen needs and changes in respiratory status should be performed.",
+     "location": "Providing HOT, Follow-up"
+    },
+    {
+     "ref": "Stephenson2026",
+     "quote": "We also observed a reduction in time to outpatient pulmonology follow up, decreasing from an average of 42.7 days following NICU discharge to 25.1 days (post-intervention).",
+     "location": "Abstract, Results"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c2",
+   "topic": "Pre-discharge overnight oximetry on the home flow",
+   "note": "Current evidence suggests oxygen saturation be assessed by overnight oximetry in the days before discharge, and that the safety of short-term disconnection from oxygen be assessed before discharge [Kapur2020]; a 2026 expert review describes overnight oximetry or polysomnography as useful to confirm stability on the home level of oxygen [Dawson2026].",
+   "evidence": [
+    {
+     "ref": "Kapur2020",
+     "quote": "SpO2 should be assessed by overnight oximetry in the days prior to discharge and have the first clinical review in a 4–6 week window.",
+     "location": "Weaning Off Home Supplemental Oxygen, Box 1 item 2"
+    },
+    {
+     "ref": "Kapur2020",
+     "quote": "Safety of short‐term disconnection from supplemental oxygen should be assessed before discharge, with majority of infants with CNLD not ready for discharge until supplemental oxygen requirement is ≤0.5 L/min.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Dawson2026",
+     "quote": "Overnight pulse oximetry studies or polysomnography can be useful tools to ensure that infants are stable on a home level of oxygen without significant hypoxic events.",
+     "location": "Preparing For Home Oxygen Prior to Discharge"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c4",
+   "topic": "Home pulse oximetry and caregiver training in its use",
+   "note": "Current evidence suggests in-home pulse oximetry monitoring for children on home oxygen, with caregiver training in its use [Hayes2019].",
+   "evidence": [
+    {
+     "ref": "Hayes2019",
+     "quote": "Oxygen therapy monitoring by pulse oximetry in the home",
+     "location": "Summary of Recommendations, Implementation"
+    },
+    {
+     "ref": "Hayes2019",
+     "quote": "With the panel recommending the monitoring of children on HOT with pulse oximetry in the home, appropriate caregiver training is required for its use and application.",
+     "location": "Providing HOT, Monitoring"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Hayes2019",
+   "role": "source",
+   "authors": "Hayes D Jr, Wilson KC, Krivchenia K, et al.",
+   "title": "Home Oxygen Therapy for Children. An Official American Thoracic Society Clinical Practice Guideline",
+   "journal": "Am J Respir Crit Care Med",
+   "year": "2019",
+   "volume": "199",
+   "issue": "3",
+   "pages": "e5-e23",
+   "doi": "10.1164/rccm.201812-2276ST",
+   "pmid": "30707039",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30707039/",
+    "https://api.crossref.org/works/10.1164/rccm.201812-2276ST"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Cristea2021",
+   "role": "source",
+   "authors": "Cristea AI, Ren CL, Amin R, et al.",
+   "title": "Outpatient Respiratory Management of Infants, Children, and Adolescents with Post-Prematurity Respiratory Disease: An Official American Thoracic Society Clinical Practice Guideline",
+   "journal": "Am J Respir Crit Care Med",
+   "year": "2021",
+   "volume": "204",
+   "issue": "12",
+   "pages": "e115-e133",
+   "doi": "10.1164/rccm.202110-2269ST",
+   "pmid": "34908518",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34908518/",
+    "https://api.crossref.org/works/10.1164/rccm.202110-2269ST"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Duijts2020",
+   "role": "source",
+   "authors": "Duijts L, van Meel ER, Moschino L, et al.",
+   "title": "European Respiratory Society guideline on long-term management of children with bronchopulmonary dysplasia",
+   "journal": "Eur Respir J",
+   "year": "2020",
+   "volume": "55",
+   "issue": "1",
+   "pages": "1900788",
+   "doi": "10.1183/13993003.00788-2019",
+   "pmid": "31558663",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31558663/",
+    "https://api.crossref.org/works/10.1183/13993003.00788-2019"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "BalfourLynn2009",
+   "role": "source",
+   "authors": "Balfour-Lynn IM, Field DJ, Gringras P, et al.",
+   "title": "BTS guidelines for home oxygen in children",
+   "journal": "Thorax",
+   "year": "2009",
+   "volume": "64 Suppl 2",
+   "issue": "",
+   "pages": "ii1-26",
+   "doi": "10.1136/thx.2009.116020",
+   "pmid": "19586968",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19586968/",
+    "https://api.crossref.org/works/10.1136/thx.2009.116020"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Fitzgerald2008",
+   "role": "source",
+   "authors": "Fitzgerald DA, Massie RJ, Nixon GM, et al.",
+   "title": "Infants with chronic neonatal lung disease: recommendations for the use of home oxygen therapy",
+   "journal": "Med J Aust",
+   "year": "2008",
+   "volume": "189",
+   "issue": "10",
+   "pages": "578-582",
+   "doi": "10.5694/j.1326-5377.2008.tb02186.x",
+   "pmid": "19012558",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19012558/",
+    "https://api.crossref.org/works/10.5694/j.1326-5377.2008.tb02186.x"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "AAP2008",
+   "role": "source",
+   "authors": "American Academy of Pediatrics Committee on Fetus and Newborn",
+   "title": "Hospital discharge of the high-risk neonate",
+   "journal": "Pediatrics",
+   "year": "2008",
+   "volume": "122",
+   "issue": "5",
+   "pages": "1119-1126",
+   "doi": "10.1542/peds.2008-2174",
+   "pmid": "18977994",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18977994/",
+    "https://api.crossref.org/works/10.1542/peds.2008-2174"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Dawson2026",
+   "role": "source",
+   "authors": "Dawson S, Berlin K, Brewer B, Lagatta J",
+   "title": "Home Oxygen Use and Post-Discharge Management of Infants with Bronchopulmonary Dysplasia",
+   "journal": "Clin Perinatol",
+   "year": "2026",
+   "volume": "53",
+   "issue": "2",
+   "pages": "263-275",
+   "doi": "10.1016/j.clp.2026.02.009",
+   "pmid": "42276720",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42276720/",
+    "https://api.crossref.org/works/10.1016/j.clp.2026.02.009"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Stephenson2026",
+   "role": "source",
+   "authors": "Stephenson N, Lynch SK, Donnelly LF, Stoudemire W",
+   "title": "Creation & implementation of discharge guidelines for preterm infants with bronchopulmonary dysplasia",
+   "journal": "J Perinatol",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1038/s41372-026-02725-7",
+   "pmid": "42697944",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42697944/",
+    "https://api.crossref.org/works/10.1038/s41372-026-02725-7"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Finer1996",
+   "role": "source",
+   "authors": "Finer NN, Bates R, Tomat P",
+   "title": "Low flow oxygen delivery via nasal cannula to neonates",
+   "journal": "Pediatr Pulmonol",
+   "year": "1996",
+   "volume": "21",
+   "issue": "1",
+   "pages": "48-51",
+   "doi": "10.1002/(SICI)1099-0496(199601)21:1<48::AID-PPUL8>3.0.CO;2-M",
+   "pmid": "8776266",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/8776266/",
+    "https://api.crossref.org/works/10.1002/(SICI)1099-0496(199601)21:1<48::AID-PPUL8>3.0.CO;2-M"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Walsh2005",
+   "role": "source",
+   "authors": "Walsh M, Engle W, Laptook A, et al.",
+   "title": "Oxygen delivery through nasal cannulae to preterm infants: can practice be improved?",
+   "journal": "Pediatrics",
+   "year": "2005",
+   "volume": "116",
+   "issue": "4",
+   "pages": "857-861",
+   "doi": "10.1542/peds.2004-2411",
+   "pmid": "16199694",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/16199694/",
+    "https://api.crossref.org/works/10.1542/peds.2004-2411"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "OConnor2023",
+   "role": "source",
+   "authors": "O'Connor K, Davies MW",
+   "title": "Bronchopulmonary dysplasia and carbon dioxide retention",
+   "journal": "Acta Paediatr",
+   "year": "2023",
+   "volume": "112",
+   "issue": "6",
+   "pages": "1209-1212",
+   "doi": "10.1111/apa.16773",
+   "pmid": "36951662",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36951662/",
+    "https://api.crossref.org/works/10.1111/apa.16773"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Sugimoto2026",
+   "role": "source",
+   "authors": "Sugimoto C, Brady JM, Hysinger E, Kingma M, House M",
+   "title": "Influence of a comprehensive BPD follow-up clinic on one-year outcomes of patients with bronchopulmonary dysplasia discharged on home supplemental oxygen therapy",
+   "journal": "J Perinatol",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1038/s41372-026-02843-2",
+   "pmid": "42527549",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42527549/",
+    "https://api.crossref.org/works/10.1038/s41372-026-02843-2"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Liu2026",
+   "role": "source",
+   "authors": "Liu F, Ling Y, Fan X, Cheng X, Chen Z, Zhu J",
+   "title": "Safety risk identification and family empowerment needs in home oxygen therapy for preterm infants with bronchopulmonary dysplasia: a qualitative study",
+   "journal": "BMJ Paediatr Open",
+   "year": "2026",
+   "volume": "10",
+   "issue": "1",
+   "pages": "e005022",
+   "doi": "10.1136/bmjpo-2026-005022",
+   "pmid": "42957182",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42957182/",
+    "https://api.crossref.org/works/10.1136/bmjpo-2026-005022"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Kapur2020",
+   "role": "source",
+   "authors": "Kapur N, Nixon G, Robinson P, et al.",
+   "title": "Respiratory management of infants with chronic neonatal lung disease beyond the NICU: A position statement from the Thoracic Society of Australia and New Zealand",
+   "journal": "Respirology",
+   "year": "2020",
+   "volume": "25",
+   "issue": "8",
+   "pages": "880-888",
+   "doi": "10.1111/resp.13876",
+   "pmid": "32510776",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32510776/",
+    "https://api.crossref.org/works/10.1111/resp.13876"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "DawsonSK2020",
+   "role": "source",
+   "authors": "Dawson SK, D'Andrea LA, Lau R, Lagatta JM",
+   "title": "Using a home oxygen weaning protocol and pCO(2) to evaluate outcomes for infants with bronchopulmonary dysplasia discharged on home oxygen",
+   "journal": "Pediatr Pulmonol",
+   "year": "2020",
+   "volume": "55",
+   "issue": "12",
+   "pages": "3293-3303",
+   "doi": "10.1002/ppul.25057",
+   "pmid": "32897654",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32897654/",
+    "https://api.crossref.org/works/10.1002/ppul.25057"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Kovesi2006",
+   "role": "source",
+   "authors": "Kovesi T, Abdurahman A, Blayney M",
+   "title": "Elevated carbon dioxide tension as a predictor of subsequent adverse events in infants with bronchopulmonary dysplasia",
+   "journal": "Lung",
+   "year": "2006",
+   "volume": "184",
+   "issue": "1",
+   "pages": "7-13",
+   "doi": "10.1007/s00408-005-2556-1",
+   "pmid": "16598646",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/16598646/",
+    "https://api.crossref.org/works/10.1007/s00408-005-2556-1"
+   ],
+   "verified_date": "2026-11-30"
+  },
+  {
+   "key": "Levin2023",
+   "role": "source",
+   "authors": "Levin JC, Annesi CA, Williams DN, et al.",
+   "title": "Discharge Practices for Infants with Bronchopulmonary Dysplasia: A Survey of National Experts",
+   "journal": "J Pediatr",
+   "year": "2023",
+   "volume": "253",
+   "issue": "",
+   "pages": "72-78.e3",
+   "doi": "10.1016/j.jpeds.2022.09.018",
+   "pmid": "36126730",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36126730/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2022.09.018"
+   ],
+   "verified_date": "2026-11-30"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-11-30",
+  "quotes_checked": 136,
+  "references_verified": 17,
+  "known_limitations": [
+   "Most sources study preterm infants with bronchopulmonary dysplasia; infants discharged on oxygen for other reasons are covered only by the ATS 2019 guideline.",
+   "BalfourLynn2009 (BTS 2009) could not be retrieved (no abstract; full text HTTP 403) and is not quoted or cited; Duijts2020 (ERS 2020) is cited through its abstract only (PDF HTTP 403).",
+   "Kovesi2006 is abstract only; the >60 mmHg pCO2 figure attributed to it by DawsonSK2020 could not be confirmed and is not stated.",
+   "Four Levin2023 table quotes are taken from the PMC XML (tables are not in the text extraction).",
+   "No source sets a minimum home oxygen flow for discharge or addresses seeing the primary care provider before the pulmonologist."
+  ]
+ }
+}
