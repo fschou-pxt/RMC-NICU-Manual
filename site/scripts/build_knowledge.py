@@ -98,7 +98,7 @@ def home_sections():
         d = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
         lines.append(f"NEW UPDATE - {d:%b} {d.day}, {d.year}\n")
         for item in m.group(4).strip().splitlines():
-            lines.append(re.sub(r"@sec-([\w-]+)", lambda r: f"[{r.group(0)}]({sec_url(r.group(1))})", item))
+            lines.append(re.sub(r"@sec-([\w-]+)", lambda r: f"[{r.group(0)}]({sec_url(r.group(0)[1:])})", item))
         lines.append("")
     about = re.search(r"## About this manual\n(.*?)\n<p class=\"credit\">", src, re.S)
     title = "KP Riverside Neonatal ICU Manual"
