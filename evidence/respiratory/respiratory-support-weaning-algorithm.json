@@ -1,0 +1,790 @@
+{
+ "chapter": "respiratory",
+ "section": "Respiratory Support Weaning Algorithm",
+ "anchor": "respiratory.html#respiratory-support-weaning-algorithm",
+ "source": {
+  "file": "site/src/content/docs/respiratory.mdx",
+  "lines": "513-551",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-01",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 8,
+  "operational": 0,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "Preterm infants in the NICU still on non-invasive respiratory support (CPAP) at 32 weeks postmenstrual age, followed while weaning to room air through about 33 weeks PMA",
+  "topic": "Stepwise weaning from CPAP to room air at and after 32 weeks PMA: grouping by CPAP pressure and FiO2, pressure wean and room-air trial, HFNC and low-flow step-down, FiO2 targets, and routing to diuretics and echocardiography for late pulmonary hypertension when weaning fails",
+  "basis": "Heading \"Respiratory Support Weaning Algorithm\" (chapter Respiratory) and the flowchart's first node \"Respiratory support at 32 weeks PMA\"; Population context in evidence_sheet.md",
+  "set_aside": [
+   {
+    "ref": "AHAATS2015PH",
+    "population": "Children with pulmonary hypertension (paediatric guideline)",
+    "reason": "No open full text and the abstract contains no screening recommendation; not quoted"
+   },
+   {
+    "ref": "Krishnan2017PPHNet",
+    "population": "Children with BPD and pulmonary hypertension",
+    "reason": "No open full text and the abstract contains no usable recommendation; its 36-week screening advice is used only as quoted in ERS2024DevLungPH"
+   },
+   {
+    "ref": "EPPVDN2019PH",
+    "population": "Children with pulmonary hypertension (paediatric consensus)",
+    "reason": "No open full text and the abstract contains no screening recommendation; not quoted"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "a[\"Respiratory support at 32 weeks PMA\"] --> b/c/d/e (SCENARIO 1: CPAP 4cmH2O FiO2 21% for > 24hrs; SCENARIO 2: CPAP 5cmH2O FiO2 21%; SCENARIO 3: CPAP 5cmH2O FiO2 >21%; SCENARIO 4: CPAP >5cmH2O)",
+   "verdict": "insufficient",
+   "summary": "No retrieved guideline names 32 weeks PMA as the point for a structured CPAP-weaning assessment or sorts infants into these pressure and FiO2 groups; a 2015 literature review concluded that readiness to wean is usually reached at 32 to 33 weeks CGA, a 2026 cohort of infants born <32 weeks found a median PMA at successful weaning of 36.0 weeks that fell with rising GA, and a 2020 systematic review advises each unit to write its own protocol with prespecified readiness-to-wean criteria [Amatya2015Weaning; Eguchi2026PMAWeaning; vanDelft2020Weaning].",
+   "evidence": [
+    {
+     "ref": "Amatya2015Weaning",
+     "quote": "From the present literature, we conclude that criteria for readiness for NCPAP wean is usually when neonates attain a CGA of 32 to 33 weeks and weight of 1600 g.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Eguchi2026PMAWeaning",
+     "quote": "The median PMA at successful weaning was 36.0 weeks. PMA at successful weaning was negatively correlated with GA.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "CochraneCPAPWithdrawal2011",
+     "quote": "At what point an infant is considered stable enough to attempt to start withdrawing their NCPAP is not clearly established.",
+     "location": "Abstract, Background"
+    },
+    {
+     "ref": "vanDelft2020Weaning",
+     "quote": "Neonatal units should make their own specific weaning protocol with prespecified readiness-to-wean criteria and provide adequate training for nursing staff, so that CPAP weaning is consistent and transparent within a certain unit.",
+     "location": "Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "c --> b (SCENARIO 2: CPAP 5cmH2O FiO2 21% -> SCENARIO 1: CPAP 4cmH2O FiO2 21% for > 24hrs); b --> f(\"Room air trial\")",
+   "verdict": "concordant",
+   "summary": "The 2025 European RDS guideline states that gradual reduction of CPAP pressure gives a greater likelihood of success than sudden cessation [Sweet2026RDS], and a Cochrane review found that weaning to a predefined pressure before stopping shortened CPAP, oxygen and hospital duration compared with cycling off CPAP [CochraneCPAPWithdrawal2011]; in an RCT of 372 infants born before 32 weeks, pressure weaning improved first-attempt success in infants born before 28 weeks but not overall [Jensen2018SuddenVsPressure], a 2020 meta-analysis found a non-significant RR of 1.30 for first-attempt success [vanDelft2020Weaning], and the 4 cmH2O end point and 24 hours in FiO2 0.21 on CPAP come from trial protocols rather than tested comparisons [Soonsawad2016HFNC; AbdelHady2011NC].",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "When weaning babies from CPAP, a gradual reduction in pressure rather than sudden cessation of CPAP results in greater likelihood of success [154].",
+     "location": "Respiratory support, weaning paragraph"
+    },
+    {
+     "ref": "CochraneCPAPWithdrawal2011",
+     "quote": "Infants who have their NCPAP pressure weaned to a predefined level and then stop NCPAP completely have less total time on NCPAP and shorter durations of oxygen therapy and hospital stay compared with those that have NCPAP removed for a predetermined number of hours each day.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Jensen2018SuddenVsPressure",
+     "quote": "More infants born before 28 weeks of gestation were successfully weaned from nCPAP during the first attempt in the pressure wean group compared with the sudden wean group (risk difference, 31%; 95% CI, 13%-50%), but there was no difference in the duration of nCPAP and oxygen supplementation.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Jensen2018SuddenVsPressure",
+     "quote": "No difference was found in any of the secondary outcomes.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "vanDelft2020Weaning",
+     "quote": "With gradual pressure wean, the relative risk of successful weaning at the first attempt was 1.30 (95% CI 0.93 to 1.83), as compared with sudden discontinuation.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Soonsawad2016HFNC",
+     "quote": "In the CPAP group, pressure was reduced by 1 cm H2O every 24 h until stable on CPAP 4 cm H2O and then discontinued.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "AbdelHady2011NC",
+     "quote": "The no-NC group were kept on NCPAP until they were on FiO(2)=0.21 for 24 h, and then were weaned off NCPAP completely without any exposure to NC.",
+     "location": "Abstract, Design/Methods"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "f --> h[\"Failed\"]; h --> i(\"Wean to HFNC 2LPM for 24-72hrs\")",
+   "verdict": "partly_concordant",
+   "summary": "The 2025 European RDS guideline allows HFNC as part of weaning non-invasive support (A2), but a 2024 meta-analysis rates the evidence as low certainty and advises caution in extremely preterm infants, the two RCTs that stepped down to HFNC at 2 L/min (infants ≥28 weeks GA) used it as the first weaning step at FiO2 ≤0.30 rather than after a failed trial off CPAP and reported opposite effects on oxygen exposure, a 2020 meta-analysis found that step-down to nasal cannula lengthened oxygen supplementation, and no source tests a fixed 24-72 h period [Sweet2026RDS; HFNCWeanMeta2024; AbdelHady2011NC; Badiee2015HFNC; vanDelft2020Weaning].",
+   "note": "Current evidence suggests HFNC can be used in weaning from non-invasive support (high-certainty evidence, weak recommendation) [Sweet2026RDS], although a 2024 meta-analysis rated the evidence low certainty and advised caution in extremely preterm infants [HFNCWeanMeta2024]. Trials using 2 L/min started HFNC as the first step down from CPAP rather than after a failed trial off CPAP, with conflicting effects on oxygen exposure [AbdelHady2011NC; Badiee2015HFNC]; pooled, step-down to nasal cannula lengthened oxygen supplementation by 7.80 days versus abrupt CPAP stopping [vanDelft2020Weaning].",
+   "evidence": [
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "HFNC reduces nasal discomfort and can be used as part of weaning NRS (A2).",
+     "location": "Non-invasive respiratory support, Recommendation 6"
+    },
+    {
+     "ref": "Sweet2026RDS",
+     "quote": "Quality of evidence High certainty A Moderate certainty B Low certainty C Very low certainty D Strength of recommendation Strong recommendation 1 Weak or conditional recommendation 2",
+     "location": "Table 1 (Representations of quality of evidence and strength of recommendations)"
+    },
+    {
+     "ref": "HFNCWeanMeta2024",
+     "quote": "Low certainty of evidence suggests using HFNC for weaning CPAP in preterm infants may not impact the duration of respiratory support. Caution is advised when considering HFNC for weaning CPAP, especially in extremely preterm infants, until additional supportive evidence on its safety becomes available.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "AbdelHady2011NC",
+     "quote": "The NC-group was weaned off NCPAP when FiO(2) was ≤0.30 to NC (2 L/min) followed by gradual weaning from oxygen.",
+     "location": "Abstract, Design/Methods"
+    },
+    {
+     "ref": "AbdelHady2011NC",
+     "quote": "Weaning preterm infants from NCPAP to NC is associated with increased exposure to oxygen and longer duration of respiratory support.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Badiee2015HFNC",
+     "quote": "The HFNC group was given HFNC with flow of 2 L/min and FIO2 = 0.3 after discontinuation from NCPAP.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Badiee2015HFNC",
+     "quote": "The mean duration of oxygen therapy was significantly lower in HFNC group compared to non-HFNC group (20.6 ± 16.8 h vs. 49.6 ± 25.3 h, P < 0.001).",
+     "location": "Results"
+    },
+    {
+     "ref": "vanDelft2020Weaning",
+     "quote": "A stepdown strategy to nasal cannula resulted in an almost 3-week reduction in the PMA at successful weaning (MD −2.70 (95% CI −3.87 to −1.52)) but was associated with a significantly longer duration of oxygen supplementation (MD 7.80 days (95% CI 5.31 to 10.28)).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "vanDelft2020Weaning",
+     "quote": "As compared with abrupt stopping CPAP, both gradual weaning (2 trials, 422 infants, MD 1.45 days (95% CI 0.38 to 2.53)) as well as a stepdown strategy (2 trials, 148 infants, MD 7.80 days (95% CI 5.31 to 10.28)) resulted in a significant increase in the total duration of oxygen supplementation",
+     "location": "Results, Total duration of oxygen supplementation"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "i --> p[\"FiO2 remained at 21%\"]; i --> q[\"FiO2 increased to >21%\"]; q --> s[\"Wean to 21%\"]; s --> p; p --> r[\"Wean flow by 0.25-0.5 LPM q24-48hrs\"]; r --> j[\"Room air\"]",
+   "verdict": "insufficient",
+   "summary": "A Cochrane review found no eligible studies on how to wean or withdraw HFNC in preterm infants and a 2020 systematic review found such studies completely lacking [CochraneHFNCDiscontinuation2015; vanDelft2020Weaning]; one trial protocol lowered flow only once FiO2 reached 0.21, by 0.5 L/min every 1 h until 0.5 L/min [Badiee2015HFNC], and another lowered it by 1 L/min every 24 h to 2-3 L/min depending on body weight before stopping [Soonsawad2016HFNC]; these are Methods descriptions rather than tested schedules.",
+   "evidence": [
+    {
+     "ref": "CochraneHFNCDiscontinuation2015",
+     "quote": "There is currently no evidence available to suggest the best strategy for weaning and withdrawing HHFNC as a respiratory support in preterm infants.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "vanDelft2020Weaning",
+     "quote": "However, studies on how to wean HFNC are completely lacking.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Badiee2015HFNC",
+     "quote": "HFNC flow was kept at 2 L/min until FIO2 requirements were 0.21. After that, we had lowered HFNC flow 0.5 L/min every 1 h until a flow of 0.5 L/min achieved.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Soonsawad2016HFNC",
+     "quote": "In the HHHFNC group, flow rate was reduced by 1 liter/min every 24 h to 2-3 liters/min depending on body weight (i.e. < or ≥1,000 g), and then HHHFNC was discontinued.",
+     "location": "Abstract, Methods"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "r --> t[\"Frequent desats during weaning/ FiO2 increased to > 21%\"]; t --> u(\"Consider microflow\"); u --> j",
+   "verdict": "insufficient",
+   "summary": "No retrieved source tests low-flow nasal cannula as a step for desaturations or a rising FiO2 during HFNC flow weaning: a 2020 systematic review names HFNC-to-low-flow step-down as a weaning strategy without results specific to it, and a 24-hour RCT in infants ready to stop CPAP (a different comparison) found more intermittent hypoxaemia on low-flow cannula than on continued CPAP [vanDelft2020Weaning; Yazdi2024ExtCPAP].",
+   "evidence": [
+    {
+     "ref": "vanDelft2020Weaning",
+     "quote": "Possible weaning strategies were: (1) gradual weaning of proximal airway pressure for CPAP or flow rate for HFNC; (2) stepdown weaning, that is, switching from CPAP to either high-flow or low-flow nasal cannula (LFNC), or from HFNC to LFNC, based on prespecified criteria",
+     "location": "Methods"
+    },
+    {
+     "ref": "Yazdi2024ExtCPAP",
+     "quote": "The median (IQR) episodes of IH per 24-hour period was 20 (6-48) in the CPAP group and 76 (18-101) in the NC group (p=0.03).",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "d --> k(\"Wean FiO2 to 21% by 33 weeks PMA\"); k --> l[\"Successful\"]; l --> b",
+   "verdict": "insufficient",
+   "summary": "No retrieved source sets 33 weeks PMA as a target for weaning FiO2 to 21% on CPAP; trial protocols lowered FiO2 to 0.21 on CPAP before stopping it, and the PMA at successful weaning ranges from 32 to 33 weeks CGA in a 2015 literature review to a median of 36.0 weeks in a 2026 cohort of infants born <32 weeks [AbdelHady2011NC; Badiee2015HFNC; Amatya2015Weaning; Eguchi2026PMAWeaning].",
+   "evidence": [
+    {
+     "ref": "AbdelHady2011NC",
+     "quote": "The no-NC group were kept on NCPAP until they were on FiO(2)=0.21 for 24 h, and then were weaned off NCPAP completely without any exposure to NC.",
+     "location": "Abstract, Design/Methods"
+    },
+    {
+     "ref": "Badiee2015HFNC",
+     "quote": "In the non-HFNC group the newborns were maintained on NCPAP and FIO2 gradually decreased to 0.21.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Amatya2015Weaning",
+     "quote": "The successful wean occurs at CGA of 32 to 33 weeks and weight of 1600 g.",
+     "location": "Conclusion"
+    },
+    {
+     "ref": "Eguchi2026PMAWeaning",
+     "quote": "Only a small number of infants with earlier GA achieved successful weaning before 36 weeks of PMA.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "k --> m[\"Unsuccessful\"]; m --> o(\"Consider Diuretics algorithm\"); e --> o (SCENARIO 4: CPAP >5cmH2O -> Consider Diuretics algorithm); q --> o (FiO2 increased to >21% on HFNC -> Consider Diuretics algorithm)",
+   "verdict": "insufficient",
+   "summary": "No retrieved source addresses these triggers for considering diuretics (the diuretics algorithm is checked in its own section); Cochrane reviews found that distal diuretics improve pulmonary mechanics in preterm infants >3 weeks old with CLD in few small trials and that routine or sustained loop diuretics cannot be recommended, and a 2026 meta-analysis found no significant effect of diuretics on death or BPD [CochraneThiazide2011; CochraneLoopDiuretics2011; Neonatology2026DiureticsMA].",
+   "evidence": [
+    {
+     "ref": "CochraneThiazide2011",
+     "quote": "In preterm infants > 3 weeks of age with CLD, acute and chronic administration of distal diuretics improve pulmonary mechanics. However, positive effects should be interpreted with caution as the numbers of patients studied are small in surprisingly few randomized controlled trials.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "CochraneLoopDiuretics2011",
+     "quote": "In view of the lack of data from randomized trials concerning effects on important clinical outcomes, routine or sustained use of systemic loop diuretics in infants with (or developing) CLD cannot be recommended based on current evidence.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Neonatology2026DiureticsMA",
+     "quote": "The meta-analysis showed no significant effects of diuretics on death or BPD (RR, 1.10; 95% CI, 0.77-1.59) or mortality (RR, 0.44; 95% CI, 0.19-1.04).",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "v --> x[\"No\"]; x --> y(\"Echo for late PH assessment\")",
+   "verdict": "concordant",
+   "summary": "A review drawing on the European paediatric pulmonary vascular consensus indicates echocardiographic PH screening in any infant with prolonged oxygen requirement or unsatisfactory clinical improvement as well as in infants with established BPD at 36 weeks, and the 2024 ERS consensus advises considering echocardiography in infants needing prolonged respiratory support while noting uncertainty about screening timing [Hansmann2021BPDPH; ERS2024DevLungPH].",
+   "evidence": [
+    {
+     "ref": "Hansmann2021BPDPH",
+     "quote": "Screening for PH by TTE is indicated (1) if severe respiratory compromise is present in any preterm infant <28 weeks of gestation, (2) in any infant with established BPD at corrected age of 36 weeks gestation (p.m.) and before discharge, (3) in any infant with prolonged oxygen requirement, poor growth, unsatisfactory clinical improvement,",
+     "location": "Echocardiography for diagnosis and monitoring of PH"
+    },
+    {
+     "ref": "ERS2024DevLungPH",
+     "quote": "Echocardiography should also be considered in patients requiring prolonged respiratory support, especially with recurrent episodes of hypoxaemia, to re-screen for development of RV dysfunction, right-to-left shunting or PVS.",
+     "location": "Diagnostic evaluation, Echocardiography"
+    },
+    {
+     "ref": "ERS2024DevLungPH",
+     "quote": "Uncertainty regarding timing for initial echocardiography and follow-up testing intervals",
+     "location": "Challenges in DEVLD-PH evaluation"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Sweet2026RDS",
+   "role": "source",
+   "authors": "Sweet DG, Carnielli VP, Greisen G, et al.",
+   "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "123",
+   "issue": "4",
+   "pages": "514-539",
+   "doi": "10.1159/000551062",
+   "pmid": "41802129",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41802129/",
+    "https://api.crossref.org/works/10.1159/000551062"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "CochraneCPAPWithdrawal2011",
+   "role": "source",
+   "authors": "Jardine LA, Inglis GD, Davies MW",
+   "title": "Strategies for the withdrawal of nasal continuous positive airway pressure (NCPAP) in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2011",
+   "volume": "",
+   "issue": "2",
+   "pages": "CD006979",
+   "doi": "10.1002/14651858.CD006979.pub2",
+   "pmid": "21328289",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21328289/",
+    "https://api.crossref.org/works/10.1002/14651858.CD006979.pub2"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "vanDelft2020Weaning",
+   "role": "source",
+   "authors": "van Delft B, Van Ginderdeuren F, Lefevere J, van Delft C, Cools F",
+   "title": "Weaning strategies for the withdrawal of non-invasive respiratory support applying continuous positive airway pressure in preterm infants: a systematic review and meta-analysis",
+   "journal": "BMJ Paediatr Open",
+   "year": "2020",
+   "volume": "4",
+   "issue": "1",
+   "pages": "e000858",
+   "doi": "10.1136/bmjpo-2020-000858",
+   "pmid": "33263087",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33263087/",
+    "https://api.crossref.org/works/10.1136/bmjpo-2020-000858"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Amatya2015Weaning",
+   "role": "source",
+   "authors": "Amatya S, Rastogi D, Bhutada A, Rastogi S",
+   "title": "Weaning of nasal CPAP in preterm infants: who, when and how? a systematic review of the literature",
+   "journal": "World J Pediatr",
+   "year": "2015",
+   "volume": "11",
+   "issue": "1",
+   "pages": "7-13",
+   "doi": "10.1007/s12519-014-0535-4",
+   "pmid": "25557597",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25557597/",
+    "https://api.crossref.org/works/10.1007/s12519-014-0535-4"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Todd2012Weaning",
+   "role": "source",
+   "authors": "Todd DA, Wright A, Broom M, et al.",
+   "title": "Methods of weaning preterm babies <30 weeks gestation off CPAP: a multicentre randomised controlled trial",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2012",
+   "volume": "97",
+   "issue": "4",
+   "pages": "F236-240",
+   "doi": "10.1136/adc.2011-300133",
+   "pmid": "22611116",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22611116/",
+    "https://api.crossref.org/works/10.1136/adc.2011-300133"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "HFNCWeanMeta2024",
+   "role": "source",
+   "authors": "Balhareth Y, Razak A",
+   "title": "High Flow Nasal Cannula for Weaning Nasal Continuous Positive Airway Pressure in Preterm Infants: A Systematic Review and Meta-Analysis",
+   "journal": "Neonatology",
+   "year": "2024",
+   "volume": "121",
+   "issue": "3",
+   "pages": "359-369",
+   "doi": "10.1159/000536464",
+   "pmid": "38412846",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38412846/",
+    "https://api.crossref.org/works/10.1159/000536464"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "CHiPS2022",
+   "role": "source",
+   "authors": "Clements J, Christensen PM, Meyer M",
+   "title": "A randomised trial comparing weaning from CPAP alone with weaning using heated humidified high flow nasal cannula in very preterm infants: the CHiPS study",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2022",
+   "volume": "108",
+   "issue": "1",
+   "pages": "63-68",
+   "doi": "10.1136/archdischild-2021-323636",
+   "pmid": "35851035",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35851035/",
+    "https://api.crossref.org/works/10.1136/archdischild-2021-323636"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "CochraneHFNCDiscontinuation2015",
+   "role": "source",
+   "authors": "Farley RC, Hough JL, Jardine LA",
+   "title": "Strategies for the discontinuation of humidified high flow nasal cannula (HHFNC) in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2015",
+   "volume": "2015",
+   "issue": "6",
+   "pages": "CD011079",
+   "doi": "10.1002/14651858.CD011079.pub2",
+   "pmid": "26041053",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26041053/",
+    "https://api.crossref.org/works/10.1002/14651858.CD011079.pub2"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Soonsawad2016HFNC",
+   "role": "source",
+   "authors": "Soonsawad S, Tongsawang N, Nuntnarumit P",
+   "title": "Heated Humidified High-Flow Nasal Cannula for Weaning from Continuous Positive Airway Pressure in Preterm Infants: A Randomized Controlled Trial",
+   "journal": "Neonatology",
+   "year": "2016",
+   "volume": "110",
+   "issue": "3",
+   "pages": "204-209",
+   "doi": "10.1159/000446063",
+   "pmid": "27220537",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27220537/",
+    "https://api.crossref.org/works/10.1159/000446063"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "AbdelHady2011NC",
+   "role": "source",
+   "authors": "Abdel-Hady H, Shouman B, Aly H",
+   "title": "Early weaning from CPAP to high flow nasal cannula in preterm infants is associated with prolonged oxygen requirement: a randomized controlled trial",
+   "journal": "Early Hum Dev",
+   "year": "2011",
+   "volume": "87",
+   "issue": "3",
+   "pages": "205-208",
+   "doi": "10.1016/j.earlhumdev.2010.12.010",
+   "pmid": "21276671",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21276671/",
+    "https://api.crossref.org/works/10.1016/j.earlhumdev.2010.12.010"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Tang2015Weaning",
+   "role": "source",
+   "authors": "Tang J, Reid S, Lutz T, Malcolm G, Oliver S, Osborn DA",
+   "title": "Randomised controlled trial of weaning strategies for preterm infants on nasal continuous positive airway pressure",
+   "journal": "BMC Pediatr",
+   "year": "2015",
+   "volume": "15",
+   "issue": "",
+   "pages": "147",
+   "doi": "10.1186/s12887-015-0462-0",
+   "pmid": "26446072",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26446072/",
+    "https://api.crossref.org/works/10.1186/s12887-015-0462-0"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "FernandezAlvarez2014LFNC",
+   "role": "source",
+   "authors": "Fernandez-Alvarez JR, Gandhi RS, Amess P, Mahoney L, Watkins R, Rabe H",
+   "title": "Heated humidified high-flow nasal cannula versus low-flow nasal cannula as weaning mode from nasal CPAP in infants ≤28 weeks of gestation",
+   "journal": "Eur J Pediatr",
+   "year": "2014",
+   "volume": "173",
+   "issue": "1",
+   "pages": "93-98",
+   "doi": "10.1007/s00431-013-2116-2",
+   "pmid": "23942744",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23942744/",
+    "https://api.crossref.org/works/10.1007/s00431-013-2116-2"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Yazdi2024ExtCPAP",
+   "role": "source",
+   "authors": "Yazdi S, Carlo WA, Nakhmani A, et al.",
+   "title": "Extended CPAP or low-flow nasal cannula for intermittent hypoxaemia in preterm infants: a 24-hour randomised clinical trial",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2024",
+   "volume": "109",
+   "issue": "5",
+   "pages": "557-561",
+   "doi": "10.1136/archdischild-2023-326605",
+   "pmid": "38365446",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38365446/",
+    "https://api.crossref.org/works/10.1136/archdischild-2023-326605"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "ExtendedCPAP2025",
+   "role": "source",
+   "authors": "McEvoy CT, MacDonald KD, Go MA, et al.",
+   "title": "Extended Continuous Positive Airway Pressure in Preterm Infants Increases Lung Growth at 6 Months: A Randomized Controlled Trial",
+   "journal": "Am J Respir Crit Care Med",
+   "year": "2025",
+   "volume": "211",
+   "issue": "4",
+   "pages": "610-618",
+   "doi": "10.1164/rccm.202411-2169OC",
+   "pmid": "39977011",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39977011/",
+    "https://api.crossref.org/works/10.1164/rccm.202411-2169OC"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Eguchi2026PMAWeaning",
+   "role": "source",
+   "authors": "Eguchi S, Takeda T, Nakao A",
+   "title": "Duration of noninvasive respiratory support in preterm infants: Association with gestational age and risk factors for delayed weaning",
+   "journal": "J Perinatol",
+   "year": "2026",
+   "volume": "46",
+   "issue": "1",
+   "pages": "50-54",
+   "doi": "10.1038/s41372-025-02492-x",
+   "pmid": "41203900",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41203900/",
+    "https://api.crossref.org/works/10.1038/s41372-025-02492-x"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "AHAATS2015PH",
+   "role": "source",
+   "authors": "Abman SH, Hansmann G, Archer SL, et al.",
+   "title": "Pediatric Pulmonary Hypertension: Guidelines From the American Heart Association and American Thoracic Society",
+   "journal": "Circulation",
+   "year": "2015",
+   "volume": "132",
+   "issue": "21",
+   "pages": "2037-2099",
+   "doi": "10.1161/CIR.0000000000000329",
+   "pmid": "26534956",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26534956/",
+    "https://api.crossref.org/works/10.1161/CIR.0000000000000329"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Krishnan2017PPHNet",
+   "role": "source",
+   "authors": "Krishnan U, Feinstein JA, Adatia I, et al.",
+   "title": "Evaluation and Management of Pulmonary Hypertension in Children with Bronchopulmonary Dysplasia",
+   "journal": "J Pediatr",
+   "year": "2017",
+   "volume": "188",
+   "issue": "",
+   "pages": "24-34.e1",
+   "doi": "10.1016/j.jpeds.2017.05.029",
+   "pmid": "28645441",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28645441/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2017.05.029"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "ERS2024DevLungPH",
+   "role": "source",
+   "authors": "Varghese NP, Austin ED, Galambos C, et al.",
+   "title": "An interdisciplinary consensus approach to pulmonary hypertension in developmental lung disease",
+   "journal": "Eur Respir J",
+   "year": "2024",
+   "volume": "64",
+   "issue": "3",
+   "pages": "2400639",
+   "doi": "10.1183/13993003.00639-2024",
+   "pmid": "39147412",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39147412/",
+    "https://api.crossref.org/works/10.1183/13993003.00639-2024"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "CochraneLoopDiuretics2011",
+   "role": "source",
+   "authors": "Stewart A, Brion LP",
+   "title": "Intravenous or enteral loop diuretics for preterm infants with (or developing) chronic lung disease",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2011",
+   "volume": "2011",
+   "issue": "9",
+   "pages": "CD001453",
+   "doi": "10.1002/14651858.CD001453.pub2",
+   "pmid": "21901676",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21901676/",
+    "https://api.crossref.org/works/10.1002/14651858.CD001453.pub2"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "CochraneThiazide2011",
+   "role": "source",
+   "authors": "Stewart A, Brion LP, Ambrosio-Perez I",
+   "title": "Diuretics acting on the distal renal tubule for preterm infants with (or developing) chronic lung disease",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2011",
+   "volume": "2011",
+   "issue": "9",
+   "pages": "CD001817",
+   "doi": "10.1002/14651858.CD001817.pub2",
+   "pmid": "21901679",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21901679/",
+    "https://api.crossref.org/works/10.1002/14651858.CD001817.pub2"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Jensen2018SuddenVsPressure",
+   "role": "source",
+   "authors": "Jensen CF, Sellmer A, Ebbesen F, et al.",
+   "title": "Sudden vs Pressure Wean From Nasal Continuous Positive Airway Pressure in Infants Born Before 32 Weeks of Gestation: A Randomized Clinical Trial",
+   "journal": "JAMA Pediatr",
+   "year": "2018",
+   "volume": "172",
+   "issue": "9",
+   "pages": "824-831",
+   "doi": "10.1001/jamapediatrics.2018.2074",
+   "pmid": "30039171",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30039171/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2018.2074"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Badiee2015HFNC",
+   "role": "source",
+   "authors": "Badiee Z, Eshghi A, Mohammadizadeh M",
+   "title": "High flow nasal cannula as a method for rapid weaning from nasal continuous positive airway pressure",
+   "journal": "Int J Prev Med",
+   "year": "2015",
+   "volume": "6",
+   "issue": "",
+   "pages": "33",
+   "doi": "10.4103/2008-7802.154922",
+   "pmid": "25949783",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25949783/",
+    "https://api.crossref.org/works/10.4103/2008-7802.154922"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Hansmann2021BPDPH",
+   "role": "source",
+   "authors": "Hansmann G, Sallmon H, Roehr CC, Kourembanas S, Austin ED, Koestenberger M",
+   "title": "Pulmonary hypertension in bronchopulmonary dysplasia",
+   "journal": "Pediatr Res",
+   "year": "2021",
+   "volume": "89",
+   "issue": "3",
+   "pages": "446-455",
+   "doi": "10.1038/s41390-020-0993-4",
+   "pmid": "32521539",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32521539/",
+    "https://api.crossref.org/works/10.1038/s41390-020-0993-4"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "EPPVDN2019PH",
+   "role": "source",
+   "authors": "Hansmann G, Koestenberger M, Alastalo TP, et al.",
+   "title": "2019 updated consensus statement on the diagnosis and treatment of pediatric pulmonary hypertension: The European Pediatric Pulmonary Vascular Disease Network (EPPVDN), endorsed by AEPC, ESPR and ISHLT",
+   "journal": "J Heart Lung Transplant",
+   "year": "2019",
+   "volume": "38",
+   "issue": "9",
+   "pages": "879-901",
+   "doi": "10.1016/j.healun.2019.06.022",
+   "pmid": "31495407",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31495407/",
+    "https://api.crossref.org/works/10.1016/j.healun.2019.06.022"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Children2026PHScreenQI",
+   "role": "source",
+   "authors": "Sundaram A, Shah V, Ryan RM, et al.",
+   "title": "Improving Adherence to Postneonatal Pulmonary Hypertension Screening Guidelines in Very Low Birth Weight Infants: A Quality Improvement Initiative",
+   "journal": "Children (Basel)",
+   "year": "2026",
+   "volume": "13",
+   "issue": "11",
+   "pages": "1473",
+   "doi": "10.3390/children13111473",
+   "pmid": "43089606",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/43089606/",
+    "https://api.crossref.org/works/10.3390/children13111473"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Neonatology2026DiureticsMA",
+   "role": "source",
+   "authors": "Kato S, Koizumi M, Nirei J, et al.",
+   "title": "Diuretics for Preventing Bronchopulmonary Dysplasia in Preterm Infants: A Systematic Review and Meta-Analysis",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "1-17",
+   "doi": "10.1159/000553435",
+   "pmid": "42424248",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42424248/",
+    "https://api.crossref.org/works/10.1159/000553435"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Acta2024DiureticsSR",
+   "role": "source",
+   "authors": "Ó Briain E, Byrne AO, Dowling J, et al.",
+   "title": "Diuretics use in the management of bronchopulmonary dysplasia in preterm infants: A systematic review",
+   "journal": "Acta Paediatr",
+   "year": "2024",
+   "volume": "113",
+   "issue": "3",
+   "pages": "394-402",
+   "doi": "10.1111/apa.17093",
+   "pmid": "38214373",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38214373/",
+    "https://api.crossref.org/works/10.1111/apa.17093"
+   ],
+   "verified_date": "2026-12-01"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-01",
+  "quotes_checked": 131,
+  "references_verified": 27,
+  "known_limitations": [
+   "The flowchart's specific values (32/33 weeks PMA, >24 h on CPAP 4, HFNC 2 L/min for 24-72 h, 0.25-0.5 L/min every 24-48 h) are not tested in any retrieved trial or guideline; where they appear it is in trial Methods only.",
+   "No trials of how to wean HFNC were found (Cochrane 2015: no eligible studies).",
+   "Jensen2018SuddenVsPressure and several Cochrane reviews were available as abstracts only.",
+   "AHAATS2015PH, Krishnan2017PPHNet and EPPVDN2019PH had no usable text and are not quoted; the PPHNet 36-week echo advice is cited only as ERS2024DevLungPH reports it.",
+   "Diuretic evidence appears only for the routing step; diuretics themselves are checked in the Diuretics Algorithm section."
+  ]
+ }
+}

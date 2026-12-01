@@ -997,11 +997,11 @@
    "anchor": "respiratory.html#respiratory-support-weaning-algorithm",
    "lines": "513-551",
    "file": "site/src/content/docs/respiratory.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "respiratory-support-weaning-algorithm",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-12-01T00:13:16-08:00",
+   "finished": "2026-12-01T00:41:11-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 8 claims: 2 concordant, 1 partly_concordant, 5 insufficient; 0 omissions. 131 quotes checked, 27 references published."
   },
   {
    "n": 61,
@@ -1010,11 +1010,11 @@
    "anchor": "nutrition-fluid.html#sec-selenium",
    "lines": "107-143",
    "file": "site/src/content/docs/nutrition-fluid.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "guide-for-selenium-adjustment",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-12-01T00:13:16-08:00",
+   "finished": "2026-12-01T00:44:52-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 2 claims: 1 practice_varies, 1 insufficient; 0 omissions. 73 quotes checked, 20 references published."
   },
   {
    "n": 62,
@@ -1023,11 +1023,11 @@
    "anchor": "discharge.html#sec-humerus-fracture",
    "lines": "268-347",
    "file": "site/src/content/docs/discharge.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "newborn-humerus-fracture-discharge",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-12-01T00:13:16-08:00",
+   "finished": "2026-12-01T00:29:35-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 9 claims: 3 concordant, 6 insufficient; 1 omission. 59 quotes checked, 10 references published."
   },
   {
    "n": 63,
@@ -1036,11 +1036,11 @@
    "anchor": "respiratory.html#diuretics-algorithm",
    "lines": "552-580",
    "file": "site/src/content/docs/respiratory.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "diuretics-algorithm",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-12-01T00:13:16-08:00",
+   "finished": "2026-12-01T00:42:44-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 10 claims: 3 concordant, 1 partly_concordant, 2 practice_varies, 4 insufficient; 0 omissions. 99 quotes checked, 23 references published."
   },
   {
    "n": 64,

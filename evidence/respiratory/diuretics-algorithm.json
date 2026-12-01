@@ -1,0 +1,707 @@
+{
+ "chapter": "respiratory",
+ "section": "Diuretics Algorithm",
+ "anchor": "respiratory.html#diuretics-algorithm",
+ "source": {
+  "file": "site/src/content/docs/respiratory.mdx",
+  "lines": "552-580",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-01",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 10,
+  "operational": 0,
+  "definition": 1,
+  "context": 1
+ },
+ "scope": {
+  "population": "Preterm infants in the NICU with evolving or established BPD who still need respiratory support or supplemental oxygen, from around 32-33 weeks postmenstrual age",
+  "topic": "Whether and how to give a diuretic trial (furosemide, then spironolactone/hydrochlorothiazide) to help wean respiratory support, and what to evaluate when diuretics do not help",
+  "basis": "Heading \"Diuretics Algorithm\" in the Respiratory chapter, reached from the preceding \"Respiratory Support Weaning Algorithm\"; the section names no gestational-age limit",
+  "set_aside": [
+   {
+    "ref": "Duijts2020ERS",
+    "population": "Children with established BPD after hospital discharge or >36 weeks postmenstrual age",
+    "reason": "Older, post-discharge population; only the abstract was available"
+   },
+   {
+    "ref": "Cristea2021ATS",
+    "population": "Infants, children and adolescents with post-prematurity respiratory disease in outpatient care",
+    "reason": "Outpatient, post-discharge population older than the section's in-NICU infants"
+   },
+   {
+    "ref": "Ivy2024WSPH",
+    "population": "Neonatal and paediatric pulmonary hypertension in general",
+    "reason": "Diuretic statement concerns paediatric PAH in general, not preterm infants with BPD"
+   },
+   {
+    "ref": "Abman2015AHAATS",
+    "population": "Children with pulmonary hypertension",
+    "reason": "Full text not retrievable (publisher block); the PubMed abstract is a general summary with no statement on BPD-associated PH screening or diuretics; not used"
+   },
+   {
+    "ref": "Krishnan2017PPHNet",
+    "population": "Children with BPD and pulmonary hypertension",
+    "reason": "No text or abstract retrieved; its position is known only as reported by other sources, so not cited directly"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "a[\"Obtain baseline Chest X-Ray\"] --> b(\"Pulmonary congestion/edema?\")",
+   "verdict": "insufficient",
+   "summary": "Chest radiography is described as showing BPD-specific changes [Hansmann2021EPPVDN] and lung edema is noted as a frequent complication of lung disease in preterm infants [Stewart2011Loop], but no retrieved guideline, review or trial uses a chest radiograph showing congestion or edema to decide on diuretic therapy.",
+   "evidence": [
+    {
+     "ref": "Hansmann2021EPPVDN",
+     "quote": "While BPD-specific changes are detected on conventional chest X-ray, the initial assessment of suspected PH is based on transthoracic echocardiography (TTE) (Fig. 1).",
+     "location": "Diagnosis of BPD and BPD-PH, paragraph 2"
+    },
+    {
+     "ref": "Stewart2011Loop",
+     "quote": "Lung disease in preterm infants is often complicated with lung edema.",
+     "location": "Abstract, Background"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "b --> c(\"Yes\") ... c --> g[\"Lasix IV 1mg/kg/day or,<br/> PO 2mg/kg/day for 2 days<br/>(dosing up for discussion)\"]",
+   "verdict": "practice_varies",
+   "summary": "In preterm infants older than 3 weeks with CLD, furosemide improves lung compliance and oxygenation in the short term, but routine or sustained use cannot be recommended for lack of outcome data [Stewart2011Loop]; a consensus statement lists a diuretic trial among options for severe spells and notes that diuretic use varies widely between centres [Abman2017Interdisciplinary], and no source ties the trial to radiographic edema.",
+   "evidence": [
+    {
+     "ref": "Stewart2011Loop",
+     "quote": "In infants > 3 weeks of age with CLD, a single intravenous dose of 1 mg/kg of furosemide improves lung compliance and airway resistance for one hour. Chronic administration of furosemide improves both oxygenation and lung compliance.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Stewart2011Loop",
+     "quote": "In view of the lack of data from randomized trials concerning effects on important clinical outcomes, routine or sustained use of systemic loop diuretics in infants with (or developing) CLD cannot be recommended based on current evidence.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Abman2017Interdisciplinary",
+     "quote": "Although short-term results of use of these medications have been favorable for improving lung compliance, no clinically significant outcomes (such as changes in mortality, duration of mechanical ventilation, oxygen dependence, length of hospital stay, etc) have been reported, and the use of diuretics in sBPD is highly variable between centers.",
+     "location": "Pharmacologic Therapy for sBPD, Parenchymal or Distal Airspace Disease"
+    },
+    {
+     "ref": "Abman2017Interdisciplinary",
+     "quote": "Approaches to severe spells include vigorous suctioning, airway cultures to diagnose ventilator-associated pneumonia, transitioning mechanical ventilator strategies to provide better support to maintain lung volume, and consideration of a trial of drug therapy, such as a steroid “burst,” bronchodilators, and/or diuretics.",
+     "location": "Mechanical Ventilation in sBPD, Matching Ventilator Strategies with Lung Mechanics in sBPD"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "b --> d(\"No\"); d --> e[\"Empiric trial of diuretics\"]; d --> f[\"No role of diuretics\"]; e --> g",
+   "verdict": "practice_varies",
+   "summary": "Routine or sustained loop-diuretic use is not recommended for infants with or developing CLD [Stewart2011Loop], loop-diuretic exposure varied more than 6-fold between centres without a difference in mortality [Bamat2021Loop], diuretic use varies markedly by institution [Slaughter2013Variation], and a consensus statement lists a diuretic trial among options for severe spells [Abman2017Interdisciplinary]; no study compares an empiric trial with no diuretic in infants without radiographic edema.",
+   "evidence": [
+    {
+     "ref": "Stewart2011Loop",
+     "quote": "routine or sustained use of systemic loop diuretics in infants with (or developing) CLD cannot be recommended based on current evidence.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Bamat2021Loop",
+     "quote": "Mortality did not differ significantly between the 2 groups (aOR, 0.98; 95% CI, 0.62-1.53; P = .92), nor did postmenstrual age at discharge",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Bamat2021Loop",
+     "quote": "There was a greater than 6-fold difference in the proportion of days with loop diuretic exposure between subjects from the lowest (7.3%) and highest (49.4%) use centers (Figure 2). This degree of variation is likely explained, in part, by a lack of evidence-based practice consensus.",
+     "location": "Discussion, paragraph 1"
+    },
+    {
+     "ref": "Slaughter2013Variation",
+     "quote": "The frequency of diuretic administration to infants with BPD at US children's hospitals, as well as the specific diuretic regimen used, varies markedly by institution.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Abman2017Interdisciplinary",
+     "quote": "Approaches to severe spells include vigorous suctioning, airway cultures to diagnose ventilator-associated pneumonia, transitioning mechanical ventilator strategies to provide better support to maintain lung volume, and consideration of a trial of drug therapy, such as a steroid “burst,” bronchodilators, and/or diuretics.",
+     "location": "Mechanical Ventilation in sBPD, Matching Ventilator Strategies with Lung Mechanics in sBPD"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "g[\"Lasix IV 1mg/kg/day or,<br/> PO 2mg/kg/day for 2 days<br/>(dosing up for discussion)\"]",
+   "verdict": "concordant",
+   "summary": "Furosemide 1 mg/kg IV or 2 mg/kg enteral every 24 hours is the low-dose regimen of a 2025 RCT in infants <29 weeks [Greenberg2025Furosemide], the most common regimen in a NICU cohort with BPD [Bamat2024Tolerance] and a regimen with simulated peak concentrations rarely above the ototoxicity threshold [Randell2026PK], within the reviewed neonatal dose range [Pacifici2012PK]; no trial tests a 2-day duration, though the diuretic response roughly halves each day of repeated dosing [Bamat2024Tolerance] and serum electrolyte adverse events were more frequent with furosemide [Greenberg2025Furosemide].",
+   "evidence": [
+    {
+     "ref": "Greenberg2025Furosemide",
+     "quote": "The first 40 infants were randomized 3:1 (furosemide:placebo) into a low-dose cohort (1 mg/kg IV or 2 mg/kg enteral every 24 hours); the next 40 infants were randomized similarly into a medium-dose cohort (target dose 1 mg/kg IV or 2 mg/kg enteral every 6 hours).",
+     "location": "Methods, interventions"
+    },
+    {
+     "ref": "Greenberg2025Furosemide",
+     "quote": "For serum electrolyte AE, OR (furosemide vs placebo) was 4.46 (95% CI, 1.06-21.70; P = .048) for cohort 1 and 7.89 (95% CI, 1.50-61.91; P = .023) for cohort 2.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Randell2026PK",
+     "quote": "In contrast, no more than 1% of values exceeded threshold for other dosing regimens evaluated (1 mg/kg IV every 24 hours, 2 mg/kg enteral every 24 hours, and 1 mg/kg IV every 6 hours).",
+     "location": "Discussion, paragraph 1"
+    },
+    {
+     "ref": "Pacifici2012PK",
+     "quote": "The dose of furosemide, administered by intermittent intravenous infusion, is 1 mg/kg and may increase to a maximum of 2 mg/kg every 24 hours in premature infants and every 12 hours in full-term infants.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Bamat2024Tolerance",
+     "quote": "Furosemide exposures were most commonly gastric (49%), an IV-equivalent dose of 1 mg/kg (2 mg/kg enteral) (77%) and administered every 24 hours (71%).",
+     "location": "Results"
+    },
+    {
+     "ref": "Bamat2024Tolerance",
+     "quote": "The magnitude of the initial diuretic response was approximately halved on the second day of exposure and halved again on the third day (Figure 2).",
+     "location": "Discussion, paragraph 1"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "j --> m[\"Consider Aldactazide for long-term therapy\"] ; k --> m",
+   "verdict": "partly_concordant",
+   "summary": "In small RCTs of preterm infants >3 weeks with CLD, thiazide plus spironolactone for four weeks improved lung compliance and reduced furosemide need [Stewart2011Distal], data on clinical benefit of long-term diuretic therapy are limited [Segar2012Review], a European consensus on BPD-associated pulmonary hypertension says these drugs may be considered in severe BPD with multidisciplinary review because of growth and bone risks [Hansmann2021EPPVDN], and no source addresses their use after no response to furosemide.",
+   "note": "Current evidence suggests thiazide plus spironolactone improves pulmonary mechanics in preterm infants >3 weeks old with CLD in a few small trials [Stewart2011Distal], with limited data on clinical benefit from long-term therapy [Segar2012Review]. A European consensus on BPD-associated pulmonary hypertension says these drugs may be considered in infants with severe BPD, with multidisciplinary review of indication and duration because of effects on growth and bone [Hansmann2021EPPVDN]; neither source tests their use after no response to furosemide [Stewart2011Distal][Hansmann2021EPPVDN].",
+   "evidence": [
+    {
+     "ref": "Stewart2011Distal",
+     "quote": "In preterm infants > 3 weeks of age with CLD, a four week treatment with thiazide and spironolactone improved lung compliance and reduced the need for furosemide.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Stewart2011Distal",
+     "quote": "However, positive effects should be interpreted with caution as the numbers of patients studied are small in surprisingly few randomized controlled trials.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Segar2012Review",
+     "quote": "However, there are limited data suggesting a beneficial effect of long-term diuretic therapy on pulmonary function or clinical outcome in this population.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Hansmann2021EPPVDN",
+     "quote": "In addition, treatment with diuretics, that is, hydrochlorothiazide and spironolactone may be considered in infants with severe BPD.12 However, diuretic therapy in preterm infants remains controversial, given its negative impact on growth and the risk for metabolic bone disease. Thus, indications and duration of diuretic treatment should be discussed in a multidisciplinary team, involving cardiologists, neonatologists, pulmonologists, and nutritionists.",
+     "location": "Treatment, Supportive measures"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "i --> o[\"<strong>Continue to wean<br/>respiratory support</strong>\"] ; m --> o",
+   "verdict": "insufficient",
+   "summary": "No retrieved source in the section's population addresses continuing to wean respiratory support after a diuretic response or after starting a long-term distal diuretic.",
+   "evidence": []
+  },
+  {
+   "id": "c7",
+   "manual_text": "k --> l[\"Consider further workup and/or<br>wean pressure/flow empirically\"] ; f --> l",
+   "verdict": "concordant",
+   "summary": "Consensus statements support further evaluation when clinical improvement is unsatisfactory, with echocardiographic PH screening for prolonged oxygen need or unsatisfactory improvement [Hansmann2021EPPVDN] and catheterisation for disproportionate diuretic dependence or lack of improvement despite optimised support [Varghese2024PPHNet]; no retrieved source addresses empiric weaning of pressure or flow after diuretic failure.",
+   "evidence": [
+    {
+     "ref": "Hansmann2021EPPVDN",
+     "quote": "Screening for PH by TTE is indicated (1) if severe respiratory compromise is present in any preterm infant <28 weeks of gestation, (2) in any infant with established BPD at corrected age of 36 weeks gestation (p.m.) and before discharge, (3) in any infant with prolonged oxygen requirement, poor growth, unsatisfactory clinical improvement,12",
+     "location": "TTE section"
+    },
+    {
+     "ref": "Varghese2024PPHNet",
+     "quote": "Indications for cardiac catheterisation in DEVLD include recurrent or persistent pulmonary oedema, diuretic dependence that is disproportionate to the level of respiratory disease, lack of perceived clinical improvement despite optimised respiratory support and guidance for PH therapy [52].",
+     "location": "Cardiac catheterisation section"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "l --> p[\"Consider repeating Chest X-Ray\"]",
+   "verdict": "insufficient",
+   "summary": "A consensus statement notes that chest radiography and CT may inform ventilation strategy in developmental lung disease [Varghese2024PPHNet], but no retrieved source addresses repeating a chest radiograph in infants who do not respond to diuretics.",
+   "evidence": [
+    {
+     "ref": "Varghese2024PPHNet",
+     "quote": "Invasive mechanical ventilation approaches, including positive end-expiratory pressure (PEEP) ranges, will vary based on the underlying aetiology of the DEVLD, lung and airway mechanics, which may be further informed by imaging (chest radiography and CT) [64].",
+     "location": "Approaches to treatment for DEVLD-PH, Identified challenges"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "l --> n[\"Echo for late PH assessment<br/>Especially if frequent desats clinically\"]",
+   "verdict": "concordant",
+   "summary": "Consensus statements recommend echocardiographic PH screening in infants with BPD who have prolonged oxygen need or unsatisfactory improvement [Hansmann2021EPPVDN] and re-screening in those on prolonged respiratory support, especially with recurrent hypoxaemia [Varghese2024PPHNet], and note that intermittent hypoxemia contributes to late PH [Abman2017Interdisciplinary].",
+   "evidence": [
+    {
+     "ref": "Hansmann2021EPPVDN",
+     "quote": "Screening for PH by TTE is indicated (1) if severe respiratory compromise is present in any preterm infant <28 weeks of gestation, (2) in any infant with established BPD at corrected age of 36 weeks gestation (p.m.) and before discharge, (3) in any infant with prolonged oxygen requirement, poor growth, unsatisfactory clinical improvement,12",
+     "location": "TTE section"
+    },
+    {
+     "ref": "Varghese2024PPHNet",
+     "quote": "Echocardiography should also be considered in patients requiring prolonged respiratory support, especially with recurrent episodes of hypoxaemia, to re-screen for development of RV dysfunction, right-to-left shunting or PVS.",
+     "location": "Echocardiographic monitoring section"
+    },
+    {
+     "ref": "Abman2017Interdisciplinary",
+     "quote": "Periods of acute hypoxemia, whether intermittent or prolonged, contribute to the pathogenesis of late PH in sBPD and also exacerbate existing PH.",
+     "location": "PH section"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "l --> r[\"Consider CBC for Anemia\"]",
+   "verdict": "insufficient",
+   "summary": "No retrieved guideline addresses checking a CBC in infants with persistent oxygen need; in ELBW infants, an observational study found less intermittent hypoxemia after transfusion beyond the first week [AbuJawdeh2014IH], whereas an RCT secondary analysis found that a liberal transfusion strategy did not reduce intermittent hypoxaemia [Franz2025ETTNOIH].",
+   "evidence": [
+    {
+     "ref": "AbuJawdeh2014IH",
+     "quote": "The benefit of RBC transfusion on IH is age dependent as improvement in the frequency and severity of IH after transfusion only occurs beyond the first week of life.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Franz2025ETTNOIH",
+     "quote": "In infants <1000 g birth weight, a liberal transfusion strategy did not reduce IH.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Duijts2020ERS",
+   "role": "source",
+   "authors": "Duijts L, van Meel ER, Moschino L, et al.",
+   "title": "European Respiratory Society guideline on long-term management of children with bronchopulmonary dysplasia",
+   "journal": "Eur Respir J",
+   "year": "2020",
+   "volume": "55",
+   "issue": "1",
+   "pages": "1900788",
+   "doi": "10.1183/13993003.00788-2019",
+   "pmid": "31558663",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31558663/",
+    "https://api.crossref.org/works/10.1183/13993003.00788-2019"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Stewart2011Loop",
+   "role": "source",
+   "authors": "Stewart A, Brion LP",
+   "title": "Intravenous or enteral loop diuretics for preterm infants with (or developing) chronic lung disease",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2011",
+   "volume": "2011",
+   "issue": "9",
+   "pages": "CD001453",
+   "doi": "10.1002/14651858.CD001453.pub2",
+   "pmid": "21901676",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21901676/",
+    "https://api.crossref.org/works/10.1002/14651858.CD001453.pub2"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Stewart2011Distal",
+   "role": "source",
+   "authors": "Stewart A, Brion LP, Ambrosio-Perez I",
+   "title": "Diuretics acting on the distal renal tubule for preterm infants with (or developing) chronic lung disease",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2011",
+   "volume": "2011",
+   "issue": "9",
+   "pages": "CD001817",
+   "doi": "10.1002/14651858.CD001817.pub2",
+   "pmid": "21901679",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21901679/",
+    "https://api.crossref.org/works/10.1002/14651858.CD001817.pub2"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "OBriain2024SR",
+   "role": "source",
+   "authors": "Ó Briain E, Byrne AO, Dowling J, et al.",
+   "title": "Diuretics use in the management of bronchopulmonary dysplasia in preterm infants: A systematic review",
+   "journal": "Acta Paediatr",
+   "year": "2024",
+   "volume": "113",
+   "issue": "3",
+   "pages": "394-402",
+   "doi": "10.1111/apa.17093",
+   "pmid": "38214373",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38214373/",
+    "https://api.crossref.org/works/10.1111/apa.17093"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Kato2026SR",
+   "role": "source",
+   "authors": "Kato S, Koizumi M, Nirei J, et al.",
+   "title": "Diuretics for Preventing Bronchopulmonary Dysplasia in Preterm Infants: A Systematic Review and Meta-Analysis",
+   "journal": "Neonatology",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "1-17",
+   "doi": "10.1159/000553435",
+   "pmid": "42424248",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42424248/",
+    "https://api.crossref.org/works/10.1159/000553435"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Greenberg2025Furosemide",
+   "role": "source",
+   "authors": "Greenberg RG, Lang J, Smith PB, et al.",
+   "title": "Furosemide Safety in Preterm Infants at Risk for Bronchopulmonary Dysplasia: A Randomized Clinical Trial",
+   "journal": "J Pediatr",
+   "year": "2025",
+   "volume": "283",
+   "issue": "",
+   "pages": "114629",
+   "doi": "10.1016/j.jpeds.2025.114629",
+   "pmid": "40306549",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40306549/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2025.114629"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Bamat2021Loop",
+   "role": "source",
+   "authors": "Bamat NA, Nelin TD, Eichenwald EC, et al.",
+   "title": "Loop Diuretics in Severe Bronchopulmonary Dysplasia: Cumulative Use and Associations with Mortality and Age at Discharge",
+   "journal": "J Pediatr",
+   "year": "2021",
+   "volume": "231",
+   "issue": "",
+   "pages": "43-49.e3",
+   "doi": "10.1016/j.jpeds.2020.10.073",
+   "pmid": "33152371",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33152371/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2020.10.073"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Bamat2024Tolerance",
+   "role": "source",
+   "authors": "Bamat NA, Huber M, Shults J, et al.",
+   "title": "Diuretic Tolerance to Repeated-Dose Furosemide in Infants Born Very Preterm with Bronchopulmonary Dysplasia",
+   "journal": "J Pediatr",
+   "year": "2024",
+   "volume": "266",
+   "issue": "",
+   "pages": "113813",
+   "doi": "10.1016/j.jpeds.2023.113813",
+   "pmid": "37918519",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37918519/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2023.113813"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Slaughter2013Variation",
+   "role": "source",
+   "authors": "Slaughter JL, Stenger MR, Reagan PB",
+   "title": "Variation in the use of diuretic therapy for infants with bronchopulmonary dysplasia",
+   "journal": "Pediatrics",
+   "year": "2013",
+   "volume": "131",
+   "issue": "4",
+   "pages": "716-723",
+   "doi": "10.1542/peds.2012-1835",
+   "pmid": "23478874",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23478874/",
+    "https://api.crossref.org/works/10.1542/peds.2012-1835"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Segar2012Review",
+   "role": "source",
+   "authors": "Segar JL",
+   "title": "Neonatal diuretic therapy: furosemide, thiazides, and spironolactone",
+   "journal": "Clin Perinatol",
+   "year": "2012",
+   "volume": "39",
+   "issue": "1",
+   "pages": "209-220",
+   "doi": "10.1016/j.clp.2011.12.007",
+   "pmid": "22341547",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22341547/",
+    "https://api.crossref.org/works/10.1016/j.clp.2011.12.007"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Randell2026PK",
+   "role": "source",
+   "authors": "Randell RL, Maharaj A, Laughon M, et al.",
+   "title": "Population Pharmacokinetics and Exposure-Safety Analysis of Furosemide in Preterm Infants",
+   "journal": "J Clin Pharmacol",
+   "year": "2026",
+   "volume": "66",
+   "issue": "4",
+   "pages": "e70186",
+   "doi": "10.1002/jcph.70186",
+   "pmid": "42003090",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42003090/",
+    "https://api.crossref.org/works/10.1002/jcph.70186"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Pacifici2012PK",
+   "role": "source",
+   "authors": "Pacifici GM",
+   "title": "Clinical pharmacology of the loop diuretics furosemide and bumetanide in neonates and infants",
+   "journal": "Paediatr Drugs",
+   "year": "2012",
+   "volume": "14",
+   "issue": "4",
+   "pages": "233-246",
+   "doi": "10.2165/11596620-000000000-00000",
+   "pmid": "22702741",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22702741/",
+    "https://api.crossref.org/works/10.2165/11596620-000000000-00000"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Abman2015AHAATS",
+   "role": "source",
+   "authors": "Abman SH, Hansmann G, Archer SL, et al.",
+   "title": "Pediatric Pulmonary Hypertension: Guidelines From the American Heart Association and American Thoracic Society",
+   "journal": "Circulation",
+   "year": "2015",
+   "volume": "132",
+   "issue": "21",
+   "pages": "2037-2099",
+   "doi": "10.1161/CIR.0000000000000329",
+   "pmid": "26534956",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26534956/",
+    "https://api.crossref.org/works/10.1161/CIR.0000000000000329"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Krishnan2017PPHNet",
+   "role": "source",
+   "authors": "Krishnan U, Feinstein JA, Adatia I, et al.",
+   "title": "Evaluation and Management of Pulmonary Hypertension in Children with Bronchopulmonary Dysplasia",
+   "journal": "J Pediatr",
+   "year": "2017",
+   "volume": "188",
+   "issue": "",
+   "pages": "24-34.e1",
+   "doi": "10.1016/j.jpeds.2017.05.029",
+   "pmid": "28645441",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28645441/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2017.05.029"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Hansmann2021EPPVDN",
+   "role": "source",
+   "authors": "Hansmann G, Sallmon H, Roehr CC, Kourembanas S, Austin ED, Koestenberger M",
+   "title": "Pulmonary hypertension in bronchopulmonary dysplasia",
+   "journal": "Pediatr Res",
+   "year": "2021",
+   "volume": "89",
+   "issue": "3",
+   "pages": "446-455",
+   "doi": "10.1038/s41390-020-0993-4",
+   "pmid": "32521539",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32521539/",
+    "https://api.crossref.org/works/10.1038/s41390-020-0993-4"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Varghese2024PPHNet",
+   "role": "source",
+   "authors": "Varghese NP, Austin ED, Galambos C, et al.",
+   "title": "An interdisciplinary consensus approach to pulmonary hypertension in developmental lung disease",
+   "journal": "Eur Respir J",
+   "year": "2024",
+   "volume": "64",
+   "issue": "3",
+   "pages": "2400639",
+   "doi": "10.1183/13993003.00639-2024",
+   "pmid": "39147412",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39147412/",
+    "https://api.crossref.org/works/10.1183/13993003.00639-2024"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Ivy2024WSPH",
+   "role": "source",
+   "authors": "Ivy D, Rosenzweig EB, Abman SH, et al.",
+   "title": "Embracing the challenges of neonatal and paediatric pulmonary hypertension",
+   "journal": "Eur Respir J",
+   "year": "2024",
+   "volume": "64",
+   "issue": "4",
+   "pages": "2401345",
+   "doi": "10.1183/13993003.01345-2024",
+   "pmid": "39209483",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39209483/",
+    "https://api.crossref.org/works/10.1183/13993003.01345-2024"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Kanagaraj2026PH",
+   "role": "source",
+   "authors": "Kanagaraj UK, Saker A, Cuello-Garcia C, Castaldo M, Shivananda S",
+   "title": "Diuretics for Management of Bronchopulmonary Dysplasia Associated Pulmonary Hypertension in Preterm Infants-A Systematic Review",
+   "journal": "Pulm Circ",
+   "year": "2026",
+   "volume": "16",
+   "issue": "4",
+   "pages": "e70440",
+   "doi": "10.1002/pul2.70440",
+   "pmid": "42953377",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42953377/",
+    "https://api.crossref.org/works/10.1002/pul2.70440"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Abman2017Interdisciplinary",
+   "role": "source",
+   "authors": "Abman SH, Collaco JM, Shepherd EG, et al.",
+   "title": "Interdisciplinary Care of Children with Severe Bronchopulmonary Dysplasia",
+   "journal": "J Pediatr",
+   "year": "2017",
+   "volume": "181",
+   "issue": "",
+   "pages": "12-28.e1",
+   "doi": "10.1016/j.jpeds.2016.10.082",
+   "pmid": "27908648",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27908648/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2016.10.082"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Andersen2025Transfusion",
+   "role": "source",
+   "authors": "Andersen C, Stark MJ, Crawford T, et al.",
+   "title": "Low versus high haemoglobin concentration threshold for blood transfusion for preventing morbidity and mortality in very low birthweight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2025",
+   "volume": "12",
+   "issue": "12",
+   "pages": "CD000512",
+   "doi": "10.1002/14651858.CD000512.pub3",
+   "pmid": "41378676",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41378676/",
+    "https://api.crossref.org/works/10.1002/14651858.CD000512.pub3"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Franz2025ETTNOIH",
+   "role": "source",
+   "authors": "Franz AR, Engel C, Bassler D, et al.",
+   "title": "Effects of liberal versus restrictive transfusion strategies on intermittent hypoxaemia in extremely low birthweight infants: secondary analyses of the ETTNO randomised controlled trial",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2025",
+   "volume": "110",
+   "issue": "6",
+   "pages": "564-570",
+   "doi": "10.1136/archdischild-2024-327643",
+   "pmid": "40139741",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40139741/",
+    "https://api.crossref.org/works/10.1136/archdischild-2024-327643"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "AbuJawdeh2014IH",
+   "role": "source",
+   "authors": "Abu Jawdeh EG, Martin RJ, Dick TE, Walsh MC, Di Fiore JM",
+   "title": "The effect of red blood cell transfusion on intermittent hypoxemia in ELBW infants",
+   "journal": "J Perinatol",
+   "year": "2014",
+   "volume": "34",
+   "issue": "12",
+   "pages": "921-925",
+   "doi": "10.1038/jp.2014.115",
+   "pmid": "24921411",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24921411/",
+    "https://api.crossref.org/works/10.1038/jp.2014.115"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Cristea2021ATS",
+   "role": "source",
+   "authors": "Cristea AI, Ren CL, Amin R, et al.",
+   "title": "Outpatient Respiratory Management of Infants, Children, and Adolescents with Post-Prematurity Respiratory Disease: An Official American Thoracic Society Clinical Practice Guideline",
+   "journal": "Am J Respir Crit Care Med",
+   "year": "2021",
+   "volume": "204",
+   "issue": "12",
+   "pages": "e115-e133",
+   "doi": "10.1164/rccm.202110-2269ST",
+   "pmid": "34908518",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34908518/",
+    "https://api.crossref.org/works/10.1164/rccm.202110-2269ST"
+   ],
+   "verified_date": "2026-12-01"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-01",
+  "quotes_checked": 99,
+  "references_verified": 23,
+  "known_limitations": [
+   "No guideline or trial tests the flowchart's specific steps: chest X-ray edema as the gate for diuretics, a 2-day furosemide trial, or moving to spironolactone/hydrochlorothiazide after the trial response.",
+   "The ERS 2020 and ATS 2021 guidelines cover infants older than this section's (>36 weeks PMA or after discharge) and were set aside; ERS 2020 was abstract only (a third-party mirror PDF saved by the Researcher was never read or used).",
+   "Both Cochrane 2011 diuretic reviews were available as abstracts only; Abman2015AHAATS and Krishnan2017PPHNet had no usable text and are not quoted directly.",
+   "The location labels in evidence_sheet.md were not updated to match the corrected locations in the published file."
+  ]
+ }
+}

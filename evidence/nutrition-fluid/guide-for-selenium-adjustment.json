@@ -1,0 +1,460 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Guide for Selenium Adjustment",
+ "anchor": "nutrition-fluid.html#sec-selenium",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "107-143",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-01",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 2,
+  "operational": 0,
+  "definition": 2,
+  "context": 4
+ },
+ "scope": {
+  "population": "Preterm infants in the NICU receiving preterm expressed breast milk fortified with Prolacta +6 or Enfamil HMF, with or without parenteral nutrition; the section states no gestational-age or weight limit.",
+  "topic": "Daily selenium target across parenteral and enteral routes, and how much parenteral selenium to give as fortified enteral feeds advance.",
+  "basis": "Heading \"Guide for Selenium Adjustment\" with \"Goal for total selenium intake\" and the line \"Assumptions: Preterm EBM used for calculations. Enteral selenium values exclude TPN.\" in the chapter \"Nutrition, Fluid and Electrolytes\".",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "#### Goal for total selenium intake\n\n- ~7–8 mcg/kg/day (TPN + enteral)",
+   "verdict": "practice_varies",
+   "summary": "Guideline families differ: ESPGHAN/ESPEN 2018 recommends 7 μg/kg/day of parenteral selenium for preterm infants (known here only through secondary reports) [Zemrani_2018] [Eckert_2026] and ESPGHAN 2022 an enteral intake of 7-10 µg/kg/d for infants with birthweight <1800 g [Embleton_2023], whereas ASPEN 2012 recommends 1.5–4.5 μg/kg/day parenterally for preterm infants [Eckert_2026] and the US neonatal trace-element label 2 μg/kg/day [Multrys_2024], and no guideline sets one combined parenteral-plus-enteral target, although the Darlow trial's enteral arm and the US label count selenium across routes [Eckert_2026] [Multrys_2024].",
+   "evidence": [
+    {
+     "ref": "Zemrani_2018",
+     "quote": "ESPGHAN/ESPEN 2018 guidelines [3] support the increase in selenium provision to preterm infants from 2–3 to 7 μg/kg/day based on the New Zealand study in 2000 [33].",
+     "location": "Selenium section"
+    },
+    {
+     "ref": "Eckert_2026",
+     "quote": "In contrast to the ASPEN recommendations, European/Chinese guidelines recommend 7 μg/kg/day in parenteral nutrition for preterm infants (Table 2) [159]. This was based on the largest randomized controlled trial (RCT) of Se supplementation in preterm infants, which found that 7 μg/kg/day IV supplementation in preterm infants was required to prevent biochemical Se deficiency, defined as plasma Se < 45 μg/L [160].",
+     "location": "Section 3"
+    },
+    {
+     "ref": "Eckert_2026",
+     "quote": "In 2012, the American Society for Parenteral and Enteral Nutrition (A.S.P.E.N.) and the American Society of Clinical Nutrition recommended a dose of 2 μg/kg/day in term neonates and 1.5–4.5 μg/kg/day in preterm infants [147].",
+     "location": "Section 3"
+    },
+    {
+     "ref": "Eckert_2026",
+     "quote": "The knowledge gap in optimal Se supplementation is reflected in discrepant guidelines between North American and European/Chinese nutrition societies, whose recommended Se supplementation in preterm infants differs by more than 2-fold.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Embleton_2023",
+     "quote": "We recommend an enteral selenium intake of 7-10 µg/kg/d, which has been shown to result in Se status like term infants and possibly a reduced risk of sepsis.",
+     "location": "Other trace elements, p25-26 of accepted manuscript"
+    },
+    {
+     "ref": "Embleton_2023",
+     "quote": "nutrient intakes and nutritional practice in preterm infants with birthweight <1800g.",
+     "location": "Abstract, Objectives"
+    },
+    {
+     "ref": "Multrys_2024",
+     "quote": "Selenium: For patients weighing 0.4 to 0.59 kg or 4 kg to 9.9 kg, add Selenious Acid to provide total daily recommended dose of 2 mcg/kg/day using parenteral and/or enteral routes of administration.",
+     "location": "2.5 Recommended Dosage"
+    },
+    {
+     "ref": "Eckert_2026",
+     "quote": "Dose: Selenite 5 μg/kg/day, estimated 7 μg/kg/day total with breast milk.",
+     "location": "Table 2 (Darlow 2000 enteral arm)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "- Preterm EBM + Prolacta +6 (4.5 mcg selenium per 100 mL)\n\n| Enteral Feeds (mL/kg/day) | Enteral Se (mcg/kg/day) | TPN Se (mcg/kg/day) | Total Se (mcg/kg/day) |\n| 60 | 2.7 | 5.0 | 7.7 |\n| 80 | 3.6 | 4.0 | 7.6 |\n| 100 | 4.5 | 3.0 | 7.5 |\n| 120 | 5.4 | 2.0 | 7.4 |",
+   "verdict": "insufficient",
+   "summary": "No guideline, trial or published protocol addresses lowering parenteral selenium stepwise as fortified enteral feeds advance, and ESPGHAN 2022 calls optimal intakes during combined parenteral and enteral nutrition a key challenge [Embleton_2023]; the table's parenteral doses of 2.0-5.0 mcg/kg/day range from the 2 μg/kg/day of ASPEN 2012 and the US label toward the 7 μg/kg/day of ESPGHAN 2018 [Zemrani_2018] [Multrys_2024].",
+   "evidence": [
+    {
+     "ref": "Embleton_2023",
+     "quote": "A key challenge during the transition phase is to determine optimal intakes when both parenteral and enteral nutrition is provided.",
+     "location": "Timeline of parenteral and enteral nutrition, p35 of accepted manuscript"
+    },
+    {
+     "ref": "Zemrani_2018",
+     "quote": "Selenium | ESPGHAN/ESPEN 2018 | 7 | 2-3 | 2–3 | 100 | AuSPEN 2014 | NA | NA | 60–100 μg/day (>15 years) | 100 | ASPEN 2012,2015 | 2 | 2 | 2 | 60–100 | Wong, 2012 | 5–7 | 2 | 2 | 30–60",
+     "location": "Table 1 (first value column = preterm infant <3 kg, μg/kg/day)"
+    },
+    {
+     "ref": "Multrys_2024",
+     "quote": "Table 2: Daily Requirement for Trace Element Supplementation for Pediatric Patients Trace Element Patient Weight (kg) Daily Requirement* Zinc Less than 3 kg 400 mcg/kg/day [...] Selenium - 2 mcg/kg/day",
+     "location": "2.5, Table 2"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Domellof_2018",
+   "role": "source",
+   "authors": "Domellöf M, Szitanyi P, Simchowitz V, Franz A, Mimouni F",
+   "title": "ESPGHAN/ESPEN/ESPR/CSPEN guidelines on pediatric parenteral nutrition: Iron and trace minerals",
+   "journal": "Clin Nutr",
+   "year": "2018",
+   "volume": "37",
+   "issue": "6 Pt B",
+   "pages": "2354-2359",
+   "doi": "10.1016/j.clnu.2018.06.949",
+   "pmid": "30078716",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30078716/",
+    "https://api.crossref.org/works/10.1016/j.clnu.2018.06.949"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Embleton_2023",
+   "role": "source",
+   "authors": "Embleton ND, Jennifer Moltu S, Lapillonne A, et al.",
+   "title": "Enteral Nutrition in Preterm Infants (2022): A Position Paper From the ESPGHAN Committee on Nutrition and Invited Experts",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2023",
+   "volume": "76",
+   "issue": "2",
+   "pages": "248-268",
+   "doi": "10.1097/MPG.0000000000003642",
+   "pmid": "36705703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36705703/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003642"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Robinson_2023",
+   "role": "source",
+   "authors": "Robinson DT, Calkins KL, Chen Y, et al.",
+   "title": "Guidelines for parenteral nutrition in preterm infants: The American Society for Parenteral and Enteral Nutrition",
+   "journal": "JPEN J Parenter Enteral Nutr",
+   "year": "2023",
+   "volume": "47",
+   "issue": "7",
+   "pages": "830-858",
+   "doi": "10.1002/jpen.2550",
+   "pmid": "37610837",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37610837/",
+    "https://api.crossref.org/works/10.1002/jpen.2550"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Vanek_2012",
+   "role": "source",
+   "authors": "Vanek VW, Borum P, Buchman A, et al.",
+   "title": "A.S.P.E.N. position paper: recommendations for changes in commercially available parenteral multivitamin and multi-trace element products",
+   "journal": "Nutr Clin Pract",
+   "year": "2012",
+   "volume": "27",
+   "issue": "4",
+   "pages": "440-491",
+   "doi": "10.1177/0884533612446706",
+   "pmid": "22730042",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22730042/",
+    "https://api.crossref.org/works/10.1177/0884533612446706"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Darlow_2003",
+   "role": "source",
+   "authors": "Darlow BA, Austin NC",
+   "title": "Selenium supplementation to prevent short-term morbidity in preterm neonates",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2003",
+   "volume": "2003",
+   "issue": "4",
+   "pages": "CD003312",
+   "doi": "10.1002/14651858.CD003312",
+   "pmid": "14583967",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/14583967/",
+    "https://api.crossref.org/works/10.1002/14651858.CD003312"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Darlow_2000",
+   "role": "source",
+   "authors": "Darlow BA, Winterbourn CC, Inder TE, et al.",
+   "title": "The effect of selenium supplementation on outcome in very low birth weight infants: a randomized controlled trial. The New Zealand Neonatal Study Group",
+   "journal": "J Pediatr",
+   "year": "2000",
+   "volume": "136",
+   "issue": "4",
+   "pages": "473-480",
+   "doi": "10.1016/s0022-3476(00)90010-6",
+   "pmid": "10753245",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/10753245/",
+    "https://api.crossref.org/works/10.1016/s0022-3476(00)90010-6"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Finch_2015",
+   "role": "source",
+   "authors": "Finch CW",
+   "title": "Review of trace mineral requirements for preterm infants: what are the current recommendations for clinical practice?",
+   "journal": "Nutr Clin Pract",
+   "year": "2015",
+   "volume": "30",
+   "issue": "1",
+   "pages": "44-58",
+   "doi": "10.1177/0884533614563353",
+   "pmid": "25527182",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25527182/",
+    "https://api.crossref.org/works/10.1177/0884533614563353"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Domellof_2014",
+   "role": "source",
+   "authors": "Domellöf M",
+   "title": "Nutritional care of premature infants: microminerals",
+   "journal": "World Rev Nutr Diet",
+   "year": "2014",
+   "volume": "110",
+   "issue": "",
+   "pages": "121-139",
+   "doi": "10.1159/000358462",
+   "pmid": "24751625",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24751625/",
+    "https://api.crossref.org/works/10.1159/000358462"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "IshShalom_2024",
+   "role": "source",
+   "authors": "Ish Shalom O, Lubetzky R, Mimouni FB, Mandel D",
+   "title": "Selenium concentrations in expressed human milk: a systematic review and meta-analysis",
+   "journal": "J Perinatol",
+   "year": "2024",
+   "volume": "44",
+   "issue": "11",
+   "pages": "1607-1610",
+   "doi": "10.1038/s41372-024-02057-4",
+   "pmid": "39014010",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39014010/",
+    "https://api.crossref.org/works/10.1038/s41372-024-02057-4"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Eckert_2026",
+   "role": "source",
+   "authors": "Eckert JV, Rogers LK, Tipple TE, Mathias M",
+   "title": "Selenium in the Preterm Infant: Are We Supplementing Enough in This Vulnerable Population?",
+   "journal": "Nutrients",
+   "year": "2026",
+   "volume": "18",
+   "issue": "8",
+   "pages": "1271",
+   "doi": "10.3390/nu18081271",
+   "pmid": "42075084",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42075084/",
+    "https://api.crossref.org/works/10.3390/nu18081271"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Tindell_2018",
+   "role": "source",
+   "authors": "Tindell R, Tipple T",
+   "title": "Selenium: implications for outcomes in extremely preterm infants",
+   "journal": "J Perinatol",
+   "year": "2018",
+   "volume": "38",
+   "issue": "3",
+   "pages": "197-202",
+   "doi": "10.1038/s41372-017-0033-3",
+   "pmid": "29298985",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29298985/",
+    "https://api.crossref.org/works/10.1038/s41372-017-0033-3"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Garg_2019",
+   "role": "source",
+   "authors": "Garg BD, Bansal A, Kabra NS",
+   "title": "Role of selenium supplementation in prevention of late onset sepsis among very low birth weight neonates: a systematic review of randomized controlled trials",
+   "journal": "J Matern Fetal Neonatal Med",
+   "year": "2019",
+   "volume": "32",
+   "issue": "24",
+   "pages": "4159-4165",
+   "doi": "10.1080/14767058.2018.1481039",
+   "pmid": "29792085",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29792085/",
+    "https://api.crossref.org/works/10.1080/14767058.2018.1481039"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Rao_2021",
+   "role": "source",
+   "authors": "Rao A, Jericho H, Patton T, et al.",
+   "title": "Factors Affecting Selenium Status in Infants on Parenteral Nutrition Therapy",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2021",
+   "volume": "73",
+   "issue": "3",
+   "pages": "e73-e78",
+   "doi": "10.1097/MPG.0000000000003174",
+   "pmid": "34016878",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34016878/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003174"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Koo_2018",
+   "role": "source",
+   "authors": "Koo W, Tice H",
+   "title": "Human Milk Fortifiers Do Not Meet the Current Recommendation for Nutrients in Very Low Birth Weight Infants",
+   "journal": "JPEN J Parenter Enteral Nutr",
+   "year": "2018",
+   "volume": "42",
+   "issue": "4",
+   "pages": "813-820",
+   "doi": "10.1177/0148607117713202",
+   "pmid": "28622483",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28622483/",
+    "https://api.crossref.org/works/10.1177/0148607117713202"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Barbieri_2023",
+   "role": "source",
+   "authors": "Barbieri J, Cober MP",
+   "title": "Select micronutrients for the preterm neonate",
+   "journal": "Nutr Clin Pract",
+   "year": "2023",
+   "volume": "38 Suppl 2",
+   "issue": "",
+   "pages": "S66-S83",
+   "doi": "10.1002/ncp.11054",
+   "pmid": "37721469",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37721469/",
+    "https://api.crossref.org/works/10.1002/ncp.11054"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Aggarwal_2016",
+   "role": "source",
+   "authors": "Aggarwal R, Gathwala G, Yadav S, Kumar P",
+   "title": "Selenium Supplementation for Prevention of Late-Onset Sepsis in Very Low Birth Weight Preterm Neonates",
+   "journal": "J Trop Pediatr",
+   "year": "2016",
+   "volume": "62",
+   "issue": "3",
+   "pages": "185-193",
+   "doi": "10.1093/tropej/fmv096",
+   "pmid": "26867560",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26867560/",
+    "https://api.crossref.org/works/10.1093/tropej/fmv096"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Daniels_1996",
+   "role": "source",
+   "authors": "Daniels L, Gibson R, Simmer K",
+   "title": "Randomised clinical trial of parenteral selenium supplementation in preterm infants",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "1996",
+   "volume": "74",
+   "issue": "3",
+   "pages": "F158-164",
+   "doi": "10.1136/fn.74.3.f158",
+   "pmid": "8777677",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/8777677/",
+    "https://api.crossref.org/works/10.1136/fn.74.3.f158"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Zemrani_2018",
+   "role": "source",
+   "authors": "Zemrani B, McCallum Z, Bines JE",
+   "title": "Trace Element Provision in Parenteral Nutrition in Children: One Size Does Not Fit All",
+   "journal": "Nutrients",
+   "year": "2018",
+   "volume": "10",
+   "issue": "11",
+   "pages": "1819",
+   "doi": "10.3390/nu10111819",
+   "pmid": "30469420",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30469420/",
+    "https://api.crossref.org/works/10.3390/nu10111819"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "ChildrensWI_2026",
+   "role": "context",
+   "citation": "Children's Wisconsin Clinical Nutrition. Parenteral Trace Element Requirements (nutrition handbook table; updated 05/2026; cites ASPEN Pediatric Nutrition Support Core Curriculum 3rd ed. 2024 and AAP Pediatric Nutrition 9th ed. 2025). Accessed 2026-12-01.",
+   "url": "https://childrenswi.org/-/media/chwlibrary/files/medical-care/clinical-nutrition/nutritionhandbook/parenteral_trace_element_requirements.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://childrenswi.org/-/media/chwlibrary/files/medical-care/clinical-nutrition/nutritionhandbook/parenteral_trace_element_requirements.pdf"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Multrys_2024",
+   "role": "context",
+   "citation": "American Regent, Inc. MULTRYS (trace elements injection 4) prescribing information. DailyMed SPL setid 995f1efa-aca0-4b6c-9099-f8e757c2133a, version 4 (effective 2024-07-01; published Aug 26, 2024). Accessed 2026-12-01.",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=995f1efa-aca0-4b6c-9099-f8e757c2133a",
+   "doi": null,
+   "verified_against": [
+    "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=995f1efa-aca0-4b6c-9099-f8e757c2133a"
+   ],
+   "verified_date": "2026-12-01"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-01",
+  "quotes_checked": 73,
+  "references_verified": 20,
+  "known_limitations": [
+   "The ESPGHAN/ESPEN 2018 parenteral trace-element guideline (Domellof_2018) could not be retrieved (publisher 403, no PubMed abstract); its 7 μg/kg/day preterm value is cited only as three secondary sources report it.",
+   "No guideline sets one combined parenteral-plus-enteral selenium total, and none addresses tapering parenteral selenium against enteral volume.",
+   "The Prolacta +6 and Enfamil HMF selenium contents are manufacturer data and were not independently checked; the Enfamil tables were triaged as definitions and not judged.",
+   "c1 and c2 cite different ASPEN 2012 figures from different secondary sources (1.5-4.5 μg/kg/day for preterm infants via Eckert_2026; 2 μg/kg/day via Zemrani_2018 Table 1). Each is correctly cited, but they were not harmonized.",
+   "ChildrensWI_2026 (marked 'Not for distribution') is in refs.json but is not cited."
+  ]
+ }
+}

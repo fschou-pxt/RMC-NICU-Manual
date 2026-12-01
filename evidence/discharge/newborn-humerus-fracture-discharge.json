@@ -1,0 +1,415 @@
+{
+ "chapter": "discharge",
+ "section": "Newborn Humerus Fracture: Discharge Instructions",
+ "anchor": "discharge.html#sec-humerus-fracture",
+ "source": {
+  "file": "site/src/content/docs/discharge.mdx",
+  "lines": "268-347",
+  "manual_commit": "35a9776"
+ },
+ "checked": "2026-12-01",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 9,
+  "operational": 5,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "Newborn infants with a humerus fracture, no gestational-age limit stated (mostly birth-related shaft fractures; physeal separations and osteopenia-related fractures in preterm infants are less common subgroups) being discharged home from the NICU",
+  "topic": "Family discharge handout on immobilizing, handling, cleaning, skin care and positioning of an infant with a humerus fracture until orthopedic clearance",
+  "basis": "Chapter \"Discharging an Infant\", heading \"Newborn Humerus Fracture: Discharge Instructions\"; subheadings \"Handout content (.humerusfx)\" and \"Positioning\"",
+  "set_aside": [
+   {
+    "ref": "Mahapatra2014",
+    "population": "Neonate with radial nerve palsy and humerus fracture (case report)",
+    "reason": "No abstract or full text could be retrieved, so no statement could be checked; not used"
+   },
+   {
+    "ref": "Rehm2020",
+    "population": "Neonates with birth fractures at a UK tertiary maternity unit",
+    "reason": "Matches the population but reports incidence and timing of diagnosis only; it does not address any handout item"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "**Optimal position for baby’s arm:** - At side, with elbow comfortably bent",
+   "verdict": "concordant",
+   "summary": "Narrative reviews and a case report describe soft immobilization of the affected arm with the sleeve pinned to the shirt against the chest and the elbow flexed to 90° [Carvalho2024; Ahmad2026; McDonald2024], and a case series of humeral shaft birth fractures managed mostly by swaddling concluded that more than the simplest immobilization appears unnecessary [Husain2008]; the evidence is expert and case-series level, from mainly birth-related fractures.",
+   "evidence": [
+    {
+     "ref": "Carvalho2024",
+     "quote": "One option for greater comfort for the baby, and to limit the mobility of the affected limb, involves a soft immobilization, wearing a long-sleeved shirt and placing the affected limb with the sleeve attached to the chest with the elbow at 90º flexion.",
+     "location": "Full text, Treatment"
+    },
+    {
+     "ref": "Ahmad2026",
+     "quote": "The arm was immobilized by placing the infant in a long-sleeve shirt with the elbow bent to 90° flexion and pinned against the chest; no formal orthotic device was used.",
+     "location": "Full text, Case presentation"
+    },
+    {
+     "ref": "McDonald2024",
+     "quote": "These injuries are treated nonoperatively with gentle immobilization techniques, including swathing the infant with a soft bandage or safety-pinning the sleeve to the shirt.",
+     "location": "Full text, Humeral shaft fracture"
+    },
+    {
+     "ref": "Husain2008",
+     "quote": "All patients were treated nonoperatively, and most were managed by swaddling.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Husain2008",
+     "quote": "Our findings suggest that attempts to obtain an anatomical reduction or the use of more than the simplest immobilization methods are not necessary given the tremendous capacity for remodeling of these fractures in infants.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "**Optimal position for baby’s arm:** - Limit to as little to no movement of both shoulder and elbow as possible, until cleared by **Orthopedics**",
+   "verdict": "concordant",
+   "summary": "Neonatal humerus fractures united within 2 weeks in a case series [SherrLurie2011], a narrative review places the start of active limb mobility at about 2-3 weeks with bone healing and describes repeating radiographs around 4 weeks if healing is not as expected [Carvalho2024], and one case series was drawn from an orthopaedic surgery clinic [Husain2008]; no source specifies which clinician clears the infant to resume movement.",
+   "evidence": [
+    {
+     "ref": "SherrLurie2011",
+     "quote": "All of the patients demonstrated fracture union within 2 weeks, and radiographs at the age of 6 months demonstrated complete remodeling of the fracture.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Carvalho2024",
+     "quote": "The beginning of active mobility of the limb appears around 2-3 weeks, corresponding to bone healing [22, 87].",
+     "location": "Full text, Treatment"
+    },
+    {
+     "ref": "Carvalho2024",
+     "quote": "If the expected evolution is not observed, the radiographs may be repeated at around 4 weeks and a high index of suspicion should be maintained for other associated lesions, such as perinatal brachial plexus injury.",
+     "location": "Full text, Treatment"
+    },
+    {
+     "ref": "Husain2008",
+     "quote": "We reviewed the records of our institution's Orthopaedic Surgery Clinic and identified all children seen for birth fractures of the humerus from 2001 to 2005.",
+     "location": "Abstract, Methods"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "**Movement will be limited to:** - Cleaning underarms (see directions below) - Changing cotton pads every shift and as needed - Checking for skin breakdown every shift (if home, check for skin breakdown twice daily, AM and PM)",
+   "verdict": "insufficient",
+   "summary": "A narrative review describes gentle mobilization of the arm when the infant is dressed or washed [Carvalho2024], but no retrieved source addresses pad changes or the frequency of skin checks during neonatal arm immobilization.",
+   "evidence": [
+    {
+     "ref": "Carvalho2024",
+     "quote": "Parents are instructed of the natural evolution and it is explained to them that they should take care of a gentle mobilization when it is necessary to dress or wash their children.",
+     "location": "Full text, Treatment"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "**To move baby’s arm for cleaning:** - Support entire arm gently - Maintain elbow bent as shown in picture - With the arm supported, move the elbow and shoulder **as one unit** to open the side/armpit slightly - Do skin check and cares as needed",
+   "verdict": "insufficient",
+   "summary": "A narrative review describes gentle mobilization of the arm for washing and, separately, soft immobilization with the elbow at 90° flexion [Carvalho2024], but no retrieved source describes a technique for moving the shoulder and elbow together to clean the axilla.",
+   "evidence": [
+    {
+     "ref": "Carvalho2024",
+     "quote": "Parents are instructed of the natural evolution and it is explained to them that they should take care of a gentle mobilization when it is necessary to dress or wash their children.",
+     "location": "Full text, Treatment"
+    },
+    {
+     "ref": "Carvalho2024",
+     "quote": "One option for greater comfort for the baby, and to limit the mobility of the affected limb, involves a soft immobilization, wearing a long-sleeved shirt and placing the affected limb with the sleeve attached to the chest with the elbow at 90º flexion.",
+     "location": "Full text, Treatment"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "**To move baby’s arm for cleaning:** - Place cotton pad/soft cotton gauze between arm and side to prevent skin breakdown. Change pad 2x daily and as needed",
+   "verdict": "insufficient",
+   "summary": "No retrieved source on neonatal humerus fracture care (reviews, case series or case report) addresses axillary padding, skin breakdown or pad-change frequency during immobilization [Carvalho2024; McDonald2024; TrabuccoAurilio2025; Ahmad2026].",
+   "evidence": []
+  },
+  {
+   "id": "c6",
+   "manual_text": "- OK to position baby on back and opposite sides",
+   "verdict": "insufficient",
+   "summary": "No retrieved source addresses awake positioning of infants with a humerus fracture; for sleep, the AAP recommends supine positioning [AAP2022SafeSleep] and a systematic review in term newborns grouped side with prone as non-supine sleep positions [Priyadarshi2022] (see related point).",
+   "evidence": [
+    {
+     "ref": "AAP2022SafeSleep",
+     "quote": "The American Academy of Pediatrics recommends a safe sleep environment to reduce the risk of all sleep-related deaths. This includes supine positioning; use of a firm, noninclined sleep surface; room sharing without bed sharing; and avoidance of soft bedding and overheating.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Priyadarshi2022",
+     "quote": "This systematic review of randomized trials and observational studies assessed the effect of the supine compared to non-supine (prone or side) sleep position on healthy newborns.",
+     "location": "Full text, Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "- Avoid side lying over fractured arm",
+   "verdict": "insufficient",
+   "summary": "Reviews describe pain with arm movement and early discomfort after neonatal humerus fracture [McDonald2024; Carvalho2024], but no retrieved source addresses lying on the fractured side.",
+   "evidence": [
+    {
+     "ref": "McDonald2024",
+     "quote": "Clinical signs and symptoms to support the diagnosis include gross mobility at the fracture site, pain with arm movement, localized swelling, an asymmetric Moro reflex, and/or pseudoparalysis.",
+     "location": "Full text, Humeral shaft fracture"
+    },
+    {
+     "ref": "Carvalho2024",
+     "quote": "Nevertheless it is likely that in the first 7 days, the patient may feel more discomfort/pain, in which case oral or rectal analgesic medication (paracetamol) may be administered.",
+     "location": "Full text, Treatment"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "- Opposite arm: allow functional movement — do not overstretch",
+   "verdict": "insufficient",
+   "summary": "The retrieved reviews of neonatal upper-limb fractures discuss only the affected limb and do not address handling of the unaffected arm [Carvalho2024; McDonald2024; TrabuccoAurilio2025].",
+   "evidence": []
+  },
+  {
+   "id": "c9",
+   "manual_text": "- Position arm GENTLY across body",
+   "verdict": "concordant",
+   "summary": "Read as referring to the fractured arm (the line does not name the arm), published soft-immobilization methods place the affected forearm against the chest, with the sleeve pinned to the shirt and the elbow flexed to 90° [Carvalho2024; Ahmad2026; McDonald2024]; the evidence is expert and case-report level.",
+   "evidence": [
+    {
+     "ref": "Carvalho2024",
+     "quote": "One option for greater comfort for the baby, and to limit the mobility of the affected limb, involves a soft immobilization, wearing a long-sleeved shirt and placing the affected limb with the sleeve attached to the chest with the elbow at 90º flexion.",
+     "location": "Full text, Treatment"
+    },
+    {
+     "ref": "Ahmad2026",
+     "quote": "The arm was immobilized by placing the infant in a long-sleeve shirt with the elbow bent to 90° flexion and pinned against the chest; no formal orthotic device was used.",
+     "location": "Full text, Case presentation"
+    },
+    {
+     "ref": "McDonald2024",
+     "quote": "These injuries are treated nonoperatively with gentle immobilization techniques, including swathing the infant with a soft bandage or safety-pinning the sleeve to the shirt.",
+     "location": "Full text, Humeral shaft fracture"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c6",
+   "topic": "Sleep position",
+   "note": "Current evidence suggests supine positioning for sleep to reduce the risk of sleep-related infant deaths [AAP2022SafeSleep]. A systematic review in term newborns grouped side with prone as non-supine sleep positions and found low- to very low-certainty evidence that supine sleep may reduce the risk of SUDI and SIDS [Priyadarshi2022].",
+   "evidence": [
+    {
+     "ref": "AAP2022SafeSleep",
+     "quote": "The American Academy of Pediatrics recommends a safe sleep environment to reduce the risk of all sleep-related deaths. This includes supine positioning; use of a firm, noninclined sleep surface; room sharing without bed sharing; and avoidance of soft bedding and overheating.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Priyadarshi2022",
+     "quote": "This systematic review of randomized trials and observational studies assessed the effect of the supine compared to non-supine (prone or side) sleep position on healthy newborns.",
+     "location": "Full text, Abstract"
+    },
+    {
+     "ref": "Priyadarshi2022",
+     "quote": "Low- to very low-certainty evidence suggests that supine sleep position may reduce the risk of SUDI (0-1 year) and SIDS (0-1 year).",
+     "location": "Full text, Abstract Conclusions"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Carvalho2024",
+   "role": "source",
+   "authors": "Carvalho M, Barreto MI, Cabral J, Balacó I, Alves C",
+   "title": "Neonatal upper limb fractures - a narrative overview of the literature",
+   "journal": "BMC Pediatr",
+   "year": "2024",
+   "volume": "24",
+   "issue": "1",
+   "pages": "59",
+   "doi": "10.1186/s12887-024-04538-z",
+   "pmid": "38243191",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38243191/",
+    "https://api.crossref.org/works/10.1186/s12887-024-04538-z"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "McDonald2024",
+   "role": "source",
+   "authors": "McDonald TC, Higdon CL, Cutchen WA",
+   "title": "Neonatal Birth Fractures",
+   "journal": "J Pediatr Soc North Am",
+   "year": "2024",
+   "volume": "9",
+   "issue": "",
+   "pages": "100131",
+   "doi": "10.1016/j.jposna.2024.100131",
+   "pmid": "40432688",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40432688/",
+    "https://api.crossref.org/works/10.1016/j.jposna.2024.100131"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Husain2008",
+   "role": "source",
+   "authors": "Husain SN, King EC, Young JL, Sarwark JF",
+   "title": "Remodeling of birth fractures of the humeral diaphysis",
+   "journal": "J Pediatr Orthop",
+   "year": "2008",
+   "volume": "28",
+   "issue": "1",
+   "pages": "10-13",
+   "doi": "10.1097/BPO.0b013e3181558c67",
+   "pmid": "18157039",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18157039/",
+    "https://api.crossref.org/works/10.1097/BPO.0b013e3181558c67"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "TrabuccoAurilio2025",
+   "role": "source",
+   "authors": "Trabucco Aurilio M, Fava L, Chisari M, Bolcato M",
+   "title": "Birth-related long bone fractures in otherwise healthy newborns and medical professional liability: literature review and case presentation",
+   "journal": "Front Med (Lausanne)",
+   "year": "2025",
+   "volume": "12",
+   "issue": "",
+   "pages": "1589417",
+   "doi": "10.3389/fmed.2025.1589417",
+   "pmid": "40893904",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40893904/",
+    "https://api.crossref.org/works/10.3389/fmed.2025.1589417"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Rehm2020",
+   "role": "source",
+   "authors": "Rehm A, Promod P, Ogilvy-Stuart A",
+   "title": "Neonatal birth fractures: a retrospective tertiary maternity hospital review",
+   "journal": "J Obstet Gynaecol",
+   "year": "2020",
+   "volume": "40",
+   "issue": "4",
+   "pages": "485-490",
+   "doi": "10.1080/01443615.2019.1631770",
+   "pmid": "31476925",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31476925/",
+    "https://api.crossref.org/works/10.1080/01443615.2019.1631770"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "AAP2022SafeSleep",
+   "role": "source",
+   "authors": "Moon RY, Carlin RF, Hand I",
+   "title": "Sleep-Related Infant Deaths: Updated 2022 Recommendations for Reducing Infant Deaths in the Sleep Environment",
+   "journal": "Pediatrics",
+   "year": "2022",
+   "volume": "150",
+   "issue": "1",
+   "pages": "e2022057990",
+   "doi": "10.1542/peds.2022-057990",
+   "pmid": "35726558",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35726558/",
+    "https://api.crossref.org/works/10.1542/peds.2022-057990"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Ahmad2026",
+   "role": "source",
+   "authors": "Ahmad Z, Salvesen C, Brini G, Purushothaman M",
+   "title": "Unexpected Sequela of Shoulder Dystocia: Neonatal Humerus Fracture",
+   "journal": "Cureus",
+   "year": "2026",
+   "volume": "18",
+   "issue": "4",
+   "pages": "e107288",
+   "doi": "10.7759/cureus.107288",
+   "pmid": "42158775",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42158775/",
+    "https://api.crossref.org/works/10.7759/cureus.107288"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Mahapatra2014",
+   "role": "source",
+   "authors": "Mahapatra SK, Jangira V, Kalra M",
+   "title": "Neonatal radial nerve palsy associated with humerus fracture: is the fracture to be blamed?",
+   "journal": "Orthop Surg",
+   "year": "2014",
+   "volume": "6",
+   "issue": "2",
+   "pages": "162-164",
+   "doi": "10.1111/os.12106",
+   "pmid": "24890300",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24890300/",
+    "https://api.crossref.org/works/10.1111/os.12106"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "Priyadarshi2022",
+   "role": "source",
+   "authors": "Priyadarshi M, Balachander B, Sankar MJ",
+   "title": "Effect of sleep position in term healthy newborns on sudden infant death syndrome and other infant outcomes: A systematic review",
+   "journal": "J Glob Health",
+   "year": "2022",
+   "volume": "12",
+   "issue": "",
+   "pages": "12001",
+   "doi": "10.7189/jogh.12.12001",
+   "pmid": "35838069",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35838069/",
+    "https://api.crossref.org/works/10.7189/jogh.12.12001"
+   ],
+   "verified_date": "2026-12-01"
+  },
+  {
+   "key": "SherrLurie2011",
+   "role": "context",
+   "citation": "Sherr-Lurie N, Bialik GM, Ganel A, Schindler A, Givon U. Fractures of the humerus in the neonatal period. Isr Med Assoc J. 2011;13(6):363-365. PMID: 21809735",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/21809735/",
+   "doi": null,
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/21809735/"
+   ],
+   "verified_date": "2026-12-01"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-01",
+  "quotes_checked": 59,
+  "references_verified": 10,
+  "known_limitations": [
+   "No guideline addresses home care of a neonatal humerus fracture; the evidence is narrative reviews, small case series and one case report.",
+   "The handout's positioning lines do not say whether they are for sleep; only a figure file name says so. Safe-sleep evidence is given as a related point (o1), not as a verdict.",
+   "The handout gives two pad-change frequencies (every shift and as needed; 2x daily and as needed); both lines are insufficient and the difference is not judged.",
+   "Mahapatra2014 could not be retrieved and is not quoted; AAP2022SafeSleep lists 3 of 4 CrossRef authors (group author missing) and is quoted from the abstract only. The four figures were not checked."
+  ]
+ }
+}
