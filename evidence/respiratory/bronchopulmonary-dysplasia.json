@@ -1,0 +1,690 @@
+{
+ "chapter": "respiratory",
+ "section": "Bronchopulmonary dysplasia (BPD)",
+ "anchor": "respiratory.html#bronchopulmonary-dysplasia-bpd",
+ "source": {
+  "file": "site/src/content/docs/respiratory.mdx",
+  "lines": "581-618",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-02",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 7,
+  "operational": 0,
+  "definition": 2,
+  "context": 2
+ },
+ "scope": {
+  "population": "Preterm infants at risk of bronchopulmonary dysplasia in the NICU: the BPD prevention bundle covers GA < 32 weeks or BW < 1,500 g; vitamin A is limited to BW < 1,000 g and GA < 28 weeks on respiratory support after birth; the DART dexamethasone protocol states no population beyond the BPD heading",
+  "topic": "Prevention and treatment of BPD: medications in a local BPD prevention bundle (vitamin A, erythropoietin, iron, vitamin E, stop timing) and a low-dose dexamethasone (DART) tapering regimen",
+  "basis": "Heading '## Bronchopulmonary dysplasia (BPD)'; '### No-BPD prevention bundle (BPD Bundle)' with '#### General criteria: GA < 32 weeks OR BW < 1,500g' (line 587); vitamin A line 592; '### DART protocol' (lines 608-617)",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Vitamin A — Reserved for BW < 1,000g AND GA < 28 weeks requiring respiratory support after birth",
+   "verdict": "concordant",
+   "summary": "The pivotal NICHD trial gave intramuscular vitamin A to extremely-low-birth-weight infants (mean 770 g, 26.8 weeks) in need of respiratory support 24 hours after birth and reduced death or chronic lung disease at 36 weeks' PMA [Tyson1999], a Cochrane review in VLBW infants found a modest reduction in chronic lung disease (oxygen requirement) at 36 weeks' PMA [Darlow2016] and a meta-analysis found a lower risk of BPD at 36 weeks' PMA [Rakshasbhuvankar2021], though an umbrella review found vitamin A associated with a lower risk of BPD at 36 weeks' PMA but not of the combined outcome of BPD or mortality, suggesting it may be associated with increased mortality [Abiramalatha2022]; a large enteral high-dose trial in ELBW infants found no reduction in BPD or death [Meyer2024], and no retrieved guideline sets a gestational-age or weight cut-off, while the Cochrane review states that use may depend on the local incidence of chronic lung disease [Darlow2016].",
+   "evidence": [
+    {
+     "ref": "Tyson1999",
+     "quote": "We performed a multicenter, blinded, randomized trial to assess the effectiveness and safety of this regimen as compared with sham treatment in 807 infants in need of respiratory support 24 hours after birth.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Tyson1999",
+     "quote": "The primary outcome - death or chronic lung disease at 36 weeks' postmenstrual age - occurred in significantly fewer infants in the vitamin A group than in the control group (55 percent vs. 62 percent; relative risk, 0.89; 95 percent confidence interval, 0.80 to 0.99).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Darlow2016",
+     "quote": "the risk of chronic lung disease (oxygen requirement) at 36 weeks' postmenstrual age (typical RR 0.87, 95% CI 0.77 to 0.99; typical RD -0.07, 95% CI -0.13 to -0.01; NNTB 11, 95% CI 6 to 100; 5 studies, 986 infants) (moderate-quality evidence)",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Darlow2016",
+     "quote": "Whether clinicians decide to utilise repeat intramuscular doses of vitamin A to prevent chronic lung disease may depend upon the local incidence of this outcome and the value attached to achieving a modest reduction in the outcome balanced against the lack of other proven benefits and the acceptability of the treatment.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Rakshasbhuvankar2021",
+     "quote": "Moderate-certainty evidence suggested a beneficial effect of vitamin A for decreasing the risk of BPD at 36 wk postmenstrual age (RR: 0.83; 95% CI: 0.74, 0.93; numbers needed to treat for an additional beneficial outcome: 16; 95% CI: 9, 53; 9 studies, n = 1752; P = 0.002).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Abiramalatha2022",
+     "quote": "Moderate to high certainty of evidence showed that inhaled nitric oxide, lower saturation targets (85%-89%), and vitamin A supplementation are associated with decreased risk of BPD at 36 weeks' PMA but not the competing outcome of BPD or mortality, indicating they may be associated with increased mortality.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Meyer2024",
+     "quote": "Moderate or severe bronchopulmonary dysplasia or death occurred in 171 (38%) of 449 infants in the high-dose vitamin A group versus 178 (38%) of 466 infants in the control group",
+     "location": "Abstract, Findings"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Vitamin A — Dose: 5,000 units 3 times per week for 12 doses (4 weeks)",
+   "verdict": "concordant",
+   "summary": "Intramuscular vitamin A 5000 IU three times per week for four weeks is the regimen tested in extremely-low-birth-weight infants [Tyson1999] and was recommended over once-weekly and higher-dose regimens [Ambalavanan2003]; a Cochrane review found no evidence supporting other dosing regimens and noted the injections are painful [Darlow2016].",
+   "evidence": [
+    {
+     "ref": "Tyson1999",
+     "quote": "Intramuscular administration of 5000 IU of vitamin A three times per week for four weeks reduced biochemical evidence of vitamin A deficiency and slightly decreased the risk of chronic lung disease in extremely-low-birth-weight infants.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Ambalavanan2003",
+     "quote": "Compared with the standard regimen, once-per-week dosing worsened, and higher doses did not reduce, vitamin A deficiency. Therefore, the standard regimen is recommended.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Darlow2016",
+     "quote": "There is no evidence to support different vitamin A dosing regimens. No adverse effects of vitamin A supplementation were reported, but it was noted that intramuscular injections of vitamin A were painful.",
+     "location": "Abstract, Main results"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "General criteria: GA < 32 weeks OR BW < 1,500g — Epogen — Dose: 250 units/kg/dose SQ Mon Wed Fri starting at DOL7",
+   "verdict": "insufficient",
+   "summary": "A meta-analysis of 12 randomized trials found no significant effect of erythropoietin on BPD at 36 weeks in preterm infants [Li2022] and a trial of high-dose erythropoietin in infants 24-27 weeks found no significant difference in BPD [Juul2020], while retrospective cohorts of infants ≤1500 g and ≤32 weeks associated erythropoietin with lower BPD rates [Bui2019] [Rayjada2012] and a Cochrane review found early erythropoiesis-stimulating agents probably reduce NEC and severe IVH and may reduce transfusion exposure [Anarna2026]; no retrieved source tested this specific regimen for BPD.",
+   "evidence": [
+    {
+     "ref": "Li2022",
+     "quote": "Our results could not demonstrate a significant effect of rEPO on the incidence of BPD36 (risk ratio [RR]: 0.97, 95% confidence interval [CI]: 0.87-1.09, p = 0.63, I2 = 0, 12 RCTs, high-quality evidence)",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Li2022",
+     "quote": "Our results suggest that rEPO does not affect the risk of developing BPD in preterm infants.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "There were no significant differences between the groups in the rates of retinopathy of prematurity, intracranial hemorrhage, sepsis, necrotizing enterocolitis, bronchopulmonary dysplasia, or death or in the frequency of serious adverse events.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Bui2019",
+     "quote": "Epo treatment was associated with a reduction in BPD (18.8% versus 25.9%, p < 0.01) at 36 weeks PMA",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Rayjada2012",
+     "quote": "after adjusting for significant risk factors, the adjusted odds ratio for BPD was 0.50 (95% CI 0.32, 0.79), p = 0.0028.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Anarna2026",
+     "quote": "Early use of ESAs probably results in little to no difference in mortality (moderate-certainty evidence); may reduce moderate to severe NDI at 18 to 26 months' corrected age (low-certainty evidence); has little to no effect on ROP (high-certainty evidence); may reduce the proportion of infants exposed to one or more RBC transfusions (low-certainty evidence); and probably reduces both NEC and sIVH (moderate-certainty evidence).",
+     "location": "Abstract, Authors' conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "General criteria: GA < 32 weeks OR BW < 1,500g — When at 100ml/kg/day of enteral feeds: Ferrous sulfate 3 mg/kg/dose PO twice daily",
+   "verdict": "partly_concordant",
+   "summary": "ESPGHAN 2022 recommends a daily iron intake of 2-3 mg/kg/day from 2 weeks of age for very low birth weight infants and up to 6 mg/kg/day for infants receiving erythropoietin, and advises avoiding prolonged intakes >3 mg/kg/day in most cases [Embleton2023]; enteral iron improves anemia in preterm or low birth weight infants [Manapurath2022].",
+   "note": "Current evidence suggests a daily iron intake of 2-3 mg/kg/day starting at 2 weeks of age for very low birth weight infants, and up to 6 mg/kg/day for infants receiving erythropoietin [Embleton2023]. These figures are daily intakes, and the same guideline advises avoiding prolonged dietary iron intakes >3 mg/kg/day in most cases [Embleton2023].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "A daily iron intake of 2-3 mg/kg/day starting at 2 weeks of age is recommended for very low birth weight infants. LOE 1+, GOR A",
+     "location": "Iron, Recommendations, p. 27"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "Infants who receive erythropoietin treatment need a higher dose (up to 6 mg/kg/day). LOE 1-, GOR B",
+     "location": "Iron, Recommendations, p. 27"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "Prolonged dietary iron intakes of >3 mg/kg/day should be avoided in most cases because of possible adverse effects. LOE 1-, GOR B",
+     "location": "Iron, Recommendations, p. 27"
+    },
+    {
+     "ref": "Manapurath2022",
+     "quote": "There was an improvement in anemia (moderate certainty evidence, 2 studies, 381 participants, RR 0.25, 95% CI 0.10 to 0.62, I2 = 0.00%) but no effect on serum ferritin.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "General criteria: GA < 32 weeks OR BW < 1,500g — When at 100ml/kg/day of enteral feeds: Vitamin E 25 units oral twice daily",
+   "verdict": "partly_concordant",
+   "summary": "ESPGHAN 2022 recommends a weight-based vitamin E dose of 2.2-11 mg/kg/d in preterm infants, reports no clinical benefits of supplementation and some data that high intakes may increase sepsis and NEC [Embleton2023], a Cochrane review found vitamin E supplementation increased the risk of sepsis in very low birth weight infants [Brion2003], oral vitamin E 50 IU/day did not significantly increase the erythropoietin response in infants ≤32 weeks and ≤1250 g [Pathak2003], and no retrieved source links vitamin E to BPD prevention.",
+   "note": "Current evidence suggests a weight-based vitamin E dose of 2.2-11 mg/kg/d for preterm infants, with no clinical benefits seen from supplementation and some data suggesting high intakes may increase sepsis and NEC [Embleton2023]. A Cochrane review found vitamin E supplementation increased the risk of sepsis in very low birth weight infants, and that evidence does not support routine high-dose intravenous use or aiming at serum tocopherol levels greater than 3.5 mg/dl [Brion2003].",
+   "evidence": [
+    {
+     "ref": "Pathak2003",
+     "quote": "All were treated with erythropoietin and iron, and were randomised to receive, in addition, either vitamin E 50 IU/day or placebo for eight weeks or until discharge, whichever came first.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Pathak2003",
+     "quote": "Oral vitamin E supplementation at 50 IU/day does not increase the response of preterm infants to erythropoietin and iron.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "R1: Based on the current available data, we recommend a daily dose for vitamin E supplementation in preterm infants of 2.2-11 mg/kg/d LOE 2++, GOR B",
+     "location": "Vitamin E, Recommendation, p. 34"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "However, no clinical benefits have been seen, and the recommended daily intake of vitamin E in preterm infants is 2.2-11 mg/kg/d",
+     "location": "Vitamin E, p. 33"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "Clinical studies of supplementation are inconsistent, and although there may be benefits (157, 158) there are some data suggesting high intakes may increase risk of sepsis and NEC (159).",
+     "location": "Vitamin E, p. 33"
+    },
+    {
+     "ref": "Brion2003",
+     "quote": "In very low birth weight infants it increased the risk of sepsis, and reduced the risk of severe retinopathy and blindness among those examined.",
+     "location": "Abstract, Reviewer's conclusions"
+    },
+    {
+     "ref": "Brion2003",
+     "quote": "Evidence does not support the routine use of vitamin E supplementation by intravenous route at high doses, or aiming at serum tocopherol levels greater than 3.5 mg/dl.",
+     "location": "Abstract, Reviewer's conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "General criteria: GA < 32 weeks OR BW < 1,500g — Discontinue Epogen, Ferrous sulfate, and Vitamin E when infants reach 36 weeks PMA",
+   "verdict": "discordant",
+   "summary": "ESPGHAN 2022 advises continuing iron supplements or iron-fortified formula in the recommended doses until 6-12 months of corrected age [Embleton2023]; for erythropoietin and vitamin E no retrieved guideline gives a stop point, and trials and a single-center bundle stopped them at other points (32 weeks PMA [Juul2020], discharge [Villosis2021], eight weeks or discharge [Pathak2003]).",
+   "note": "Current evidence suggests iron supplements or iron-fortified formula in the recommended doses be continued until 6-12 months of corrected age [Embleton2023].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "Iron supplements or intake of iron-fortified formula in the recommended doses should be continued until 6-12 months of corrected age. LOE 4, GPP",
+     "location": "Iron, Recommendations, p. 27-28"
+    },
+    {
+     "ref": "Juul2020",
+     "quote": "followed by a maintenance dose of 400 U per kilogram three times per week by subcutaneous injection through 32 completed weeks of postmenstrual age",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Villosis2021",
+     "quote": "epoetin from full feedings to discharge",
+     "location": "Table 1, Key drivers"
+    },
+    {
+     "ref": "Pathak2003",
+     "quote": "vitamin E 50 IU/day or placebo for eight weeks or until discharge, whichever came first.",
+     "location": "Abstract, Methods"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "DART protocol — 10-day tapering course of dexamethasone sodium phosphate: 0.15 mg/kg/day for 3 days; 0.10 mg/kg/day for 3 days; 0.05 mg/kg/day for 2 days; 0.02 mg/kg/day for 2 days; Total of 0.89 mg/kg over 10 days",
+   "verdict": "concordant",
+   "summary": "The DART trial gave dexamethasone 0.89 mg/kg over 10 days to ventilator-dependent infants <28 weeks or <1000 g after the first week and improved extubation [Doyle2006]; AAP 2022 supports low-dose systemic corticosteroid for preterm infants with or at high risk for chronic lung disease and does not recommend ≥0.5 mg/kg per day [Cummings2022], and CPS 2020 describes a short low-dose course starting at 0.15-0.2 mg/kg/day after the first week [Lemyre2020]; the day-by-day taper steps could not be verified from the DART abstract.",
+   "evidence": [
+    {
+     "ref": "Doyle2006",
+     "quote": "Very preterm (gestational age: <28 weeks) or extremely low birth weight (birth weight: <1000 g) infants who were ventilator dependent after the first 1 week of life were eligible and were assigned randomly to receive masked dexamethasone (0.89 mg/kg over 10 days) or saline placebo.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Doyle2006",
+     "quote": "More infants were extubated successfully by 10 days of treatment in the dexamethasone group (60%, 21 of 35 patients) than in the control group (12%, 4 of 34 patients) (odds ratio [OR]: 11.2; 95% confidence interval [CI]: 3.2-39.0).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Cummings2022",
+     "quote": "This revision provides a review of those studies as well as updated recommendations, which include the use of systemic low-dose corticosteroid in preterm neonates with or at high risk for chronic lung disease. High-dose dexamethasone (≥0.5 mg/kg per day) is not recommended.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Lemyre2020",
+     "quote": "Routine dexamethasone therapy for all ventilator-dependent infants is not recommended, but after the first week post-birth, clinicians may consider a short course of low-dose dexamethasone (0.15 mg/kg/day to 0.2 mg/kg/day) for individual infants at high risk for, or with evolving, BPD.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c4",
+   "topic": "Ferritin monitoring during iron supplementation",
+   "note": "Current evidence suggests following very low birth weight infants with repeated serum ferritin measurements, and pausing iron supplementation and fortification when ferritin is >300 µg/L [Embleton2023].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "Since individual iron status in VLBW infants is highly variable, depending on the number of received blood transfusions and blood losses from phlebotomy, it is recommended to follow these infants with repeated measurements of serum ferritin. LOE 4, GOR GPP",
+     "location": "Iron, Recommendations, p. 27"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "If ferritin is >300 µg/L, which in the absence of ongoing inflammation and liver disease usually is the result of multiple blood transfusions, iron supplementation and fortification should be discontinued until serum ferritin falls below this level. LOE 4, GOR GPP",
+     "location": "Iron, Recommendations, p. 27"
+    }
+   ]
+  },
+  {
+   "id": "o2",
+   "related_claim": "c7",
+   "topic": "Indication, timing and parental discussion for dexamethasone",
+   "note": "Current evidence suggests low-dose dexamethasone is considered after the first week for individual infants at high risk for, or with evolving, BPD rather than routinely for all ventilator-dependent infants [Lemyre2020], and that the decision is made together with parents and documented [Cummings2022].",
+   "evidence": [
+    {
+     "ref": "Lemyre2020",
+     "quote": "Routine dexamethasone therapy for all ventilator-dependent infants is not recommended, but after the first week post-birth, clinicians may consider a short course of low-dose dexamethasone (0.15 mg/kg/day to 0.2 mg/kg/day) for individual infants at high risk for, or with evolving, BPD.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Cummings2022",
+     "quote": "The decision to use postnatal corticosteroids for this purpose should be made together with the infant's parents, and the care providers should document their discussions with parents in the patient's medical record.",
+     "location": "Abstract"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Darlow2016",
+   "role": "source",
+   "authors": "Darlow BA, Graham PJ, Rojas-Reyes MX",
+   "title": "Vitamin A supplementation to prevent mortality and short- and long-term morbidity in very low birth weight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2016",
+   "volume": "2016",
+   "issue": "8",
+   "pages": "CD000501",
+   "doi": "10.1002/14651858.CD000501.pub4",
+   "pmid": "27552058",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27552058/",
+    "https://api.crossref.org/works/10.1002/14651858.CD000501.pub4"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Tyson1999",
+   "role": "source",
+   "authors": "Tyson JE, Wright LL, Oh W, et al.",
+   "title": "Vitamin A supplementation for extremely-low-birth-weight infants. National Institute of Child Health and Human Development Neonatal Research Network",
+   "journal": "N Engl J Med",
+   "year": "1999",
+   "volume": "340",
+   "issue": "25",
+   "pages": "1962-1968",
+   "doi": "10.1056/NEJM199906243402505",
+   "pmid": "10379020",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/10379020/",
+    "https://api.crossref.org/works/10.1056/NEJM199906243402505"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Ambalavanan2003",
+   "role": "source",
+   "authors": "Ambalavanan N, Wu TJ, Tyson JE, Kennedy KA, Roane C, Carlo WA",
+   "title": "A comparison of three vitamin A dosing regimens in extremely-low-birth-weight infants",
+   "journal": "J Pediatr",
+   "year": "2003",
+   "volume": "142",
+   "issue": "6",
+   "pages": "656-661",
+   "doi": "10.1067/mpd.2003.214",
+   "pmid": "12838194",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/12838194/",
+    "https://api.crossref.org/works/10.1067/mpd.2003.214"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Rakshasbhuvankar2021",
+   "role": "source",
+   "authors": "Rakshasbhuvankar AA, Pillow JJ, Simmer KN, Patole SK",
+   "title": "Vitamin A supplementation in very-preterm or very-low-birth-weight infants to prevent morbidity and mortality: a systematic review and meta-analysis of randomized trials",
+   "journal": "Am J Clin Nutr",
+   "year": "2021",
+   "volume": "114",
+   "issue": "6",
+   "pages": "2084-2096",
+   "doi": "10.1093/ajcn/nqab294",
+   "pmid": "34582542",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34582542/",
+    "https://api.crossref.org/works/10.1093/ajcn/nqab294"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Meyer2024",
+   "role": "source",
+   "authors": "Meyer S, Bay J, Franz AR, et al.",
+   "title": "Early postnatal high-dose fat-soluble enteral vitamin A supplementation for moderate or severe bronchopulmonary dysplasia or death in extremely low birthweight infants (NeoVitaA): a multicentre, randomised, parallel-group, double-blind, placebo-controlled, investigator-initiated phase 3 trial",
+   "journal": "Lancet Respir Med",
+   "year": "2024",
+   "volume": "12",
+   "issue": "7",
+   "pages": "544-555",
+   "doi": "10.1016/S2213-2600(24)00073-0",
+   "pmid": "38643780",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38643780/",
+    "https://api.crossref.org/works/10.1016/S2213-2600(24)00073-0"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Abiramalatha2022",
+   "role": "source",
+   "authors": "Abiramalatha T, Ramaswamy VV, Bandyopadhyay T, et al.",
+   "title": "Interventions to Prevent Bronchopulmonary Dysplasia in Preterm Neonates: An Umbrella Review of Systematic Reviews and Meta-analyses",
+   "journal": "JAMA Pediatr",
+   "year": "2022",
+   "volume": "176",
+   "issue": "5",
+   "pages": "502-516",
+   "doi": "10.1001/jamapediatrics.2021.6619",
+   "pmid": "35226067",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35226067/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2021.6619"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Villosis2021",
+   "role": "source",
+   "authors": "Villosis MFB, Barseghyan K, Ambat MT, Rezaie KK, Braun D",
+   "title": "Rates of Bronchopulmonary Dysplasia Following Implementation of a Novel Prevention Bundle",
+   "journal": "JAMA Netw Open",
+   "year": "2021",
+   "volume": "4",
+   "issue": "6",
+   "pages": "e2114140",
+   "doi": "10.1001/jamanetworkopen.2021.14140",
+   "pmid": "34181013",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34181013/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2021.14140"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Juul2020",
+   "role": "source",
+   "authors": "Juul SE, Comstock BA, Wadhawan R, et al.",
+   "title": "A Randomized Trial of Erythropoietin for Neuroprotection in Preterm Infants",
+   "journal": "N Engl J Med",
+   "year": "2020",
+   "volume": "382",
+   "issue": "3",
+   "pages": "233-243",
+   "doi": "10.1056/NEJMoa1907423",
+   "pmid": "31940698",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31940698/",
+    "https://api.crossref.org/works/10.1056/NEJMoa1907423"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Li2022",
+   "role": "source",
+   "authors": "Li J, Zhang J, Hao Q, Chen H, Cheng X",
+   "title": "Erythropoietin for preventing bronchopulmonary dysplasia in preterm infants: A systematic review and meta-analysis",
+   "journal": "Pediatr Pulmonol",
+   "year": "2022",
+   "volume": "57",
+   "issue": "4",
+   "pages": "1051-1063",
+   "doi": "10.1002/ppul.25837",
+   "pmid": "35043596",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35043596/",
+    "https://api.crossref.org/works/10.1002/ppul.25837"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Anarna2026",
+   "role": "source",
+   "authors": "Anarna K, Fiander M, Mitra S",
+   "title": "Early erythropoiesis-stimulating agents in preterm or low-birthweight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2026",
+   "volume": "5",
+   "issue": "5",
+   "pages": "CD004863",
+   "doi": "10.1002/14651858.CD004863.pub7",
+   "pmid": "42170845",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42170845/",
+    "https://api.crossref.org/works/10.1002/14651858.CD004863.pub7"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Embleton2023",
+   "role": "source",
+   "authors": "Embleton ND, Jennifer Moltu S, Lapillonne A, et al.",
+   "title": "Enteral Nutrition in Preterm Infants (2022): A Position Paper From the ESPGHAN Committee on Nutrition and Invited Experts",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2023",
+   "volume": "76",
+   "issue": "2",
+   "pages": "248-268",
+   "doi": "10.1097/MPG.0000000000003642",
+   "pmid": "36705703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36705703/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003642"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Manapurath2022",
+   "role": "source",
+   "authors": "Manapurath RM, Gadapani Pathak B, Sinha B, et al.",
+   "title": "Enteral Iron Supplementation in Preterm or Low Birth Weight Infants: A Systematic Review and Meta-analysis",
+   "journal": "Pediatrics",
+   "year": "2022",
+   "volume": "150",
+   "issue": "Suppl 1",
+   "pages": "e2022057092I",
+   "doi": "10.1542/peds.2022-057092I",
+   "pmid": "35921671",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35921671/",
+    "https://api.crossref.org/works/10.1542/peds.2022-057092I"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Brion2003",
+   "role": "source",
+   "authors": "Brion LP, Bell EF, Raghuveer TS",
+   "title": "Vitamin E supplementation for prevention of morbidity and mortality in preterm infants",
+   "journal": "Cochrane Database of Systematic Reviews",
+   "year": "2003",
+   "volume": "2010",
+   "issue": "1",
+   "pages": "",
+   "doi": "10.1002/14651858.CD003665",
+   "pmid": null,
+   "verified_against": [
+    "https://api.crossref.org/works/10.1002/14651858.CD003665"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Pathak2003",
+   "role": "source",
+   "authors": "Pathak A, Roth P, Piscitelli J, Johnson L",
+   "title": "Effects of vitamin E supplementation during erythropoietin treatment of the anaemia of prematurity",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2003",
+   "volume": "88",
+   "issue": "4",
+   "pages": "F324-328",
+   "doi": "10.1136/fn.88.4.f324",
+   "pmid": "12819167",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/12819167/",
+    "https://api.crossref.org/works/10.1136/fn.88.4.f324"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Doyle2006",
+   "role": "source",
+   "authors": "Doyle LW, Davis PG, Morley CJ, McPhee A, Carlin JB",
+   "title": "Low-dose dexamethasone facilitates extubation among chronically ventilator-dependent infants: a multicenter, international, randomized, controlled trial",
+   "journal": "Pediatrics",
+   "year": "2006",
+   "volume": "117",
+   "issue": "1",
+   "pages": "75-83",
+   "doi": "10.1542/peds.2004-2843",
+   "pmid": "16396863",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/16396863/",
+    "https://api.crossref.org/works/10.1542/peds.2004-2843"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Cummings2022",
+   "role": "source",
+   "authors": "Cummings JJ, Pramanik AK",
+   "title": "Postnatal Corticosteroids to Prevent or Treat Chronic Lung Disease Following Preterm Birth",
+   "journal": "Pediatrics",
+   "year": "2022",
+   "volume": "149",
+   "issue": "6",
+   "pages": "e2022057530",
+   "doi": "10.1542/peds.2022-057530",
+   "pmid": "37917016",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37917016/",
+    "https://api.crossref.org/works/10.1542/peds.2022-057530"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Lemyre2020",
+   "role": "source",
+   "authors": "Lemyre B, Dunn M, Thebaud B",
+   "title": "Postnatal corticosteroids to prevent or treat bronchopulmonary dysplasia in preterm infants",
+   "journal": "Paediatr Child Health",
+   "year": "2020",
+   "volume": "25",
+   "issue": "5",
+   "pages": "322-331",
+   "doi": "10.1093/pch/pxaa073",
+   "pmid": "32765169",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32765169/",
+    "https://api.crossref.org/works/10.1093/pch/pxaa073"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Doyle2021",
+   "role": "source",
+   "authors": "Doyle LW, Cheong JL, Hay S, Manley BJ, Halliday HL",
+   "title": "Late (≥ 7 days) systemic postnatal corticosteroids for prevention of bronchopulmonary dysplasia in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2021",
+   "volume": "11",
+   "issue": "11",
+   "pages": "CD001145",
+   "doi": "10.1002/14651858.CD001145.pub5",
+   "pmid": "34758507",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34758507/",
+    "https://api.crossref.org/works/10.1002/14651858.CD001145.pub5"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Onland2023",
+   "role": "source",
+   "authors": "Onland W, van de Loo M, Offringa M, van Kaam A",
+   "title": "Systemic corticosteroid regimens for prevention of bronchopulmonary dysplasia in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2023",
+   "volume": "3",
+   "issue": "3",
+   "pages": "CD010941",
+   "doi": "10.1002/14651858.CD010941.pub3",
+   "pmid": "36912887",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36912887/",
+    "https://api.crossref.org/works/10.1002/14651858.CD010941.pub3"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Bui2019",
+   "role": "source",
+   "authors": "Bui KCT, Kim R, Abbasi A, Nguyen M, Villosis MF, Chen Q",
+   "title": "Erythropoietin treatment is associated with a reduction in moderate to severe bronchopulmonary dysplasia in preterm infants. A regional retrospective study",
+   "journal": "Early Hum Dev",
+   "year": "2019",
+   "volume": "137",
+   "issue": "",
+   "pages": "104831",
+   "doi": "10.1016/j.earlhumdev.2019.104831",
+   "pmid": "31374455",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31374455/",
+    "https://api.crossref.org/works/10.1016/j.earlhumdev.2019.104831"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Rayjada2012",
+   "role": "source",
+   "authors": "Rayjada N, Barton L, Chan LS, Plasencia S, Biniwale M, Bui KC",
+   "title": "Decrease in incidence of bronchopulmonary dysplasia with erythropoietin administration in preterm infants: a retrospective study",
+   "journal": "Neonatology",
+   "year": "2012",
+   "volume": "102",
+   "issue": "4",
+   "pages": "287-292",
+   "doi": "10.1159/000341615",
+   "pmid": "22922736",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22922736/",
+    "https://api.crossref.org/works/10.1159/000341615"
+   ],
+   "verified_date": "2026-12-02"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-12-02",
+  "quotes_checked": 99,
+  "references_verified": 21,
+  "known_limitations": [
+   "The DART day-by-day taper steps (0.15/0.10/0.05/0.02 mg/kg/day) could not be verified: only the Doyle2006 abstract (total 0.89 mg/kg over 10 days) was available; the AAP 2022 (Cummings2022) and CPS 2020 (Lemyre2020) statements were used as abstracts only.",
+   "Onland2023 was quoted from its abstract although its PDF was retrieved.",
+   "The evidence sheet calls Villosis2021 a KPSC bundle; it is a single-center KPSC NICU study (the published comparison says single-center).",
+   "Several author lists lack et al. and CrossRef shows later version records for Doyle2021 and Onland2023 under the same DOIs; PubMed shows no newer Cochrane version."
+  ]
+ }
+}

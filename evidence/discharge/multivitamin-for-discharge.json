@@ -1,0 +1,316 @@
+{
+ "chapter": "discharge",
+ "section": "Multivitamin for discharge",
+ "anchor": "discharge.html#multivitamin-for-discharge",
+ "source": {
+  "file": "site/src/content/docs/discharge.mdx",
+  "lines": "135-141",
+  "manual_commit": "35a9776"
+ },
+ "checked": "2026-12-02",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 2,
+  "operational": 0,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Infants being discharged home from the NICU, split by birth gestational age: preterm-born (< 37 weeks, c1) and term-born (>= 37 weeks, c2); feeding type, birth weight and transfusion history not specified",
+  "topic": "Choice of routine oral supplement at NICU discharge: multivitamin with iron versus multivitamin without iron",
+  "basis": "Chapter 'Discharging an Infant'; heading '## Multivitamin for discharge' with subheading '### Based on birth GA' (lines 135-140)",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Based on birth GA: Birth GA < 37 weeks: multivitamin with iron",
+   "verdict": "partly_concordant",
+   "summary": "Iron supplementation after discharge is recommended for preterm-born infants [ESPGHAN2025PostDischarge] [Armstrong2011] and improves iron status in preterm and low-birth-weight infants [Mills2012], with vitamin D 200 to 400 IU/day after discharge [Abrams2013]; the AAP-based summary makes supplemental iron specific to breastfed preterm infants, meets needs in others through iron-fortified formula and does not require it after multiple transfusions [Armstrong2011], and ESPGHAN pairs it with ferritin monitoring [ESPGHAN2025PostDischarge], withholding iron while ferritin is >300 µg/L in infants with birth weight <1800 g [Embleton2023]; no source evaluates a combined multivitamin product itself.",
+   "note": "Current evidence suggests post-discharge iron supplementation for preterm-born infants, with ferritin monitoring [ESPGHAN2025PostDischarge]. The AAP-based summary recommends 2 mg/kg/day supplemental iron for breastfed preterm infants until weaned to iron-fortified formula or iron-supplying foods, and states supplementation is not required after an iron load from multiple transfusions [Armstrong2011]; ESPGHAN's 2022 enteral nutrition guidance for infants with birth weight <1800 g advises withholding iron while serum ferritin is >300 µg/L [Embleton2023].",
+   "evidence": [
+    {
+     "ref": "ESPGHAN2025PostDischarge",
+     "quote": "Vitamin D and iron supplementation (with regular ferritin monitoring) is recommended through at least 12 months CA.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Armstrong2011",
+     "quote": "Iron intake in preterm infants should be at least 2 mg per day through 12 months of age. Preterm infants who are breastfed should receive 2 mg of supplemental iron per kg of body weight each day by one month of age, and supplementation should continue until the infant is weaned to iron-fortified formula or begins to eat foods that supply 2 mg of iron per kg of body weight.",
+     "location": "Body text (AFP Practice Guidelines summary of AAP 2010 report)"
+    },
+    {
+     "ref": "Armstrong2011",
+     "quote": "Supplementation is not required in infants who have received an iron load from multiple transfusions of packed red blood cells.",
+     "location": "Body text"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "If ferritin is >300 µg/L, which in the absence of ongoing inflammation and liver disease usually is the result of multiple blood transfusions, iron supplementation and fortification should be discontinued until serum ferritin falls below this level. LOE 4, GOR GPP",
+     "location": "Iron, Recommendations, accepted manuscript p. 24"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "Iron supplements or intake of iron-fortified formula in the recommended doses should be continued until 6-12 months of corrected age. LOE 4, GPP",
+     "location": "Iron, Recommendations, accepted manuscript p. 24"
+    },
+    {
+     "ref": "Mills2012",
+     "quote": "The available data suggest that infants who receive iron supplementation have a slightly higher haemoglobin level, improved iron stores and a lower risk of developing iron deficiency anaemia when compared with those who are unsupplemented.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Abrams2013",
+     "quote": "Vitamin D should be provided at 200 to 400 IU/day both during hospitalization and after discharge from the hospital.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Based on birth GA: Birth GA ≥ 37 weeks: multivitamin without iron",
+   "verdict": "partly_concordant",
+   "summary": "Vitamin D 400 IU/day from soon after birth is recommended for all infants [Wagner2008] and healthy term infants have sufficient iron for at least the first four months [Armstrong2011], with insufficient evidence for general iron supplementation at normal birth weight [Domellof2014]; however, ESPGHAN recommends iron 1-2 mg/kg/day for infants 2000-2500 g at birth [Domellof2014], the AAP-based summary adds 1 mg/kg/day iron from 4 months for infants breastfed for more than half of feedings [Armstrong2011], and trials in term breastfed infants are mixed [LowDoseIron2024] [BreastfedIronSR2017]; no source evaluates a combined multivitamin product itself.",
+   "note": "Current evidence suggests full-term healthy infants have sufficient iron for at least the first four months of life [Armstrong2011] and that general iron supplementation of normal-birth-weight infants lacks support [Domellof2014]. ESPGHAN recommends iron 1-2 mg/kg/day for infants with birth weight 2000-2500 g [Domellof2014], and the AAP-based summary recommends 1 mg/kg/day supplemental iron from 4 months for exclusively or mostly breastfed infants until iron-containing foods are introduced [Armstrong2011].",
+   "evidence": [
+    {
+     "ref": "Wagner2008",
+     "quote": "It is now recommended that all infants and children, including adolescents, have a minimum daily intake of 400 IU of vitamin D beginning soon after birth.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Armstrong2011",
+     "quote": "Full-term healthy infants have sufficient iron for at least the first four months of life. Because human milk contains little iron, infants who are breastfed exclusively are at risk of iron deficiency after four months of age and should receive 1 mg of supplemental iron daily per kg of body weight. Supplementation should continue until iron-containing foods are introduced in the diet. Starting at four months of age, infants who are breastfed for more than one-half of their feedings should also receive 1 mg of supplemental iron daily per kg of body weight.",
+     "location": "Body text (AFP Practice Guidelines summary of AAP 2010 report)"
+    },
+    {
+     "ref": "Domellof2014",
+     "quote": "There is insufficient evidence to support general iron supplementation of healthy European infants and toddlers of normal birth weight.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Domellof2014",
+     "quote": "Marginally low-birth-weight infants (2000-2500 g) should receive iron supplements of 1-2 mg(-1) · kg(-1) · day(-1).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "LowDoseIron2024",
+     "quote": "No benefit was found with daily low-dose iron supplementation between 4 and 9 months with respect to psychomotor development, risk of iron deficiency, or iron deficiency anemia among breastfed infants in a setting of low risk of anemia.",
+     "location": "Abstract, Conclusion and relevance"
+    },
+    {
+     "ref": "BreastfedIronSR2017",
+     "quote": "Limited available evidence suggests that daily iron supplementation has beneficial effects on hematologic parameters and cognitive development, but may delay physical growth in healthy exclusively breastfed infants.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Baker2010",
+   "role": "source",
+   "authors": "Baker RD, Greer FR",
+   "title": "Diagnosis and prevention of iron deficiency and iron-deficiency anemia in infants and young children (0-3 years of age)",
+   "journal": "Pediatrics",
+   "year": "2010",
+   "volume": "126",
+   "issue": "5",
+   "pages": "1040-1050",
+   "doi": "10.1542/peds.2010-2576",
+   "pmid": "20923825",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20923825/",
+    "https://api.crossref.org/works/10.1542/peds.2010-2576"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Wagner2008",
+   "role": "source",
+   "authors": "Wagner CL, Greer FR",
+   "title": "Prevention of rickets and vitamin D deficiency in infants, children, and adolescents",
+   "journal": "Pediatrics",
+   "year": "2008",
+   "volume": "122",
+   "issue": "5",
+   "pages": "1142-1152",
+   "doi": "10.1542/peds.2008-1862",
+   "pmid": "18977996",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18977996/",
+    "https://api.crossref.org/works/10.1542/peds.2008-1862"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Abrams2013",
+   "role": "source",
+   "authors": "Abrams SA",
+   "title": "Calcium and vitamin d requirements of enterally fed preterm infants",
+   "journal": "Pediatrics",
+   "year": "2013",
+   "volume": "131",
+   "issue": "5",
+   "pages": "e1676-1683",
+   "doi": "10.1542/peds.2013-0420",
+   "pmid": "23629620",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23629620/",
+    "https://api.crossref.org/works/10.1542/peds.2013-0420"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Embleton2023",
+   "role": "source",
+   "authors": "Embleton ND, Jennifer Moltu S, Lapillonne A, et al.",
+   "title": "Enteral Nutrition in Preterm Infants (2022): A Position Paper From the ESPGHAN Committee on Nutrition and Invited Experts",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2023",
+   "volume": "76",
+   "issue": "2",
+   "pages": "248-268",
+   "doi": "10.1097/MPG.0000000000003642",
+   "pmid": "36705703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36705703/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003642"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "ESPGHAN2025PostDischarge",
+   "role": "source",
+   "authors": "Haiden N, Luque V, Domellöf M, et al.",
+   "title": "Assessment of growth status and nutritional management of prematurely born infants after hospital discharge: A position paper of the ESPGHAN Nutrition Committee",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2025",
+   "volume": "81",
+   "issue": "2",
+   "pages": "421-441",
+   "doi": "10.1002/jpn3.70054",
+   "pmid": "40341618",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40341618/",
+    "https://api.crossref.org/works/10.1002/jpn3.70054"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Domellof2014",
+   "role": "source",
+   "authors": "Domellöf M, Braegger C, Campoy C, et al.",
+   "title": "Iron requirements of infants and toddlers",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2014",
+   "volume": "58",
+   "issue": "1",
+   "pages": "119-129",
+   "doi": "10.1097/MPG.0000000000000206",
+   "pmid": "24135983",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24135983/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000000206"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Mills2012",
+   "role": "source",
+   "authors": "Mills RJ, Davies MW",
+   "title": "Enteral iron supplementation in preterm and low birth weight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2012",
+   "volume": "2012",
+   "issue": "3",
+   "pages": "CD005095",
+   "doi": "10.1002/14651858.CD005095.pub2",
+   "pmid": "22419305",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22419305/",
+    "https://api.crossref.org/works/10.1002/14651858.CD005095.pub2"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "LatePretermIron2022",
+   "role": "source",
+   "authors": "Luciano R, Romeo DM, Mancini G, et al.",
+   "title": "Neurological development and iron supplementation in healthy late-preterm neonates: a randomized double-blind controlled trial",
+   "journal": "Eur J Pediatr",
+   "year": "2022",
+   "volume": "181",
+   "issue": "1",
+   "pages": "295-302",
+   "doi": "10.1007/s00431-021-04181-1",
+   "pmid": "34291331",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34291331/",
+    "https://api.crossref.org/works/10.1007/s00431-021-04181-1"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "LowDoseIron2024",
+   "role": "source",
+   "authors": "Svensson L, Chmielewski G, Czyzewska E, et al.",
+   "title": "Effect of Low-Dose Iron Supplementation on Early Development in Breastfed Infants: A Randomized Clinical Trial",
+   "journal": "JAMA Pediatr",
+   "year": "2024",
+   "volume": "178",
+   "issue": "7",
+   "pages": "649-656",
+   "doi": "10.1001/jamapediatrics.2024.1095",
+   "pmid": "38739382",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38739382/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2024.1095"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "BreastfedIronSR2017",
+   "role": "source",
+   "authors": "Cai C, Granger M, Eck P, Friel J",
+   "title": "Effect of Daily Iron Supplementation in Healthy Exclusively Breastfed Infants: A Systematic Review with Meta-Analysis",
+   "journal": "Breastfeed Med",
+   "year": "2017",
+   "volume": "12",
+   "issue": "10",
+   "pages": "597-603",
+   "doi": "10.1089/bfm.2017.0003",
+   "pmid": "28956624",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28956624/",
+    "https://api.crossref.org/works/10.1089/bfm.2017.0003"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Armstrong2011",
+   "role": "source",
+   "citation": "Armstrong C. AAP Reports on Diagnosis and Prevention of Iron Deficiency Anemia (Practice Guidelines; guideline source: American Academy of Pediatrics, Pediatrics, November 2010). *Am Fam Physician.* 2011;83(5):624.",
+   "url": "https://www.aafp.org/pubs/afp/issues/2011/0301/p624.html",
+   "doi": null,
+   "verified_against": [
+    "https://www.aafp.org/pubs/afp/issues/2011/0301/p624.html"
+   ],
+   "verified_date": "2026-12-02"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-02",
+  "quotes_checked": 45,
+  "references_verified": 11,
+  "known_limitations": [
+   "AAP iron dosing (Baker2010) is cited through the American Family Physician summary (Armstrong2011); the AAP full text was blocked (HTTP 403). ESPGHAN2025PostDischarge was used as abstract only.",
+   "The Abrams2013 2024 erratum (e2024068306) was not retrieved; its effect on the quoted 200-400 IU/day vitamin D figure was not checked.",
+   "No source evaluates a combined multivitamin-with-iron product; the evidence addresses iron and vitamin D separately.",
+   "Baker2010, Wagner2008 and Abrams2013 author lists omit the AAP committee (refs.py cannot edit author strings)."
+  ]
+ }
+}

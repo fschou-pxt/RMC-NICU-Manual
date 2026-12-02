@@ -1,0 +1,486 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Prolacta Cream",
+ "anchor": "nutrition-fluid.html#sec-nicucream",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "246-382",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-02",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 4,
+  "operational": 4,
+  "definition": 0,
+  "context": 1
+ },
+ "scope": {
+  "population": "Preterm infants (GA < 32 weeks or BW < 1,500 g) in the NICU receiving human milk fortified with an exclusive human milk-based fortifier (Prolact+ H2MF), to whom a human milk-derived cream supplement (Prolact CR) is added",
+  "topic": "Use of human milk-derived cream (Prolact CR) on top of human milk-based fortification: eligibility, indications, route of administration and cream-to-milk ratio with its energy increment",
+  "basis": "Chapter 'Nutrition, Fluid and Electrolytes'; heading '## Prolacta Cream' with '### Eligibility criteria' ('When using Prolacta Prolact+ H2MF', line 250), following the Prolact+ H2MF section whose criteria are GA < 32 weeks or BW < 1,500 g; '### Indication' and '### Usage' (lines 253-273)",
+  "set_aside": [
+   {
+    "ref": "NCT02475434",
+    "population": "Preterm infants BW 500-1250 g on Prolact+ H2MF-fortified human milk (registered RCT)",
+    "reason": "Population matches, but the registry entry has no posted results; its eligibility text is protocol design only and was not used for any verdict."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "When using Prolacta Prolact+ H2MF  \n*Note: not to be used before breast milk fortification*",
+   "verdict": "concordant",
+   "summary": "In the randomized trial (BW 750-1250 g) and later cohorts, cream was given only on top of human milk fortified with a donor human milk-derived fortifier [Hair2014] [Hair2016] [AdeniyiIpadeola2024], starting once fortified feeds were tolerated at about 100 mL/kg/d [Hair2016] [AdeniyiIpadeola2024] or at 110-120 mL/kg in a published VLBW feeding protocol [Salley2024]; this evidence comes from infants ≤1250 g or VLBW [Hair2014] [Salley2024]; ESPGHAN 2022 finds insufficient evidence for routine human milk-derived fortifier [Embleton2023].",
+   "evidence": [
+    {
+     "ref": "Hair2014",
+     "quote": "The control group received mother's own milk or donor HM with donor HM-derived fortifier. The cream group received a HM-derived cream supplement if the energy density of the HM tested <20 kcal/oz using a near infrared HM analyzer.",
+     "location": "Abstract, Study design"
+    },
+    {
+     "ref": "Hair2016",
+     "quote": "Once the infants began tolerating fortified enteral feeds (at ∼100 mL/kg/d), milk analysis with a near infrared milk analyzer (Spectrastar 2400RTW; Unity Scientific, Brookfield, CT) began. Infants randomized to the Cream group were supplemented with the 2.5 kcal/mL HM-derived cream supplement (Prolact CR) whenever their mother's own milk or donor HM was found to be below 20 kcal/oz.",
+     "location": "Materials and Methods"
+    },
+    {
+     "ref": "Hair2016",
+     "quote": "This diet included mother's own milk or pasteurized donor HM fortified with pasteurized donor HM-derived fortifier, Prolact+H2MF (Prolacta Bioscience, Industry, CA).",
+     "location": "Materials and Methods"
+    },
+    {
+     "ref": "AdeniyiIpadeola2024",
+     "quote": "Both groups received an exclusive human milk diet (mother's own milk, donor human milk, and donor human milk-derived fortifier) with the cream group receiving an additional 2 kcal/oz cream at 100 mL/kg/day of fortified feeds and then 4 kcal/oz if poor growth.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Salley2024",
+     "quote": "In implementing the new standardized feeding protocol (Figure 3), the human milk fat modular (Prolact CR, Prolacta Bioscience, City of Industry) is added to all feedings at 110–120 mL/kg when PN/lipids are discontinued.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "R4: There is insufficient evidence to recommend the routine use of human milk derived fortifiers until further high-quality data is available. GOR C",
+     "location": "Fortification, Recommendations, printed page 51"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Either of the following:\n1. Overcome fat absorption by gavage tube - feeding rate-dependent\n2. Overcome low fat content in mother's milk",
+   "verdict": "concordant",
+   "summary": "For item 2, the one randomized trial (BW 750-1250 g) gave cream when milk tested <20 kcal/oz and found faster weight and length gain [Hair2014], matching the label's 20 kcal/fl oz threshold [ProlactaCR2021]; a Cochrane review of one 14-infant trial found no clear growth effect [Amissah2020], and growth faltering is another trigger [Knake2020]; for item 1, bench simulations show more fat loss with continuous or slower infusion [Rogers2010] [Paulsson2021], one found losses clinically low [Zozaya2018], and another found that adding H2MF plus cream raised fat delivery at 20 mL/h [Tabata2015]; there are no infant data, and one VLBW protocol gives cream as a bolus during continuous feeds [Salley2024].",
+   "evidence": [
+    {
+     "ref": "Hair2014",
+     "quote": "The cream group received a HM-derived cream supplement if the energy density of the HM tested <20 kcal/oz using a near infrared HM analyzer.",
+     "location": "Abstract, Study design"
+    },
+    {
+     "ref": "Hair2014",
+     "quote": "The cream group (n = 39) had superior weight (14.0 ± 2.5 vs 12.4 ± 3.0 g/kg/d, P = .03) and length (1.03 ± 0.33 vs 0.83 ± 0.41 cm/wk, P = .02) velocity compared with the control group (n = 39).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "ProlactaCR2021",
+     "quote": "If MOM cannot be assured to provide a minimum of 20 kcal/fl oz, Prolact CR human milk caloric fortifier can be used.",
+     "location": "Page 1, An Exclusive Human Milk Diet"
+    },
+    {
+     "ref": "Rogers2010",
+     "quote": "Feeding method was significantly associated with fat and Ca losses, with increased losses in continuous feeds. Fat losses in continuous feeds were substantial, with 40 ± 3 % of initial fat lost during the feeding process.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Rogers2010",
+     "quote": "All nutrients were maintained at higher levels with more rapid infusions. This was significant for Ca and fat, but did not reach significance for Phos.",
+     "location": "Results"
+    },
+    {
+     "ref": "Paulsson2021",
+     "quote": "Continuous infusion resulted in an average fat loss of 40%. Bolus feedings resulted in an average fat loss of 11% (p ≤ 0.001).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Tabata2015",
+     "quote": "When using the MedFusion™ 2010 pump, the addition of H2MF to HM increased fat delivery efficiency from 83.2% ± 2.8% to 88.8% ± 0.8% (p < 0.05), and the addition of H2MF and cream increased fat delivery efficiency to 92.0% ± 0.3% (p < 0.01).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Tabata2015",
+     "quote": "Only one flow rate (20 mL·h−1) was tested, and it is known from previous studies that higher flow rates result in greater percent fat retained [7].",
+     "location": "Discussion, limitations"
+    },
+    {
+     "ref": "Zozaya2018",
+     "quote": "In all cases, the magnitude of the loss was clinically low.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Amissah2020",
+     "quote": "The one included trial suggests no evidence of an effect of fat supplementation of human milk on short-term growth and feeding intolerance in preterm infants.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "Amissah2020",
+     "quote": "1 RCT, n = 14 infants, very low-quality evidence",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Knake2020",
+     "quote": "Infants receiving a human milk diet with cream supplementation for growth faltering achieve appropriate growth in a cost-effective feeding strategy.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Salley2024",
+     "quote": "Although not a preferred practice, when continuous feeds are needed in Level III, Prolact CR (Prolacta Bioscience, City of Industry) is provided in the same ratio, divided, and given as a bolus every 4 h before a new feeding syringe is placed [8].",
+     "location": "Methods"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Route\n1. Administer by itself through gavage tube before fortified milk\n2. Mix with fortified milk",
+   "verdict": "partly_concordant",
+   "summary": "The label directs mixing cream with human milk [ProlactaCR2021], the randomized trial added cream to the milk [Hair2016], and an in vitro study mixed cream into milk with H2MF [Tabata2015]; a separate bolus before each new syringe appears only in one published VLBW protocol, for continuous feeds, where it is described as not a preferred practice [Salley2024].",
+   "note": "Current evidence suggests mixing Prolact CR into human milk is the method in the product label [ProlactaCR2021] and in the randomized trial [Hair2016]. Giving cream separately before the milk appears in one published VLBW feeding protocol, only when continuous feeds are needed and described there as not a preferred practice [Salley2024].",
+   "evidence": [
+    {
+     "ref": "ProlactaCR2021",
+     "quote": "Mix with human milk or human milk–derived sources",
+     "location": "Page 1, header"
+    },
+    {
+     "ref": "Hair2016",
+     "quote": "Cream was added through the procedure outlined previously,13 such that if the base HM was 19 kcal/oz, 2 mL of the HM-derived cream Supplement was added to 98 mL of mother's own milk or donor HM.",
+     "location": "Materials and Methods"
+    },
+    {
+     "ref": "Tabata2015",
+     "quote": "HM with H2MF and cream was prepared by combining 8 mL of cream with 20 mL of H2MF and 80 mL of HM, resulting in a 2:5:20 ratio of cream to H2MF to HM.",
+     "location": "Experimental Section, 2.1 Human Milk Sample Preparation"
+    },
+    {
+     "ref": "Salley2024",
+     "quote": "Although not a preferred practice, when continuous feeds are needed in Level III, Prolact CR (Prolacta Bioscience, City of Industry) is provided in the same ratio, divided, and given as a bolus every 4 h before a new feeding syringe is placed [8].",
+     "location": "Methods"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "Depending on the fortified milk feeding volume, three ratios can be used:\n- 4mL Cream per 100mL fortified milk - increase calculated calories by 3.1 kcal/oz\n- 5mL Cream per 100mL fortified milk - increase calculated calories by 3.9 kcal/oz\n- 6mL Cream per 100mL fortified milk - increase calculated calories by 4.7 kcal/oz",
+   "verdict": "partly_concordant",
+   "summary": "The label gives 2.6 kcal/mL and leaves dosing to the physician [ProlactaCR2021]; a published VLBW protocol uses 4 mL per 100 mL of milk fortified to 26 kcal/oz and describes it as about 2 kcal/oz [Salley2024], the trial dosed by measured milk energy (2 mL per 98 mL at 19 kcal/oz) [Hair2016], and two studies describe the product as 2.5 kcal/mL [Hair2016] [Tabata2015]; no retrieved source gives the 5 or 6 mL ratios or the 3.1, 3.9 and 4.7 kcal/oz figures.",
+   "note": "Current evidence suggests Prolact CR provides 2.6 kcal/mL, with dosing at the physician's discretion [ProlactaCR2021]. A published VLBW feeding protocol adds 4 mL per 100 mL to milk already fortified to 26 kcal/oz and describes this as about 2 kcal/oz [Salley2024], while the randomized trial dosed cream by measured milk energy, for example 2 mL per 98 mL of milk at 19 kcal/oz [Hair2016].",
+   "evidence": [
+    {
+     "ref": "ProlactaCR2021",
+     "quote": "It is composed of approximately 88% fat, 11% carbohydrate, and 1% protein to provide 2.6 kcal/mL.",
+     "location": "Page 1, Product Description"
+    },
+    {
+     "ref": "ProlactaCR2021",
+     "quote": "Use Prolact CR as directed at the physician’s discretion.",
+     "location": "Page 1, Preparation Instructions, step 3"
+    },
+    {
+     "ref": "Salley2024",
+     "quote": "The human milk fat modular concentration is 4 mL per 100 mL feed, providing approximately an additional 2 kcal/oz.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Salley2024",
+     "quote": "Infants’ feeds were fortified with an exclusive human milk fortifier to 26 kcal/oz when feeds reached 60 mL/kg",
+     "location": "Materials and Methods, 2.2 Feeding Protocols"
+    },
+    {
+     "ref": "Salley2024",
+     "quote": "Infants were provided with 4 mL cream for every 100 mL of fortified feed.",
+     "location": "Materials and Methods, 2.2 Feeding Protocols"
+    },
+    {
+     "ref": "Hair2016",
+     "quote": "Cream was added through the procedure outlined previously,13 such that if the base HM was 19 kcal/oz, 2 mL of the HM-derived cream Supplement was added to 98 mL of mother's own milk or donor HM.",
+     "location": "Materials and Methods"
+    },
+    {
+     "ref": "Hair2016",
+     "quote": "This cream formulation, at 2.5 kcal/mL, also allows for a substantial amount of calories to be added without a considerable increase in total feeding volume.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Tabata2015",
+     "quote": "is a pasteurized donor HM-derived fat from HM which yields 2.5 calories∙mL−1",
+     "location": "Introduction"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Hair2014",
+   "role": "source",
+   "authors": "Hair AB, Blanco CL, Moreira AG, et al.",
+   "title": "Randomized trial of human milk cream as a supplement to standard fortification of an exclusive human milk-based diet in infants 750-1250 g birth weight",
+   "journal": "J Pediatr",
+   "year": "2014",
+   "volume": "165",
+   "issue": "5",
+   "pages": "915-920",
+   "doi": "10.1016/j.jpeds.2014.07.005",
+   "pmid": "25130571",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25130571/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2014.07.005"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Hair2016",
+   "role": "source",
+   "authors": "Hair AB, Bergner EM, Lee ML, et al.",
+   "title": "Premature Infants 750-1,250 g Birth Weight Supplemented with a Novel Human Milk-Derived Cream Are Discharged Sooner",
+   "journal": "Breastfeed Med",
+   "year": "2016",
+   "volume": "11",
+   "issue": "3",
+   "pages": "133-137",
+   "doi": "10.1089/bfm.2015.0166",
+   "pmid": "26982282",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26982282/",
+    "https://api.crossref.org/works/10.1089/bfm.2015.0166"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Knake2020",
+   "role": "source",
+   "authors": "Knake LA, King BC, Gollins LA, et al.",
+   "title": "Optimizing the Use of Human Milk Cream Supplement in Very Preterm Infants: Growth and Cost Outcomes",
+   "journal": "Nutr Clin Pract",
+   "year": "2020",
+   "volume": "35",
+   "issue": "4",
+   "pages": "689-696",
+   "doi": "10.1002/ncp.10423",
+   "pmid": "31642112",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31642112/",
+    "https://api.crossref.org/works/10.1002/ncp.10423"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Salley2024",
+   "role": "source",
+   "authors": "Salley A, Lee ML",
+   "title": "Proactive Use of a Human Milk Fat Modular in the Neonatal Intensive Care Unit: A Standardized Feeding Protocol",
+   "journal": "Nutrients",
+   "year": "2024",
+   "volume": "16",
+   "issue": "8",
+   "pages": "1206",
+   "doi": "10.3390/nu16081206",
+   "pmid": "38674897",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38674897/",
+    "https://api.crossref.org/works/10.3390/nu16081206"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "AdeniyiIpadeola2024",
+   "role": "source",
+   "authors": "Adeniyi-Ipadeola GO, Hoffman KL, Yang H, et al.",
+   "title": "Human milk cream alters intestinal microbiome of preterm infants: a prospective cohort study",
+   "journal": "Pediatr Res",
+   "year": "2024",
+   "volume": "95",
+   "issue": "6",
+   "pages": "1564-1571",
+   "doi": "10.1038/s41390-023-02948-w",
+   "pmid": "38228744",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38228744/",
+    "https://api.crossref.org/works/10.1038/s41390-023-02948-w"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Amissah2020",
+   "role": "source",
+   "authors": "Amissah EA, Brown J, Harding JE",
+   "title": "Fat supplementation of human milk for promoting growth in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2020",
+   "volume": "8",
+   "issue": "8",
+   "pages": "CD000341",
+   "doi": "10.1002/14651858.CD000341.pub3",
+   "pmid": "32842164",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32842164/",
+    "https://api.crossref.org/works/10.1002/14651858.CD000341.pub3"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Tabata2015",
+   "role": "source",
+   "authors": "Tabata M, Abdelrahman K, Hair AB, Hawthorne KM, Chen Z, Abrams SA",
+   "title": "Fortifier and cream improve fat delivery in continuous enteral infant feeding of breast milk",
+   "journal": "Nutrients",
+   "year": "2015",
+   "volume": "7",
+   "issue": "2",
+   "pages": "1174-1183",
+   "doi": "10.3390/nu7021174",
+   "pmid": "25679230",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25679230/",
+    "https://api.crossref.org/works/10.3390/nu7021174"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Rogers2010",
+   "role": "source",
+   "authors": "Rogers SP, Hicks PD, Hamzo M, Veit LE, Abrams SA",
+   "title": "Continuous feedings of fortified human milk lead to nutrient losses of fat, calcium and phosphorous",
+   "journal": "Nutrients",
+   "year": "2010",
+   "volume": "2",
+   "issue": "3",
+   "pages": "230-240",
+   "doi": "10.3390/nu2030240",
+   "pmid": "22254018",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22254018/",
+    "https://api.crossref.org/works/10.3390/nu2030240"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Paulsson2021",
+   "role": "source",
+   "authors": "Paulsson M, Jacobsson L, Ahlsson F",
+   "title": "Factors Influencing Breast Milk Fat Loss during Administration in the Neonatal Intensive Care Unit",
+   "journal": "Nutrients",
+   "year": "2021",
+   "volume": "13",
+   "issue": "6",
+   "pages": "1939",
+   "doi": "10.3390/nu13061939",
+   "pmid": "34198748",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34198748/",
+    "https://api.crossref.org/works/10.3390/nu13061939"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Zozaya2018",
+   "role": "source",
+   "authors": "Zozaya C, García-Serrano A, Fontecha J, et al.",
+   "title": "Fat Loss in Continuous Enteral Feeding of the Preterm Infant: How Much, What and When Is It Lost?",
+   "journal": "Nutrients",
+   "year": "2018",
+   "volume": "10",
+   "issue": "7",
+   "pages": "809",
+   "doi": "10.3390/nu10070809",
+   "pmid": "29937492",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29937492/",
+    "https://api.crossref.org/works/10.3390/nu10070809"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "SadrudinPremji2021",
+   "role": "source",
+   "authors": "Sadrudin Premji S, Chessell L, Stewart F",
+   "title": "Continuous nasogastric milk feeding versus intermittent bolus milk feeding for preterm infants less than 1500 grams",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2021",
+   "volume": "6",
+   "issue": "6",
+   "pages": "CD001819",
+   "doi": "10.1002/14651858.CD001819.pub3",
+   "pmid": "34165778",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34165778/",
+    "https://api.crossref.org/works/10.1002/14651858.CD001819.pub3"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Embleton2023",
+   "role": "source",
+   "authors": "Embleton ND, Jennifer Moltu S, Lapillonne A, et al.",
+   "title": "Enteral Nutrition in Preterm Infants (2022): A Position Paper From the ESPGHAN Committee on Nutrition and Invited Experts",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2023",
+   "volume": "76",
+   "issue": "2",
+   "pages": "248-268",
+   "doi": "10.1097/MPG.0000000000003642",
+   "pmid": "36705703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36705703/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003642"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "ProlactaCR2021",
+   "role": "source",
+   "citation": "Prolacta Bioscience. Prolact CR 10 mL Human Milk Caloric Fortifier (Human, Pasteurized): product instructions (SPI-0078 Rev-0, 08/21). Prolacta Bioscience, Inc.; 2021.",
+   "url": "https://www.prolacta.com/documents/91/SPI-0078_Rev-0_Prolact_CR_USA.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.prolacta.com/documents/91/SPI-0078_Rev-0_Prolact_CR_USA.pdf"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Prolacta2025",
+   "role": "source",
+   "citation": "Prolacta Bioscience. Nutrition Information: 100% Human Milk-Based Neonatal Nutritional Products From Prolacta Bioscience (MKT-0627 Rev-5, 09/25). Prolacta Bioscience, Inc.; 2025.",
+   "url": "https://www.prolacta.com/documents/220/MKT-0627_Rev-5_Prolacta_Product_Nutrition_Brochure_-_US.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.prolacta.com/documents/220/MKT-0627_Rev-5_Prolacta_Product_Nutrition_Brochure_-_US.pdf"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "NCT02475434",
+   "role": "source",
+   "citation": "Baylor College of Medicine. Post-Discharge Evaluation of Human Milk Cream Study Infants at 18 to 24 Month CGA: A Randomized Trial of the Use of Human Milk Cream to Decrease Length of Stay in Extremely Premature Infants. ClinicalTrials.gov identifier NCT02475434. Last update posted 2026-01-29.",
+   "url": "https://clinicaltrials.gov/study/NCT02475434",
+   "doi": null,
+   "verified_against": [
+    "https://clinicaltrials.gov/study/NCT02475434"
+   ],
+   "verified_date": "2026-12-02"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-12-02",
+  "quotes_checked": 90,
+  "references_verified": 15,
+  "known_limitations": [
+   "Product evidence is limited to one industry-linked RCT (Hair2014, BW 750-1250 g) and its secondary analysis (Hair2016); the larger RCT NCT02475434 is registered as completed with no posted results. No evidence covers infants 1250-1500 g or 32+ weeks.",
+   "Fat-loss evidence for gavage delivery (indication 1) is from bench studies only; there are no infant data.",
+   "No retrieved source gives the 5 or 6 mL per 100 mL ratios or the 3.1, 3.9 and 4.7 kcal/oz increments; a VLBW protocol describes 4 mL per 100 mL as about 2 kcal/oz.",
+   "Hair2014, Knake2020, AdeniyiIpadeola2024, Amissah2020 and SadrudinPremji2021 were used as abstracts only. The operational volume table was checked arithmetically by the Researcher but not judged."
+  ]
+ }
+}

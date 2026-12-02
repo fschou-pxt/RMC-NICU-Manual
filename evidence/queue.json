@@ -1049,11 +1049,11 @@
    "anchor": "nutrition-fluid.html#prolacta-prolact-h2mf-products",
    "lines": "222-245",
    "file": "site/src/content/docs/nutrition-fluid.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "prolacta-prolact-h2mf-products",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-12-02T00:14:00-08:00",
+   "finished": "2026-12-02T00:34:47-08:00",
+   "result": "APPROVED in 2 rounds: 1 concordant, 1 practice_varies, 1 discordant (3 claims; 15 refs; 86 quotes checked)"
   },
   {
    "n": 65,
@@ -1062,11 +1062,11 @@
    "anchor": "discharge.html#multivitamin-for-discharge",
    "lines": "135-141",
    "file": "site/src/content/docs/discharge.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "multivitamin-for-discharge",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-12-02T00:34:47-08:00",
+   "finished": "2026-12-02T00:49:58-08:00",
+   "result": "APPROVED in 2 rounds: 2 partly_concordant (2 claims; 11 refs; 45 quotes checked)"
   },
   {
    "n": 66,
@@ -1075,11 +1075,11 @@
    "anchor": "respiratory.html#bronchopulmonary-dysplasia-bpd",
    "lines": "581-618",
    "file": "site/src/content/docs/respiratory.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "bronchopulmonary-dysplasia",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-12-02T00:49:58-08:00",
+   "finished": "2026-12-02T01:27:19-08:00",
+   "result": "APPROVED in 3 rounds: 3 concordant, 2 partly_concordant, 1 discordant, 1 insufficient; 2 omissions (7 claims; 21 refs; 99 quotes checked)"
   },
   {
    "n": 67,
@@ -1088,11 +1088,11 @@
    "anchor": "nutrition-fluid.html#sec-nicucream",
    "lines": "246-382",
    "file": "site/src/content/docs/nutrition-fluid.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "prolacta-cream",
-   "started": null,
-   "finished": null,
-   "result": null
+   "started": "2026-12-02T01:27:19-08:00",
+   "finished": "2026-12-02T01:53:04-08:00",
+   "result": "APPROVED in 3 rounds: 2 concordant, 2 partly_concordant (4 claims; 15 refs; 90 quotes checked)"
   },
   {
    "n": 68,

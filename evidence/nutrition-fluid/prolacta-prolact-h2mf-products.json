@@ -1,0 +1,435 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Prolacta Prolact+ H2MF Products",
+ "anchor": "nutrition-fluid.html#prolacta-prolact-h2mf-products",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "222-245",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-02",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 4,
+  "operational": 4,
+  "definition": 0,
+  "context": 4
+ },
+ "scope": {
+  "population": "Preterm infants with GA < 32 weeks or BW < 1,500 g receiving fortified human milk (mother's own or donor milk) in the NICU",
+  "topic": "Use of an exclusive human milk-based fortifier (Prolacta Prolact+ H2MF) in place of bovine human milk fortifier: eligibility, starting strength and advancement of fortification",
+  "basis": "Chapter 'Nutrition, Fluid and Electrolytes'; heading '## Prolacta Prolact+ H2MF Products' with '### Eligibility criteria' ('GA < 32 weeks or BW < 1,500g', lines 224-226) and '### Protocol' (lines 229-233)",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Eligibility criteria: - GA < 32 weeks or BW < 1,500g + - Use Prolacta instead of HMF when fortifying milk for infants who meet criteria for Prolacta.",
+   "verdict": "discordant",
+   "summary": "ESPGHAN 2022 finds insufficient evidence to recommend routine human milk-derived fortifier [Embleton2023], and recent meta-analyses find no clear benefit over bovine fortifier added to a human milk diet [Lin2026] [Huizing2025], as in trials in exclusively human milk-fed infants < 1250 g or < 28 weeks [OConnor2018] [Jensen2024]; lower NEC was seen mainly where controls also received preterm formula [Lin2026] or, mostly in infants ≤ 1250 g, in a manufacturer-funded pooled analysis including observational studies [Reyes2025], and evidence for 1,250-1,499 g or 28-31 weeks is scarce [Reyes2025] [Lin2026].",
+   "note": "Current evidence suggests routine use of a human milk-based fortifier in place of bovine fortifier is not supported: ESPGHAN 2022 finds insufficient evidence to recommend it [Embleton2023], and a 2026 meta-analysis found no clear advantage when both fortifiers are added to the same human milk diet [Lin2026]. Trials in exclusively human milk-fed infants found no reduction in a composite of NEC, sepsis or death [Jensen2024] or in a combined mortality and morbidity index [OConnor2018]; NEC reductions appeared mainly where the comparison arm also received preterm formula [Lin2026].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R4: There is insufficient evidence to recommend the routine use of human milk derived fortifiers until further high-quality data is available. GOR C",
+     "location": "Breastmilk fortification, Recommendations, eprint p. 51"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "C5: Fortifiers derived from human milk may reduce the risk of NEC but there are insufficient data from adequately powered studies to determine the optimal strategy LOE 2+",
+     "location": "Breastmilk fortification, Conclusions, eprint p. 50"
+    },
+    {
+     "ref": "Lin2026",
+     "quote": "In trials comparing fortifier type alone, there was no evidence that HumBMF reduced mortality (RR 0.60 (95% CI 0.29–1.23), low-certainty) or necrotising enterocolitis (NEC; RR 0.83 (0.39–1.78), very low-certainty). In dual-intervention trials, where MOM shortfall was supplemented with DHM rather than formula, NEC was lower (RR 0.45 (0.20–0.99), moderate-certainty).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Lin2026",
+     "quote": "Routine use of HumBMF in settings where BovBMF are already added to a HM diet is not supported by the current evidence.",
+     "location": "5. Conclusions"
+    },
+    {
+     "ref": "Lin2026",
+     "quote": "Current evidence does not demonstrate clear or consistent clinical advantages of HumBMF over BovBMF when both are added to the same background HM diet. Apparent reductions in NEC and improvements in growth were observed primarily in studies evaluating a combined dietary intervention in which DHM replaced preterm formula when MOM was insufficient.",
+     "location": "5. Conclusions"
+    },
+    {
+     "ref": "Lin2026",
+     "quote": "We aimed to perform subgroup analyses by gestational age category (extremely preterm [<28 weeks], very preterm [28–32 weeks], and moderate-to-late preterm [32–37 weeks]); however, insufficient data were available to support these analyses.",
+     "location": "2.5 Subgroup Analyses"
+    },
+    {
+     "ref": "Huizing2025",
+     "quote": "The extant corpus of RCTs does not provide sufficient evidence to either confirm or exclude a potential effect of HMBF compared with BMBF on the risk of NEC, mortality, sepsis, BPD, or severe ROP.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "OConnor2018",
+     "quote": "Among infants born weighing <1250 g and exclusively fed human milk, the use of HMBF did not improve feeding tolerance or reduce mortality and morbidity compared with BMBF.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Jensen2024",
+     "quote": "Supplementation with HMBF, as compared with BMBF, did not reduce the incidence of the composite outcome of NEC, sepsis, or death. Our results do not support routine supplementation with HMBF as a nutritional strategy to prevent NEC, sepsis, or death in extremely preterm infants exclusively fed human milk.",
+     "location": "Abstract, Interpretation"
+    },
+    {
+     "ref": "Reyes2025",
+     "quote": "EHMD with human milk-derived fortifiers was associated with lower odds of medical and surgical NEC in VLBW infants, with most evidence from infants born ≤1250 g, reflecting current clinical use in the highest-risk population.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Reyes2025",
+     "quote": "Twenty studies (five RCTs, 15 observational; n = 6794 infants) met inclusion criteria, most enrolling infants born ≤1250 g.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Start at 26 kcal (Prolact +6 H2MF).",
+   "verdict": "practice_varies",
+   "summary": "Prolact+6 mixed 30 mL with 70 mL preterm human milk gives 90.6 kcal and 2.9 g protein per 100 mL (about 27 kcal/oz by conversion) [Prolacta2025]; older studies started human milk-based fortification at +4 kcal/oz and more recent ones commonly at +6 kcal/oz [Reyes2025] [Hair2013], no trial compares starting strengths, and ESPGHAN recommends starting any fortifier at enteral intakes of 40-100 ml/kg/d [Embleton2023].",
+   "evidence": [
+    {
+     "ref": "Prolacta2025",
+     "quote": "Calories kcal 6 7. 0 46.9 43.7 90.6 100.0",
+     "location": "p. 6, Prolact+6 (30 mL) Nutrition Information When Mixed With Preterm Human Milk table (columns: preterm milk per 100 mL, per 70 mL, Prolact+6 per 30 mL, fortified per 100 mL, fortified per 100 kcal; text extraction splits '67.0')"
+    },
+    {
+     "ref": "Prolacta2025",
+     "quote": "Protein g 1.6 1.1 1.8 2.9 3.2",
+     "location": "p. 6, same table"
+    },
+    {
+     "ref": "Reyes2025",
+     "quote": "Older studies started EHMD fortification at 4 kcal/oz; more recent studies commonly initiated fortification at 6 kcal/oz.",
+     "location": "3.1 Description of Included Studies"
+    },
+    {
+     "ref": "Hair2013",
+     "quote": "Human milk fortification occurred at 60 ml/kg/d (HMF 60) to provide an additional 4 kilocalories per ounce (kcal/oz) which is equal to an additional 0.14 kilocalories per gram (kcal/g) and then an additional 6 kcal/oz (0.21 kcal/g) at 100 to 120 ml/kg/day.",
+     "location": "Methods, Standardized feeding protocol"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "R2: We recommend starting fortifier when enteral intakes reach 40 – 100 ml/kg/d.   GOR C",
+     "location": "Breastmilk fortification, eprint p. 50"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Increase calories per nutritionist recommendations and at rounding neonatologist’s discretion based on the infant’s clinical condition.",
+   "verdict": "concordant",
+   "summary": "ESPGHAN 2022 supports individualised (adjustable and targeted) fortification [Embleton2023] and a Cochrane review found individualized fortification probably increased weight gain [Fabrizio2020] (trials not restricted to human milk-based fortifier); trials and protocols of human milk-based fortifier advanced fortification stepwise by weight gain, protein targets and infant characteristics [Hair2013] [Jensen2024] [Mizuno2026], while who prescribes the advancement is not addressed by the evidence.",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R3: Individualised fortification strategies including adjustable and targeted approaches may be appropriate. GOR A",
+     "location": "Breastmilk fortification, eprint p. 51"
+    },
+    {
+     "ref": "Fabrizio2020",
+     "quote": "As compared to standard non-individualized fortification, individualized (targeted or adjustable) fortification of enteral feeds probably increased weight gain during the intervention (typical mean difference [MD] 1.88 g/kg/d, 95% confidence interval [CI] 1.26 to 2.50; 6 studies, 345 participants)",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Hair2013",
+     "quote": "Once full enteral feedings were established, if weight gain did not reach 15 g/kg/d within a week, as per protocol, fortification was advanced to provide an additional 8 kcal/oz (0.28 kcal/g) or 140 kcal/kg/day and 4.4 g/kg/day of protein.",
+     "location": "Methods, Standardized feeding protocol"
+    },
+    {
+     "ref": "Jensen2024",
+     "quote": "The daily level of fortification for each infant was based on protein intake and the target was initially 4.0–4.5 g/kg/day with a gradual decrease in intake with approaching term equivalent age.",
+     "location": "Methods, Procedures"
+    },
+    {
+     "ref": "Mizuno2026",
+     "quote": "Further changes in dosing were based on infant characteristics (e.g., GA, presence of growth restriction, need for fluid restriction) and infant growth rate (Supplementary Figs. 1 and 2).",
+     "location": "Methods, PDF p. 2"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Parker2026",
+   "role": "source",
+   "authors": "Parker MG, Stellwagen L, Miller ER, Noble L, Corkins MR, Hudak ML",
+   "title": "Promoting Human Milk and Breastfeeding for the Very Low Birth Weight Infant: Clinical Report",
+   "journal": "Pediatrics",
+   "year": "2026",
+   "volume": "157",
+   "issue": "2",
+   "pages": "e2025073625",
+   "doi": "10.1542/peds.2025-073625",
+   "pmid": "41520943",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41520943/",
+    "https://api.crossref.org/works/10.1542/peds.2025-073625"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Embleton2023",
+   "role": "source",
+   "authors": "Embleton ND, Jennifer Moltu S, Lapillonne A, et al.",
+   "title": "Enteral Nutrition in Preterm Infants (2022): A Position Paper From the ESPGHAN Committee on Nutrition and Invited Experts",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2023",
+   "volume": "76",
+   "issue": "2",
+   "pages": "248-268",
+   "doi": "10.1097/MPG.0000000000003642",
+   "pmid": "36705703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36705703/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003642"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Premkumar2019",
+   "role": "source",
+   "authors": "Premkumar MH, Pammi M, Suresh G",
+   "title": "Human milk-derived fortifier versus bovine milk-derived fortifier for prevention of mortality and morbidity in preterm neonates",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2019",
+   "volume": "2019",
+   "issue": "11",
+   "pages": "",
+   "doi": "10.1002/14651858.CD013145.pub2",
+   "pmid": "31697857",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31697857/",
+    "https://api.crossref.org/works/10.1002/14651858.CD013145.pub2"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Lin2026",
+   "role": "source",
+   "authors": "Lin L, Embleton ND, Van Den Akker CHP, Brown J, Delgado Paramo L, Cormack BE",
+   "title": "Human Milk-Derived Versus Bovine Protein-Based Fortifiers for Preterm Infants Fed Human Milk: A Systematic Review and Meta-Analysis",
+   "journal": "Nutrients",
+   "year": "2026",
+   "volume": "18",
+   "issue": "19",
+   "pages": "3288",
+   "doi": "10.3390/nu18193288",
+   "pmid": "42884739",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42884739/",
+    "https://api.crossref.org/works/10.3390/nu18193288"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Huizing2025",
+   "role": "source",
+   "authors": "Huizing MJ, Vizzari G, Bartoš F, Cavallaro G, Gianni ML, Villamor E",
+   "title": "Absence of Evidence of Beneficial Effects of Human Milk-Based Fortifier: A Bayesian Model-Averaged Meta-Analysis",
+   "journal": "Acta Paediatr",
+   "year": "2025",
+   "volume": "114",
+   "issue": "12",
+   "pages": "3309-3316",
+   "doi": "10.1111/apa.70260",
+   "pmid": "40729426",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40729426/",
+    "https://api.crossref.org/works/10.1111/apa.70260"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Grace2021",
+   "role": "source",
+   "authors": "Grace E, Hilditch C, Gomersall J, Collins CT, Rumbold A, Keir AK",
+   "title": "Safety and efficacy of human milk-based fortifier in enterally fed preterm and/or low birthweight infants: a systematic review and meta-analysis",
+   "journal": "Arch Dis Child Fetal Neonatal Ed",
+   "year": "2021",
+   "volume": "106",
+   "issue": "2",
+   "pages": "137-142",
+   "doi": "10.1136/archdischild-2020-319406",
+   "pmid": "32943531",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32943531/",
+    "https://api.crossref.org/works/10.1136/archdischild-2020-319406"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Ananthan2020",
+   "role": "source",
+   "authors": "Ananthan A, Balasubramanian H, Rao S, Patole S",
+   "title": "Human Milk-Derived Fortifiers Compared with Bovine Milk-Derived Fortifiers in Preterm Infants: A Systematic Review and Meta-Analysis",
+   "journal": "Adv Nutr",
+   "year": "2020",
+   "volume": "11",
+   "issue": "5",
+   "pages": "1325-1333",
+   "doi": "10.1093/advances/nmaa039",
+   "pmid": "32277813",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32277813/",
+    "https://api.crossref.org/works/10.1093/advances/nmaa039"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Reyes2025",
+   "role": "source",
+   "authors": "Reyes SM, Paul TL, Ferry J",
+   "title": "Human Milk Fortification and Necrotizing Enterocolitis in Very Low Birthweight Infants: State of Evidence and Systematic Review with Meta-Analysis",
+   "journal": "Nutrients",
+   "year": "2025",
+   "volume": "17",
+   "issue": "21",
+   "pages": "3384",
+   "doi": "10.3390/nu17213384",
+   "pmid": "41228457",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41228457/",
+    "https://api.crossref.org/works/10.3390/nu17213384"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Sullivan2010",
+   "role": "source",
+   "authors": "Sullivan S, Schanler RJ, Kim JH, et al.",
+   "title": "An exclusively human milk-based diet is associated with a lower rate of necrotizing enterocolitis than a diet of human milk and bovine milk-based products",
+   "journal": "J Pediatr",
+   "year": "2010",
+   "volume": "156",
+   "issue": "4",
+   "pages": "562-7.e1",
+   "doi": "10.1016/j.jpeds.2009.10.040",
+   "pmid": "20036378",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20036378/",
+    "https://api.crossref.org/works/10.1016/j.jpeds.2009.10.040"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "OConnor2018",
+   "role": "source",
+   "authors": "O'Connor DL, Kiss A, Tomlinson C, et al.",
+   "title": "Nutrient enrichment of human milk with human and bovine milk-based fortifiers for infants born weighing <1250 g: a randomized clinical trial",
+   "journal": "Am J Clin Nutr",
+   "year": "2018",
+   "volume": "108",
+   "issue": "1",
+   "pages": "108-116",
+   "doi": "10.1093/ajcn/nqy067",
+   "pmid": "29878061",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29878061/",
+    "https://api.crossref.org/works/10.1093/ajcn/nqy067"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Jensen2024",
+   "role": "source",
+   "authors": "Jensen GB, Domellöf M, Ahlsson F, Elfvin A, Navér L, Abrahamsson T",
+   "title": "Effect of human milk-based fortification in extremely preterm infants fed exclusively with breast milk: a randomised controlled trial",
+   "journal": "EClinicalMedicine",
+   "year": "2024",
+   "volume": "68",
+   "issue": "",
+   "pages": "102375",
+   "doi": "10.1016/j.eclinm.2023.102375",
+   "pmid": "38545091",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38545091/",
+    "https://api.crossref.org/works/10.1016/j.eclinm.2023.102375"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Mizuno2026",
+   "role": "source",
+   "authors": "Mizuno K, Miyazawa T, Kondo U, et al.",
+   "title": "Growth and safety evaluation in very low birth weight infants receiving an exclusive human milk diet: a phase III randomized control trial in Japan",
+   "journal": "J Perinatol",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "doi": "10.1038/s41372-026-02695-w",
+   "pmid": "42045666",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42045666/",
+    "https://api.crossref.org/works/10.1038/s41372-026-02695-w"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Hair2013",
+   "role": "source",
+   "authors": "Hair AB, Hawthorne KM, Chetta KE, Abrams SA",
+   "title": "Human milk feeding supports adequate growth in infants ≤ 1250 grams birth weight",
+   "journal": "BMC Res Notes",
+   "year": "2013",
+   "volume": "6",
+   "issue": "",
+   "pages": "459",
+   "doi": "10.1186/1756-0500-6-459",
+   "pmid": "24220185",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24220185/",
+    "https://api.crossref.org/works/10.1186/1756-0500-6-459"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Fabrizio2020",
+   "role": "source",
+   "authors": "Fabrizio V, Trzaski JM, Brownell EA, et al.",
+   "title": "Individualized versus standard diet fortification for growth and development in preterm infants receiving human milk",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2020",
+   "volume": "11",
+   "issue": "11",
+   "pages": "CD013465",
+   "doi": "10.1002/14651858.CD013465.pub2",
+   "pmid": "33226632",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33226632/",
+    "https://api.crossref.org/works/10.1002/14651858.CD013465.pub2"
+   ],
+   "verified_date": "2026-12-02"
+  },
+  {
+   "key": "Prolacta2025",
+   "role": "source",
+   "citation": "Prolacta Bioscience. Nutrition Information: 100% Human Milk-Based Neonatal Nutritional Products From Prolacta Bioscience (MKT-0627 Rev-5, 09/25). Prolacta Bioscience, Inc.; 2025.",
+   "url": "https://www.prolacta.com/documents/220/MKT-0627_Rev-5_Prolacta_Product_Nutrition_Brochure_-_US.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.prolacta.com/documents/220/MKT-0627_Rev-5_Prolacta_Product_Nutrition_Brochure_-_US.pdf"
+   ],
+   "verified_date": "2026-12-02"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-02",
+  "quotes_checked": 86,
+  "references_verified": 15,
+  "known_limitations": [
+   "Parker2026 (AAP 2026 clinical report) was reviewed only as its PubMed abstract (full text blocked, HTTP 403); its author list lacks \"et al.\" (refs.py cannot edit author strings).",
+   "The Jensen2024 corrigendum (10.1016/j.eclinm.2025.103301) and the OConnor2018 errata were seen in PubMed but not retrieved; their effect on the quoted results was not checked.",
+   "Ananthan2020, Premkumar2019, Grace2021, Sullivan2010, OConnor2018 and Fabrizio2020 were used as abstracts only.",
+   "Prolacta2025 is a manufacturer brochure entered by hand; its citation was edited directly in refs.json (refs.py has no edit command)."
+  ]
+ }
+}
