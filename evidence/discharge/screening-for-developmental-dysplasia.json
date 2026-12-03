@@ -1,0 +1,521 @@
+{
+ "chapter": "discharge",
+ "section": "Screening for Developmental Dysplasia of Hip",
+ "anchor": "discharge.html#screening-for-developmental-dysplasia-of-hip",
+ "source": {
+  "file": "site/src/content/docs/discharge.mdx",
+  "lines": "411-427",
+  "manual_commit": "35a9776"
+ },
+ "checked": "2026-12-03",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 2,
+  "operational": 0,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Infants discharged from the KP Riverside / Moreno Valley NICUs (term and preterm, no gestational-age limit stated) who are candidates for selective hip ultrasound screening for DDH; the risk-factor list (\"Any of the following\") means one listed factor is enough.",
+  "topic": "Which infants get selective hip ultrasound screening for developmental dysplasia of the hip, and at what age the ultrasound is done.",
+  "basis": "Chapter \"Discharging an Infant\", heading \"Screening for Developmental Dysplasia of Hip\" with sub-headings \"Risk factors\" and \"Timing of US screening\"; cites the AAP 2016 clinical report.",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "### Risk factors\n\nAny of the following:\n\n- Breech position\n- Female sex\n- Incorrect lower-extremity swaddling\n- Positive family history",
+   "verdict": "partly_concordant",
+   "summary": "Breech presentation and family history are named imaging indications in US guidance [AFP2017][AAOSAUC2018][AAOS2022][ACRPP2023], and improper lower-extremity swaddling in the AAP report as summarized and the AAOS appropriate use criteria [AFP2017][AAOSAUC2018]; female sex is an associated risk factor in meta-analyses [RiskMeta2025][deHundt2012] and is called a strong risk factor by the ACR-AIUM-SPR-SRU parameter [ACRPP2023], but none of these guidelines lists female sex as a stand-alone imaging indication [AFP2017][AAOS2022][ACRPP2023]; preterm-specific data are scarce [PretermSR2023], and the AAP 2016 report itself was available only as a secondary summary [AFP2017].",
+   "note": "Current evidence suggests female sex is associated with DDH [RiskMeta2025] but is not used on its own as an indication for hip imaging: the AAP report (as summarized), the AAOS guideline and the ACR-AIUM-SPR-SRU parameter list breech presentation, family history, clinical instability and, in some, improper swaddling [AFP2017][AAOS2022][ACRPP2023]. A meta-analysis notes female sex is not widely used as a referral criterion [RiskMeta2025].",
+   "evidence": [
+    {
+     "ref": "AFP2017",
+     "quote": "The AAP recommends against universally screening for DDH with ultrasonography; however, it can be selectively performed in infants six weeks to six months of age who have normal findings on physical examination, but are considered high risk: breech presentation in the third trimester; family history of DDH or a personal history of instability; history of incorrect tight lower extremity swaddling; or whose caregivers are anxious.",
+     "location": "Full text, body (AFP Practice Guidelines summary of AAP 2016)"
+    },
+    {
+     "ref": "AAOS2022",
+     "quote": "Strong evidence supports performing an imaging study before 6 months of age in infants with one or more of the following risk factors: breech presentation, family history, or history of clinical instability.",
+     "location": "Summary of Recommendations, Evaluation of Infants with Risk Factors for DDH, p. 13"
+    },
+    {
+     "ref": "AAOS2022",
+     "quote": "Evidence was not found to include foot abnormalities, gender, oligohydramnios, and torticollis as risk factors for DDH.",
+     "location": "Rationale, p. 28"
+    },
+    {
+     "ref": "AAOSAUC2018",
+     "quote": "Risk factor(s) present (breech presentation, family history, history of improper swaddling, or history of clinical instability)",
+     "location": "Figure 5. Patient Indications and Classifications, p. 20"
+    },
+    {
+     "ref": "ACRPP2023",
+     "quote": "The strongest risk factors for DDH are female sex, history of a parent and/or a sibling with DDH, birth weight >4000 g, abnormal physical exam [1-3], and breech presentation [4].",
+     "location": "I. Introduction, p. 2"
+    },
+    {
+     "ref": "ACRPP2023",
+     "quote": "Any family history of DDH",
+     "location": "II. Indications A, item 2 (lead-in: \"Common indications for ultrasound of the infant hip include, but are not limited to:\"), p. 2"
+    },
+    {
+     "ref": "ACRPP2023",
+     "quote": "Breech presentation at birth",
+     "location": "II. Indications A, item 3 (lead-in: \"Common indications for ultrasound of the infant hip include, but are not limited to:\"), p. 2"
+    },
+    {
+     "ref": "RiskMeta2025",
+     "quote": "Breech presentation (OR, 4.15 [95% CI, 2.62-6.57]), family history of DDH (OR, 3.83 [95% CI, 2.05-7.15]), female sex (OR, 2.50 [95% CI, 1.74-3.59])",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "RiskMeta2025",
+     "quote": "While female sex is recognized as a significant risk factor for DDH, it is not widely implemented as a referral criterion",
+     "location": "Full text, Introduction"
+    },
+    {
+     "ref": "deHundt2012",
+     "quote": "breech delivery (OR 5.7, 95% CI 4.4-7.4), female sex (OR 3.8, 95% CI 3.0-4.6) a positive family history of DDH (OR 4.8, 95% CI 2.8-8.2)",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Mongolian2021",
+     "quote": "Mongolian traditional swaddling where legs are extended and hips are in extension and adduction position increases the risk for DDH.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "PretermSR2023",
+     "quote": "Data suggests that female sex and breech presentation are associated with DDH in preterm infants, but the data is scarce in the literature.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "### Timing of US screening\n\n6 weeks to 4 months of age",
+   "verdict": "concordant",
+   "summary": "Hip ultrasound from about 6 weeks of age, with radiography an option from 4 months (the AAP report as summarized allows either at 4-6 months [AFP2017]) and recommended over ultrasound after 4 months by ACR [ACR2019] and, on limited evidence, AAOS [AAOS2022], matches the ACR-AIUM-SPR-SRU parameter [ACRPP2023], while the AAOS guideline cites 2-6 weeks and finds no literature on the optimal age [AAOS2022]; for preterm infants the AAOS criteria base age on corrected gestational age [AAOSAUC2018] and one QI report uses 6 weeks corrected age [PretermQI2026], whereas one small study of moderate preterm and near-term infants (mean 35.4 weeks) found no need to adjust [PretermTiming2024].",
+   "evidence": [
+    {
+     "ref": "AFP2017",
+     "quote": "Imaging can be performed in infants considered high risk from six weeks to six months of age who have normal findings on physical examination.",
+     "location": "Key Points for Practice"
+    },
+    {
+     "ref": "AFP2017",
+     "quote": "For children four to six months of age, radiography or ultrasonography can be used",
+     "location": "Full text, body"
+    },
+    {
+     "ref": "ACRPP2023",
+     "quote": "hip sonography is usually not performed on patients younger than 6 weeks of age, unless indicated based on an abnormal finding on physical examination",
+     "location": "I. Introduction, p. 2"
+    },
+    {
+     "ref": "ACR2019",
+     "quote": "In general, ultrasound of the hips is recommended in infants under the age of 4 months while pelvic radiography is recommended in older infants",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AAOS2022",
+     "quote": "selective ultrasound screening between 2-6 weeks of age for infants who otherwise have a normal clinical hip examination or an AP radiograph at 4 months of age.",
+     "location": "Rationale, Evaluation of Infants with Risk Factors for DDH, p. 27"
+    },
+    {
+     "ref": "AAOS2022",
+     "quote": "Limited evidence supports the use of an AP pelvis radiograph instead of an ultrasound to assess DDH in infants beginning at 4 months of age.",
+     "location": "Imaging of the Infant Hip, p. 14"
+    },
+    {
+     "ref": "AAOS2022",
+     "quote": "no substantiation in the literature of the optimal age for imaging studies in these infants with risk factors",
+     "location": "Rationale, Evaluation of Infants with Risk Factors for DDH, p. 28"
+    },
+    {
+     "ref": "AAOSAUC2018",
+     "quote": "Recommendation is for screening ultrasound at 6 weeks and a single AP pelvis radiograph at 6 months.",
+     "location": "Assumptions, item 6, p. 20"
+    },
+    {
+     "ref": "AAOSAUC2018",
+     "quote": "Infant age should be based on corrected gestational age.",
+     "location": "Assumptions, item 4, p. 20"
+    },
+    {
+     "ref": "PretermQI2026",
+     "quote": "Screening US for developmental dysplasia of the hip in infants with risk factors should optimally be performed after 6 weeks corrected gestational age (CGA).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "PretermTiming2024",
+     "quote": "This preliminary data suggests that screening ultrasounds can be performed without adjusting for prematurity.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "PretermTiming2024",
+     "quote": "35.4 ± 1.1 vs 38.5 ± 1.1 wk",
+     "location": "Abstract, Results (premature vs full-term cohort gestational age)"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c1",
+   "topic": "History of clinical hip instability as an indication",
+   "note": "Current evidence suggests a history of clinical hip instability is listed with breech presentation and family history as an indication for hip imaging in the AAOS guideline and appropriate use criteria [AAOS2022][AAOSAUC2018], in the AAP report as summarized [AFP2017], and in the ACR-AIUM-SPR-SRU parameter [ACRPP2023].",
+   "evidence": [
+    {
+     "ref": "AAOS2022",
+     "quote": "Strong evidence supports performing an imaging study before 6 months of age in infants with one or more of the following risk factors: breech presentation, family history, or history of clinical instability.",
+     "location": "Summary of Recommendations, p. 13"
+    },
+    {
+     "ref": "AAOSAUC2018",
+     "quote": "Risk factor(s) present (breech presentation, family history, history of improper swaddling, or history of clinical instability)",
+     "location": "Figure 5, p. 20"
+    },
+    {
+     "ref": "AFP2017",
+     "quote": "family history of DDH or a personal history of instability",
+     "location": "Full text, body"
+    },
+    {
+     "ref": "ACRPP2023",
+     "quote": "Abnormal or equivocal findings of hip instability on physical examination",
+     "location": "II. Indications A, item 1 (lead-in: \"Common indications for ultrasound of the infant hip include, but are not limited to:\"), p. 2"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "AAP2016",
+   "role": "source",
+   "authors": "Shaw BA, Segal LS",
+   "title": "Evaluation and Referral for Developmental Dysplasia of the Hip in Infants",
+   "journal": "Pediatrics",
+   "year": "2016",
+   "volume": "138",
+   "issue": "6",
+   "pages": "e20163107",
+   "doi": "10.1542/peds.2016-3107",
+   "pmid": "27940740",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27940740/",
+    "https://api.crossref.org/works/10.1542/peds.2016-3107"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "AIUM2024",
+   "role": "source",
+   "authors": "",
+   "title": "AIUM Practice Parameter for the Performance of the Ultrasound Examination for Detection and Assessment of Developmental Dysplasia of the Hip",
+   "journal": "J Ultrasound Med",
+   "year": "2024",
+   "volume": "43",
+   "issue": "6",
+   "pages": "E33-E38",
+   "doi": "10.1002/jum.16431",
+   "pmid": "38332631",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38332631/",
+    "https://api.crossref.org/works/10.1002/jum.16431"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "ACR2019",
+   "role": "source",
+   "authors": "Nguyen JC, Dorfman SR, Rigsby CK, et al.",
+   "title": "ACR Appropriateness Criteria(®) Developmental Dysplasia of the Hip-Child",
+   "journal": "J Am Coll Radiol",
+   "year": "2019",
+   "volume": "16",
+   "issue": "5S",
+   "pages": "S94-S103",
+   "doi": "10.1016/j.jacr.2019.02.014",
+   "pmid": "31054762",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31054762/",
+    "https://api.crossref.org/works/10.1016/j.jacr.2019.02.014"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Yang2019",
+   "role": "source",
+   "authors": "Yang S, Zusman N, Lieberman E, Goldstein RY",
+   "title": "Developmental Dysplasia of the Hip",
+   "journal": "Pediatrics",
+   "year": "2019",
+   "volume": "143",
+   "issue": "1",
+   "pages": "e20181147",
+   "doi": "10.1542/peds.2018-1147",
+   "pmid": "30587534",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30587534/",
+    "https://api.crossref.org/works/10.1542/peds.2018-1147"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "CurrOpin2025",
+   "role": "source",
+   "authors": "Cosgrove AP, Maizen C",
+   "title": "Detection and treatment of developmental dysplasia of the hip in infants: updates and recommendations",
+   "journal": "Curr Opin Pediatr",
+   "year": "2025",
+   "volume": "37",
+   "issue": "1",
+   "pages": "88-93",
+   "doi": "10.1097/MOP.0000000000001420",
+   "pmid": "39699106",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39699106/",
+    "https://api.crossref.org/works/10.1097/MOP.0000000000001420"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "RiskMeta2025",
+   "role": "source",
+   "authors": "Tirta M, Rahbek O, Kold S, Husum HC",
+   "title": "Risk Factors for Developmental Dysplasia of the Hip Before 3 Months of Age: A Meta-Analysis",
+   "journal": "JAMA Netw Open",
+   "year": "2025",
+   "volume": "8",
+   "issue": "1",
+   "pages": "e2456153",
+   "doi": "10.1001/jamanetworkopen.2024.56153",
+   "pmid": "39853978",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39853978/",
+    "https://api.crossref.org/works/10.1001/jamanetworkopen.2024.56153"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "OrtizNeira2012",
+   "role": "source",
+   "authors": "Ortiz-Neira CL, Paolucci EO, Donnon T",
+   "title": "A meta-analysis of common risk factors associated with the diagnosis of developmental dysplasia of the hip in newborns",
+   "journal": "Eur J Radiol",
+   "year": "2012",
+   "volume": "81",
+   "issue": "3",
+   "pages": "e344-351",
+   "doi": "10.1016/j.ejrad.2011.11.003",
+   "pmid": "22119556",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22119556/",
+    "https://api.crossref.org/works/10.1016/j.ejrad.2011.11.003"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "deHundt2012",
+   "role": "source",
+   "authors": "de Hundt M, Vlemmix F, Bais JM, et al.",
+   "title": "Risk factors for developmental dysplasia of the hip: a meta-analysis",
+   "journal": "Eur J Obstet Gynecol Reprod Biol",
+   "year": "2012",
+   "volume": "165",
+   "issue": "1",
+   "pages": "8-17",
+   "doi": "10.1016/j.ejogrb.2012.06.030",
+   "pmid": "22824571",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/22824571/",
+    "https://api.crossref.org/works/10.1016/j.ejogrb.2012.06.030"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "PrematurityMeta2023",
+   "role": "source",
+   "authors": "Burkhart RJ, McNassor R, Acuña AJ, Kamath AF",
+   "title": "Is prematurity a risk factor for developmental dysplasia of the hip? A systematic review and meta-analysis",
+   "journal": "J Pediatr Orthop B",
+   "year": "2023",
+   "volume": "32",
+   "issue": "4",
+   "pages": "305-311",
+   "doi": "10.1097/BPB.0000000000001021",
+   "pmid": "36445370",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36445370/",
+    "https://api.crossref.org/works/10.1097/BPB.0000000000001021"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "PretermSR2023",
+   "role": "source",
+   "authors": "Ghaseminejad-Raeini A, Shahbazi P, Roozbahani G, et al.",
+   "title": "Preterm birth does not increase the risk of developmental dysplasia of the Hip: a systematic review and meta-analysis",
+   "journal": "BMC Pediatr",
+   "year": "2023",
+   "volume": "23",
+   "issue": "1",
+   "pages": "268",
+   "doi": "10.1186/s12887-023-04083-1",
+   "pmid": "37246230",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37246230/",
+    "https://api.crossref.org/works/10.1186/s12887-023-04083-1"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "PretermTiming2024",
+   "role": "source",
+   "authors": "Hockett C, Mayfield LM, Gill CS, et al.",
+   "title": "Does Screening Ultrasound Timing in Developmental Dysplasia of the Hip Need to be Adjusted for Moderate Preterm and Near-term Infants: A Prospective Study",
+   "journal": "J Pediatr Orthop",
+   "year": "2024",
+   "volume": "44",
+   "issue": "1",
+   "pages": "e25-e29",
+   "doi": "10.1097/BPO.0000000000002540",
+   "pmid": "37773040",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37773040/",
+    "https://api.crossref.org/works/10.1097/BPO.0000000000002540"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "PretermBreech2016",
+   "role": "source",
+   "authors": "Lee J, Spinazzola RM, Kohn N, Perrin M, Milanaik RL",
+   "title": "Sonographic screening for developmental dysplasia of the hip in preterm breech infants: do current guidelines address the specific needs of premature infants?",
+   "journal": "J Perinatol",
+   "year": "2016",
+   "volume": "36",
+   "issue": "7",
+   "pages": "552-556",
+   "doi": "10.1038/jp.2016.7",
+   "pmid": "26914014",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26914014/",
+    "https://api.crossref.org/works/10.1038/jp.2016.7"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "PretermQI2026",
+   "role": "source",
+   "authors": "Asch D, Gunabushanam G, van Luling J, Ehrlich LJ, Knoth L, Pahade JK",
+   "title": "Quality Improvement Report: Decreasing Incorrectly Scheduled Screening US for Hip Dysplasia in Premature Infants",
+   "journal": "Radiographics",
+   "year": "2026",
+   "volume": "46",
+   "issue": "1",
+   "pages": "e250072",
+   "doi": "10.1148/rg.250072",
+   "pmid": "41343295",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41343295/",
+    "https://api.crossref.org/works/10.1148/rg.250072"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Clarke2014",
+   "role": "source",
+   "authors": "Clarke NM",
+   "title": "Swaddling and hip dysplasia: an orthopaedic perspective",
+   "journal": "Arch Dis Child",
+   "year": "2014",
+   "volume": "99",
+   "issue": "1",
+   "pages": "5-6",
+   "doi": "10.1136/archdischild-2013-304143",
+   "pmid": "24167071",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24167071/",
+    "https://api.crossref.org/works/10.1136/archdischild-2013-304143"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Mongolian2021",
+   "role": "source",
+   "authors": "Ulziibat M, Munkhuu B, Bataa AE, Schmid R, Baumann T, Essig S",
+   "title": "Traditional Mongolian swaddling and developmental dysplasia of the hip: a randomized controlled trial",
+   "journal": "BMC Pediatr",
+   "year": "2021",
+   "volume": "21",
+   "issue": "1",
+   "pages": "450",
+   "doi": "10.1186/s12887-021-02910-x",
+   "pmid": "34641800",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34641800/",
+    "https://api.crossref.org/works/10.1186/s12887-021-02910-x"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "AAOS2022",
+   "role": "context",
+   "citation": "American Academy of Orthopaedic Surgeons. Detection and Nonoperative Management of Pediatric Developmental Dysplasia of the Hip in Infants up to Six Months of Age: Evidence-Based Clinical Practice Guideline (2022 rapid update of the 2014 guideline). Published March 21, 2022.",
+   "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/pddh/pddh_cpg_final.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.aaos.org/globalassets/quality-and-practice-resources/pddh/pddh_cpg_final.pdf"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "AFP2017",
+   "role": "context",
+   "citation": "Hauk L. Developmental Dysplasia of the Hip in Infants: A Clinical Report from the AAP on Evaluation and Referral. Am Fam Physician. 2017;96(3):196-197. PMID: 28762687 (practice guideline summary of AAP clinical report, Pediatrics 2016;138(6):e20163107)",
+   "url": "https://www.aafp.org/pubs/afp/issues/2017/0801/p196.html",
+   "doi": null,
+   "verified_against": [
+    "https://www.aafp.org/pubs/afp/issues/2017/0801/p196.html"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "ACRPP2023",
+   "role": "context",
+   "citation": "American College of Radiology, American Institute of Ultrasound in Medicine, Society for Pediatric Radiology, Society of Radiologists in Ultrasound. ACR-AIUM-SPR-SRU Practice Parameter for the Performance of the Ultrasound Examination for Detection and Assessment of Developmental Dysplasia of the Hip. Revised 2023 (Resolution 34).",
+   "url": "https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=27",
+   "doi": null,
+   "verified_against": [
+    "https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=27"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "AAOSAUC2018",
+   "role": "context",
+   "citation": "American Academy of Orthopaedic Surgeons. Appropriate Use Criteria for the Management of Developmental Dysplasia of the Hip in Infants up to Six Months of Age: Intended for Use by General Pediatricians and Referring Physicians. Published March 5, 2018.",
+   "url": "https://www.aaos.org/globalassets/quality-and-practice-resources/pddh/ddh-auc_generalist_3.5.18.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.aaos.org/globalassets/quality-and-practice-resources/pddh/ddh-auc_generalist_3.5.18.pdf"
+   ],
+   "verified_date": "2026-12-03"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-03",
+  "quotes_checked": 197,
+  "references_verified": 19,
+  "known_limitations": [
+   "The manual's own source, the AAP 2016 clinical report (AAP2016), was available only as its abstract; its risk-factor list and imaging window are taken from the American Family Physician summary (AFP2017).",
+   "AIUM2024 had no retrievable text; the ACR-AIUM-SPR-SRU 2023 practice parameter (ACRPP2023) was quoted in its place, and the two were not confirmed to be identical.",
+   "The manual does not say whether the 6-week lower bound is chronological or corrected age for preterm infants; evidence on this is limited (AAOSAUC2018 uses corrected age; one small study of moderate preterm and near-term infants found no adjustment needed)."
+  ]
+ }
+}

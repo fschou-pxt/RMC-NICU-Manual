@@ -1,0 +1,425 @@
+{
+ "chapter": "respiratory",
+ "section": "Airway Edema",
+ "anchor": "respiratory.html#airway-edema",
+ "source": {
+  "file": "site/src/content/docs/respiratory.mdx",
+  "lines": "692-702",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-03",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 2,
+  "operational": 0,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Intubated neonates in the NICU at increased risk of post-extubation airway edema (stridor) before a scheduled extubation; no gestational-age limit is stated, and the neonatal evidence comes mainly from preterm infants with repeated, traumatic or prolonged intubation",
+  "topic": "Peri-extubation intravenous dexamethasone regimens to prevent post-extubation airway edema, stridor and extubation failure",
+  "basis": "Chapter \"Respiratory\", heading \"## Airway Edema\" with sub-heading \"### Treatment\"; both listed regimens are timed relative to a scheduled extubation; Population context in evidence_sheet.md",
+  "set_aside": [
+   {
+    "ref": "Ferrara1989",
+    "population": "Low-risk ventilated infants after a single intubation; single 0.25 mg/kg dose 30 minutes before extubation",
+    "reason": "Not at increased risk of airway edema (outside scope) and a different regimen"
+   },
+   {
+    "ref": "Position2024",
+    "population": "Children with established post-extubation laryngitis (Delphi panel of ENT, PICU and NICU physicians)",
+    "reason": "Addresses treatment of established laryngitis in children without separate neonatal recommendations, and reached no consensus on dexamethasone dose; does not address the pre-extubation regimens"
+   },
+   {
+    "ref": "PBPK2024",
+    "population": "Pharmacokinetic modeling in children and term neonates; no preterm modeling",
+    "reason": "The exposure-matched dose simulations (term neonates only) were not used for a verdict; only its report of the neonatal dose listed in drug references (Lexicomp, Dutch Pediatric formulary) was used"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Method 1:\n\n- IV dexamethasone 0.25mg/kg/dose given ~4 hrs prior to scheduled extubation then q8hrs for a total of 3 doses (Couser 1992).",
+   "verdict": "partly_concordant",
+   "summary": "In 50 high-risk preterm infants this regimen reduced post-extubation stridor (2/27 vs 10/23) and reintubation (0/27 vs 4/23) [Couser1992], the neonatal Cochrane review advised restricting pre-extubation dexamethasone to infants at increased risk [Davis2001], and neonatal drug references list the same regimen [PBPK2024]; for term infants and older children, a pediatric intensive care guideline for ages 1 day to 18 years that does not cover preterm infants, based on trials that excluded preterm infants [NMA2023], suggests starting dexamethasone at least 6 hours before extubation in high-risk patients [AbuSultaneh2023], and no neonatal guideline on these regimens was found.",
+   "note": "Current evidence suggests three 0.25 mg/kg doses starting 4 hours before extubation reduced stridor and reintubation in high-risk preterm infants [Couser1992]. For term infants and older children, a pediatric intensive care guideline for children aged 1 day to 18 years, which does not cover preterm infants, suggests starting dexamethasone at least 6 hours before extubation in high-risk patients, and reports that doses below 0.5 mg/kg given within 6 hours had minimal impact [AbuSultaneh2023].",
+   "evidence": [
+    {
+     "ref": "Couser1992",
+     "quote": "We studied 50 preterm infants who had multiple or traumatic endotracheal intubations, or whose duration of endotracheal intubation was > or = to 14 days, and who were considered at high risk for airway edema.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Couser1992",
+     "quote": "Twenty-seven infants received dexamethasone, 0.25 mg/kg per dose, at baseline, and then every 8 hours for a total of three doses; 23 infants received saline solution at corresponding times.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Couser1992",
+     "quote": "Patients underwent blood gas studies, physical examinations, and pulmonary function testing at baseline (4 hours before extubation)",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Couser1992",
+     "quote": "Of 23 control infants, 10 had postextubation stridor compared with 2 of 27 dexamethasone-treated patients (p < 0.006). Of the 23 control patients, 4 required reintubation compared with none of the treated group (p < 0.05).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Davis2001",
+     "quote": "Administration of dexamethasone prior to extubation significantly reduced the need for reintubation of the trachea. This result applies to both the high risk group and to the total population of infants enrolled.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Davis2001",
+     "quote": "The side effects of higher blood sugar levels and glycosuria were found in the 2 trials where these were sought.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Davis2001",
+     "quote": "In view of the lack of effect in low risk infants and the documented and potential side effects, it appears reasonable to restrict its use to infants at increased risk for airway edema and obstruction, such as those who have received repeated or prolonged intubations.",
+     "location": "Abstract, Reviewer's conclusions"
+    },
+    {
+     "ref": "Khemani2009",
+     "quote": "In neonates the two studies found heterogeneous results, with no overall statistically significant reduction in post extubation stridor (RR 0.42; 95% CI 0.07 to 2.32). One of these studies was on high-risk patients treated with multiple doses of steroids around the time of extubation, and this study showed a significant reduction in stridor.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "PBPK2024",
+     "quote": "whereas in neonates, the first dose is often given 4 h prior to extubation, followed by a dose every 8 h for 3 doses (20).",
+     "location": "Introduction"
+    },
+    {
+     "ref": "PBPK2024",
+     "quote": "0.25 mg/kg/dose for 3 doses start 4 h prior, 8 and 16 h post (max 1.5 mg/kg/day)",
+     "location": "Table 1, Current doses, Neonates, Lexicomp column"
+    },
+    {
+     "ref": "AbuSultaneh2023",
+     "quote": "These guidelines apply to all children (aged 1 d–18 yr). Although many of these principles extend to preterm neonates and young adults, ventilator liberation in those populations is not specifically covered in these guidelines.",
+     "location": "Methods (PICU guideline; setting and population)"
+    },
+    {
+     "ref": "AbuSultaneh2023",
+     "quote": "We suggest using dexamethasone at least 6 hours before extubation in children at high risk of developing postextubation UAO.",
+     "location": "Recommendation 9"
+    },
+    {
+     "ref": "AbuSultaneh2023",
+     "quote": "lower-dose dexamethasone (<0.5 mg/kg/dose) within 6 hours of extubation appeared to have minimal impact on preventing extubation failure or postextubation UAO",
+     "location": "Recommendation 9, Rationale"
+    },
+    {
+     "ref": "NMA2023",
+     "quote": "We included studies conducted in the PICU or the pediatric cardiac intensive care unit that were performed on critically ill children up to age 18 years, receiving IMV for >24 hours, who underwent or were scheduled for planned ventilator liberation. We excluded studies involving preterm infants",
+     "location": "Methods, Eligibility criteria (PICU setting; preterm infants excluded)"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Method 2:\n\n- IV dexamethasone 0.5mg/kg/dose q8 hrs for 3 doses with last dose administered 1 hr prior to scheduled extubation (Davis 2001).",
+   "verdict": "practice_varies",
+   "summary": "This regimen (0.5 mg/kg/dose, three doses 8 hours apart, last dose 1 hour before extubation) was tested in an RCT in infants intubated 3 to 30 days [Courtney1992], and pooled with the two other infant trials it was part of a sensitivity analysis showing fewer extubation failures (OR 0.16, 95% CI 0.03-0.92) [Kuriyama2020]; for term infants and older children, a network meta-analysis of PICU trials that excluded preterm infants found high-dose (0.5 mg/kg/dose) dexamethasone started more than 12 hours before extubation likely the most effective strategy [NMA2023], and the PICU guideline built on it (ages 1 day to 18 years, preterm infants not covered) suggests starting at least 6 hours before extubation [AbuSultaneh2023], whereas neonatal drug references list 0.25 mg/kg/dose [PBPK2024] and the neonatal Cochrane review left dosage open [Davis2001].",
+   "evidence": [
+    {
+     "ref": "Courtney1992",
+     "quote": "When infants were deemed ready for extubation, dexamethasone 0.5 mg/kg/dose or an equal volume of normal saline was given in three doses 8 hours apart. The final dose was given 1 hour before extubation.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Courtney1992",
+     "quote": "All infants had been intubated for a minimum of 3 days but no more than 30 days.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Courtney1992",
+     "quote": "We conclude that dexamethasone appears to have limited effect on pulmonary function immediately following extubation in the population studied.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Kuriyama2020",
+     "quote": "When restricting analysis to trials with data in infants in the sensitivity analysis [27–29], the estimate of pooled ORs for extubation failure was 0.16 (95% CI: 0.03–0.92, I2 = 0%; p = 0.52)",
+     "location": "Results (ref 29 = Courtney 1992)"
+    },
+    {
+     "ref": "Davis2001",
+     "quote": "Administration of dexamethasone prior to extubation significantly reduced the need for reintubation of the trachea.",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Davis2001",
+     "quote": "Issues of dosage and applicability to the extremely low birthweight population could be addressed in future trials.",
+     "location": "Abstract, Implications for research"
+    },
+    {
+     "ref": "PBPK2024",
+     "quote": "The most commonly recommended IV dose is 0.5 mg/kg/dose for children of all ages from 1 month to 18 years old (18–21) and 0.25 mg/kg/dose for neonates (20–22).",
+     "location": "Introduction"
+    },
+    {
+     "ref": "PBPK2024",
+     "quote": "0.25 mg/kg/dose for 3 doses start 4 h prior, 8 and 16 h post (max 1.5 mg/kg/day)",
+     "location": "Table 1, Current doses, Neonates, Lexicomp column"
+    },
+    {
+     "ref": "NMA2023",
+     "quote": "We included studies conducted in the PICU or the pediatric cardiac intensive care unit that were performed on critically ill children up to age 18 years, receiving IMV for >24 hours, who underwent or were scheduled for planned ventilator liberation. We excluded studies involving preterm infants",
+     "location": "Methods, Eligibility criteria (PICU setting; preterm infants excluded)"
+    },
+    {
+     "ref": "NMA2023",
+     "quote": "with high-dose (0.5 mg/kg/dose) dexamethasone administered early (>12 h before extubation) likely to be the most effective strategy",
+     "location": "Discussion"
+    },
+    {
+     "ref": "AbuSultaneh2023",
+     "quote": "These guidelines apply to all children (aged 1 d–18 yr). Although many of these principles extend to preterm neonates and young adults, ventilator liberation in those populations is not specifically covered in these guidelines.",
+     "location": "Methods (PICU guideline; setting and population)"
+    },
+    {
+     "ref": "AbuSultaneh2023",
+     "quote": "We suggest using dexamethasone at least 6 hours before extubation in children at high risk of developing postextubation UAO.",
+     "location": "Recommendation 9"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Couser1992",
+   "role": "source",
+   "authors": "Couser RJ, Ferrara TB, Falde B, Johnson K, Schilling CG, Hoekstra RE",
+   "title": "Effectiveness of dexamethasone in preventing extubation failure in preterm infants at increased risk for airway edema",
+   "journal": "J Pediatr",
+   "year": "1992",
+   "volume": "121",
+   "issue": "4",
+   "pages": "591-596",
+   "doi": "10.1016/s0022-3476(05)81154-0",
+   "pmid": "1403397",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/1403397/",
+    "https://api.crossref.org/works/10.1016/s0022-3476(05)81154-0"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Davis2001",
+   "role": "source",
+   "authors": "Davis PG, Henderson-Smart DJ",
+   "title": "Intravenous dexamethasone for extubation of newborn infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2001",
+   "volume": "",
+   "issue": "4",
+   "pages": "CD000308",
+   "doi": "10.1002/14651858.CD000308",
+   "pmid": "11687075",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/11687075/",
+    "https://api.crossref.org/works/10.1002/14651858.CD000308"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Khemani2009",
+   "role": "source",
+   "authors": "Khemani RG, Randolph A, Markovitz B",
+   "title": "Corticosteroids for the prevention and treatment of post-extubation stridor in neonates, children and adults",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2009",
+   "volume": "2009",
+   "issue": "3",
+   "pages": "CD001000",
+   "doi": "10.1002/14651858.CD001000.pub3",
+   "pmid": "19588321",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19588321/",
+    "https://api.crossref.org/works/10.1002/14651858.CD001000.pub3"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Ferguson2017",
+   "role": "source",
+   "authors": "Ferguson KN, Roberts CT, Manley BJ, Davis PG",
+   "title": "Interventions to Improve Rates of Successful Extubation in Preterm Infants: A Systematic Review and Meta-analysis",
+   "journal": "JAMA Pediatr",
+   "year": "2017",
+   "volume": "171",
+   "issue": "2",
+   "pages": "165-174",
+   "doi": "10.1001/jamapediatrics.2016.3015",
+   "pmid": "27918754",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27918754/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2016.3015"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Semin2023",
+   "role": "source",
+   "authors": "Bruschettini M",
+   "title": "Improving rates of successful extubation: Medications",
+   "journal": "Semin Fetal Neonatal Med",
+   "year": "2023",
+   "volume": "28",
+   "issue": "5",
+   "pages": "101490",
+   "doi": "10.1016/j.siny.2023.101490",
+   "pmid": "38030435",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38030435/",
+    "https://api.crossref.org/works/10.1016/j.siny.2023.101490"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "NMA2023",
+   "role": "source",
+   "authors": "Iyer NP, López-Fernández YM, González-Dambrauskas S, et al.",
+   "title": "A Network Meta-analysis of Dexamethasone for Preventing Postextubation Upper Airway Obstruction in Children",
+   "journal": "Ann Am Thorac Soc",
+   "year": "2023",
+   "volume": "20",
+   "issue": "1",
+   "pages": "118-130",
+   "doi": "10.1513/AnnalsATS.202203-212OC",
+   "pmid": "35976878",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35976878/",
+    "https://api.crossref.org/works/10.1513/AnnalsATS.202203-212OC"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "PBPK2024",
+   "role": "source",
+   "authors": "van der Heijden JEM, de Hoop-Sommen M, Hoevenaars N, et al.",
+   "title": "Getting the dose right using physiologically-based pharmacokinetic modeling: dexamethasone to prevent post-extubation stridor in children as proof of concept",
+   "journal": "Front Pediatr",
+   "year": "2024",
+   "volume": "12",
+   "issue": "",
+   "pages": "1416440",
+   "doi": "10.3389/fped.2024.1416440",
+   "pmid": "39035463",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39035463/",
+    "https://api.crossref.org/works/10.3389/fped.2024.1416440"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Position2024",
+   "role": "source",
+   "authors": "Pazinatto DB, Maunsell R, Avelino MAG, et al.",
+   "title": "Position paper of diagnosis and treatment of post-extubation laryngitis in children: a multidisciplinary expert-based opinion",
+   "journal": "Braz J Otorhinolaryngol",
+   "year": "2024",
+   "volume": "90",
+   "issue": "3",
+   "pages": "101401",
+   "doi": "10.1016/j.bjorl.2024.101401",
+   "pmid": "38428330",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38428330/",
+    "https://api.crossref.org/works/10.1016/j.bjorl.2024.101401"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Retro2025",
+   "role": "source",
+   "authors": "Yeh CY, Chang YJ, Chen LJ, et al.",
+   "title": "Effectiveness of corticosteroids and epinephrine use in neonates for the first extubation attempt: A retrospective study",
+   "journal": "Pediatr Neonatol",
+   "year": "2025",
+   "volume": "66",
+   "issue": "2",
+   "pages": "122-126",
+   "doi": "10.1016/j.pedneo.2023.12.010",
+   "pmid": "38908947",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38908947/",
+    "https://api.crossref.org/works/10.1016/j.pedneo.2023.12.010"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Kuriyama2020",
+   "role": "source",
+   "authors": "Kimura S, Ahn JB, Takahashi M, Kwon S, Papatheodorou S",
+   "title": "Effectiveness of corticosteroids for post-extubation stridor and extubation failure in pediatric patients: a systematic review and meta-analysis",
+   "journal": "Ann Intensive Care",
+   "year": "2020",
+   "volume": "10",
+   "issue": "1",
+   "pages": "155",
+   "doi": "10.1186/s13613-020-00773-6",
+   "pmid": "33206245",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33206245/",
+    "https://api.crossref.org/works/10.1186/s13613-020-00773-6"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "AbuSultaneh2023",
+   "role": "source",
+   "authors": "Abu-Sultaneh S, Iyer NP, Fernández A, et al.",
+   "title": "Executive Summary: International Clinical Practice Guidelines for Pediatric Ventilator Liberation, A Pediatric Acute Lung Injury and Sepsis Investigators (PALISI) Network Document",
+   "journal": "Am J Respir Crit Care Med",
+   "year": "2023",
+   "volume": "207",
+   "issue": "1",
+   "pages": "17-28",
+   "doi": "10.1164/rccm.202204-0795SO",
+   "pmid": "36583619",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36583619/",
+    "https://api.crossref.org/works/10.1164/rccm.202204-0795SO"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Courtney1992",
+   "role": "context",
+   "citation": "Courtney SE, Weber KR, Siervogel RM, Spohn WA, Guo S, Malin SW, Bender CV. Effects of dexamethasone on pulmonary function following extubation. J Perinatol. 1992;12(3):246-251. PMID: 1432282",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/1432282/",
+   "doi": null,
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/1432282/"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Ferrara1989",
+   "role": "context",
+   "citation": "Ferrara TB, Georgieff MK, Ebert J, Fisher JB. Routine use of dexamethasone for the prevention of postextubation respiratory distress. J Perinatol. 1989;9(3):287-290. PMID: 2809781",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2809781/",
+   "doi": null,
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/2809781/"
+   ],
+   "verified_date": "2026-12-03"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-03",
+  "quotes_checked": 145,
+  "references_verified": 13,
+  "known_limitations": [
+   "No current neonatal guideline on peri-extubation dexamethasone was found, and no neonatal RCT after 1992; the neonatal evidence is three small trials and the Cochrane review (Davis2001), which was available as its abstract only.",
+   "The PICU guideline (AbuSultaneh2023) and network meta-analysis (NMA2023) cover children aged 1 day to 18 years and exclude preterm infants; they bear only on term infants in this section.",
+   "The manual cites Davis 2001 for Method 2; the exact 0.5 mg/kg regimen was found in the Courtney 1992 RCT, and whether the Cochrane review itself describes it could not be checked.",
+   "Couser1992, Courtney1992, Khemani2009, Ferguson2017 and Kuriyama2020's infant subgroup were used from abstracts or PubMed records only."
+  ]
+ }
+}

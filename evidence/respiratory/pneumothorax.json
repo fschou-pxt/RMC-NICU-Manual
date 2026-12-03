@@ -1,0 +1,667 @@
+{
+ "chapter": "respiratory",
+ "section": "Pneumothorax",
+ "anchor": "respiratory.html#pneumothorax",
+ "source": {
+  "file": "site/src/content/docs/respiratory.mdx",
+  "lines": "619-690",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-03",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 22,
+  "operational": 3,
+  "definition": 0,
+  "context": 7
+ },
+ "scope": {
+  "population": "Preterm and term neonates in the NICU with a pneumothorax that needs drainage by chest tube or pigtail catheter; pigtail size is split at <28 weeks and ≥28 weeks, and dilator depth at preterm and term.",
+  "topic": "How to drain a neonatal pneumothorax: straight (Turkel) chest tube size and suction, and pigtail catheter size, insertion by modified Seldinger technique, and securement.",
+  "basis": "Heading \"Pneumothorax\" in the chapter \"Respiratory\", subheadings \"Chest tube placement\", \"Turkel™\" and \"Pigtail catheter\", and the line \"GA: <28 wks: 6Fr; ≥28 wks: 8Fr\".",
+  "set_aside": [
+   {
+    "ref": "Anzinger2025",
+    "population": "Bench study in a high-fidelity neonatal chest model (no infants)",
+    "reason": "A laboratory model of drainage-system pressures, not infants; it cannot inform the suction setting used in infants."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Turkel™ - Size: 12-14 Fr",
+   "verdict": "insufficient",
+   "summary": "The introduction of a regional neonatal cohort study describes chest-tube drainage with a tube of Charrière size 8–12 [BaudatNguyen2024], and a current neonatal guideline describes straight rigid drains without a size and states they are seldom used, with the pigtail as the preferred option [WACAHS2026]; no retrieved guideline or study addresses the Turkel device or a 12-14 Fr size in neonates [BaudatNguyen2024; WACAHS2026].",
+   "evidence": [
+    {
+     "ref": "BaudatNguyen2024",
+     "quote": "CT drainage implies the insertion of a tube (Charrière size 8–12) between the fourth and fifth ribs in the anterior axillary line to allow drainage of air and left in situ.",
+     "location": "Introduction, paragraph 1"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Straight, rigid catheters are seldom used.",
+     "location": "Appendix 1, Straight, rigid ICC, p9"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Suction: -15 cmH2O with the Pleur-evac® Chest Drainage System",
+   "verdict": "partly_concordant",
+   "summary": "Two current neonatal network guidelines set suction at -5 to -10 cmH2O on a three-compartment drainage unit or -1 to -2 kPa (about -10 to -20 cmH2O) on a single-bottle underwater seal [WoS2025], or at -10 on a chamber drainage unit, increased as per medical order [WACAHS2026]; neither names -15 cmH2O and no neonatal comparison of suction pressures was retrieved [WoS2025; WACAHS2026].",
+   "note": "Current evidence suggests that neonatal guidelines set suction on chamber drainage units at -5 to -10 cmH2O [WoS2025] or at -10, increased on medical order [WACAHS2026]. A range of -1 to -2 kPa (about -10 to -20 cmH2O) is given for a single-bottle underwater seal [WoS2025].",
+   "evidence": [
+    {
+     "ref": "WoS2025",
+     "quote": "If suction is required this is usually set at -5 to -10 cm H2O",
+     "location": "Drainage system – Pleural Fluid (can also be used for pneumothorax if preferred), p4; three-compartment Ocean system"
+    },
+    {
+     "ref": "WoS2025",
+     "quote": "The vent tube from the drainage bottle should connect to a low regulator suction system with suction pressure of -1 to -2 kPa",
+     "location": "Drainage system – Pneumothorax, p4; single-bottle underwater seal"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Dial the Suction control to -10. This can be increased as per medical order.",
+     "location": "Appendix 2, Underwater Seal Drainage Units, step 2, p11"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Pigtail catheter ... Modified SELDINGER TECHNIQUE (credit: MacDonald’s Atlas of Procedures in Neonatology)",
+   "verdict": "concordant",
+   "summary": "Current neonatal guidelines name the Seldinger-placed pigtail as the preferred drain [WACAHS2026; WoS2025]; a 2026 systematic review of 3 observational studies (138 infants) found no significant difference from straight tubes in complete radiological resolution and a shorter hospital stay with pigtails, though confounded [Shabaan2026], and cohorts in term and preterm infants describe pigtails as safe and effective [Panza2020; Wei2014], while a case series reports lung, pericardial and mediastinal injury from mostly pigtail catheters [Reed2016].",
+   "evidence": [
+    {
+     "ref": "WACAHS2026",
+     "quote": "These catheters are placed by a Seldinger technique.",
+     "location": "Types of Catheters, Pigtail (Preferred option), p3"
+    },
+    {
+     "ref": "WoS2025",
+     "quote": "The Seldinger method of chest drain insertion has rapidly become the preferred technique for most neonatologists.",
+     "location": "Background, p1"
+    },
+    {
+     "ref": "Shabaan2026",
+     "quote": "We included 3 observational studies (138 infants). Regarding the complete radiological resolution of PTX, there was no significant difference between PC and SCT [OR: 2.32; 95% CI (0.29-16.95)].",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Shabaan2026",
+     "quote": "A statistically significant shorter length of hospital stay was observed with PC; however, this is heavily confounded by multiple clinical factors.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Panza2020",
+     "quote": "Conclusion: Pigtail catheters are a safe and effective alternative to traditional chest drains for infants with pneumothorax.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Wei2014",
+     "quote": "Pigtail catheters are a safe and effective alternative to traditional chest tubes for premature infants receiving treatment for pneumothoraces in a neonatal intensive care unit.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Reed2016",
+     "quote": "Most of the chest tubes were pigtail catheters, and the most common injury was lung lobe perforation. Pericardium and mediastinum were also sites of injury.",
+     "location": "Abstract, Result"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "GA: <28 wks: 6Fr; ≥28 wks: 8Fr",
+   "verdict": "insufficient",
+   "summary": "Neonatal guidelines list pigtail sizes of 6Fr, 8.5Fr or 10.2Fr [WACAHS2026] or 5.7 and 8.4 French [RHW2018] without criteria for choosing between them; no retrieved source assigns pigtail size by gestational age or uses a 28-week cut-off [WACAHS2026; RHW2018].",
+   "evidence": [
+    {
+     "ref": "WACAHS2026",
+     "quote": "Pigtail with Seldinger wire 6Fr, 8.5Fr or 10.2Fr",
+     "location": "Appendix 1, Equipment, p7"
+    },
+    {
+     "ref": "RHW2018",
+     "quote": "Angiotech – “Pigtail”, 8.4 French (17G/1.4mm) OR 5.7 French (18G/1.0mm)",
+     "location": "4. Equipment, p1"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "1. Insert finder needle (introducer) on syringe 4th ICS / Mount the finder needle syringe by inserting the tip of the needle into the skin at the 4th intercostal space = nipple between the anterior and mid-axillary line above the upper border of the 5th rib.",
+   "verdict": "partly_concordant",
+   "summary": "An anatomic study of stillborn infants of 28-43 weeks found the anterior to midaxillary line at the 4th or 5th intercostal space safe [Eifinger2009], and neonatal guidelines place drains in the anterior or mid axillary line at the 3rd to 6th space and just above a rib [WoS2025; WACAHS2026]; one older local guideline places the nipple at about the 4th space [RHW2018], whereas a current guideline states the nipple usually lies in the 5th space and the drain must not pass through it [WoS2025] and another places the site well posterior of the nipple/breast bud [WACAHS2026].",
+   "note": "Current evidence suggests the anterior to mid-axillary line at the 4th or 5th intercostal space, just above a rib, is a safe site [Eifinger2009; WoS2025]. One current guideline states that the nipple usually lies in the 5th intercostal space and that the drain must not pass through it [WoS2025], and another places the site well posterior of the nipple/breast bud [WACAHS2026].",
+   "evidence": [
+    {
+     "ref": "Eifinger2009",
+     "quote": "The anterior to midaxillary line between the 4th or 5th intercostal space (Buelau position) is safe for the use of thoracostomy tubes in preterm and term infants.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "WoS2025",
+     "quote": "The nipple usually lies in the 5th intercostal space and can be used as a landmark in neonates. The drain must not be inserted through the nipple",
+     "location": "Method, p3"
+    },
+    {
+     "ref": "WoS2025",
+     "quote": "Haemorrhage of subcostal vascular bundle – reduce risk by placing the drain just above a rib rather than below",
+     "location": "Avoiding Complications, p5"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "3rd to 5th intercostal space mid axillary line.",
+     "location": "Catheter Placement, Pneumothorax, p3"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Insertion site should be well posterior of the nipple/ breast bud.",
+     "location": "Appendix 1, step 4, p8"
+    },
+    {
+     "ref": "RHW2018",
+     "quote": "Usually placed in the anterior or mid axillary line in line with the nipple (approximately in the 4th intercostal space)",
+     "location": "NOTE: Site Selection, p1"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Advance the finder needle slowly, simultaneously applying negative pressure to the syringe. The needle should be advanced perpendicular to the chest wall generally in the direction of the opposite shoulder.",
+   "verdict": "concordant",
+   "summary": "A current neonatal guideline advances the access needle while aspirating with the attached syringe and guards against over-insertion [WoS2025], another aims the needle anteriorly for air [WACAHS2026], an older local guideline inserts its catheter-over-needle device at 90 degrees [RHW2018], and a neonatal expert consensus describes the needle pointed toward the opposite shoulder for traditional thoracentesis [Liu2020]; no source specific to the wire-guided pigtail states the opposite-shoulder direction [WoS2025; WACAHS2026].",
+   "evidence": [
+    {
+     "ref": "WoS2025",
+     "quote": "Guide the access needle through the chest wall while aspirating with attached syringe.",
+     "location": "Method, p3"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Aim anteriorly for air and posteriorly for fluid.",
+     "location": "Appendix 1, step 10, p8"
+    },
+    {
+     "ref": "RHW2018",
+     "quote": "Hold the catheter firmly and insert it into the selected intercostal space with a 90 degree angle",
+     "location": "step 25, p3"
+    },
+    {
+     "ref": "Liu2020",
+     "quote": "Traditionally, thoracentesis is performed in the 2nd intercostal space at the midclavicular line or 4–5th intercostal space at the midaxillary line with the needle pointed toward the opposite shoulder",
+     "location": "Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Advance the needle until you feel the lack of resistance or “GIVE” and air entry into the syringe. Do not evacuate more than 1-2mL of air.",
+   "verdict": "concordant",
+   "summary": "A current neonatal guideline stops the needle as soon as air can be aspirated and limits aspiration to what confirms pleural entry because more may increase the risk of lung injury [WoS2025], and another advances the needle until air draws back [WACAHS2026]; neither gives a numeric volume [WoS2025; WACAHS2026].",
+   "evidence": [
+    {
+     "ref": "WoS2025",
+     "quote": "Stop and hold position as soon as air or fluid can be aspirated. Do not aspirate any more that is necessary to ascertain that the needle is in the pleural cavity as this may increase the risk of lung injury.",
+     "location": "Method, p3"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Introduce ICC needle, over the rib until air (or fluid) draws back.",
+     "location": "Appendix 1, step 10, p8"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "2. Remove the syringe while leaving the finder needle (introducer) & feed the guidewire through introducer (finder needle) to 10cm mark. / While stabilizing the needle with 1 hand remove the syringe and insert guidewire through the finder needle. / Advance the guidewire until the depth marking at 10cm reaches the hub of the needle. / Maintain stability of the wire, remove the finder needle.",
+   "verdict": "concordant",
+   "summary": "Two current neonatal guidelines advance the guidewire until the kit's depth mark reaches the needle hub and then remove the needle without dislodging the wire [WoS2025; WACAHS2026]; neither states the mark as a distance in cm [WoS2025; WACAHS2026].",
+   "evidence": [
+    {
+     "ref": "WoS2025",
+     "quote": "Watch for the mark on the wire which indicates adequate level of insertion when it is just entering the hub of the needle, Fig 4. If resistance is felt when inserting guide wire stop and remove wire and needle.",
+     "location": "Method, p3"
+    },
+    {
+     "ref": "WoS2025",
+     "quote": "While maintaining the wire in position, remove the needle.",
+     "location": "Method, p3"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Advance the soft tipped J-wire (J end first) through the needle until the silver marking is at the needle hub.",
+     "location": "Appendix 1, step 12, p8"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Remove the needle taking care not to dislodge the wire.",
+     "location": "Appendix 1, step 13, p8"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "3. ... insert dilator over the guidewire 1-2cm through skin and subcutaneous tissue (not chest wall). / Feed the dilator over the wire and insert in a slow twisting motion to dilate the tract. Advance the dilator only far enough to dilate the skin tract and parietal pleura. This is normally about 1cm in preterm or 2cm in term infants. / Maintaining stability of the wire remove the dilator.",
+   "verdict": "practice_varies",
+   "summary": "Current neonatal guidelines both dilate with a twisting motion over a stabilized wire, but one limits dilation to the skin by holding the dilator about 1.5 cm from the tip [WoS2025] while the other dilates through to the pleura [WACAHS2026]; neither gives separate depths for preterm and term infants [WoS2025; WACAHS2026].",
+   "evidence": [
+    {
+     "ref": "WoS2025",
+     "quote": "NB – it is only necessary to insert the dilator until the widest point of the tapered end passes through the skin. This can be assured by holding the dilator about 1.5 cm from the tip, thus avoiding any deeper insertion.",
+     "location": "Method, p3"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Place the dilator over the wire, hold just above skin and with a twisting action dilate the hole through to the pleura. Remove dilator without dislodging the wire.",
+     "location": "Appendix 1, step 14, p8"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "4. Remove the dilator and insert the chest tube catheter over the guidewire until all holes are in the chest (measures at ~ 7cm). / Insert the pigtail catheter over the wire and advance it into the chest wall toward the apex of the lung (anteriorly and medially toward the 2nd intercostal space and midclavicular line) until all the side holes of the catheter are inside the chest wall. / This requires uncoiling and holding the pigtail straight with 1 hand while advancing it onto the wire.",
+   "verdict": "partly_concordant",
+   "summary": "Neonatal guidelines and a review direct the catheter anteriorly for air with all side holes in the pleural space [WACAHS2026; Zubi2023], but set depth per infant by measuring against the chest wall [WACAHS2026] or by inserting 1-2cm beyond the drainage holes [WoS2025], and a review cites 2 to 3 cm in small preterm and 3 to 4 cm in term infants for chest tubes [Zubi2023]; a case report and a multicenter case series describe lung, pericardial and mediastinal injury from pigtail or mostly pigtail percutaneous catheters [Brooker2007; Reed2016].",
+   "note": "Current evidence suggests the catheter is directed anteriorly for air with all side holes in the pleural space [WACAHS2026; Zubi2023], with depth set for each infant by measurement at the bedside [WACAHS2026] or 1-2 cm beyond the drainage holes [WoS2025]. A review cites 2 to 3 cm in small preterm and 3 to 4 cm in term infants for chest tubes [Zubi2023], and percutaneous, mostly pigtail, catheters have caused lung, pericardial and mediastinal injury [Reed2016].",
+   "evidence": [
+    {
+     "ref": "WACAHS2026",
+     "quote": "With the pigtail curled up, hold against patient’s chest wall, and determine the length to which the pigtail needs to be inserted for correct placement.",
+     "location": "Appendix 1, step 8, p8"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Angle anteriorly. This may be helped by placing infant with insertion site up ~30° and ensuring holes in pigtail face up as it is advanced.",
+     "location": "Catheter Placement, Pneumothorax, p3"
+    },
+    {
+     "ref": "WoS2025",
+     "quote": "When the catheter has been inserted 1-2cm beyond the drainage holes the guide wire can be removed",
+     "location": "Method, p3"
+    },
+    {
+     "ref": "Zubi2023",
+     "quote": "The insertion length for the chest tube is 2 to 3 cm in small preterm infants and 3 to 4 cm in full-term infants [8].",
+     "location": "8.1 Insertion Site and Length of Chest Tube"
+    },
+    {
+     "ref": "Zubi2023",
+     "quote": "The tip of the tube and all side holes should be located within the pleural space [135].",
+     "location": "8.1"
+    },
+    {
+     "ref": "Zubi2023",
+     "quote": "pneumothorax will be effectively drained if the tip of the chest tube is placed anterior to the lung",
+     "location": "8.1"
+    },
+    {
+     "ref": "Reed2016",
+     "quote": "Most of the chest tubes were pigtail catheters, and the most common injury was lung lobe perforation. Pericardium and mediastinum were also sites of injury.",
+     "location": "Abstract, Result"
+    },
+    {
+     "ref": "Brooker2007",
+     "quote": "We report the case of a premature infant with pigtail catheter placement that, at autopsy, was found to have impaled the lung",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c11",
+   "manual_text": "5. Maintain stability of the catheter and remove the guidewire. / Maintaining stability of the catheter remove the guidewire. Catheter will spontaneously coil into a pigtail loop inside the pleural space.",
+   "verdict": "concordant",
+   "summary": "Current neonatal guidelines remove the guidewire once the catheter is at its planned depth [WACAHS2026; WoS2025] and describe pigtail catheters as curling inside the chest [WACAHS2026].",
+   "evidence": [
+    {
+     "ref": "WACAHS2026",
+     "quote": "Introduce to the pre-determined length. Remove wire and place 3-way tap on, ‘off to patient’.",
+     "location": "Appendix 1, step 16, p8"
+    },
+    {
+     "ref": "WoS2025",
+     "quote": "When the catheter has been inserted 1-2cm beyond the drainage holes the guide wire can be removed",
+     "location": "Method, p3"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "They curl inside the chest and are soft.",
+     "location": "Types of Catheters, Pigtail, p3"
+    }
+   ]
+  },
+  {
+   "id": "c12",
+   "manual_text": "Secure the chest tube with semipermeable transparent dressing and surgical tape. / Suturing the catheter in place is optional but typically not necessary as there is no skin incision to close and the skin and tract will be snug against the catheter. Warning: it is easy to inadvertently compress the catheter with suture if secured too tightly.",
+   "verdict": "concordant",
+   "summary": "One current neonatal guideline secures pigtail catheters with adhesive strips and a transparent dressing and states suturing is usually not necessary for them and can scar [WACAHS2026], and another fixes drains with occlusive transparent dressings, considers suturing when a drain leaks pleural fluid and avoids purse-string sutures because of scarring [WoS2025]; neither addresses catheter compression by a suture [WACAHS2026; WoS2025].",
+   "evidence": [
+    {
+     "ref": "WACAHS2026",
+     "quote": "Suturing is usually not necessary for pigtail catheters but is usually required for straight, rigid catheters. Be aware that suturing can leave disfiguring scars.",
+     "location": "Securing, p4"
+    },
+    {
+     "ref": "WACAHS2026",
+     "quote": "Use LeukostripTM and a Tegaderm™ to secure pigtail catheters.",
+     "location": "Securing, p4"
+    },
+    {
+     "ref": "WoS2025",
+     "quote": "Fix in place with occlusive dressings (“Tegaderm”) taking care to avoid kinking at the point of entry to the chest wall. Occlusive dressings alone may be insufficient to secure chest drains where there is leaking pleural, in this situation suturing in place should be considered.",
+     "location": "Method, p3"
+    },
+    {
+     "ref": "WoS2025",
+     "quote": "Scarring – do not use purse string suture to fix drain in place",
+     "location": "Avoiding Complications, p5"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Bruschettini2019",
+   "role": "source",
+   "authors": "Bruschettini M, Romantsik O, Zappettini S, O'Donnell CP, Calevo MG",
+   "title": "Needle aspiration versus intercostal tube drainage for pneumothorax in the newborn",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2019",
+   "volume": "2",
+   "issue": "2",
+   "pages": "CD011724",
+   "doi": "10.1002/14651858.CD011724.pub3",
+   "pmid": "30707441",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30707441/",
+    "https://api.crossref.org/works/10.1002/14651858.CD011724.pub3"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Shabaan2026",
+   "role": "source",
+   "authors": "Shabaan L, Mohsen N, Solis-Garcia G, El-Helaly M, Nour I",
+   "title": "Pigtail catheter versus classic straight intercostal tube for draining of pneumothorax in neonates: A systematic review and meta-analysis",
+   "journal": "J Neonatal Perinatal Med",
+   "year": "2026",
+   "volume": "",
+   "issue": "",
+   "pages": "19345798261466198",
+   "doi": "10.1177/19345798261466198",
+   "pmid": "42429320",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/42429320/",
+    "https://api.crossref.org/works/10.1177/19345798261466198"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Panza2020",
+   "role": "source",
+   "authors": "Panza R, Prontera G, Ives KN, et al.",
+   "title": "Pigtail catheters versus traditional chest drains for pneumothorax treatment in two NICUs",
+   "journal": "Eur J Pediatr",
+   "year": "2020",
+   "volume": "179",
+   "issue": "1",
+   "pages": "73-79",
+   "doi": "10.1007/s00431-019-03478-6",
+   "pmid": "31655871",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31655871/",
+    "https://api.crossref.org/works/10.1007/s00431-019-03478-6"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Wei2014",
+   "role": "source",
+   "authors": "Wei YH, Lee CH, Cheng HN, Tsao LT, Hsiao CC",
+   "title": "Pigtail catheters versus traditional chest tubes for pneumothoraces in premature infants treated in a neonatal intensive care unit",
+   "journal": "Pediatr Neonatol",
+   "year": "2014",
+   "volume": "55",
+   "issue": "5",
+   "pages": "376-380",
+   "doi": "10.1016/j.pedneo.2014.01.002",
+   "pmid": "24657110",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24657110/",
+    "https://api.crossref.org/works/10.1016/j.pedneo.2014.01.002"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Cates2009",
+   "role": "source",
+   "authors": "Cates LA",
+   "title": "Pigtail catheters used in the treatment of pneumothoraces in the neonate",
+   "journal": "Adv Neonatal Care",
+   "year": "2009",
+   "volume": "9",
+   "issue": "1",
+   "pages": "7-16",
+   "doi": "10.1097/01.ANC.0000346089.97615.71",
+   "pmid": "19212159",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19212159/",
+    "https://api.crossref.org/works/10.1097/01.ANC.0000346089.97615.71"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Gundle2019",
+   "role": "source",
+   "authors": "Gundle LB, Dowek A, Heer P, Jones S, Bartle D",
+   "title": "Some Scars Do Not Run Deep: The Qualitative and Quantitative Nature of Neonatal Seldinger Pigtail Chest Drain Scars",
+   "journal": "Clin Med Insights Pediatr",
+   "year": "2019",
+   "volume": "13",
+   "issue": "",
+   "pages": "1179556519855384",
+   "doi": "10.1177/1179556519855384",
+   "pmid": "31217701",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31217701/",
+    "https://api.crossref.org/works/10.1177/1179556519855384"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Liu2020",
+   "role": "source",
+   "authors": "Liu J, Kurepa D, Feletti F, et al.",
+   "title": "International Expert Consensus and Recommendations for Neonatal Pneumothorax Ultrasound Diagnosis and Ultrasound-guided Thoracentesis Procedure",
+   "journal": "J Vis Exp",
+   "year": "2020",
+   "volume": "",
+   "issue": "157",
+   "pages": "",
+   "doi": "10.3791/60836",
+   "pmid": "32225145",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32225145/",
+    "https://api.crossref.org/works/10.3791/60836"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Zubi2023",
+   "role": "source",
+   "authors": "Zubi ZBH, Abdullah AFB, Helmi MABM, et al.",
+   "title": "Indications, Measurements, and Complications of Ten Essential Neonatal Procedures",
+   "journal": "Int J Pediatr",
+   "year": "2023",
+   "volume": "2023",
+   "issue": "",
+   "pages": "3241607",
+   "doi": "10.1155/2023/3241607",
+   "pmid": "37705709",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37705709/",
+    "https://api.crossref.org/works/10.1155/2023/3241607"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "BaudatNguyen2024",
+   "role": "source",
+   "authors": "Baudat-Nguyen J, Schneider J, Roth-Kleiner M, et al.",
+   "title": "Incidence and Management of Neonatal Pneumothorax in a 10-Hospital Regional Perinatal Network in Switzerland: A Retrospective Observational Study",
+   "journal": "Am J Perinatol",
+   "year": "2024",
+   "volume": "41",
+   "issue": "S 01",
+   "pages": "e3305-e3312",
+   "doi": "10.1055/s-0043-1777861",
+   "pmid": "38154466",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38154466/",
+    "https://api.crossref.org/works/10.1055/s-0043-1777861"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Anzinger2025",
+   "role": "source",
+   "authors": "Anzinger FX, Hashagen TJ, Palaniappan P, et al.",
+   "title": "Comparative Analysis of Analog and Digital Chest Tube Drainage Systems Using a High-Fidelity 3D-Printed Neonatal Chest Model",
+   "journal": "Pediatr Pulmonol",
+   "year": "2025",
+   "volume": "60",
+   "issue": "4",
+   "pages": "e71090",
+   "doi": "10.1002/ppul.71090",
+   "pmid": "40214011",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40214011/",
+    "https://api.crossref.org/works/10.1002/ppul.71090"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Kylat2018",
+   "role": "source",
+   "authors": "Kylat RI",
+   "title": "Pleuro-pericardial communication due to pigtail catheters in extreme preterm infants: Diagnosis and intervention",
+   "journal": "J Neonatal Perinatal Med",
+   "year": "2018",
+   "volume": "11",
+   "issue": "1",
+   "pages": "93-96",
+   "doi": "10.3233/NPM-181720",
+   "pmid": "29689739",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29689739/",
+    "https://api.crossref.org/works/10.3233/NPM-181720"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Brooker2007",
+   "role": "source",
+   "authors": "Brooker RW, Booth GR, DeMello DE, Keenan WJ",
+   "title": "Unsuspected transection of lung by pigtail catheter in a premature infant",
+   "journal": "J Perinatol",
+   "year": "2007",
+   "volume": "27",
+   "issue": "3",
+   "pages": "190-192",
+   "doi": "10.1038/sj.jp.7211649",
+   "pmid": "17314990",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/17314990/",
+    "https://api.crossref.org/works/10.1038/sj.jp.7211649"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Eifinger2009",
+   "role": "source",
+   "authors": "Eifinger F, Lenze M, Brisken K, Welzing L, Roth B, Koebke J",
+   "title": "The anterior to midaxillary line between the 4th or 5th intercostal space (Buelau position) is safe for the use of thoracostomy tubes in preterm and term infants",
+   "journal": "Paediatr Anaesth",
+   "year": "2009",
+   "volume": "19",
+   "issue": "6",
+   "pages": "612-617",
+   "doi": "10.1111/j.1460-9592.2009.03040.x",
+   "pmid": "19645980",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/19645980/",
+    "https://api.crossref.org/works/10.1111/j.1460-9592.2009.03040.x"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Reed2016",
+   "role": "source",
+   "authors": "Reed RC, Waters BL, Siebert JR",
+   "title": "Complications of percutaneous thoracostomy in neonates and infants",
+   "journal": "J Perinatol",
+   "year": "2016",
+   "volume": "36",
+   "issue": "4",
+   "pages": "296-299",
+   "doi": "10.1038/jp.2015.190",
+   "pmid": "26741573",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/26741573/",
+    "https://api.crossref.org/works/10.1038/jp.2015.190"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "WACAHS2026",
+   "role": "context",
+   "citation": "Child and Adolescent Health Service (Western Australia), Neonatology. Intercostal Catheter Insertion and Management. Neonatal Guideline. Last reviewed November 2026; approved 24 November 2026.",
+   "url": "https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Intercostal-Catheter-Insertion-and-Management.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.cahs.health.wa.gov.au/~/media/HSPs/CAHS/Documents/Health-Professionals/Neonatology-guidelines/Intercostal-Catheter-Insertion-and-Management.pdf"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "WoS2025",
+   "role": "context",
+   "citation": "Managed Clinical Network for Neonatology, West of Scotland. Seldinger Chest Drain Insertion and Management (WoS_ChestDrain_Neonates; document 1056, version 2). Neonatal Guideline. Latest review 5 November 2025 (dated 20/11/2025); next review 2028.",
+   "url": "https://www.perinatalnetwork.nhs.scot/wp-content/uploads/2025/11/Chest-Drain_WoS-201125.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.perinatalnetwork.nhs.scot/wp-content/uploads/2025/11/Chest-Drain_WoS-201125.pdf"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "RHW2018",
+   "role": "context",
+   "citation": "Royal Hospital for Women Newborn Care Centre, South Eastern Sydney Local Health District. Pneumothorax - Insertion of a Pigtail Chest Drain. Local Operating Procedure. Approved August 2018 (for review 2021).",
+   "url": "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Medical/nccpneumothorax18.pdf",
+   "doi": null,
+   "verified_against": [
+    "https://www.seslhd.health.nsw.gov.au/sites/default/files/groups/Royal_Hospital_for_Women/Neonatal/Medical/nccpneumothorax18.pdf"
+   ],
+   "verified_date": "2026-12-03"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-03",
+  "quotes_checked": 268,
+  "references_verified": 17,
+  "known_limitations": [
+   "No national or international guideline covers neonatal chest drain size, suction pressure or pigtail insertion technique; most claims rest on two current hospital-network neonatal guidelines (WACAHS2026, WoS2025) and descriptive literature.",
+   "The manual's own source, MacDonald's Atlas of Procedures in Neonatology, could not be retrieved. No retrieved source gives the Turkel 12-14 Fr size, -15 cmH2O suction, the 28-week size cut-off, the 1-2 mL air limit, the 10 cm wire mark, the ~7 cm catheter depth or the 1 cm/2 cm dilator depths.",
+   "The WoS2025 single-bottle suction range of -1 to -2 kPa was converted to about -10 to -20 cmH2O by the Researcher; the cmH2O figure is a conversion, not a quoted value.",
+   "Bruschettini2019, Shabaan2026, Panza2020, Wei2014, Cates2009, Kylat2018, Brooker2007, Eifinger2009 and Reed2016 were used as abstracts only. The two embedded videos were not checked."
+  ]
+ }
+}

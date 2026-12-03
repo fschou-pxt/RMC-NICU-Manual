@@ -1,0 +1,333 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Donor Breast Milk",
+ "anchor": "nutrition-fluid.html#sec-donor-breast-milk",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "210-220",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-03",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 1,
+  "operational": 2,
+  "definition": 0,
+  "context": 1
+ },
+ "scope": {
+  "population": "Preterm infants in the NICU born at < 32 weeks' gestation or with birth weight < 1,500 g (either criterion)",
+  "topic": "Which infants are eligible to receive pasteurized donor human milk, and the consent step for it",
+  "basis": "Chapter 'Nutrition, Fluid and Electrolytes', heading 'Donor Breast Milk', subheading 'Eligibility criteria': 'GA < 32 weeks or BW < 1,500g'",
+  "set_aside": [
+   {
+    "ref": "Rumbold2025",
+    "population": "Moderate to late preterm infants, 32+0 to 36+6 weeks' gestation and birth weight >= 1500 g",
+    "reason": "Studies only infants above both of the section's thresholds; none of its infants are in the section's population"
+   },
+   {
+    "ref": "McClintock2025",
+    "population": "Moderate-late preterm and early term (low-risk) infants",
+    "reason": "Covers only infants outside the section's population (>= 32 weeks)"
+   },
+   {
+    "ref": "Parker2020",
+    "population": "US level 2-4 neonatal care facilities (survey of donor milk program prevalence)",
+    "reason": "Reports program availability, not eligibility of infants; does not address the claim"
+   },
+   {
+    "ref": "Hagadorn2016",
+    "population": "US level 3-4 NICU medical directors (survey of written DHM policies)",
+    "reason": "Describes variation in unit policies, not evidence on which infants benefit; used as population context only"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "### Eligibility criteria\n\nGA < 32 weeks or BW < 1,500g",
+   "verdict": "concordant",
+   "summary": "The ESPGHAN 2022 position paper uses the same thresholds (<32 weeks' gestation or birth weight <1500 g) for its conditional recommendation of fortified donor milk over preterm formula when mother's milk is insufficient [Embleton2023], the AAP 2026 clinical report recommends pasteurized donor milk for VLBW (≤1500 g) infants when mother's milk is unavailable or insufficient [Parker2026], and the Cochrane review in very preterm (<32 weeks) or VLBW (<1500 g) infants found donor milk roughly halves NEC risk compared with formula (high-certainty evidence) [Quigley2024]; WHO 2022 extends a conditional recommendation to all preterm or low-birth-weight infants, including these groups [WHO2022].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R3: In case of insufficient MOM availability, fortified DHM is conditionally recommended over preterm formula milk in preterm infants born <32 weeks' gestation or with a birth weight <1500 g GOR B",
+     "location": "Breast milk section, Conclusions/Recommendations, printed page 43 (author manuscript)"
+    },
+    {
+     "ref": "Parker2026",
+     "quote": "Mother's own milk (MOM), appropriately fortified, provides optimal nutrition for hospitalized very low birth weight (VLBW [≤1500 g]) infants in the neonatal intensive care unit (NICU) and confers a myriad of other short- and long-term health benefits.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Parker2026",
+     "quote": "Provision of pasteurized donor human milk (PDHM) is recommended when MOM is not available, insufficient in volume, or is contraindicated. PDHM should optimally be continued until the infant's risk to develop necrotizing enterocolitis is low (approximately 34-36 weeks' postmenstrual age).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Quigley2024",
+     "quote": "Randomised or quasi-randomised controlled trials comparing feeding with donor human milk versus formula in very preterm (< 32 weeks' gestation) or VLBW (< 1500 g) infants.",
+     "location": "Abstract, Selection criteria"
+    },
+    {
+     "ref": "Quigley2024",
+     "quote": "The evidence shows that donor human milk reduces the risk of NEC by about half in very preterm or VLBW infants. There is probably little or no effect on late-onset invasive infection or all-cause mortality before hospital discharge.",
+     "location": "Abstract, Authors' conclusions"
+    },
+    {
+     "ref": "WHO2022",
+     "quote": "When mother's own milk is not available, donor human milk may be considered for feeding of preterm or low-birth-weight (LBW) infants, including very preterm (< 32 weeks' gestation) or very LBW (< 1.5 kg) infants. (Conditional recommendation, moderate-certainty evidence)",
+     "location": "Recommendation A.3, p.20"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c1",
+   "topic": "Mother's own milk unavailable or insufficient",
+   "note": "Current evidence suggests donor milk is recommended for these infants as the alternative when mother's own milk is not available or is insufficient [Embleton2023, Parker2026, WHO2022].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R3: In case of insufficient MOM availability, fortified DHM is conditionally recommended over preterm formula milk in preterm infants born <32 weeks' gestation or with a birth weight <1500 g GOR B",
+     "location": "Breast milk section, Conclusions/Recommendations, printed page 43 (author manuscript)"
+    },
+    {
+     "ref": "Parker2026",
+     "quote": "Provision of pasteurized donor human milk (PDHM) is recommended when MOM is not available, insufficient in volume, or is contraindicated. PDHM should optimally be continued until the infant's risk to develop necrotizing enterocolitis is low (approximately 34-36 weeks' postmenstrual age).",
+     "location": "Abstract"
+    },
+    {
+     "ref": "WHO2022",
+     "quote": "When mother's own milk is not available, donor human milk may be considered for feeding of preterm or low-birth-weight (LBW) infants, including very preterm (< 32 weeks' gestation) or very LBW (< 1.5 kg) infants. (Conditional recommendation, moderate-certainty evidence)",
+     "location": "Recommendation A.3, p.20"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Parker2026",
+   "role": "source",
+   "authors": "Parker MG, Stellwagen L, Miller ER, Noble L, Corkins MR, Hudak ML",
+   "title": "Promoting Human Milk and Breastfeeding for the Very Low Birth Weight Infant: Clinical Report",
+   "journal": "Pediatrics",
+   "year": "2026",
+   "volume": "157",
+   "issue": "2",
+   "pages": "e2025073625",
+   "doi": "10.1542/peds.2025-073625",
+   "pmid": "41520943",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41520943/",
+    "https://api.crossref.org/works/10.1542/peds.2025-073625"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "AAP2017",
+   "role": "source",
+   "authors": "COMMITTEE ON NUTRITION, SECTION ON BREASTFEEDING, COMMITTEE ON FETUS AND NEWBORN",
+   "title": "Donor Human Milk for the High-Risk Infant: Preparation, Safety, and Usage Options in the United States",
+   "journal": "Pediatrics",
+   "year": "2017",
+   "volume": "139",
+   "issue": "1",
+   "pages": "e20163440",
+   "doi": "10.1542/peds.2016-3440",
+   "pmid": "27994111",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/27994111/",
+    "https://api.crossref.org/works/10.1542/peds.2016-3440"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Quigley2024",
+   "role": "source",
+   "authors": "Quigley M, Embleton ND, Meader N, McGuire W",
+   "title": "Donor human milk for preventing necrotising enterocolitis in very preterm or very low-birthweight infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2024",
+   "volume": "9",
+   "issue": "9",
+   "pages": "CD002971",
+   "doi": "10.1002/14651858.CD002971.pub6",
+   "pmid": "39239939",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39239939/",
+    "https://api.crossref.org/works/10.1002/14651858.CD002971.pub6"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Colaizy2024",
+   "role": "source",
+   "authors": "Colaizy TT, Poindexter BB, McDonald SA, et al.",
+   "title": "Neurodevelopmental Outcomes of Extremely Preterm Infants Fed Donor Milk or Preterm Infant Formula: A Randomized Clinical Trial",
+   "journal": "JAMA",
+   "year": "2024",
+   "volume": "331",
+   "issue": "7",
+   "pages": "582-591",
+   "doi": "10.1001/jama.2023.27693",
+   "pmid": "38497706",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38497706/",
+    "https://api.crossref.org/works/10.1001/jama.2023.27693"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Rumbold2025",
+   "role": "source",
+   "authors": "Rumbold AR, Lai MM, August D, et al.",
+   "title": "Supplemental Donor Milk vs Infant Formula in Moderate to Late Preterm Infants: A Randomized Clinical Trial",
+   "journal": "JAMA Pediatr",
+   "year": "2025",
+   "volume": "179",
+   "issue": "10",
+   "pages": "1065-1073",
+   "doi": "10.1001/jamapediatrics.2025.2365",
+   "pmid": "40758360",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40758360/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2025.2365"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "McClintock2025",
+   "role": "source",
+   "authors": "McClintock T, Fiddes C, Harris S, et al.",
+   "title": "Donor human milk versus infant formula for low-risk infants: a systematic review",
+   "journal": "Pediatr Res",
+   "year": "2025",
+   "volume": "97",
+   "issue": "1",
+   "pages": "81-91",
+   "doi": "10.1038/s41390-024-03309-x",
+   "pmid": "38844541",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38844541/",
+    "https://api.crossref.org/works/10.1038/s41390-024-03309-x"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Embleton2023",
+   "role": "source",
+   "authors": "Embleton ND, Jennifer Moltu S, Lapillonne A, et al.",
+   "title": "Enteral Nutrition in Preterm Infants (2022): A Position Paper From the ESPGHAN Committee on Nutrition and Invited Experts",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2023",
+   "volume": "76",
+   "issue": "2",
+   "pages": "248-268",
+   "doi": "10.1097/MPG.0000000000003642",
+   "pmid": "36705703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36705703/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003642"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Pound2020",
+   "role": "source",
+   "authors": "Pound C, Unger S, Blair B",
+   "title": "Pasteurized and unpasteurized donor human milk",
+   "journal": "Paediatr Child Health",
+   "year": "2020",
+   "volume": "25",
+   "issue": "8",
+   "pages": "549-550",
+   "doi": "10.1093/pch/pxaa118",
+   "pmid": "33365109",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33365109/",
+    "https://api.crossref.org/works/10.1093/pch/pxaa118"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "CPS2023",
+   "role": "source",
+   "authors": "Tomlinson C, Haiek LN",
+   "title": "Breastfeeding and human milk in the NICU: From birth to discharge",
+   "journal": "Paediatr Child Health",
+   "year": "2023",
+   "volume": "28",
+   "issue": "8",
+   "pages": "510-526",
+   "doi": "10.1093/pch/pxad034",
+   "pmid": "38638537",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38638537/",
+    "https://api.crossref.org/works/10.1093/pch/pxad034"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Hagadorn2016",
+   "role": "source",
+   "authors": "Hagadorn JI, Brownell EA, Lussier MM, Parker MG, Herson VC",
+   "title": "Variability of Criteria for Pasteurized Donor Human Milk Use: A Survey of U.S. Neonatal Intensive Care Unit Medical Directors",
+   "journal": "JPEN J Parenter Enteral Nutr",
+   "year": "2016",
+   "volume": "40",
+   "issue": "3",
+   "pages": "326-333",
+   "doi": "10.1177/0148607114550832",
+   "pmid": "25267184",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25267184/",
+    "https://api.crossref.org/works/10.1177/0148607114550832"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "Parker2020",
+   "role": "source",
+   "authors": "Parker MG, Burnham LA, Kerr S, et al.",
+   "title": "Prevalence and predictors of donor milk programs among U.S. advanced neonatal care facilities",
+   "journal": "J Perinatol",
+   "year": "2020",
+   "volume": "40",
+   "issue": "4",
+   "pages": "672-680",
+   "doi": "10.1038/s41372-020-0620-6",
+   "pmid": "32103161",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32103161/",
+    "https://api.crossref.org/works/10.1038/s41372-020-0620-6"
+   ],
+   "verified_date": "2026-12-03"
+  },
+  {
+   "key": "WHO2022",
+   "role": "source",
+   "citation": "World Health Organization. WHO recommendations for care of the preterm or low-birth-weight infant. Geneva: World Health Organization; 2022. ISBN 978-92-4-005826-2.",
+   "url": "https://www.who.int/publications/i/item/9789240058262",
+   "doi": null,
+   "verified_against": [
+    "https://www.who.int/publications/i/item/9789240058262"
+   ],
+   "verified_date": "2026-12-03"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-03",
+  "quotes_checked": 71,
+  "references_verified": 12,
+  "known_limitations": [
+   "The AAP 2026 clinical report (Parker2026), the AAP 2017 policy, the Cochrane review (Quigley2024), the MILK trial (Colaizy2024) and the CPS statements were available as abstracts only; ESPGHAN 2022 (Embleton2023) was quoted from the author-accepted manuscript.",
+   "Guidelines phrase the weight threshold differently (AAP 2026 defines VLBW as ≤1500 g; WHO 2022 extends its conditional recommendation to all preterm or low-birth-weight infants), and US unit policies vary widely (Hagadorn2016).",
+   "The consent step and dot phrase were triaged as local workflow and not checked. Duration of donor milk use and fortification were outside this section's eligibility topic."
+  ]
+ }
+}
