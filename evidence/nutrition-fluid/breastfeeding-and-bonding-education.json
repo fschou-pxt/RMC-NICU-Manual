@@ -1,0 +1,567 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Breastfeeding and Bonding Education Material",
+ "anchor": "nutrition-fluid.html#breastfeeding-and-bonding-education-material",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "435-456",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-04",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 10,
+  "operational": 0,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Lactating mothers of NICU infants (term and preterm, including infants at risk for apnea) who are providing breast milk and need a medication, medical procedure, imaging study, breast procedure, radiotherapy or surgery with anesthesia; the infant receiving the milk is the NICU infant",
+  "topic": "Parent education on whether maternal medications, imaging (with or without contrast), breast procedures, breast radiotherapy and surgery with anesthesia require interrupting breastfeeding or discarding milk, and how to maintain supply during any interruption",
+  "basis": "Heading 'Breastfeeding and Bonding Education Material' and subheading 'Medications and medical procedures while you are Breastfeeding' in chapter 'Nutrition, Fluid and Electrolytes'; 'your child' is read as the NICU infant per the evidence sheet's Population context",
+  "set_aside": [
+   {
+    "ref": "ACR2026Contrast",
+    "population": "Children receiving enteric barium contrast (Contrast Media in Children chapter, PDF p. 58)",
+    "reason": "The barium gut-absorption statement is about pediatric patients receiving barium, not lactating mothers, and does not address transfer into breast milk; from ACR2026Contrast, the breastfeeding chapter and the adult GI chapter's 'Direct barium toxicity' passage (PDF p. 67) are used"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "MOST medications, medical procedures, and imaging studies DO NOT require you to stop breastfeeding or even temporarily discard your breast milk.",
+   "verdict": "concordant",
+   "summary": "Guidance states that most medications are safe in breastfeeding and that the vast majority of imaging circumstances do not require interruption [Bartick2021] [Mitchell2019Radiology], with exceptions mainly for radioactive agents [Sachs2013] [Mitchell2019Radiology], and gestational age of the infant is named as a factor in medication management [Bartick2021].",
+   "evidence": [
+    {
+     "ref": "Bartick2021",
+     "quote": "Most medications are safe in breastfeeding. Several factors affect medication management, including the current and gestational age of the infant, and the amount and proportion of breast milk in the infant's diet.",
+     "location": "Recommendation 6"
+    },
+    {
+     "ref": "Mitchell2019Radiology",
+     "quote": "Although the vast majority of circumstances do not require interruption of breastfeeding, certain exceptions do exist and will be reviewed.",
+     "location": "Introduction, p. 290"
+    },
+    {
+     "ref": "Sachs2013",
+     "quote": "only a small proportion of medications are contraindicated in breastfeeding mothers or associated with adverse effects on their infants.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Sachs2013",
+     "quote": "with the exception of radioactive compounds requiring temporary cessation of breastfeeding, the reader will be referred to LactMed to obtain the most current data on an individual medication.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Meek2022",
+     "quote": "Medical contraindications to breastfeeding are rare.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "AssocAnaesthetists2026",
+     "quote": "For almost all medicines used peri-operatively, there is no evidence of adverse effects on the breastfed child.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "**Imaging procedures**. Some of the more common imaging procedures and their relative risks: - **X-rays, ultrasound, mammograms, CT scans, and MRIs**. Radiation from these tests will not affect your breasts or breast milk.",
+   "verdict": "concordant",
+   "summary": "ABM states that radiation from radiography, fluoroscopy, mammography and CT has no effect on breast milk and lists ultrasound and MRI as requiring no interruption [Mitchell2019Radiology], and ACR states imaging should not be deferred because of lactation [ACRAC2026Lactation].",
+   "evidence": [
+    {
+     "ref": "Mitchell2019Radiology",
+     "quote": "The radiation associated with image acquisition in radiography has no effect on the breast milk itself. This includes plain ... film radiography, fluoroscopy, mammography, and computed tomography (CT). Do not interrupt breastfeeding for any of these procedures.",
+     "location": "Noncontrast enhanced radiographic imaging, p. 290-291"
+    },
+    {
+     "ref": "Mitchell2019Radiology",
+     "quote": "There is no contraindication to obtaining a mammogram during lactation.",
+     "location": "Breast imaging, Screening"
+    },
+    {
+     "ref": "Mitchell2019Radiology",
+     "quote": "Ultrasound No",
+     "location": "Table 1, Breast imaging, p. 291"
+    },
+    {
+     "ref": "Mitchell2019Radiology",
+     "quote": "MRI with gadolinium-based intravenous contrast No",
+     "location": "Table 1, p. 291"
+    },
+    {
+     "ref": "ACRAC2026Lactation",
+     "quote": "Imaging should not be deferred because of lactation; mammography with digital breast tomosynthesis, targeted ultrasound, and contrast-enhanced MRI have defined roles based on age, presenting complaint, and cancer risk and may be used similarly to nonlactating patients.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "**Imaging procedures**. Some of the more common imaging procedures and their relative risks: - **Aspiration and breast biopsy procedures**. These do not typically affect your breast milk.",
+   "verdict": "concordant",
+   "summary": "ACR and ABM guidance state image-guided core biopsy and aspiration are safe during lactation without stopping breastfeeding, with rare lactation-specific risks such as milk fistula and bleeding [ACRAC2026Lactation] [Mitchell2019BreastMasses]; a 2026 single-centre cohort reported milk fistula in 11/88 (12.5%) after core-needle biopsy, most resolving with continued breastfeeding [JBI2026Biopsy].",
+   "evidence": [
+    {
+     "ref": "ACRAC2026Lactation",
+     "quote": "Image-guided core biopsy and aspiration are safe and effective, with rare lactation-specific risks, which should be discussed during consent.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Mitchell2019BreastMasses",
+     "quote": "Although there is a small but rare risk of milk fistula, this risk should not preclude biopsy of any suspicious lesion",
+     "location": "Diagnostic Breast Imaging and Breast Biopsy During Lactation"
+    },
+    {
+     "ref": "Mitchell2019BreastMasses",
+     "quote": "We do not recommend discontinuation of breastfeeding before biopsy in an effort to minimize these risks.",
+     "location": "Diagnostic Breast Imaging and Breast Biopsy During Lactation"
+    },
+    {
+     "ref": "JBI2026Biopsy",
+     "quote": "The 30-day complication rate was 19/88 (21.6%) patients, with 11/88 (12.5%) developing milk fistula, 10/88 (11.4%) developing infection, and 2/88 (2.3%) requiring surgery or hospitalization. Some 9/11 (81.8%) milk fistulas resolved with continued breastfeeding.",
+     "location": "Abstract, Results"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "**Contrast agents for imaging procedures**. A small amount of contrast could be excreted into your breast milk (American College of Radiologists- 2021). Since this amount is so small, **the available data suggests that it is safe to continue breastfeeding**.",
+   "verdict": "concordant",
+   "summary": "The current ACR Manual (2026 edition; breastfeeding chapter updated 2024, manual cites 2021) states that the very small fraction of iodinated (under 0.01%) or gadolinium-based (under 0.0004%) contrast excreted into milk and absorbed makes continued breastfeeding safe [ACR2026Contrast], consistent with ABM [Mitchell2019Radiology] [Bartick2021]; ACR does not recommend routine thyroid monitoring in premature or term infants exposed through breast milk [ACR2026Contrast].",
+   "evidence": [
+    {
+     "ref": "ACR2026Contrast",
+     "quote": "Because of the very small percentage of iodinated contrast medium that is excreted into the breast milk and absorbed by the infant's gut (under 0 .01%), the available data suggest that it is safe for the mother and infant to continue breast-feeding after receiving such an agent .",
+     "location": "Breast Feeding Recommendations, Question 1, PDF p. 92"
+    },
+    {
+     "ref": "ACR2026Contrast",
+     "quote": "Because of the very small percentage of gadolinium-based contrast medium that is excreted into the breast milk and absorbed by the infant's gut (estimated to be under 0 .0004%), the available data suggest that it is safe for the mother and infant to continue breast-feeding after receiving such an agent [5] .",
+     "location": "Question 2, PDF p. 92"
+    },
+    {
+     "ref": "ACR2026Contrast",
+     "quote": "While data remains limited, we do not recommend routine thyroid monitoring in infants (premature or term) after exposure to iodinated contrast material through ingested breast milk .",
+     "location": "Iodinated contrast, Recommendation, PDF p. 93"
+    },
+    {
+     "ref": "Bartick2021",
+     "quote": "Intravenous iodinated contrast and intravenous gadolinium contrast do not require interruption of breastfeeding or discarding of expressed milk.",
+     "location": "Recommendation 6"
+    },
+    {
+     "ref": "Mitchell2019Radiology",
+     "quote": "Therefore, the systemic dose to the child is<0.01% of the intravenous dose given to the mother.",
+     "location": "CT with iodinated intravenous contrast, p. 291"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Oral barium is sometimes used as a contrast agent. Because barium is not absorbed, it will not go into your breast milk.",
+   "verdict": "concordant",
+   "summary": "LactMed states that barium sulfate is not absorbed after oral or rectal administration, will not enter the milk and needs no special precautions [LactMedBariumSulfate]; ACR also reports very rare direct toxicity in patients from barium that dissociates into soluble absorbed compounds, which concerns the mother rather than milk transfer [ACR2026Contrast], and ABM addresses only nonvascularly administered (e.g., oral or rectal) iodinated contrast, not barium [Mitchell2019Radiology].",
+   "evidence": [
+    {
+     "ref": "LactMedBariumSulfate",
+     "quote": "Because barium sulfate is not absorbed after oral or rectal administration, it will not enter the milk, reach the bloodstream of the infant or cause any adverse effects in breastfed infants. No special precautions are required.",
+     "location": "LactMed record summary as indexed in PubMed (PMID 30000503), 2018 Oct 31"
+    },
+    {
+     "ref": "ACR2026Contrast",
+     "quote": "Direct toxicity of orally or rectally administered barium has been reported on very rare occasions [13,14] . Any barium that dissociates from the stable barium sulfate compound may form other chemical compounds that become soluble and are absorbed into the blood stream resulting in toxicity",
+     "location": "Gastrointestinal (GI) Contrast Media in Adults, Direct barium toxicity, PDF p. 67"
+    },
+    {
+     "ref": "Mitchell2019Radiology",
+     "quote": "based on very low systemic absorption rates and known low excretion of intravenously administered contrast into breast milk, we do not recommend routine interruption of breastfeeding for these types of procedures.",
+     "location": "Nonvascular administration of iodinated contrast, p. 291"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "If you are worried about any potential effects to your child, you may wish to stop breastfeeding for 12 to 24 hours from the time of contrast use. Discard breast milk from both breasts during that time. You may use a breast pump before your procedure, so you have milk to feed your child during the 24 hours after the exam.",
+   "verdict": "concordant",
+   "summary": "ACR states a concerned mother may abstain for 12 to 24 hours from contrast administration, expressing and discarding milk from both breasts, and may pump beforehand to feed the infant during the following 24 hours [ACR2026Contrast]; ABM states interruption or discarding is not required [Bartick2021], and ACR cites one case report of transient hypothyroidism in a premature infant despite a 24-hour hold [ACR2026Contrast].",
+   "evidence": [
+    {
+     "ref": "ACR2026Contrast",
+     "quote": "If the mother remains concerned about any potential ill effects to the infant, she may abstain from breast-feeding from the time of contrast administration for a period of 12 to 24 hours . In this situation, the mother should be told to express and discard breast milk from both breasts during that period . In anticipation of this, she may wish to use a breast pump to obtain milk before the contrast-enhanced study to feed the infant during the 24-hour period following the examination . There is little value to stop breast-feeding beyond 24 hours .",
+     "location": "Iodinated contrast, Recommendation, PDF p. 93"
+    },
+    {
+     "ref": "ACR2026Contrast",
+     "quote": "a single case report inferring transient neonatal hypothyroidism induced by breast milk containing iodinated contrast media in a premature infant (despite withholding breast milk for 24 hours post exposure)",
+     "location": "Iodinated X-ray Contrast Media, Background, PDF p. 93"
+    },
+    {
+     "ref": "Bartick2021",
+     "quote": "Intravenous iodinated contrast and intravenous gadolinium contrast do not require interruption of breastfeeding or discarding of expressed milk.",
+     "location": "Recommendation 6"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "**Radiation for breast cancer treatment**. Radiation can damage breast tissue and decrease milk production. This effect is usually permanent. However, lactation will not be affected on the breast that does not receive radiation. If you have radiation, your child can breastfeed on the other breast.",
+   "verdict": "partly_concordant",
+   "summary": "ABM states radiation causes irreversible changes with significantly reduced milk production on the treated side and supports unilateral breastfeeding with close monitoring of infant weight gain, but notes that mothers who received chemotherapy may have reduced production in the remaining breast and may need donor milk supplementation [Johnson2020].",
+   "note": "Current evidence suggests breast radiation causes irreversible changes and significantly reduced milk production on the treated side, and that a single breast can produce sufficient milk for healthy infant growth [Johnson2020]. The same guidance notes that milk production in the untreated breast may be reduced after chemotherapy, with close infant weight monitoring and possible donor milk supplementation [Johnson2020].",
+   "evidence": [
+    {
+     "ref": "Johnson2020",
+     "quote": "Women with a history of breast conservation therapy—the combination of partial mastectomy (Box 2) and whole-breast radiation therapy—should expect significantly reduced milk production on the affected side for several reasons",
+     "location": "Breastfeeding management in women with a history of breast cancer, p. 1-2"
+    },
+    {
+     "ref": "Johnson2020",
+     "quote": "Radiation causes irreversible histopathologic changes including fibrosis",
+     "location": "Breastfeeding management in women with a history of breast cancer, p. 1-2"
+    },
+    {
+     "ref": "Johnson2020",
+     "quote": "A single breast can produce sufficient milk for healthy infant growth; however, providers should follow dyads closely in the postpartum period to ensure adequate infant weight gain (Box 3).",
+     "location": "Breastfeeding management in women with a history of breast cancer, p. 1-2"
+    },
+    {
+     "ref": "Johnson2020",
+     "quote": "As women with a history of chemotherapy receipt may have reduced milk production in the remaining breast 15 (Level 3), these dyads warrant especially close monitoring and may require donor milk supplementation.",
+     "location": "Breastfeeding management in women with a history of breast cancer, p. 1-2"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "**Surgery with anesthesia**. Anesthetic drugs appear in low levels in breast milk. You should continue breastfeeding as soon as possible after surgery (American Society of Anesthesiologists, 2019).",
+   "verdict": "partly_concordant",
+   "summary": "The ASA statement (amended 2024; manual cites 2019) and the Association of Anaesthetists state anesthetic drugs reach milk in very low amounts and breastfeeding should resume as soon as desired without discarding milk [ASA2024Breastfeeding] [AssocAnaesthetists2026], but ASA advises additional consideration for neonates at high risk for apnea such as preterm infants [ASA2024Breastfeeding], and ABM suggests a brief 6-12 hour interruption for infants at risk for apnea, hypotension or hypotonia, with milk expressed and saved rather than discarded [ReeceStremtan2017].",
+   "note": "Current evidence suggests breastfeeding can resume as soon as desired after maternal anesthesia because drug levels in milk are very low [ASA2024Breastfeeding] [AssocAnaesthetists2026]. For preterm or apnea-prone infants, ASA advises additional consideration of resumption timing [ASA2024Breastfeeding], and ABM describes a brief 6-12 hour interruption, with milk expressed and frozen for later use rather than discarded [ReeceStremtan2017].",
+   "evidence": [
+    {
+     "ref": "ASA2024Breastfeeding",
+     "quote": "Patients should resume breastfeeding as soon as desired after surgery 11 because anesthetic drugs appear in such low levels in breastmilk.",
+     "location": "Recommendations, last bullet"
+    },
+    {
+     "ref": "ASA2024Breastfeeding",
+     "quote": "Additional consideration for when to resume breastfeeding postoperatively should be given to patients with neonates or infants at high risk for apnea (e.g. prematurity) 3 .",
+     "location": "Recommendations, bullet 3"
+    },
+    {
+     "ref": "AssocAnaesthetists2026",
+     "quote": "Anaesthetic, sedative and analgesic medicines are transferred to breastmilk in only very small amounts.",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "ReeceStremtan2017",
+     "quote": "Infants at risk for apnea, hypotension, or hypotonia may benefit from a brief interruption of breastfeeding (6–12 hours) after maternal anesthesia.",
+     "location": "General principles, p. 1"
+    },
+    {
+     "ref": "ReeceStremtan2017",
+     "quote": "For vulnerable infants who should be protected by a brief interruption from breastfeeding postoperatively, milk should be expressed as soon as the mother is awake. The milk does not necessarily need to be discarded. It can be frozen for use when the child is at lower risk in the future.",
+     "location": "Summary, Postoperatively"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "**If you temporarily stop breastfeeding**, use a breast pump regularly. This helps you keep your milk supply and return to breastfeeding easily, when appropriate.",
+   "verdict": "concordant",
+   "summary": "ABM protocols advise expressing milk during any interruption at least as often as the mother would normally breastfeed to maintain supply, with a hospital-grade double electric pump considered ideal [ReeceStremtan2017] [Bartick2021].",
+   "evidence": [
+    {
+     "ref": "ReeceStremtan2017",
+     "quote": "The mother should be encouraged to express during the interruption from breastfeeding, at least as often as she would normally breastfeed to maintain supply (around every 2–4 hours depending on child's age).",
+     "location": "Summary, Postoperatively"
+    },
+    {
+     "ref": "Bartick2021",
+     "quote": "A lactating mother should be expected to breastfeed or express milk as often as she would normally breastfeed if she and/or the child were not hospitalized or separated.",
+     "location": "Recommendation 3b"
+    },
+    {
+     "ref": "Bartick2021",
+     "quote": "A hospital-grade double electric pump is considered the ideal way to express milk",
+     "location": "Recommendation 3c"
+    }
+   ]
+  },
+  {
+   "id": "c10",
+   "manual_text": "Ultimately, the decision to temporarily stop breastfeeding is yours.",
+   "verdict": "concordant",
+   "summary": "ACR states that an informed decision to temporarily stop breastfeeding after contrast should be left to the mother after the facts are communicated [ACR2026Contrast]; no retrieved guideline addresses this for other procedures or medications.",
+   "evidence": [
+    {
+     "ref": "ACR2026Contrast",
+     "quote": "Ultimately, however, an informed decision to temporarily stop breast-feeding should be left up to the mother after these facts are communicated .",
+     "location": "Iodinated contrast, Recommendation, PDF p. 93"
+    },
+    {
+     "ref": "ACR2026Contrast",
+     "quote": "It is recommended patients make an informed decision on managing breastmilk after exposure to iodinated contrast material .",
+     "location": "Question 1, PDF p. 92"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c1",
+   "topic": "Nuclear medicine radiopharmaceuticals",
+   "note": "Current evidence suggests that, unlike other imaging, some diagnostic or therapeutic radioactive agents require interruption of breastfeeding or withholding of expressed milk until sufficient decay, depending on the agent [Bartick2021] [Mitchell2019Radiology].",
+   "evidence": [
+    {
+     "ref": "Bartick2021",
+     "quote": "However, diagnostic or therapeutic radioactive agents generally necessitate interruption of breastfeeding or withholding of the expressed milk until sufficient radioactivity decay, depending on the agent.",
+     "location": "Recommendation 6"
+    },
+    {
+     "ref": "Mitchell2019Radiology",
+     "quote": "Tc-99m MAA 12 hours",
+     "location": "Table 1, p. 291"
+    },
+    {
+     "ref": "Mitchell2019Radiology",
+     "quote": "I-131 Cessation for this infant",
+     "location": "Table 1, p. 291"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "Mitchell2019Radiology",
+   "role": "source",
+   "authors": "Mitchell KB, Fleming MM, Anderson PO, Giesbrandt JG",
+   "title": "ABM Clinical Protocol #30: Radiology and Nuclear Medicine Studies in Lactating Women",
+   "journal": "Breastfeed Med",
+   "year": "2019",
+   "volume": "14",
+   "issue": "5",
+   "pages": "290-294",
+   "doi": "10.1089/bfm.2019.29128.kbm",
+   "pmid": "31107104",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31107104/",
+    "https://api.crossref.org/works/10.1089/bfm.2019.29128.kbm"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Mitchell2019BreastMasses",
+   "role": "source",
+   "authors": "Mitchell KB, Johnson HM, Eglash A",
+   "title": "ABM Clinical Protocol #30: Breast Masses, Breast Complaints, and Diagnostic Breast Imaging in the Lactating Woman",
+   "journal": "Breastfeed Med",
+   "year": "2019",
+   "volume": "14",
+   "issue": "4",
+   "pages": "208-214",
+   "doi": "10.1089/bfm.2019.29124.kjm",
+   "pmid": "30892931",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30892931/",
+    "https://api.crossref.org/works/10.1089/bfm.2019.29124.kjm"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Johnson2020",
+   "role": "source",
+   "authors": "Johnson HM, Mitchell KB",
+   "title": "ABM Clinical Protocol #34: Breast Cancer and Breastfeeding",
+   "journal": "Breastfeed Med",
+   "year": "2020",
+   "volume": "15",
+   "issue": "7",
+   "pages": "429-434",
+   "doi": "10.1089/bfm.2020.29157.hmj",
+   "pmid": "32516007",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32516007/",
+    "https://api.crossref.org/works/10.1089/bfm.2020.29157.hmj"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "ReeceStremtan2017",
+   "role": "source",
+   "authors": "Reece-Stremtan S, Campos M, Kokajko L",
+   "title": "ABM Clinical Protocol #15: Analgesia and Anesthesia for the Breastfeeding Mother, Revised 2017",
+   "journal": "Breastfeed Med",
+   "year": "2017",
+   "volume": "12",
+   "issue": "9",
+   "pages": "500-506",
+   "doi": "10.1089/bfm.2017.29054.srt",
+   "pmid": "29624435",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29624435/",
+    "https://api.crossref.org/works/10.1089/bfm.2017.29054.srt"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "AssocAnaesthetists2026",
+   "role": "source",
+   "authors": "Mitchell J, Jones W, Morris S, et al.",
+   "title": "Guidelines for anaesthesia and sedation for patients who are breastfeeding: Guidelines from the Association of Anaesthetists",
+   "journal": "Anaesthesia",
+   "year": "2026",
+   "volume": "81",
+   "issue": "5",
+   "pages": "685-701",
+   "doi": "10.1111/anae.70128",
+   "pmid": "41532178",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41532178/",
+    "https://api.crossref.org/works/10.1111/anae.70128"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "ACRAC2026Lactation",
+   "role": "source",
+   "authors": "Dogan BE, Salkowski LR, Weinstein SP, et al.",
+   "title": "ACR Appropriateness Criteria® Breast Imaging During Lactation",
+   "journal": "J Am Coll Radiol",
+   "year": "2026",
+   "volume": "23",
+   "issue": "8",
+   "pages": "1768-1785",
+   "doi": "10.1016/j.jacr.2026.03.002",
+   "pmid": "41885663",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41885663/",
+    "https://api.crossref.org/works/10.1016/j.jacr.2026.03.002"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Meek2022",
+   "role": "source",
+   "authors": "Meek JY, Noble L",
+   "title": "Policy Statement: Breastfeeding and the Use of Human Milk",
+   "journal": "Pediatrics",
+   "year": "2022",
+   "volume": "150",
+   "issue": "1",
+   "pages": "e2022057988",
+   "doi": "10.1542/peds.2022-057988",
+   "pmid": "35921640",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35921640/",
+    "https://api.crossref.org/works/10.1542/peds.2022-057988"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Sachs2013",
+   "role": "source",
+   "authors": "Sachs HC",
+   "title": "The transfer of drugs and therapeutics into human breast milk: an update on selected topics",
+   "journal": "Pediatrics",
+   "year": "2013",
+   "volume": "132",
+   "issue": "3",
+   "pages": "e796-809",
+   "doi": "10.1542/peds.2013-1985",
+   "pmid": "23979084",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/23979084/",
+    "https://api.crossref.org/works/10.1542/peds.2013-1985"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Bartick2021",
+   "role": "source",
+   "authors": "Bartick M, Hernández-Aguilar MT, Wight N, et al.",
+   "title": "ABM Clinical Protocol #35: Supporting Breastfeeding During Maternal or Child Hospitalization",
+   "journal": "Breastfeed Med",
+   "year": "2021",
+   "volume": "16",
+   "issue": "9",
+   "pages": "664-674",
+   "doi": "10.1089/bfm.2021.29190.mba",
+   "pmid": "34516777",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34516777/",
+    "https://api.crossref.org/works/10.1089/bfm.2021.29190.mba"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "JBI2026Biopsy",
+   "role": "source",
+   "authors": "Langman EL, Kim C, Yoon SC",
+   "title": "Factors Associated With Procedural Complications in Lactating Patients Undergoing Image-Guided Core-Needle Breast Biopsy",
+   "journal": "J Breast Imaging",
+   "year": "2026",
+   "volume": "8",
+   "issue": "3",
+   "pages": "255-268",
+   "doi": "10.1093/jbi/wbaf070",
+   "pmid": "41712430",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41712430/",
+    "https://api.crossref.org/works/10.1093/jbi/wbaf070"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "ACR2026Contrast",
+   "role": "context",
+   "citation": "ACR Committee on Drugs and Contrast Media. ACR Manual on Contrast Media 2026. Chapter: Administration of Contrast Media to Patients Who Are Breast-Feeding (evidence-based update 2024). Reston, VA: American College of Radiology; 2026.",
+   "url": "https://www.acr.org/Clinical-Resources/Contrast-Manual",
+   "doi": null,
+   "verified_against": [
+    "https://www.acr.org/Clinical-Resources/Contrast-Manual"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "ASA2024Breastfeeding",
+   "role": "context",
+   "citation": "American Society of Anesthesiologists, Committee on Obstetric Anesthesia. Statement on Resuming Breastfeeding after Anesthesia. Original approval October 23, 2019; last amended October 23, 2024.",
+   "url": "https://www.asahq.org/standards-and-practice-parameters/statement-on-resuming-breastfeeding-after-anesthesia",
+   "doi": null,
+   "verified_against": [
+    "https://www.asahq.org/standards-and-practice-parameters/statement-on-resuming-breastfeeding-after-anesthesia"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "LactMedBariumSulfate",
+   "role": "source",
+   "citation": "Drugs and Lactation Database (LactMed). Barium Sulfate. Bethesda (MD): National Institute of Child Health and Human Development; 2006-. Record dated 2018 Oct 31. PMID: 30000503; Bookshelf accession NBK501443.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30000503/",
+   "doi": null,
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30000503/"
+   ],
+   "verified_date": "2026-12-04"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 3,
+  "date": "2026-12-04",
+  "quotes_checked": 248,
+  "references_verified": 13,
+  "known_limitations": [
+   "The manual cites the American College of Radiology (2021) and the American Society of Anesthesiologists (2019); the current versions checked are the ACR Manual on Contrast Media 2026 (breastfeeding chapter updated 2024) and the ASA statement as amended 23 Oct 2024.",
+   "The LactMed barium sulfate text is the 2018 record summary as indexed in PubMed (PMID 30000503); the full Bookshelf record was behind a reCAPTCHA and was not retrieved.",
+   "The Association of Anaesthetists 2026 guideline and four other references were read as PubMed abstracts only.",
+   "The text is parent education material; the evidence addresses lactating mothers generally, with preterm or apnea-prone infants named only in the anesthesia sources."
+  ]
+ }
+}

@@ -1,0 +1,469 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "THC Use During Breastfeeding",
+ "anchor": "nutrition-fluid.html#thc-use-during-breastfeeding",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "458-468",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-04",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 1,
+  "operational": 2,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "Mothers of NICU infants (any gestational age) who provide breast milk and have a known history of THC (cannabis) use before or during pregnancy, or a THC-positive toxicology screen",
+  "topic": "Counseling these mothers about THC use while providing breast milk, and documenting that counseling",
+  "basis": "Chapter 'Nutrition, Fluid and Electrolytes', heading 'THC Use During Breastfeeding', subheading 'Consultation': 'Consult all moms with a known history of THC use during or prior to pregnancy, or if toxicology screen is positive for THC'",
+  "set_aside": [
+   {
+    "ref": "YoungWolff_2025",
+    "population": "KP Northern California pregnancies; infants born <37 weeks or admitted to the NICU were excluded",
+    "reason": "Excludes NICU infants, so none of the section's mother-infant dyads are represented"
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Consult all moms with a known history of THC use during or prior to pregnancy, or if toxicology screen is positive for THC, that there is unknown effect of THC on the developing brains, so THC use is strongly discouraged while moms are providing breast milk.",
+   "verdict": "concordant",
+   "summary": "ACOG 2025 advises cessation of cannabis use during lactation given limited safety data [ACOG_2025], ABM Protocol #21 encourages cessation and/or reduction of cannabis use during breastfeeding [Harris_2023], SOGC 2022 advises avoiding or reducing use while breastfeeding [SOGC_2022], and the effect of THC via milk on infant neurodevelopment is described as limited, conflicting or unknown [Harris_2023; Ordean_2020; Bertrand_2018; Baker_2018], although no study reports outcomes in preterm or NICU infants separately.",
+   "evidence": [
+    {
+     "ref": "ACOG_2025",
+     "quote": "Obstetrician– gynecologists and other obstetric health care professionals should advise cessation of cannabis use during pregnancy and lactation. However, continued cannabis use is not a contraindication to breastfeeding, and breastfeeding should not be discouraged.",
+     "location": "Summary of Consensus Recommendations, p603"
+    },
+    {
+     "ref": "ACOG_2025",
+     "quote": "Considering limited data on the safety of cannabis use during lactation, cannabis use is discouraged.",
+     "location": "p606"
+    },
+    {
+     "ref": "ACOG_2025",
+     "quote": "Obstetrician– gynecologists and other obstetric health care professionals should be knowledgeable and educate all individuals presenting for prepregnancy, pregnancy, and postpartum care on specific perinatal and newborn risks of cannabis use in pregnancy and lactation.",
+     "location": "Summary of Consensus Recommendations, p603"
+    },
+    {
+     "ref": "ACOG_2025",
+     "quote": "the available animal and human literature demonstrates potential neurodevelopmental consequences with fetal and neonatal cannabis exposure during pregnancy or lactation.",
+     "location": "p606"
+    },
+    {
+     "ref": "Harris_2023",
+     "quote": "7. Cannabis: We encourage cessation and/or reduction of cannabis use during breastfeeding. [...] Level of Evidence: 2. Strength of Recommendation: B.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Harris_2023",
+     "quote": "Limited data exist describing the acute or long-term effects related to infant cannabis exposure through breast milk.195,196 A 2020 systematic review found only two observational studies on infant outcomes each reporting conflicting results on infant motor development at 12 months.",
+     "location": "Cannabis section"
+    },
+    {
+     "ref": "SOGC_2022",
+     "quote": "Based on the limited evidence, cannabis use in pregnancy or while breastfeeding should be avoided, or reduced as much as possible if abstaining is not feasible, given the absence of safety and long-term follow up data on cannabis-exposed pregnancies and infants.",
+     "location": "Abstract, Benefits, harms, and costs"
+    },
+    {
+     "ref": "Ordean_2020",
+     "quote": "Women should be advised to abstain from cannabis use during lactation or reduce consumption if abstinence is not possible.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Ordean_2020",
+     "quote": "Results indicate conflicting outcomes regarding the risk of exposure to cannabis in breast milk.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Bertrand_2018",
+     "quote": "the extent of oral absorption in breastfeeding infants, metabolism and accumulation patterns, and pharmacologic effects of even low levels of cannabinoids on neurodevelopment in infants are unknown and require further study.",
+     "location": "Conclusions"
+    },
+    {
+     "ref": "Baker_2018",
+     "quote": "The long-term neurobehavioral effect of exposure to delta-9-tetrahydrocannabinol on the developing brain is unclear. Mothers should be cautious using cannabis during pregnancy and breastfeeding.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  }
+ ],
+ "omissions": [
+  {
+   "id": "o1",
+   "related_claim": "c1",
+   "topic": "Breastfeeding when cannabis use continues",
+   "note": "Current evidence suggests that the advice to stop cannabis during lactation is paired with the statement that continued use is not a contraindication to breastfeeding and that breastfeeding should not be discouraged [ACOG_2025], and with shared decision-making on breastfeeding for mothers who continue to use cannabis [Harris_2023]. ABM advises that decisions on giving expressed milk after positive toxicology at delivery be made by a multidisciplinary team with the patient, ideally after enough time for substance clearance from milk [Harris_2023], and NICU policies on this vary widely [Bae_2025].",
+   "evidence": [
+    {
+     "ref": "ACOG_2025",
+     "quote": "However, continued cannabis use is not a contraindication to breastfeeding, and lactation should be encouraged regardless of cannabis use.",
+     "location": "p606"
+    },
+    {
+     "ref": "Harris_2023",
+     "quote": "8. For mothers who continue to use cannabis and wish to breastfeed, we recommend a shared decision-making process to discuss the risks and benefits of breastfeeding.",
+     "location": "Recommendations"
+    },
+    {
+     "ref": "Harris_2023",
+     "quote": "Mothers motivated to breastfeed who report recent nonprescribed substance use and/or have positive toxicology testing at delivery should be supported in expressing milk to establish milk production. The decision of whether to give expressed milk to the infant and when to start breastfeeding should be made using a multidisciplinary approach involving the patient and clinicians of both the parent–infant dyad.",
+     "location": "Timing of nonprescribed use during pregnancy and breastfeeding initiation"
+    },
+    {
+     "ref": "Harris_2023",
+     "quote": "Ideally, before breastfeeding, sufficient time should pass to allow for substance clearance from breast milk.",
+     "location": "Timing of nonprescribed use during pregnancy and breastfeeding initiation"
+    },
+    {
+     "ref": "Bae_2025",
+     "quote": "Substantial variation exists in NICU policies regarding toxicology screening and MBM limitations related to THC.",
+     "location": "Abstract, Conclusions"
+    }
+   ]
+  }
+ ],
+ "references": [
+  {
+   "key": "ACOG_2025",
+   "role": "source",
+   "authors": "American College of Obstetricians & Gynecologists’ Committee on Clinical Consensus–Obstetrics",
+   "title": "ACOG Clinical Consensus No. 10: Cannabis Use During Pregnancy and Lactation",
+   "journal": "Obstet Gynecol",
+   "year": "2025",
+   "volume": "146",
+   "issue": "4",
+   "pages": "600-611",
+   "doi": "10.1097/AOG.0000000000006053",
+   "pmid": "40966737",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40966737/",
+    "https://api.crossref.org/works/10.1097/AOG.0000000000006053"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Harris_2023",
+   "role": "source",
+   "authors": "Harris M, Schiff DM, Saia K, Muftu S, Standish KR, Wachman EM",
+   "title": "Academy of Breastfeeding Medicine Clinical Protocol #21: Breastfeeding in the Setting of Substance Use and Substance Use Disorder (Revised 2023)",
+   "journal": "Breastfeed Med",
+   "year": "2023",
+   "volume": "18",
+   "issue": "10",
+   "pages": "715-733",
+   "doi": "10.1089/bfm.2023.29256.abm",
+   "pmid": "37856658",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37856658/",
+    "https://api.crossref.org/works/10.1089/bfm.2023.29256.abm"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Ryan_2018",
+   "role": "source",
+   "authors": "Ryan SA, Ammerman SD, O'Connor ME",
+   "title": "Marijuana Use During Pregnancy and Breastfeeding: Implications for Neonatal and Childhood Outcomes",
+   "journal": "Pediatrics",
+   "year": "2018",
+   "volume": "142",
+   "issue": "3",
+   "pages": "e20181889",
+   "doi": "10.1542/peds.2018-1889",
+   "pmid": "30150209",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30150209/",
+    "https://api.crossref.org/works/10.1542/peds.2018-1889"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Meek_2022",
+   "role": "source",
+   "authors": "Meek JY, Noble L",
+   "title": "Policy Statement: Breastfeeding and the Use of Human Milk",
+   "journal": "Pediatrics",
+   "year": "2022",
+   "volume": "150",
+   "issue": "1",
+   "pages": "e2022057988",
+   "doi": "10.1542/peds.2022-057988",
+   "pmid": "35921640",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35921640/",
+    "https://api.crossref.org/works/10.1542/peds.2022-057988"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "MeekTR_2022",
+   "role": "source",
+   "authors": "Meek JY, Noble L",
+   "title": "Technical Report: Breastfeeding and the Use of Human Milk",
+   "journal": "Pediatrics",
+   "year": "2022",
+   "volume": "150",
+   "issue": "1",
+   "pages": "e2022057989",
+   "doi": "10.1542/peds.2022-057989",
+   "pmid": "35921641",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35921641/",
+    "https://api.crossref.org/works/10.1542/peds.2022-057989"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Graves_2020",
+   "role": "source",
+   "authors": "Graves L",
+   "title": "Cannabis and breastfeeding",
+   "journal": "Paediatr Child Health",
+   "year": "2020",
+   "volume": "25",
+   "issue": "Suppl 1",
+   "pages": "S26-S28",
+   "doi": "10.1093/pch/pxaa037",
+   "pmid": "32581628",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/32581628/",
+    "https://api.crossref.org/works/10.1093/pch/pxaa037"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Ordean_2020",
+   "role": "source",
+   "authors": "Ordean A, Kim G",
+   "title": "Cannabis Use During Lactation: Literature Review and Clinical Recommendations",
+   "journal": "J Obstet Gynaecol Can",
+   "year": "2020",
+   "volume": "42",
+   "issue": "10",
+   "pages": "1248-1253",
+   "doi": "10.1016/j.jogc.2019.11.003",
+   "pmid": "31992503",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31992503/",
+    "https://api.crossref.org/works/10.1016/j.jogc.2019.11.003"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Wallman_2021",
+   "role": "source",
+   "authors": "Wallman C, Baessler C, Hoffman JM",
+   "title": "Marijuana, Breastfeeding, and the Use of Human Milk: Position Statement #3071",
+   "journal": "Adv Neonatal Care",
+   "year": "2021",
+   "volume": "21",
+   "issue": "3",
+   "pages": "176-177",
+   "doi": "10.1097/ANC.0000000000000904",
+   "pmid": "34010855",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/34010855/",
+    "https://api.crossref.org/works/10.1097/ANC.0000000000000904"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Bertrand_2018",
+   "role": "source",
+   "authors": "Bertrand KA, Hanan NJ, Honerkamp-Smith G, Best BM, Chambers CD",
+   "title": "Marijuana Use by Breastfeeding Mothers and Cannabinoid Concentrations in Breast Milk",
+   "journal": "Pediatrics",
+   "year": "2018",
+   "volume": "142",
+   "issue": "3",
+   "pages": "e20181076",
+   "doi": "10.1542/peds.2018-1076",
+   "pmid": "30150212",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30150212/",
+    "https://api.crossref.org/works/10.1542/peds.2018-1076"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Baker_2018",
+   "role": "source",
+   "authors": "Baker T, Datta P, Rewers-Felkins K, Thompson H, Kallem RR, Hale TW",
+   "title": "Transfer of Inhaled Cannabis Into Human Breast Milk",
+   "journal": "Obstet Gynecol",
+   "year": "2018",
+   "volume": "131",
+   "issue": "5",
+   "pages": "783-788",
+   "doi": "10.1097/AOG.0000000000002575",
+   "pmid": "29630019",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/29630019/",
+    "https://api.crossref.org/works/10.1097/AOG.0000000000002575"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Wymore_2021",
+   "role": "source",
+   "authors": "Wymore EM, Palmer C, Wang GS, et al.",
+   "title": "Persistence of Δ-9-Tetrahydrocannabinol in Human Breast Milk",
+   "journal": "JAMA Pediatr",
+   "year": "2021",
+   "volume": "175",
+   "issue": "6",
+   "pages": "632-634",
+   "doi": "10.1001/jamapediatrics.2020.6098",
+   "pmid": "33683306",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33683306/",
+    "https://api.crossref.org/works/10.1001/jamapediatrics.2020.6098"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Moss_2021",
+   "role": "source",
+   "authors": "Moss MJ, Bushlin I, Kazmierczak S, et al.",
+   "title": "Cannabis use and measurement of cannabinoids in plasma and breast milk of breastfeeding mothers",
+   "journal": "Pediatr Res",
+   "year": "2021",
+   "volume": "90",
+   "issue": "4",
+   "pages": "861-868",
+   "doi": "10.1038/s41390-020-01332-2",
+   "pmid": "33469174",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33469174/",
+    "https://api.crossref.org/works/10.1038/s41390-020-01332-2"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Astley_1990",
+   "role": "source",
+   "authors": "Astley SJ, Little RE",
+   "title": "Maternal marijuana use during lactation and infant development at one year",
+   "journal": "Neurotoxicol Teratol",
+   "year": "1990",
+   "volume": "12",
+   "issue": "2",
+   "pages": "161-168",
+   "doi": "10.1016/0892-0362(90)90129-z",
+   "pmid": "2333069",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/2333069/",
+    "https://api.crossref.org/works/10.1016/0892-0362(90)90129-z"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Nidey_2026",
+   "role": "source",
+   "authors": "Nidey N, McAllister JM, Terplan M, Kair LR",
+   "title": "Breastfeeding and Developmental Outcomes in Infants with Prenatal Cannabis Exposure: A Retrospective Cohort Study",
+   "journal": "Breastfeed Med",
+   "year": "2026",
+   "volume": "21",
+   "issue": "3",
+   "pages": "225-228",
+   "doi": "10.1177/15568253251409805",
+   "pmid": "41460678",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41460678/",
+    "https://api.crossref.org/works/10.1177/15568253251409805"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Bae_2025",
+   "role": "source",
+   "authors": "Bae S, Schofield EM, Davis NL",
+   "title": "Toxicology Screening for Marijuana and Impact on Breast Milk Feeding Policies in Neonatal Intensive Care Units",
+   "journal": "Breastfeed Med",
+   "year": "2025",
+   "volume": "20",
+   "issue": "8",
+   "pages": "567-572",
+   "doi": "10.1089/bfm.2025.0064",
+   "pmid": "40401714",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40401714/",
+    "https://api.crossref.org/works/10.1089/bfm.2025.0064"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Anderson_2025",
+   "role": "source",
+   "authors": "Anderson PO",
+   "title": "Cannabis and Breastfeeding",
+   "journal": "Breastfeed Med",
+   "year": "2025",
+   "volume": "20",
+   "issue": "5",
+   "pages": "285-287",
+   "doi": "10.1089/bfm.2025.0002",
+   "pmid": "39831793",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39831793/",
+    "https://api.crossref.org/works/10.1089/bfm.2025.0002"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "SOGC_2022",
+   "role": "source",
+   "authors": "Graves LE, Robert M, Allen VM, et al.",
+   "title": "Guideline No. 425b: Cannabis Use Throughout Women's Lifespans - Part 2: Pregnancy, the Postnatal Period, and Breastfeeding",
+   "journal": "J Obstet Gynaecol Can",
+   "year": "2022",
+   "volume": "44",
+   "issue": "4",
+   "pages": "436-444.e1",
+   "doi": "10.1016/j.jogc.2022.01.013",
+   "pmid": "35400521",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/35400521/",
+    "https://api.crossref.org/works/10.1016/j.jogc.2022.01.013"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "YoungWolff_2025",
+   "role": "source",
+   "authors": "Young-Wolff KC, Adams SR, Homsley KJ, et al.",
+   "title": "Association of Preconception and Prenatal Cannabis Use With Breastfeeding",
+   "journal": "Am J Prev Med",
+   "year": "2025",
+   "volume": "69",
+   "issue": "6",
+   "pages": "107964",
+   "doi": "10.1016/j.amepre.2025.107964",
+   "pmid": "40602694",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40602694/",
+    "https://api.crossref.org/works/10.1016/j.amepre.2025.107964"
+   ],
+   "verified_date": "2026-12-04"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-04",
+  "quotes_checked": 132,
+  "references_verified": 18,
+  "known_limitations": [
+   "No study reports THC-exposure outcomes via breast milk for preterm or NICU infants separately.",
+   "AAP recommendation wording (2018, 2022), the NANN position, the CDC page and LactMed could not be retrieved, so none is cited.",
+   "The ACOG 2025 full text was read from a copy of the journal PDF hosted on another institution's site (acog.org blocked scripted requests); its header and pages matched the published record.",
+   "Ten of the 18 references were read as PubMed abstracts only."
+  ]
+ }
+}

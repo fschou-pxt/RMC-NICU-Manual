@@ -1,0 +1,566 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "NTrainer Use Regional Guidelines",
+ "anchor": "nutrition-fluid.html#sec-ntrainer",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "385-433",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-04",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 9,
+  "operational": 5,
+  "definition": 0,
+  "context": 2
+ },
+ "scope": {
+  "population": "Preterm NICU infants at risk for feeding difficulty who are candidates for pulsatile oral stimulation (NTrainer), split into infants born at or below 30 weeks' gestation and infants born after 30 weeks; trial evidence covers preterm infants born 23 0/7 to 36 6/7 weeks.",
+  "topic": "Who starts NTrainer therapy, when it is assessed, how sessions are given (with gavage or before nipple feeding), how often, and when therapy stops.",
+  "basis": "Heading \"NTrainer Use Regional Guidelines\" in chapter \"Nutrition, Fluid and Electrolytes\"; figure caption \"NTrainer workflow for infants at risk for feeding difficulty\"; sub-headings \"For infants ≤ 30 weeks at birth\" / \"For infants > 30 weeks at birth\".",
+  "set_aside": [
+   {
+    "ref": "Song2019",
+    "population": "Preterm infants born 26 0/7–30 6/7 weeks",
+    "reason": "Used for the section, but not for the line on infants born > 30 weeks (c2): it enrolled no infants in that group."
+   },
+   {
+    "ref": "Barlow2017",
+    "population": "Extremely preterm infants born 24 0/7–28 6/7 weeks (trial protocol)",
+    "reason": "Used for the ≤ 30-week lines, but not for the line on infants born > 30 weeks (c2)."
+   },
+   {
+    "ref": "Ibrahim2026",
+    "population": "12 neonatal therapists (qualitative interviews)",
+    "reason": "Reports therapists' described practice, not infant outcomes or a protocol; not used for any verdict."
+   },
+   {
+    "ref": "Ludwig2007",
+    "population": "Infant-Driven Feeding Scale description",
+    "reason": "Full text not retrieved; no quote available."
+   }
+  ]
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "All criteria for the infant’s gestational age group must be met: - For infants ≤ 30 weeks at birth: - Start training as early as 30 0/7 weeks PMA - Medically Stable (not on continuous vasopressor medications or invasive ventilator support, if on CPAP, or HFNC FiO2 ≤ 40%) - Tolerating enteral feed in previous 48 hours - Tolerating non-nutritive sucking with minimal bradycardic and desaturation events",
+   "verdict": "partly_concordant",
+   "summary": "A published NTrainer trial protocol in infants born 24–28 weeks starts stimulation at 30 weeks PCA once infants are not on continuous vasopressor medications, have tolerated enteral feeds in the previous 48 hours, are not mechanically ventilated and need FiO2 <40% on nasal intermittent positive pressure ventilation, CPAP or nasal cannula >2 liters per minute [Barlow2017], a randomized trial in infants born 26–30 weeks began NTrainer stimulation at 30–32 weeks PMA once infants tolerated enteral feeds and were stable (no vasopressor, not mechanically ventilated, FiO2 less than 40% on CPAP or HFNC ≥ 2 LPM) [Song2019], and an integrative review found that oral motor interventions began at 29–30 weeks PMA [Ibrahim2024]; both trial sources set FiO2 below 40% rather than at or below 40% [Barlow2017; Song2019], and no retrieved source requires prior tolerance of non-nutritive sucking.",
+   "note": "Current evidence suggests a published NTrainer trial protocol starts stimulation at 30 weeks PCA once infants are not on continuous vasopressor medications, have tolerated enteral feeds in the previous 48 hours, are not mechanically ventilated and need FiO2 <40% on CPAP or nasal cannula >2 liters per minute [Barlow2017]. A randomized trial began at 30–32 weeks PMA with FiO2 less than 40% on CPAP or high-flow nasal cannula ≥ 2 LPM [Song2019]. No retrieved source requires prior tolerance of non-nutritive sucking.",
+   "evidence": [
+    {
+     "ref": "Song2019",
+     "quote": "Interventions began between 30–32 weeks postmenstrual age, once infants were tolerating enteral feeds and medically stable (i.e., not on any vasopressor, not mechanically ventilated, and FiO2 less than 40% if on continuous positive airway pressure or high flow nasal cannula ≥ 2 LPM).",
+     "location": "Methods, Study interventions"
+    },
+    {
+     "ref": "Song2019",
+     "quote": "Infants were continuously monitored during study sessions, and interventions were halted if an infant showed signs of intolerance to the intervention or instability in vital signs.",
+     "location": "Methods, Study interventions"
+    },
+    {
+     "ref": "Barlow2017",
+     "quote": "Beginning at 30 weeks’ PCA, these infants will receive 2 weeks of low-dose PULSED NTrainer stimulation (2 x 3-minute blocks) with a 1-minute stimulus “off-period” between the stimulation blocks.",
+     "location": "Methods, Protocol"
+    },
+    {
+     "ref": "Barlow2017",
+     "quote": "Criteria for initiation of orocutaneous therapy include the following: (1) stable vital signs and not on continuous vasopressor medications, (2) tolerating enteral feeds in previous 48 hours, and (3) not intubated and mechanically ventilated.",
+     "location": "Methods, Orocutaneous Stimulation Regimen; trial protocol in infants born 24 0/7–28 6/7 weeks"
+    },
+    {
+     "ref": "Barlow2017",
+     "quote": "If the infant is on nasal intermittent positive pressure ventilation, continuous positive airway pressure or nasal cannula >2 liters per minute, then the fraction of inspired oxygen (FiO2) must be <40%.",
+     "location": "Methods, Orocutaneous Stimulation Regimen; trial protocol in infants born 24 0/7–28 6/7 weeks"
+    },
+    {
+     "ref": "Ibrahim2024",
+     "quote": "All interventions were associated with positive outcomes and began between 29- and 30-weeks PMA.",
+     "location": "Abstract, Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "All criteria for the infant’s gestational age group must be met: - For infants > 30 weeks at birth: - Care team’s concern for the baby’s nipple feeding skills development - Medically Stable (not on invasive ventilator support, if on CPAP, or HFNC FiO2 ≤ 40%)",
+   "verdict": "partly_concordant",
+   "summary": "A randomized trial of NTrainer stimulation in preterm infants born 23 0/7–36 6/7 weeks enrolled tube-fed infants with no functional suck and stable vital signs including oxygen saturation >92, and found the largest NNS gains in infants with RDS or CLD [Barlow2014], and a cohort of preterm infants with minimal non-nutritive suck and delayed transition to oral feeds at 34 weeks found faster suck development and oral feeding [Poore2008]; no retrieved source defines care-team concern as an indication or sets respiratory-support thresholds for infants born after 30 weeks.",
+   "note": "Current evidence suggests an NTrainer randomized trial in preterm infants born up to 36 6/7 weeks enrolled tube-fed infants with no functional suck and stable vital signs with oxygen saturation >92 [Barlow2014], and a matched-control cohort enrolled infants with minimal non-nutritive suck and delayed transition to oral feeds at 34 weeks PMA [Poore2008]. No retrieved study set CPAP or high-flow FiO2 limits for infants born after 30 weeks.",
+   "evidence": [
+    {
+     "ref": "Barlow2014",
+     "quote": "Born between 23 0/7 and 36 6/7 weeks of GA as determined by obstetric ultrasound and clinical examination.",
+     "location": "Methods, Inclusion criteria"
+    },
+    {
+     "ref": "Barlow2014",
+     "quote": "General inclusion criteria: no functional suck and tube-fed at time of enrollment",
+     "location": "Methods, Inclusion criteria"
+    },
+    {
+     "ref": "Barlow2014",
+     "quote": "with stable vital signs (heart rate, blood pressure, age appropriate respiratory rate, and oxygen saturation >92 SpO2) to allow for NNS.",
+     "location": "Methods, General inclusion criteria"
+    },
+    {
+     "ref": "Barlow2014",
+     "quote": "Pairwise comparison of adjusted means using Bonferroni adjustment indicated RDS and CLD infants showed the most significant gains on these NNS performance indices.",
+     "location": "Abstract, Result"
+    },
+    {
+     "ref": "Poore2008",
+     "quote": "Thirty-one preterm infants (mean gestational age 29.3 weeks) who demonstrated minimal non-nutritive suck output and delayed transition to oral feeds at 34 weeks post-menstrual age.",
+     "location": "Abstract, Subjects"
+    },
+    {
+     "ref": "Poore2008",
+     "quote": "The NTrainer patterned orocutaneous therapy effectively accelerates non-nutritive suck development and oral feeding success in preterm infants who are at risk for oromotor dysfunction.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "For infants ≤ 30 weeks at birth: - Initial assessment at 30 weeks PMA.",
+   "verdict": "concordant",
+   "summary": "A published trial protocol in infants born 24–28 weeks enrolls from 29 weeks PCA and starts NTrainer stimulation at 30 weeks PCA [Barlow2017], a randomized trial in infants born 26–30 weeks enrolled from 28 weeks PMA and began interventions at 30–32 weeks PMA [Song2019], and an integrative review found that oral motor interventions began at 29–30 weeks PMA [Ibrahim2024].",
+   "evidence": [
+    {
+     "ref": "Barlow2017",
+     "quote": "We will actively enroll EPIs once they have a corrected PCA of ≥29 weeks",
+     "location": "Methods"
+    },
+    {
+     "ref": "Barlow2017",
+     "quote": "Beginning at 30 weeks’ PCA, these infants will receive 2 weeks of low-dose PULSED NTrainer stimulation (2 x 3-minute blocks) with a 1-minute stimulus “off-period” between the stimulation blocks.",
+     "location": "Methods, Protocol"
+    },
+    {
+     "ref": "Song2019",
+     "quote": "Study investigators obtained written informed consents from parents of eligible infants and enrolled study patients at ≥ 28 0/7 weeks postmenstrual age (PMA).",
+     "location": "Methods, Participants"
+    },
+    {
+     "ref": "Ibrahim2024",
+     "quote": "All interventions were associated with positive outcomes and began between 29- and 30-weeks PMA.",
+     "location": "Abstract, Discussion"
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "manual_text": "If at 30 weeks PMA infant experiences cardiorespiratory event that does not resolve with removing the appliance, repeat assessment at 31 weeks PMA.",
+   "verdict": "insufficient",
+   "summary": "A randomized trial halted sessions for intolerance or vital-sign instability [Song2019], but no retrieved source specifies when to reassess after a cardiorespiratory event during stimulation.",
+   "evidence": [
+    {
+     "ref": "Song2019",
+     "quote": "Infants were continuously monitored during study sessions, and interventions were halted if an infant showed signs of intolerance to the intervention or instability in vital signs.",
+     "location": "Methods, Study interventions"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "manual_text": "Ongoing assessments for all infants: 1-2/week until full PO feeding",
+   "verdict": "insufficient",
+   "summary": "NTrainer non-nutritive suck assessments were done weekly in an observational cohort [Pineda2019] and 3 times a week until full oral feeding in a trial protocol [Barlow2017], but these are research measurement schedules and no retrieved source sets a clinical reassessment frequency.",
+   "evidence": [
+    {
+     "ref": "Pineda2019",
+     "quote": "After the infant was weaned to <2 L of oxygen and had reached 32 weeks PMA, NNS assessments commenced and were conducted once per week.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Barlow2017",
+     "quote": "Infants will also be assessed 3 times per week for NNS performance, and multiple saliva samples will be obtained each week for transcriptomic analysis, until infants have achieved full oral feeding status.",
+     "location": "Abstract"
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "manual_text": "Standard therapy mode will be used for all therapy sessions - NTrainer (Standard program): If PMA < 33 weeks, gavage feeding via pump for at least 20 minutes. Do not attempt to nipple feed until the next feeding.",
+   "verdict": "concordant",
+   "summary": "In randomized trials, NTrainer stimulation was given as three 3-minute pulsed epochs during gavage feeds [Barlow2014] in 20-minute sessions with full-volume gavage feeding [Song2019], and a trial protocol gives stimulation simultaneously with tube feedings [Barlow2017]; no retrieved source names a \"Standard program\", specifies pump gavage, a 33-week cut-off or withholding nipple feeding until the next feed, and one trial began oral feeding after 31 6/7 weeks [Song2019].",
+   "evidence": [
+    {
+     "ref": "Song2019",
+     "quote": "A PFOS training session lasted 20 minutes and consisted of three 3-minute PFOS epochs and two 5.5-minute non-stimulation epochs during which the pneumatic stimulator was switched off (Fig 2B).",
+     "location": "Methods, Study interventions"
+    },
+    {
+     "ref": "Song2019",
+     "quote": "Infants received full volume gavage feeding during intervention sessions.",
+     "location": "Methods, Study interventions"
+    },
+    {
+     "ref": "Song2019",
+     "quote": "Oral feeding was initiated after 31 6/7 weeks of gestation and advanced per oral feeding protocol (Fig 3), developed based on the previous publication [39].",
+     "location": "Methods, Study interventions"
+    },
+    {
+     "ref": "Barlow2014",
+     "quote": "Infants assigned to the PULSED treatment group received three 3-minute epochs of pneumatically pulsed pacifier stimulation during gavage feeds using the NTrainer System® (Innara Health, Inc., Olathe, Kansas USA).",
+     "location": "Methods"
+    },
+    {
+     "ref": "Barlow2017",
+     "quote": "This form of stimulation will be given simultaneously with tube feedings 3 times/day.",
+     "location": "Methods, Protocol"
+    }
+   ]
+  },
+  {
+   "id": "c7",
+   "manual_text": "Pre-Oral NTrainer (Standard program for one 3-minute cycle then progress to nipple feeding): PT recommends transition if PMA > 33 weeks, Readiness Score < 3 on Infant-Driven Feeding Scale (see Appendix A) and nippling ≥ 1/3 volume in the previous feeding.",
+   "verdict": "insufficient",
+   "summary": "A single 3-minute stimulation epoch was tolerated when given during gavage feeds [Barlow2014], most NICUs allow oral feeding trials from 33 weeks PCA with appropriate cues [Barlow2017], and the Infant-Driven Feeding Scale identifies infants at risk for delayed feeding independence [Gianni2017], but no retrieved study evaluates stimulation given before a nipple feed or the readiness-score and oral-volume thresholds for this transition.",
+   "evidence": [
+    {
+     "ref": "Barlow2014",
+     "quote": "Our previous experience with RDS and preterm infants 40 utilized a single 3-minute orosensory period which was tolerated well by the majority of infants.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Barlow2017",
+     "quote": "The majority of neonatal intensive care units (NICUs) use assessment tools that allow EPIs who correct to ≥33 weeks’ PCA and who demonstrate appropriate cues with a stable respiratory status to attempt oral feeding trials.",
+     "location": "Introduction"
+    },
+    {
+     "ref": "Gianni2017",
+     "quote": "The Infant Driven Scale appears to be a useful additional instrument for the assessment of preterm infants' oral feeding readiness and the early identification of the infants at risk for delayed feeding independency.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c8",
+   "manual_text": "Perform training: 2 times/day (try once per shift):",
+   "verdict": "partly_concordant",
+   "summary": "NTrainer trials gave stimulation 3 times a day [Barlow2014; Barlow2017] or up to 4 times a day [Song2019], and a systematic review of non-nutritive sucking interventions in preterm infants reported 2–4 sessions daily [Vetter2026]; no trial tested twice-daily NTrainer sessions.",
+   "note": "Current evidence suggests NTrainer trials in preterm infants gave stimulation 3 times a day [Barlow2014; Barlow2017] or up to 4 times a day [Song2019]. A systematic review of non-nutritive sucking interventions in preterm infants reported 2–4 sessions daily [Vetter2026].",
+   "evidence": [
+    {
+     "ref": "Barlow2014",
+     "quote": "The treatment regimen for both SHAM and PULSED pacifier conditions was repeated 3 times per day for up to 10 days according to their 3-hour feed cycles, or until the infant attained 90% oral feeds at a volume of 140–160 ml/kg/d for two consecutive days.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Barlow2017",
+     "quote": "A total of 180 extremely preterm infants from three neonatal intensive care units (NICUs) will be randomized to receive either PULSED or SHAM (non-pulsing) orocutaneous intervention simultaneous with tube feedings 3 times per day for 4 weeks, beginning at 30 weeks postconceptional age.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Song2019",
+     "quote": "Interventions were performed up to 4 times daily to accommodate breastfeeding attempts.",
+     "location": "Methods, Study interventions"
+    },
+    {
+     "ref": "Vetter2026",
+     "quote": "The interventions were conducted 2–4 times daily, lasting 5–20 min per session, and were continued for at least two weeks or until the infant achieved FOF (Harding et al., 2014; Song et al., 2019).",
+     "location": "Results/Discussion, NNS interventions"
+    }
+   ]
+  },
+  {
+   "id": "c9",
+   "manual_text": "Length of NTraining: - Initiate training for two weeks - Continue training until PO ≥ 75% of feedings and cueing and nippling each feed with a well-coordinated suck",
+   "verdict": "partly_concordant",
+   "summary": "A randomized trial stopped NTrainer stimulation after 2 weeks or at full oral feeds, whichever came first, with full oral feeds defined as no gavage supplementation and at least 120 ml/kg/day orally for 48 hours [Song2019], another trial continued for up to 10 days or until 90% oral feeds [Barlow2014], and a systematic review reported interventions continued for at least two weeks or until full oral feeding [Vetter2026]; no retrieved source uses a 75% oral-feeding threshold or a suck-coordination criterion to stop therapy.",
+   "note": "Current evidence suggests NTrainer trials gave stimulation for up to 2 weeks, stopping earlier if full oral feeds were reached [Song2019], or for up to 10 days or until 90% oral feeds [Barlow2014]. A systematic review reported interventions continued for at least two weeks or until full oral feeding [Vetter2026].",
+   "evidence": [
+    {
+     "ref": "Song2019",
+     "quote": "Interventions were stopped after a 2-week training period or when the infant reached full oral feeds, whichever came first.",
+     "location": "Methods, Study interventions"
+    },
+    {
+     "ref": "Song2019",
+     "quote": "Successful oral feeding was defined as no gavage supplementation and taking at least 120 ml/kg/day of milk (if bottle-fed) for 48 consecutive hours with sufficient weight gain.",
+     "location": "Methods, Outcomes"
+    },
+    {
+     "ref": "Barlow2014",
+     "quote": "The treatment regimen for both SHAM and PULSED pacifier conditions was repeated 3 times per day for up to 10 days according to their 3-hour feed cycles, or until the infant attained 90% oral feeds at a volume of 140–160 ml/kg/d for two consecutive days.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Vetter2026",
+     "quote": "The interventions were conducted 2–4 times daily, lasting 5–20 min per session, and were continued for at least two weeks or until the infant achieved FOF (Harding et al., 2014; Song et al., 2019).",
+     "location": "Results/Discussion, NNS interventions"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Song2019",
+   "role": "source",
+   "authors": "Song D, Jegatheesan P, Nafday S, et al.",
+   "title": "Patterned frequency-modulated oral stimulation in preterm infants: A multicenter randomized controlled trial",
+   "journal": "PLoS One",
+   "year": "2019",
+   "volume": "14",
+   "issue": "2",
+   "pages": "e0212675",
+   "doi": "10.1371/journal.pone.0212675",
+   "pmid": "30817764",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30817764/",
+    "https://api.crossref.org/works/10.1371/journal.pone.0212675"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Greene2023",
+   "role": "source",
+   "authors": "Greene Z, O'Donnell CP, Walshe M",
+   "title": "Oral stimulation for promoting oral feeding in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2023",
+   "volume": "6",
+   "issue": "6",
+   "pages": "CD009720",
+   "doi": "10.1002/14651858.CD009720.pub3",
+   "pmid": "37338236",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37338236/",
+    "https://api.crossref.org/works/10.1002/14651858.CD009720.pub3"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Barlow2008",
+   "role": "source",
+   "authors": "Barlow SM, Finan DS, Lee J, Chu S",
+   "title": "Synthetic orocutaneous stimulation entrains preterm infants with feeding difficulties to suck",
+   "journal": "J Perinatol",
+   "year": "2008",
+   "volume": "28",
+   "issue": "8",
+   "pages": "541-548",
+   "doi": "10.1038/jp.2008.57",
+   "pmid": "18548084",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18548084/",
+    "https://api.crossref.org/works/10.1038/jp.2008.57"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Poore2008",
+   "role": "source",
+   "authors": "Poore M, Zimmerman E, Barlow SM, Wang J, Gu F",
+   "title": "Patterned orocutaneous therapy improves sucking and oral feeding in preterm infants",
+   "journal": "Acta Paediatr",
+   "year": "2008",
+   "volume": "97",
+   "issue": "7",
+   "pages": "920-927",
+   "doi": "10.1111/j.1651-2227.2008.00825.x",
+   "pmid": "18462468",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/18462468/",
+    "https://api.crossref.org/works/10.1111/j.1651-2227.2008.00825.x"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Barlow2014",
+   "role": "source",
+   "authors": "Barlow SM, Lee J, Wang J, et al.",
+   "title": "Frequency-modulated orocutaneous stimulation promotes non-nutritive suck development in preterm infants with respiratory distress syndrome or chronic lung disease",
+   "journal": "J Perinatol",
+   "year": "2014",
+   "volume": "34",
+   "issue": "2",
+   "pages": "136-142",
+   "doi": "10.1038/jp.2013.149",
+   "pmid": "24310444",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24310444/",
+    "https://api.crossref.org/works/10.1038/jp.2013.149"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Okotcha2025",
+   "role": "source",
+   "authors": "Okotcha NE, Tucker R, Embleton A, Franchetti M, Brennan H, Maron J",
+   "title": "Targeted developmental oral stimulation with the NTrainer system™ in infants with bronchopulmonary dysplasia reduces time to achieve oral feeding success",
+   "journal": "J Neonatal Perinatal Med",
+   "year": "2025",
+   "volume": "18",
+   "issue": "4",
+   "pages": "321-326",
+   "doi": "10.1177/19345798251330823",
+   "pmid": "40178479",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40178479/",
+    "https://api.crossref.org/works/10.1177/19345798251330823"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Ibrahim2024",
+   "role": "source",
+   "authors": "Ibrahim C, Chavez P, Smith D, Craig J, Pineda R",
+   "title": "Oral motor interventions used to support the development of oral feeding skills in preterm infants: An integrative review",
+   "journal": "Early Hum Dev",
+   "year": "2024",
+   "volume": "198",
+   "issue": "",
+   "pages": "106125",
+   "doi": "10.1016/j.earlhumdev.2024.106125",
+   "pmid": "39362153",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39362153/",
+    "https://api.crossref.org/works/10.1016/j.earlhumdev.2024.106125"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Vetter2026",
+   "role": "source",
+   "authors": "Vetter K, Fernandes C, Nguyen TT",
+   "title": "Neonatal Therapy Interventions Supporting Oral Feeding Skills in Preterm Infants: A Systematic Review",
+   "journal": "Phys Occup Ther Pediatr",
+   "year": "2026",
+   "volume": "46",
+   "issue": "2",
+   "pages": "222-240",
+   "doi": "10.1080/01942638.2025.2562931",
+   "pmid": "41020568",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41020568/",
+    "https://api.crossref.org/works/10.1080/01942638.2025.2562931"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Pineda2019",
+   "role": "source",
+   "authors": "Pineda R, Dewey K, Jacobsen A, Smith J",
+   "title": "Non-Nutritive Sucking in the Preterm Infant",
+   "journal": "Am J Perinatol",
+   "year": "2019",
+   "volume": "36",
+   "issue": "3",
+   "pages": "268-276",
+   "doi": "10.1055/s-0038-1667289",
+   "pmid": "30081403",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30081403/",
+    "https://api.crossref.org/works/10.1055/s-0038-1667289"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Gianni2017",
+   "role": "source",
+   "authors": "Giannì ML, Sannino P, Bezze E, et al.",
+   "title": "Usefulness of the Infant Driven Scale in the early identification of preterm infants at risk for delayed oral feeding independency",
+   "journal": "Early Hum Dev",
+   "year": "2017",
+   "volume": "115",
+   "issue": "",
+   "pages": "18-22",
+   "doi": "10.1016/j.earlhumdev.2017.08.008",
+   "pmid": "28843138",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28843138/",
+    "https://api.crossref.org/works/10.1016/j.earlhumdev.2017.08.008"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Ibrahim2026",
+   "role": "source",
+   "authors": "Ibrahim C, Smith D, Craig J, Pineda R",
+   "title": "Type and Timing of Oral Motor Interventions Neonatal Therapists Use in the Neonatal Intensive Care Unit",
+   "journal": "Am J Occup Ther",
+   "year": "2026",
+   "volume": "80",
+   "issue": "1",
+   "pages": "180-187",
+   "doi": "10.5014/ajot.2025.051388",
+   "pmid": "41358928",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41358928/",
+    "https://api.crossref.org/works/10.5014/ajot.2025.051388"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Barlow2017",
+   "role": "source",
+   "authors": "Barlow SM, Maron JL, Alterovitz G, et al.",
+   "title": "Somatosensory Modulation of Salivary Gene Expression and Oral Feeding in Preterm Infants: Randomized Controlled Trial",
+   "journal": "JMIR Res Protoc",
+   "year": "2017",
+   "volume": "6",
+   "issue": "6",
+   "pages": "e113",
+   "doi": "10.2196/resprot.7712",
+   "pmid": "28615158",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/28615158/",
+    "https://api.crossref.org/works/10.2196/resprot.7712"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Alemdar2022",
+   "role": "source",
+   "authors": "Alemdar DK, İnal S, Bulut M",
+   "title": "Clinical validation of the infant-driven feeding scales© in Turkey",
+   "journal": "J Pediatr Nurs",
+   "year": "2022",
+   "volume": "67",
+   "issue": "",
+   "pages": "148-154",
+   "doi": "10.1016/j.pedn.2022.09.007",
+   "pmid": "36122545",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36122545/",
+    "https://api.crossref.org/works/10.1016/j.pedn.2022.09.007"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Ludwig2007",
+   "role": "source",
+   "authors": "Ludwig SM, Waitzman KA",
+   "title": "Changing Feeding Documentation to Reflect Infant-Driven Feeding Practice",
+   "journal": "Newborn and Infant Nursing Reviews",
+   "year": "2007",
+   "volume": "7",
+   "issue": "3",
+   "pages": "155-160",
+   "doi": "10.1053/j.nainr.2007.06.007",
+   "pmid": null,
+   "verified_against": [
+    "https://api.crossref.org/works/10.1053/j.nainr.2007.06.007"
+   ],
+   "verified_date": "2026-12-04"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-04",
+  "quotes_checked": 216,
+  "references_verified": 14,
+  "known_limitations": [
+   "No guideline or consensus statement on NTrainer exists; evidence is one Cochrane review of oral stimulation in general, NTrainer randomized trials, a published trial protocol, cohorts and practice reviews.",
+   "No manufacturer instructions describing the 'Standard' or 'Pre-Oral' programs could be retrieved.",
+   "The Infant-Driven Feeding Scale papers (Ludwig 2007; Waitzman 2014 Delphi study) could not be retrieved, so the readiness-score direction is not quoted.",
+   "The workflow figure was not checkable.",
+   "Eight references were read as PubMed abstracts only, including the Cochrane review (Greene2023)."
+  ]
+ }
+}

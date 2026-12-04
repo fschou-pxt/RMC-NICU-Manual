@@ -1,0 +1,518 @@
+{
+ "chapter": "nutrition-fluid",
+ "section": "Oral Care with Colostrum",
+ "anchor": "nutrition-fluid.html#sec-oral-care-colostrum",
+ "source": {
+  "file": "site/src/content/docs/nutrition-fluid.mdx",
+  "lines": "193-208",
+  "manual_commit": "398c583"
+ },
+ "checked": "2026-12-04",
+ "generated_with": "Researcher, Comparer, Reviewer: claude-opus-5-5",
+ "triage": {
+  "clinical": 4,
+  "operational": 3,
+  "definition": 0,
+  "context": 3
+ },
+ "scope": {
+  "population": "Infants of any gestational age (preterm and term) admitted to the NICU at < 72 hours of age who cannot be orally fed safely; outcome evidence is almost entirely in preterm infants (mostly <= 32 weeks or VLBW), with one RCT in near-term/term infants with gastroschisis.",
+  "topic": "Starting oropharyngeal (buccal) colostrum as oral care on NICU admission: who receives it, how often, and for how long.",
+  "basis": "Heading \"Oral Care with Colostrum\", subheading \"Target population\": \"Infants of any GA admitted to the NICU < 72 hrs of age who cannot be orally fed safely\" (chapter Nutrition, Fluid and Electrolytes).",
+  "set_aside": []
+ },
+ "claims": [
+  {
+   "id": "c1",
+   "manual_text": "Infants of any GA admitted to the NICU < 72 hrs of age who cannot be orally fed safely (heading: Order oral care on admission)",
+   "verdict": "practice_varies",
+   "summary": "ESPGHAN makes no recommendation for or against buccal colostrum in preterm infants and leaves it to parent preference [Embleton2023], while WHO/UNICEF guidance describes colostrum oral care for infants not able to breastfeed [WHO2020] and a 2024 meta-analysis of 21 trials reports high-certainty reductions in culture-positive sepsis and mortality in preterm neonates [Anne2024]; trial start times ranged from within 24 h to 48 to 96 h of life [Aggarwal2021, Lee2015], no source uses a 72-hour admission cutoff, and evidence beyond 32 weeks or 1,500 g is limited [Wang2025] to one gastroschisis RCT without a feeding benefit [Pimenta2023].",
+   "evidence": [
+    {
+     "ref": "Embleton2023",
+     "quote": "R1: No recommendation can be made either for or against the use of buccal colostrum in preterm infants in order to reduce neonatal morbidities or mortality so parent preferences must be considered.",
+     "location": "Conclusions, Recommendations, R1 (accepted manuscript p42)"
+    },
+    {
+     "ref": "Embleton2023",
+     "quote": "C1: While the administration of buccal colostrum to premature infants appears safe and theoretically attractive from both an emotional as well as immunological point of view, no clear clinical benefits for the infant have consistently been proven in high-resource settings LOE 1-",
+     "location": "Conclusions, Recommendations, C1 (accepted manuscript p42)"
+    },
+    {
+     "ref": "WHO2020",
+     "quote": "In infants not stable enough for immediate breastfeeding, immediate hand expression of maternal colostrum and application to the infant’s oral mucosa with a 1mL syringe or cotton swab is well tolerated and can serve as immunomodulatory therapy (214, 215).",
+     "location": "Step 4: Immediate postnatal care, PDF p30"
+    },
+    {
+     "ref": "WHO2020",
+     "quote": "Colostrum can be used for oral care and early trophic feedings are beneficial before an infant is able to directly breastfeed (182, 254‑257).",
+     "location": "Step 6: Supplementation, PDF p33"
+    },
+    {
+     "ref": "Anne2024",
+     "quote": "OPCA reduces culture-positive sepsis and mortality (high certainty), NEC (moderate certainty), and time to full enteral feeding (low certainty) in preterm neonates.",
+     "location": "Abstract"
+    },
+    {
+     "ref": "Nasuf2018",
+     "quote": "Researchers found no significant differences between OPC and control for primary outcomes - incidence of NEC (typical risk ratio (RR) 1.42, 95% confidence interval (CI) 0.50 to 4.02; six studies, 335 infants; P = 0.51; I² = 0%; very low-quality evidence), incidence of late-onset infection (typical RR 0.86, 95% CI 0.56 to 1.33; six studies, 335 infants; P = 0.50; I² = 0%; very low-quality evidence), and death before hospital discharge (typical RR 0.76, 95% CI 0.34 to 1.71; six studies, 335 infants; P = 0.51; I² = 0%; very low-quality evidence).",
+     "location": "Abstract, Main results"
+    },
+    {
+     "ref": "Kumar2023",
+     "quote": "Given its low cost and minimal risk of harm, routine CMOM use may be considered in preterm neonates.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Wang2025",
+     "quote": "66. Initiate COIT within 24 postpartum hours, administering every two to four hours until partial oral feeding tolerance is established (45,48) | 5b | A",
+     "location": "Table 4, Implementation of COIT, item 66"
+    },
+    {
+     "ref": "Wang2025",
+     "quote": "For preterm infants with birth weight exceeding 1,500 g or gestational age beyond 32 weeks, the clinical efficacy and necessity of COIT implementation remain unexamined in extant literature.",
+     "location": "Discussion"
+    },
+    {
+     "ref": "Lee2015",
+     "quote": "Subjects received 0.2 mL of their mother's colostrum or sterile water via oropharyngeal route every 3 hours for 3 days beginning at 48 to 96 hours of life.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Aggarwal2021",
+     "quote": "beginning within 24 h after birth, and continued every 3 h until oral feeds were initiated.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Pimenta2023",
+     "quote": "The present study showed that there were no significant differences in the use of colostrum therapy and the number of days to the start of enteral feeding and suction diet between groups of newborns with simple gastroschisis.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "manual_text": "Frequency: 3 TIMES A DAY",
+   "verdict": "discordant",
+   "summary": "Trials and consensus-level guidance give oropharyngeal colostrum every 2 to 4 hours [Wang2025, Rodriguez2010, Aggarwal2021], the least frequent regimen found was every 3 hours during daytime only [Pimenta2023], a meta-analysis subgroup favored every 4 hours [Fu2023], one RCT found no difference between every 2 and every 4 hours [Indriani2025], and the effect of frequency on outcomes has not been thoroughly analyzed [Wang2025].",
+   "note": "Current evidence suggests oropharyngeal colostrum is given every 2 to 4 hours, the interval stated at expert-consensus level (5b) in a 2025 evidence summary [Wang2025] and used in trials [Rodriguez2010, Aggarwal2021]. A meta-analysis subgroup pointed to every 4 hours [Fu2023], and the least frequent regimen found was 0.2 mL every 3 hours during the day only, 0.8 mL every 24 hours [Pimenta2023], although the effect of frequency on outcomes has not been thoroughly analyzed [Wang2025].",
+   "evidence": [
+    {
+     "ref": "Wang2025",
+     "quote": "66. Initiate COIT within 24 postpartum hours, administering every two to four hours until partial oral feeding tolerance is established (45,48) | 5b | A",
+     "location": "Table 4, Implementation of COIT, item 66"
+    },
+    {
+     "ref": "Wang2025",
+     "quote": "5b: expert consensus.",
+     "location": "Methods, Literature quality evaluation (classification of evidence levels)"
+    },
+    {
+     "ref": "Wang2025",
+     "quote": "The implementation tools of COIT, single-dose MOM usage, start time, frequency of implementation, and cutoff time, as well as their various combinations, have not been thoroughly analyzed in terms of their impact on clinical outcomes in preterm infants.",
+     "location": "Conclusions (limitations paragraph)"
+    },
+    {
+     "ref": "Fu2023",
+     "quote": "The appropriate oropharyngeal colostrum administration frequency may be 4 h, and the optimal duration may be 8-10 days.",
+     "location": "Abstract, Conclusions"
+    },
+    {
+     "ref": "Indriani2025",
+     "quote": "There is no significant difference in achieving trophic feeding in preterm neonates (less than 34 weeks) whether the colostrum was given every 2 or 4 hours.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Rodriguez2010",
+     "quote": "This procedure was carried out every two hours over a period of 48 hours, beginning within 48 hours of life.",
+     "location": "Methods"
+    },
+    {
+     "ref": "Aggarwal2021",
+     "quote": "continued every 3 h until oral feeds were initiated",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Pimenta2023",
+     "quote": "A total of 0.2mL was administered every 3 hours during the day, totaling 0.8mL every 24 hours, the therapy was not conducted during the night due to operational reasons.",
+     "location": "Methods"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "manual_text": "Comments: Please provide oral care with colostrum while not orally fed.",
+   "verdict": "concordant",
+   "summary": "Consensus-level guidance continues colostrum oral immune therapy until partial oral feeding tolerance [Wang2025] and WHO/UNICEF describes colostrum oral care before an infant can directly breastfeed [WHO2020]; in preterm trials, oral care with mother's milk until oral feeding lowered clinical sepsis [Thatrimontrichai2023], colostrum given until oral feeds did not reduce a composite of death, LOS or NEC compared with placebo [Aggarwal2021], and longer administration improved exclusive breastfeeding at discharge [Oruc2026]; term infants were not studied.",
+   "evidence": [
+    {
+     "ref": "Wang2025",
+     "quote": "66. Initiate COIT within 24 postpartum hours, administering every two to four hours until partial oral feeding tolerance is established (45,48) | 5b | A",
+     "location": "Table 4, Implementation of COIT, item 66"
+    },
+    {
+     "ref": "WHO2020",
+     "quote": "Colostrum can be used for oral care and early trophic feedings are beneficial before an infant is able to directly breastfeed (182, 254‑257).",
+     "location": "Step 6: Supplementation, PDF p33"
+    },
+    {
+     "ref": "Thatrimontrichai2023",
+     "quote": "In this randomized controlled trial, VLBW neonates were randomly assigned to oral care by MOM or sterile water (SW) groups until they started oral feeding.",
+     "location": "Abstract, Methods"
+    },
+    {
+     "ref": "Thatrimontrichai2023",
+     "quote": "The MOM group had a significantly lower rate of clinical sepsis than the SW group (47% vs. 76%, risk ratio = 0.62, 95% CI: 0.40-0.97).",
+     "location": "Abstract, Results"
+    },
+    {
+     "ref": "Aggarwal2021",
+     "quote": "A strategy of oropharyngeal administration of colostrum in very preterm and extremely preterm neonates did not decrease the composite primary outcome of death, LOS or NEC.",
+     "location": "Abstract, Conclusion"
+    },
+    {
+     "ref": "Oruc2026",
+     "quote": "Although the effect on NEC was not significant, extended administration enhanced exclusive breastfeeding rates at discharge.",
+     "location": "Abstract, Conclusion"
+    }
+   ]
+  }
+ ],
+ "omissions": [],
+ "references": [
+  {
+   "key": "Nasuf2018",
+   "role": "source",
+   "authors": "Nasuf AWA, Ojha S, Dorling J",
+   "title": "Oropharyngeal colostrum in preventing mortality and morbidity in preterm infants",
+   "journal": "Cochrane Database Syst Rev",
+   "year": "2018",
+   "volume": "9",
+   "issue": "9",
+   "pages": "CD011921",
+   "doi": "10.1002/14651858.CD011921.pub2",
+   "pmid": "30191961",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/30191961/",
+    "https://api.crossref.org/works/10.1002/14651858.CD011921.pub2"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Panchal2019",
+   "role": "source",
+   "authors": "Panchal H, Athalye-Jape G, Patole S",
+   "title": "Oropharyngeal Colostrum for Preterm Infants: A Systematic Review and Meta-Analysis",
+   "journal": "Adv Nutr",
+   "year": "2019",
+   "volume": "10",
+   "issue": "6",
+   "pages": "1152-1162",
+   "doi": "10.1093/advances/nmz033",
+   "pmid": "31147686",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31147686/",
+    "https://api.crossref.org/works/10.1093/advances/nmz033"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Kumar2023",
+   "role": "source",
+   "authors": "Kumar J, Meena J, Ranjan A, Kumar P",
+   "title": "Oropharyngeal application of colostrum or mother's own milk in preterm infants: a systematic review and meta-analysis",
+   "journal": "Nutr Rev",
+   "year": "2023",
+   "volume": "81",
+   "issue": "10",
+   "pages": "1254-1266",
+   "doi": "10.1093/nutrit/nuad002",
+   "pmid": "36718589",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36718589/",
+    "https://api.crossref.org/works/10.1093/nutrit/nuad002"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Fu2023",
+   "role": "source",
+   "authors": "Fu ZY, Huang C, Lei L, et al.",
+   "title": "The effect of oropharyngeal colostrum administration on the clinical outcomes of premature infants: A meta-analysis",
+   "journal": "Int J Nurs Stud",
+   "year": "2023",
+   "volume": "144",
+   "issue": "",
+   "pages": "104527",
+   "doi": "10.1016/j.ijnurstu.2023.104527",
+   "pmid": "37295286",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37295286/",
+    "https://api.crossref.org/works/10.1016/j.ijnurstu.2023.104527"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Anne2024",
+   "role": "source",
+   "authors": "Anne RP, Kumar J, Kumar P, Meena J",
+   "title": "Effect of oropharyngeal colostrum therapy on neonatal sepsis in preterm neonates: A systematic review and meta-analysis",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2024",
+   "volume": "78",
+   "issue": "3",
+   "pages": "471-487",
+   "doi": "10.1002/jpn3.12085",
+   "pmid": "38314925",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/38314925/",
+    "https://api.crossref.org/works/10.1002/jpn3.12085"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Embleton2023",
+   "role": "source",
+   "authors": "Embleton ND, Jennifer Moltu S, Lapillonne A, et al.",
+   "title": "Enteral Nutrition in Preterm Infants (2022): A Position Paper From the ESPGHAN Committee on Nutrition and Invited Experts",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "year": "2023",
+   "volume": "76",
+   "issue": "2",
+   "pages": "248-268",
+   "doi": "10.1097/MPG.0000000000003642",
+   "pmid": "36705703",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/36705703/",
+    "https://api.crossref.org/works/10.1097/MPG.0000000000003642"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Wang2025",
+   "role": "source",
+   "authors": "Wang T, Qin Y, Liu F, et al.",
+   "title": "Enhancing early mother's own milk (MOM) use in NICU preterm infants with colostrum oral immune therapy (COIT): evidence summary",
+   "journal": "Transl Pediatr",
+   "year": "2025",
+   "volume": "14",
+   "issue": "9",
+   "pages": "2186-2200",
+   "doi": "10.21037/tp-2025-245",
+   "pmid": "41141672",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41141672/",
+    "https://api.crossref.org/works/10.21037/tp-2025-245"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Lee2015",
+   "role": "source",
+   "authors": "Lee J, Kim HS, Jung YH, et al.",
+   "title": "Oropharyngeal colostrum administration in extremely premature infants: an RCT",
+   "journal": "Pediatrics",
+   "year": "2015",
+   "volume": "135",
+   "issue": "2",
+   "pages": "e357-366",
+   "doi": "10.1542/peds.2014-2004",
+   "pmid": "25624376",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/25624376/",
+    "https://api.crossref.org/works/10.1542/peds.2014-2004"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Sharma2020",
+   "role": "source",
+   "authors": "Sharma D, Kaur A, Farahbakhsh N, Agarwal S",
+   "title": "Role of Oropharyngeal Administration of Colostrum in Very Low Birth Weight Infants for Reducing Necrotizing Enterocolitis: A Randomized Controlled Trial",
+   "journal": "Am J Perinatol",
+   "year": "2020",
+   "volume": "37",
+   "issue": "7",
+   "pages": "716-721",
+   "doi": "10.1055/s-0039-1688817",
+   "pmid": "31087313",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/31087313/",
+    "https://api.crossref.org/works/10.1055/s-0039-1688817"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Aggarwal2021",
+   "role": "source",
+   "authors": "Aggarwal R, Plakkal N, Bhat V",
+   "title": "Does oropharyngeal administration of colostrum reduce morbidity and mortality in very preterm infants? A randomised parallel-group controlled trial",
+   "journal": "J Paediatr Child Health",
+   "year": "2021",
+   "volume": "57",
+   "issue": "9",
+   "pages": "1467-1472",
+   "doi": "10.1111/jpc.15529",
+   "pmid": "33908117",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/33908117/",
+    "https://api.crossref.org/works/10.1111/jpc.15529"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Oruc2026",
+   "role": "source",
+   "authors": "Oruc EC, Celık K, Arayici S, Ongun H",
+   "title": "Effect of Oral Colostrum Administration Duration on Clinical Outcomes in Preterm Infants: A Randomized Controlled Trial",
+   "journal": "Breastfeed Med",
+   "year": "2026",
+   "volume": "21",
+   "issue": "3",
+   "pages": "209-216",
+   "doi": "10.1177/15568253251407971",
+   "pmid": "41467993",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/41467993/",
+    "https://api.crossref.org/works/10.1177/15568253251407971"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Thatrimontrichai2023",
+   "role": "source",
+   "authors": "Thatrimontrichai A, Surachat K, Singkhamanan K, Thongsuksai P",
+   "title": "Long Duration of Oral Care Using Mother's Own Milk Influences Oral Microbiota and Clinical Outcomes in Very-low-birthweight Infants: Randomized Controlled Trial",
+   "journal": "Pediatr Infect Dis J",
+   "year": "2023",
+   "volume": "42",
+   "issue": "9",
+   "pages": "804-810",
+   "doi": "10.1097/INF.0000000000004002",
+   "pmid": "37343216",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37343216/",
+    "https://api.crossref.org/works/10.1097/INF.0000000000004002"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Pimenta2023",
+   "role": "source",
+   "authors": "Pimenta HP, Rocha AD, Guimarães ACLD, Costa ACCD, Moreira MEL",
+   "title": "Oropharyngeal colostrum administration in neonates with gastroschisis: a randomized clinical trial",
+   "journal": "Crit Care Sci",
+   "year": "2023",
+   "volume": "35",
+   "issue": "2",
+   "pages": "209-216",
+   "doi": "10.5935/2965-2774.20230010-en",
+   "pmid": "37712811",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/37712811/",
+    "https://api.crossref.org/works/10.5935/2965-2774.20230010-en"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Hellstrom2024",
+   "role": "source",
+   "authors": "Hellström S, Linden K, Sengpiel V, Elfvin A",
+   "title": "Implementing a colostrum-kit reduces the time to first colostrum for neonates admitted to the NICU - a retrospective observational study",
+   "journal": "Int Breastfeed J",
+   "year": "2024",
+   "volume": "19",
+   "issue": "1",
+   "pages": "77",
+   "doi": "10.1186/s13006-024-00682-5",
+   "pmid": "39548520",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39548520/",
+    "https://api.crossref.org/works/10.1186/s13006-024-00682-5"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Rodriguez2010",
+   "role": "source",
+   "authors": "Rodriguez NA, Meier PP, Groer MW, Zeller JM, Engstrom JL, Fogg L",
+   "title": "A pilot study to determine the safety and feasibility of oropharyngeal administration of own mother's colostrum to extremely low-birth-weight infants",
+   "journal": "Adv Neonatal Care",
+   "year": "2010",
+   "volume": "10",
+   "issue": "4",
+   "pages": "206-212",
+   "doi": "10.1097/ANC.0b013e3181e94133",
+   "pmid": "20697221",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/20697221/",
+    "https://api.crossref.org/works/10.1097/ANC.0b013e3181e94133"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Pletsch2013",
+   "role": "source",
+   "authors": "Pletsch D, Ulrich C, Angelini M, Fernandes G, Lee DS",
+   "title": "Mothers' \"liquid gold\": a quality improvement initiative to support early colostrum delivery via oral immune therapy (OIT) to premature and critically ill newborns",
+   "journal": "Nurs Leadersh (Tor Ont)",
+   "year": "2013",
+   "volume": "26 Spec No 2013",
+   "issue": "",
+   "pages": "34-42",
+   "doi": "10.12927/cjnl.2013.23356",
+   "pmid": "24860950",
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/24860950/",
+    "https://api.crossref.org/works/10.12927/cjnl.2013.23356"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "WHO2020",
+   "role": "source",
+   "citation": "World Health Organization, United Nations Children's Fund (UNICEF). Protecting, promoting and supporting breastfeeding: the Baby-friendly Hospital Initiative for small, sick and preterm newborns. Geneva: World Health Organization; 2020. ISBN 978-92-4-000564-8.",
+   "url": "https://iris.who.int/handle/10665/333686",
+   "doi": null,
+   "verified_against": [
+    "https://iris.who.int/handle/10665/333686"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Indriani2025",
+   "role": "source",
+   "citation": "Indriani AT, Wandita S, Haksari EL, Wibowo T, Anggraini A, Natalia H. Effect of oral colostrum application every 2 hours and 4 hours in order to achieve trophic feeding in preterm infants: A randomized controlled trial. Med J Malaysia. 2025;80(3):328-334. PMID: 40437722.",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/40437722/",
+   "doi": null,
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/40437722/"
+   ],
+   "verified_date": "2026-12-04"
+  },
+  {
+   "key": "Lu2025",
+   "role": "source",
+   "citation": "Lu Y, Wang LL, Wang L, Zhu KR. [Effect of colostrum oral immune therapy on the the clinical outcomes in very low birth weight infants: a Meta analysis]. Zhongguo Dang Dai Er Ke Za Zhi. 2025;27(2):155-164. PMID: 39962777. DOI: 10.7499/j.issn.1008-8830.2406104 (ISTIC-registered, not in CrossRef).",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/39962777/",
+   "doi": null,
+   "verified_against": [
+    "https://pubmed.ncbi.nlm.nih.gov/39962777/"
+   ],
+   "verified_date": "2026-12-04"
+  }
+ ],
+ "review": {
+  "verdict": "APPROVED",
+  "rounds": 2,
+  "date": "2026-12-04",
+  "quotes_checked": 176,
+  "references_verified": 19,
+  "known_limitations": [
+   "Outcome evidence is almost entirely in preterm infants (mostly <=32 weeks or VLBW); for term and near-term infants there is only implementation guidance and one gastroschisis RCT.",
+   "The c2 discordance rests on an expert-consensus (level 5b) frequency item and trial regimens; no guideline grades a dosing frequency.",
+   "The Cochrane review (Nasuf2018) and eleven other references were read as PubMed abstracts only; Lu2025 is in Chinese (English abstract only).",
+   "The c1 manual_text carries its subheading in parentheses ('heading: Order oral care on admission'), which is not part of the manual line."
+  ]
+ }
+}
