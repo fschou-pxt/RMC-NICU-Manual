@@ -91,7 +91,63 @@ const oldPage = "https://fschou-pxt.github.io/RMC-NICU-Manual/" + (hasOld ? `${e
       flowchart: { wrappingWidth: 400, nodeSpacing: 36, rankSpacing: 36, padding: 10, useMaxWidth: true },
     });
     await mermaid.run({ nodes: blocks });
+    blocks.forEach(addFullView);
     keepAnchor(); // the diagrams just changed the page's height
+  }
+
+  // a "Full screen" button on each flowchart: the diagram fills the window, so the text is readable
+  function addFullView(pre) {
+    const box = pre.closest(".diagram");
+    if (!box || box.querySelector(".diagram-full")) return;
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "diagram-full";
+    btn.textContent = "Full screen";
+    btn.setAttribute("aria-label", "Show this flowchart full screen");
+    btn.addEventListener("click", () => {
+      const svg = pre.querySelector("svg");
+      if (!svg) return;
+      const layer = document.createElement("div");
+      layer.className = "diagram-zoom";
+      layer.setAttribute("role", "dialog");
+      layer.setAttribute("aria-label", "Flowchart, full screen");
+      const close = document.createElement("button");
+      close.type = "button";
+      close.className = "diagram-close";
+      close.textContent = "Close";
+      const copy = svg.cloneNode(true);
+      copy.removeAttribute("style");
+      copy.setAttribute("width", "100%");
+      copy.setAttribute("height", "100%");
+      copy.setAttribute("preserveAspectRatio", "xMidYMid meet");
+      const stage = document.createElement("div");
+      stage.className = "diagram-stage sl-markdown-content"; // same list and text styles as on the page, so labels fit their boxes
+      stage.append(copy);
+      // fit to the window, or show at actual size and scroll (wide charts on a phone)
+      const size = document.createElement("button");
+      size.type = "button";
+      size.className = "diagram-close";
+      size.textContent = "Actual size";
+      const vb = (svg.getAttribute("viewBox") || "").split(/\s+/).map(Number);
+      size.addEventListener("click", () => {
+        const actual = stage.classList.toggle("actual");
+        copy.style.width = actual && vb[2] ? vb[2] + "px" : "";
+        copy.style.height = actual && vb[3] ? vb[3] + "px" : "";
+        size.textContent = actual ? "Fit to window" : "Actual size";
+      });
+      const bar = document.createElement("div");
+      bar.className = "diagram-bar";
+      bar.append(size, close);
+      layer.append(bar, stage);
+      const shut = () => { layer.remove(); document.removeEventListener("keydown", onKey); btn.focus(); };
+      const onKey = (e) => { if (e.key === "Escape") shut(); };
+      close.addEventListener("click", shut);
+      layer.addEventListener("click", (e) => { if (e.target === layer || e.target === stage) shut(); });
+      document.addEventListener("keydown", onKey);
+      document.body.append(layer);
+      close.focus();
+    });
+    box.prepend(btn);
   }
   drawDiagrams();
 

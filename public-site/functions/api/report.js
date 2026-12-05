@@ -17,10 +17,10 @@ export async function onRequestGet({ request, env }) {
 
   const onDay = (sql) => env.STATS.prepare(sql).bind(day);
   const by = (col) => onDay(`SELECT ${col}, SUM(n) AS views FROM section_views WHERE day = ?1 GROUP BY ${col} ORDER BY views DESC`);
-  const [totals, top, source, device, hour, daily, pages] = (await env.STATS.batch([
+  const [totals, top, source, device, hour, country, daily, pages] = (await env.STATS.batch([
     onDay(`SELECT SUM(n) AS views, COUNT(DISTINCT page) AS pages, COUNT(DISTINCT page || '#' || section) AS sections FROM section_views WHERE day = ?1`),
     onDay(`SELECT page, section, SUM(n) AS views FROM section_views WHERE day = ?1 GROUP BY page, section ORDER BY views DESC LIMIT 10`),
-    by("source"), by("device"), by("hour"),
+    by("source"), by("device"), by("hour"), by("country"),
     env.STATS.prepare(`SELECT day, SUM(n) AS views FROM section_views GROUP BY day ORDER BY day`),
     env.STATS.prepare(`SELECT page, SUM(n) AS views FROM section_views WHERE day >= '2026-10-26' GROUP BY page ORDER BY views DESC`),
   ])).map((r) => r.results);
@@ -33,5 +33,5 @@ export async function onRequestGet({ request, env }) {
     if (counts && typeof counts === "object" && Object.keys(counts).length) discuss[name.slice(8)] = counts;
   }));
 
-  return json({ day, totals: totals[0], top, source, device, hour, daily, pages, discuss });
+  return json({ day, totals: totals[0], top, source, device, hour, country, daily, pages, discuss });
 }

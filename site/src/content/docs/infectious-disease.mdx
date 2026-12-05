@@ -114,6 +114,158 @@ To address these concerns, these guidelines were developed to help prioritize an
 2.  NeoFax / Micromedex 12/2025.  
 3.  Red Book 2024–2027 Report of the Committee on Infectious Diseases.
 
+## Febrile Infant 8 to 60 Days Old {/*#sec-febrile-infant*/}
+
+This pathway follows the American Academy of Pediatrics (AAP) clinical practice guideline for well-appearing febrile infants 8 to 60 days old ([Pantell et al., *Pediatrics* 2021](https://doi.org/10.1542/peds.2021-052228)). Local choices are marked **Local**. For comparison, see the [CHOP Febrile Infant Clinical Pathway](https://www.chop.edu/clinical-pathway/febrile-infant-emergent-evaluation-clinical-pathway), which is adapted from the same guideline.
+
+### Who this pathway covers
+
+The infant must meet all of the following:
+
+- Appears well
+- Has a rectal temperature of 38.0 °C (100.4 °F) or higher, at home in the past 24 hours or in a clinic or the ED
+- Was born at 37 weeks or later
+- Is 8 to 60 days old and came from home, after newborn nursery discharge or a home birth
+
+Do not use this pathway if the infant has any of the following. Use @sec-antibiotics-sepsis instead.
+
+- Appears ill, or you are not sure the infant appears well
+- Is 0 to 7 days old
+- Was born before 37 weeks
+- Is younger than 2 weeks old and the perinatal course included maternal fever, infection or antibiotics
+- Has a high suspicion of HSV, such as vesicles
+- Has a focal bacterial infection, such as cellulitis, omphalitis, septic arthritis or osteomyelitis
+- Has clinical bronchiolitis, with or without a positive RSV test
+- Has a known or suspected immune problem
+- Had surgery or an infection during the neonatal course
+- Has a congenital or chromosomal abnormality
+- Depends on technology or ongoing treatment to stay alive
+- Received vaccines in the past 48 hours
+
+Cold symptoms, loose stools, otitis media or a positive respiratory virus test do not exclude an infant from the pathway.
+
+**Local:** the NICU admits febrile infants 30 days old or younger. Older infants are not admitted to the NICU.
+
+### When a test result counts as abnormal
+
+| Test | Abnormal when any of the following is present |
+|----|----|
+| Urinalysis | Any leukocyte esterase on dipstick; more than 5 WBC per high-power field in spun urine; or more than 10 WBC/mm³ in unspun urine |
+| Inflammatory markers | Temperature above 38.5 °C; CRP above 20 mg/L (2 mg/dL); or ANC above 4,000 to 5,200/mm³ |
+| CSF | WBC count above the normal range for age, or a positive Gram stain |
+
+**Local:** we use CRP and ANC as the inflammatory markers. The AAP says that when procalcitonin is not available, both CRP and ANC should be sent, and a temperature above 38.5 °C also counts as abnormal.
+
+Send CSF for cell count, Gram stain, glucose, protein and bacterial culture. Add enterovirus PCR if there is pleocytosis or enterovirus is going around in the community.
+
+### Flowchart: 8 to 21 days old
+
+``` mermaid
+flowchart TD
+A["Well-appearing febrile infant, 8 to 21 days old"] --> B["<div align='left'>Send all of the following:<ul><li>Urinalysis by catheter, with culture if positive</li><li>Blood culture</li><li>CBC with ANC, and CRP</li><li>LP for CSF studies</li><li>HSV studies if any HSV risk factor</li></ul></div>"]
+B --> C["Admit to the NICU"]
+C --> D["Start IV antibiotics"]
+D --> E["Stop antibiotics and discharge when cultures are negative at 24 to 36 hours"]
+```
+
+- The AAP says all infants in this age group need a full workup, IV antibiotics and monitoring in the hospital.
+- The AAP lists inflammatory markers as optional at this age. We send them because they help when the LP fails or the CSF is bloody.
+
+### Flowchart: 22 to 28 days old
+
+``` mermaid
+flowchart TD
+A["Well-appearing febrile infant, 22 to 28 days old"] --> B["<div align='left'>Send all of the following:<ul><li>Urinalysis, with catheter culture if positive</li><li>Blood culture</li><li>CBC with ANC, and CRP</li></ul></div>"]
+B --> C["Any inflammatory marker abnormal"]
+B --> D["All inflammatory markers normal"]
+C --> E["LP"]
+D --> F["LP may be done"]
+E --> G1["Urinalysis positive, or CSF suggests meningitis, is bloody, cannot be read or was not obtained"]
+E --> G2["Urinalysis negative and CSF normal"]
+F --> H1["Urinalysis positive, or CSF suggests meningitis, is bloody or cannot be read"]
+F --> H2["Urinalysis negative, and CSF normal or not done"]
+G1 --> I["Start IV antibiotics"]
+H1 --> I
+G2 --> I2["IV antibiotics may be given"]
+H2 --> J["Watch in the NICU. Antibiotics are optional."]
+I --> K["Admit to the NICU"]
+I2 --> K
+J --> K
+```
+
+- The AAP prefers that the LP be done before antibiotics. If the LP is put off and antibiotics are started, meningitis may be partly treated and harder to diagnose.
+- **Local:** every infant in this age group is admitted to the NICU. The AAP allows some infants to go home, but only if the urinalysis, inflammatory markers and CSF are all normal, they get parenteral antibiotics, and they can be rechecked in 24 hours.
+- If CSF enterovirus PCR is positive, you may stop or withhold antibiotics.
+
+### Flowchart: 29 to 60 days old
+
+``` mermaid
+flowchart TD
+A["Well-appearing febrile infant, 29 to 60 days old"] --> B["<div align='left'>Send all of the following:<ul><li>Urinalysis, with catheter culture if positive</li><li>Blood culture</li><li>CBC with ANC, and CRP</li></ul></div>"]
+B --> C["All inflammatory markers normal and urinalysis negative"]
+B --> D["All inflammatory markers normal and urinalysis positive"]
+B --> E["Any inflammatory marker abnormal"]
+C --> F["No LP and no antibiotics. Most infants go home with a recheck in 24 hours."]
+D --> G["No LP. Treat the UTI with oral antibiotics."]
+E --> H["LP may be done"]
+H --> I["CSF suggests meningitis: start IV antibiotics and admit"]
+H --> K["CSF not obtained or cannot be read: start IV antibiotics; admission may be used"]
+H --> J["CSF normal: IV or oral antibiotics may be given, and admission may be used"]
+```
+
+**Local:** infants 29 and 30 days old are admitted to the NICU if they need a hospital stay. Older infants are admitted outside the NICU.
+
+### HSV
+
+Consider HSV if the infant has any of the following:
+
+- Mother had genital HSV lesions
+- Mother had fever from 48 hours before to 48 hours after delivery (the AAP lists this for infants 8 to 21 days old)
+- Vesicles
+- Seizures
+- Low temperature
+- Ulcers in the mouth or other mucous membranes
+- CSF pleocytosis with a negative Gram stain
+- Low WBC count or low platelet count
+- High ALT
+
+HSV studies include all of the following: CSF HSV PCR; surface swabs of the mouth, nasopharynx, conjunctivae and anus for HSV PCR; blood HSV PCR; and ALT.
+
+If you suspect HSV, start acyclovir 20 mg/kg IV every 8 hours (60 mg/kg/day). See the LLUCH formulary for the kidney injury dose.
+
+### Empiric antibiotics
+
+| Age | UTI or no source found | Concern for meningitis |
+|----|----|----|
+| 8 to 21 days | **Local:** ampicillin and gentamicin | Ampicillin at the meningitis dose, and ceftazidime 50 mg/kg IV every 8 hours |
+| 22 to 28 days | **Local:** ampicillin and gentamicin | Ampicillin at the meningitis dose, and ceftazidime 50 mg/kg IV every 8 hours |
+| 29 to 30 days (in the NICU) | **Local:** ampicillin and gentamicin | **Local:** ampicillin at the meningitis dose, and ceftazidime 50 mg/kg IV every 8 hours |
+| 31 to 60 days (outside the NICU) | Ceftriaxone 50 mg/kg IV or IM every 24 hours. For a UTI without abnormal inflammatory markers: oral cephalexin 50 to 100 mg/kg/day in 4 doses, or cefixime 8 mg/kg/day in 1 dose | Ceftriaxone 100 mg/kg/day IV, once a day or divided every 12 hours, and vancomycin |
+
+- For NICU doses, use [Table 1](#table-1-dosing-of-empiric-intravenous-antibiotics-for-suspected-bacteremia) for bacteremia and UTI, and the ampicillin row of [Table 2](#table-2-dosing-of-empiric-intravenous-antibiotics-for-suspected-meningitis) for meningitis.
+- For meningitis in infants 8 to 28 days old we follow the AAP: ampicillin and ceftazidime (150 mg/kg/day, divided every 8 hours). For infants 29 to 30 days old in the NICU this is our local choice; for 29 to 60 days the AAP lists ceftriaxone, or ceftazidime, with vancomycin. The AAP adds that some experts also give gentamicin when the CSF Gram stain shows Gram-negative organisms.
+- For UTI or no source found, the AAP lists ampicillin with ceftazidime or gentamicin for 8 to 21 days, and ceftriaxone for 22 to 28 days. We use ampicillin and gentamicin.
+- Add acyclovir if you suspect HSV.
+
+### Stopping antibiotics
+
+Stop antibiotics and discharge when all of the following are true:
+
+- Cultures are negative at 24 to 36 hours, or grow only a contaminant
+- HSV PCR is negative, if it was sent
+- The infant is well or getting better, for example with fever and feeding
+- There is no other reason to stay in the hospital
+
+In KP Southern California NICU data, more than 93% of likely pathogens grew from blood cultures by 36 hours (see @sec-antibiotics-sepsis).
+
+If a culture grows a pathogen, treat it with a targeted antibiotic. The length of treatment depends on the infection, the organism and how the infant responds. For UTI, see @sec-urinary-tract-infection.
+
+### References
+
+1. Pantell RH, Roberts KB, Adams WG, et al. Evaluation and management of well-appearing febrile infants 8 to 60 days old. *Pediatrics*. 2021;148(2):e2021052228. [doi:10.1542/peds.2021-052228](https://doi.org/10.1542/peds.2021-052228)
+2. Children's Hospital of Philadelphia. [Febrile Infant Clinical Pathway – Emergency Department and Inpatient](https://www.chop.edu/clinical-pathway/febrile-infant-emergent-evaluation-clinical-pathway). Revised August 2026.
+3. American Academy of Pediatrics. [Clinical practice guideline for the diagnosis and treatment of urinary tract infection in children from 8 days to 5 years of age](https://publications.aap.org/pediatrics/article/158/4/e2026078565/209460/Clinical-Practice-Guideline-for-the-Diagnosis-and). *Pediatrics*. 2026;158(4):e2026078565.
+
 ## Early-Onset Sepsis (Old)
 
 ### Early-onset sepsis calculator
