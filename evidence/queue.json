@@ -1203,14 +1203,17 @@
    "chapter": "respiratory",
    "section": "Least Invasive Surfactant Administration",
    "anchor": "respiratory.html#least-invasive-surfactant-administration",
-   "lines": "7-36",
+   "lines": "6-25",
    "file": "site/src/content/docs/respiratory.mdx",
-   "status": "pending",
+   "status": "approved",
    "slug": "lisa",
    "previous": {
     "status": "approved",
     "finished": "2026-10-24"
-   }
+   },
+   "started": "2026-12-05T00:13:09-08:00",
+   "finished": "2026-12-05T00:35:24-08:00",
+   "result": "APPROVED after 2 reviews (1 revision). 6 claims: 1 concordant, 2 partly_concordant, 2 practice_varies, 1 insufficient; 0 omissions. 229 quotes checked, 19 references published."
   }
  ]
 }
