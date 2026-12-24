@@ -95,7 +95,7 @@ const oldPage = "https://fschou-pxt.github.io/RMC-NICU-Manual/" + (hasOld ? `${e
     keepAnchor(); // the diagrams just changed the page's height
   }
 
-  // a "Full screen" button on each flowchart: the diagram fills the window, so the text is readable
+  // a "Full screen" button on each flowchart: opens at the window's full width; drag to move, zoom in and out
   function addFullView(pre) {
     const box = pre.closest(".diagram");
     if (!box || box.querySelector(".diagram-full")) return;
@@ -107,47 +107,108 @@ const oldPage = "https://fschou-pxt.github.io/RMC-NICU-Manual/" + (hasOld ? `${e
     btn.addEventListener("click", () => {
       const svg = pre.querySelector("svg");
       if (!svg) return;
-      const layer = document.createElement("div");
-      layer.className = "diagram-zoom";
-      layer.setAttribute("role", "dialog");
-      layer.setAttribute("aria-label", "Flowchart, full screen");
-      const close = document.createElement("button");
-      close.type = "button";
-      close.className = "diagram-close";
-      close.textContent = "Close";
+      const [, , w, h] = (svg.getAttribute("viewBox") || "0 0 1000 1000").split(/\s+/).map(Number);
       const copy = svg.cloneNode(true);
       copy.removeAttribute("style");
-      copy.setAttribute("width", "100%");
-      copy.setAttribute("height", "100%");
-      copy.setAttribute("preserveAspectRatio", "xMidYMid meet");
-      const stage = document.createElement("div");
-      stage.className = "diagram-stage sl-markdown-content"; // same list and text styles as on the page, so labels fit their boxes
-      stage.append(copy);
-      // fit to the window, or show at actual size and scroll (wide charts on a phone)
-      const size = document.createElement("button");
-      size.type = "button";
-      size.className = "diagram-close";
-      size.textContent = "Actual size";
-      const vb = (svg.getAttribute("viewBox") || "").split(/\s+/).map(Number);
-      size.addEventListener("click", () => {
-        const actual = stage.classList.toggle("actual");
-        copy.style.width = actual && vb[2] ? vb[2] + "px" : "";
-        copy.style.height = actual && vb[3] ? vb[3] + "px" : "";
-        size.textContent = actual ? "Fit to window" : "Actual size";
-      });
-      const bar = document.createElement("div");
-      bar.className = "diagram-bar";
-      bar.append(size, close);
-      layer.append(bar, stage);
-      const shut = () => { layer.remove(); document.removeEventListener("keydown", onKey); btn.focus(); };
-      const onKey = (e) => { if (e.key === "Escape") shut(); };
-      close.addEventListener("click", shut);
-      layer.addEventListener("click", (e) => { if (e.target === layer || e.target === stage) shut(); });
-      document.addEventListener("keydown", onKey);
-      document.body.append(layer);
-      close.focus();
+      openViewer(copy, w, h, true, btn);
     });
     box.prepend(btn);
+  }
+
+  // full-window view of a flowchart or picture (its own size w × h): drag to move, zoom in and out
+  function openViewer(copy, w, h, chart, opener) {
+    const layer = document.createElement("div");
+    layer.className = "diagram-zoom";
+    layer.setAttribute("role", "dialog");
+    layer.setAttribute("aria-label", chart ? "Flowchart, full screen" : "Picture, full screen");
+    const close = document.createElement("button");
+    close.type = "button";
+    close.className = "diagram-close";
+    close.textContent = "Close";
+    const stage = document.createElement("div");
+    stage.className = "diagram-stage sl-markdown-content"; // same list and text styles as on the page, so labels fit their boxes
+    stage.tabIndex = 0; // arrow keys move the chart
+    stage.setAttribute("aria-label", "Drag or use the arrow keys to move the picture, + and − to zoom");
+    stage.append(copy);
+    const button = (text, label, act) => {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "diagram-close";
+      b.textContent = text;
+      b.setAttribute("aria-label", label);
+      b.addEventListener("click", act);
+      return b;
+    };
+    // zoom 1 = the chart's own size (14px text); (x, y) is the point in the window that stays in place
+    let zoom = 1;
+    const fit = () => Math.min(stage.clientWidth / w, stage.clientHeight / h);
+    const setZoom = (z, x = stage.clientWidth / 2, y = stage.clientHeight / 2) => {
+      const s = stage.getBoundingClientRect(), old = copy.getBoundingClientRect();
+      const px = (s.left + x - old.left) / (old.width || 1), py = (s.top + y - old.top) / (old.height || 1);
+      zoom = Math.min(4, Math.max(Math.min(fit(), 1), z));
+      copy.style.width = w * zoom + "px";
+      copy.style.height = h * zoom + "px";
+      const now = copy.getBoundingClientRect();
+      stage.scrollLeft += now.left + px * now.width - (s.left + x);
+      stage.scrollTop += now.top + py * now.height - (s.top + y);
+    };
+    const bar = document.createElement("div");
+    bar.className = "diagram-bar";
+    const hint = document.createElement("span");
+    hint.className = "diagram-hint";
+    hint.textContent = "Drag to move";
+    bar.append(hint, button("−", "Zoom out", () => setZoom(zoom / 1.25)), button("+", "Zoom in", () => setZoom(zoom * 1.25)), button("Show all", "Show all of it at once", () => setZoom(fit())), close);
+    layer.append(bar, stage);
+
+    // move: mouse drag here; a finger or trackpad scrolls the stage natively
+    stage.addEventListener("pointerdown", (e) => {
+      if (e.pointerType !== "mouse" || e.button) return;
+      e.preventDefault(); // no text selection while dragging
+      stage.focus({ preventScroll: true });
+      const from = [e.clientX, e.clientY, stage.scrollLeft, stage.scrollTop];
+      stage.setPointerCapture(e.pointerId);
+      stage.classList.add("moving");
+      const move = (m) => { stage.scrollLeft = from[2] - (m.clientX - from[0]); stage.scrollTop = from[3] - (m.clientY - from[1]); };
+      const end = () => { stage.classList.remove("moving"); stage.removeEventListener("pointermove", move); };
+      stage.addEventListener("pointermove", move);
+      stage.addEventListener("lostpointercapture", end, { once: true });
+    });
+    // zoom: two fingers on a touch screen, pinch on a trackpad, Ctrl + wheel
+    const at = (x, y) => { const s = stage.getBoundingClientRect(); return [x - s.left, y - s.top]; };
+    stage.addEventListener("wheel", (e) => {
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault();
+      setZoom(zoom * Math.exp(-Math.max(-50, Math.min(50, e.deltaY)) * 0.01), ...at(e.clientX, e.clientY));
+    }, { passive: false });
+    let pinch = null;
+    const spread = (t) => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+    stage.addEventListener("touchstart", (e) => { pinch = e.touches.length === 2 ? { d: spread(e.touches), z: zoom } : null; }, { passive: true });
+    stage.addEventListener("touchmove", (e) => {
+      if (!pinch || e.touches.length !== 2) return;
+      e.preventDefault();
+      const [a, b] = e.touches;
+      setZoom((pinch.z * spread(e.touches)) / pinch.d, ...at((a.clientX + b.clientX) / 2, (a.clientY + b.clientY) / 2));
+    }, { passive: false });
+    stage.addEventListener("touchend", () => { pinch = null; });
+
+    const shut = () => { layer.remove(); document.documentElement.style.overflow = ""; document.removeEventListener("keydown", onKey); opener?.focus(); };
+    const onKey = (e) => {
+      if (e.key === "Escape") shut();
+      else if (e.ctrlKey || e.metaKey || e.altKey) return;
+      else if (e.key === "+" || e.key === "=") setZoom(zoom * 1.25);
+      else if (e.key === "-") setZoom(zoom / 1.25);
+    };
+    close.addEventListener("click", shut);
+    document.addEventListener("keydown", onKey);
+    document.documentElement.style.overflow = "hidden"; // the page behind stays put
+    document.body.append(layer);
+    // a flowchart opens as wide as the window but never too small to read, at its top, centered on its first box; a picture opens whole
+    const wide = (stage.clientWidth - 16) / w;
+    setZoom(chart ? Math.min(1.75, Math.max(wide, Math.min(1, 1000 / w))) : Math.min(1.5, fit()));
+    const first = copy.querySelector(".node")?.getBoundingClientRect();
+    stage.scrollTop = 0;
+    if (first) stage.scrollLeft += first.left + first.width / 2 - (stage.getBoundingClientRect().left + stage.clientWidth / 2);
+    stage.focus({ preventScroll: true });
   }
   drawDiagrams();
 
@@ -155,10 +216,10 @@ const oldPage = "https://fschou-pxt.github.io/RMC-NICU-Manual/" + (hasOld ? `${e
   document.querySelector(".sl-markdown-content")?.addEventListener("click", (ev) => {
     const img = ev.target.closest("img");
     if (!img || img.closest("a")) return;
-    const layer = document.createElement("div");
-    layer.className = "img-zoom";
-    layer.innerHTML = `<img src="${img.currentSrc || img.src}" alt="">`;
-    layer.addEventListener("click", () => layer.remove());
-    document.body.append(layer);
+    const copy = new Image();
+    copy.alt = img.alt;
+    copy.draggable = false;
+    copy.src = img.currentSrc || img.src;
+    openViewer(copy, img.naturalWidth || 1000, img.naturalHeight || 1000, /algorithm|workflow|pathway|flowchart/i.test(copy.src), null);
   });
 </script>
