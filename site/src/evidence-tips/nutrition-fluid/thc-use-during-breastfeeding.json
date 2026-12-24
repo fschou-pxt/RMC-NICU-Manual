@@ -1,0 +1,13 @@
+{
+  "names": { "ACOG_2025": "ACOG 2025", "Harris_2023": "ABM 2023", "SOGC_2022": "SOGC 2022" },
+  "tips": [
+    { "claim": "c1", "at": "Consult all moms with a known history of THC use",
+      "tip": "ACOG advises stopping cannabis during lactation. The Academy of Breastfeeding Medicine encourages stopping or cutting down, and SOGC says to avoid it or cut down. Data on the infant's brain are limited: a 2020 review found two studies, with conflicting motor results at 12 months. The search found none specific to preterm or NICU infants.",
+      "refs": ["ACOG_2025", "Harris_2023", "SOGC_2022"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "What guidelines say about breastfeeding if the mother keeps using cannabis",
+      "tip": "ACOG says continued use is not a contraindication and breastfeeding should not be discouraged. The Academy of Breastfeeding Medicine recommends shared decisions, with a multidisciplinary team deciding on expressed milk after a positive screen at delivery. A 2025 study found NICU policies vary widely.",
+      "refs": ["ACOG_2025", "Harris_2023", "Bae_2025"] }
+  ]
+}

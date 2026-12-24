@@ -1,0 +1,16 @@
+{
+  "names": { "AFP2017": "AAP 2016 report (AFP summary)", "AAOS2022": "AAOS 2022", "AAOSAUC2018": "AAOS criteria 2018", "ACRPP2023": "ACR–AIUM–SPR–SRU parameter", "ACR2019": "ACR 2019" },
+  "tips": [
+    { "claim": "c1", "at": "Female sex",
+      "tip": "Breech and family history are imaging indications in all the US guidance, and improper swaddling in some. Female sex alone is not on those lists. It is a real risk factor (OR 2.5 in a 2025 meta-analysis), but the AAP summary, AAOS and the ACR parameter do not image for it by itself.",
+      "refs": ["AFP2017", "AAOS2022", "ACRPP2023", "AAOSAUC2018", "RiskMeta2025"] },
+    { "claim": "c2", "at": "6 weeks to 4 months of age",
+      "tip": "The AAP summary and the ACR parameter also start at 6 weeks, and ACR prefers a pelvic film over ultrasound from 4 months. AAOS cites 2–6 weeks and says the best age is not established. For preterm babies, AAOS counts from corrected age, while preliminary data from a 2024 study (mean 35 weeks at birth) found no need to correct.",
+      "refs": ["AFP2017", "ACRPP2023", "ACR2019", "AAOS2022", "AAOSAUC2018", "PretermTiming2024"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "A history of hip instability on exam is also an indication",
+      "tip": "The AAP summary and AAOS list a history of clinical hip instability alongside breech and family history as a reason to image. The ACR parameter includes an abnormal or equivocal hip exam.",
+      "refs": ["AFP2017", "AAOS2022", "AAOSAUC2018", "ACRPP2023"] }
+  ]
+}

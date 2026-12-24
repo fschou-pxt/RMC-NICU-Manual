@@ -1,0 +1,9 @@
+{
+  "names": { "Pappas2016": "IDSA 2016", "Cleminson2015": "Cochrane 2015" },
+  "tips": [
+    { "claim": "c1", "at": "Fluconazole 3mg/kg/dose twice weekly",
+      "tip": "Dose and length match IDSA. Who gets it is the difference: IDSA recommends it below 1000 g in nurseries with invasive candidiasis above 10%. In low-incidence units, a trial below 750 g found less candidiasis (3% versus 9%) but no drop in death or candidiasis combined. Four trials stopped when IV access ended, others continued enterally. The search found no local rate.",
+      "refs": ["Pappas2016", "Benjamin2014", "Cleminson2015"] }
+  ],
+  "related": []
+}

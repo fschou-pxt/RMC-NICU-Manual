@@ -1,0 +1,22 @@
+{
+  "names": { "AUA2025": "AUA 2025", "EAU2026": "EAU 2026", "Braga2017": "Canadian Urological Association 2017" },
+  "tips": [
+    { "claim": "c1", "at": "Undescended testes can spontaneously descend", "after": "in many patients by 6 months of age.",
+      "tip": "AUA cites descent in 35–43% of newborn boys with undescended testes, usually before 3 months. A 2026 Korean cohort found 72.1% by 6 months, with preterm and low birth weight babies more likely to descend. Some go back up: 22% in one study.",
+      "refs": ["AUA2025", "Jeong2026", "Kollin2013"] },
+    { "claim": "c2", "at": "Undescended testes can spontaneously descend", "after": "at well child visits until 6 months of age.",
+      "tip": "Checking at every well visit fits. Stopping at 6 months is the difference: AUA keeps examining at every scheduled visit, because a descended testis can go back up (22% in one study). It also counts the 6 months as corrected age.",
+      "refs": ["AUA2025", "Kollin2013", "Braga2017"] },
+    { "claim": "c3", "at": "Undescended testes can spontaneously descend",
+      "tip": "The Canadian guideline gives the same 6–18 months. The difference is for preterm babies: AUA and EAU count the 6 months as corrected age. EAU also prefers surgery before 12 months, with 18 months as the latest.",
+      "refs": ["Braga2017", "AUA2025", "EAU2026"] },
+    { "claim": "c4", "at": "If at 6 months of age the testis or testes are still felt",
+      "tip": "Referral at 6 months matches AUA and the Canadian guideline, but they use corrected age. That matters here: AUA puts cryptorchidism at 15–30% of premature boys versus 1–3% at term, and says descent is probable in premature boys in the first months.",
+      "refs": ["AUA2025", "Braga2017", "EAU2026"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Neither testis can be felt, or undescended testes with hypospadias",
+      "tip": "AUA wants an immediate specialist consult for any newborn boy when neither testis can be felt, for a possible disorder of sex development. The Canadian guideline does the workup before discharge to rule out salt-wasting CAH. EAU adds endocrine and genetic testing when testes are undescended on both sides with hypospadias.",
+      "refs": ["AUA2025", "Braga2017", "EAU2026"] }
+  ]
+}

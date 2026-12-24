@@ -36,6 +36,46 @@
   const discussButtons = [...document.querySelectorAll<HTMLButtonElement>(".ev-discuss")];
   if (discussButtons.length) discussCounts(discussButtons);
 
+  evidenceTips();
+
+  // ---------- evidence badges beside the text: hover, tap or focus shows why ----------
+  function evidenceTips() {
+    const marks = [...document.querySelectorAll<HTMLButtonElement>(".ev-mark > button")];
+    if (!marks.length) return;
+    let open: HTMLButtonElement | null = null, pinned = false, timer = 0;
+    const tipOf = (b: HTMLButtonElement) => document.getElementById(b.getAttribute("aria-controls")!)!;
+    const place = () => {
+      if (!open) return;
+      const tip = tipOf(open), r = open.getBoundingClientRect(), gap = 8, edge = 12;
+      const w = tip.offsetWidth, h = tip.offsetHeight, below = r.bottom + gap;
+      tip.style.left = Math.max(edge, Math.min(r.left, document.documentElement.clientWidth - w - edge)) + "px";
+      tip.style.top = (below + h > innerHeight - edge && r.top - gap - h > edge ? r.top - gap - h : below) + "px";
+    };
+    const hide = () => {
+      clearTimeout(timer);
+      if (open) { tipOf(open).hidden = true; open.setAttribute("aria-expanded", "false"); }
+      open = null; pinned = false;
+    };
+    const show = (b: HTMLButtonElement) => {
+      clearTimeout(timer);
+      if (open === b) return;
+      hide(); open = b; tipOf(b).hidden = false; b.setAttribute("aria-expanded", "true"); place();
+    };
+    const later = () => { clearTimeout(timer); if (!pinned) timer = window.setTimeout(hide, 220); };
+    for (const b of marks) {
+      const tip = tipOf(b);
+      b.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse" && !pinned) { clearTimeout(timer); if (open !== b) timer = window.setTimeout(() => show(b), 120); } });
+      b.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") later(); });
+      b.addEventListener("click", () => { if (open === b && pinned) hide(); else { show(b); pinned = true; } });
+      tip.addEventListener("pointerenter", () => clearTimeout(timer));
+      tip.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") later(); });
+    }
+    document.addEventListener("pointerdown", (e) => { if (open && !open.contains(e.target as Node) && !tipOf(open).contains(e.target as Node)) hide(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && open) { const b = open; hide(); b.focus(); } });
+    addEventListener("scroll", place, { passive: true });
+    addEventListener("resize", place);
+  }
+
   // ---------- anonymous section views ----------
   // How the reader got there: a click on a link is remembered for a few seconds (sessionStorage) and applies
   // to the next section they view; Ask sets "ask" itself before opening a source.

@@ -1,0 +1,43 @@
+{
+  "names": {
+    "Liley2025": "ILCOR 2025", "RCUK2025": "ERC/RCUK 2025", "Sweet2025": "European RDS guideline 2025", "Lee2025": "AHA/AAP 2025", "McCall2018": "Cochrane 2018"
+  },
+  "tips": [
+    { "claim": "c1", "at": "Maintain L&D/OR temperature",
+      "tip": "The low end is too cool by current guidelines. 70°F is about 21°C, and ILCOR suggests at least 23°C (about 73.4°F) for term and preterm babies. ERC/RCUK wants 23–25°C above 28 weeks and over 25°C at 28 weeks or less, which is above this whole range.",
+      "refs": ["Liley2025", "RCUK2025", "Sweet2025"] },
+    { "claim": "c2", "at": "Preheat the radiant warmer",
+      "tip": "Preheating fits the European guidelines. Servo mode is the open question. Below 34 weeks, ILCOR finds too little evidence to choose servo or manual. A 2021 trial in VLBW infants saw more mild hypothermia with servo, and a 2023 review suggested manual. The search found no comparison in term babies.",
+      "refs": ["RCUK2025", "Sweet2025", "Liley2025", "Cavallin2021", "Ramaswamy2023"] },
+    { "claim": "c3", "at": "Use prewarmed blanket to dry the newborn",
+      "tip": "This fits babies of 32 weeks and up. Below 32 weeks, ERC/RCUK dries the head and puts the body in plastic without drying. A 2026 trial in very preterm infants found no gain from drying first. More dried babies died (14.7% vs 5.6%, unadjusted), but the authors tied most deaths to how compromised the babies were and found no explanation in the drying itself.",
+      "refs": ["RCUK2025", "Cavallin2026"] },
+    { "claim": "c4", "at": "use prewarmed blanket to receive the newborn",
+      "tip": "Drying under a preheated warmer matches ERC/RCUK from 32 weeks up. Below 32 weeks, the same guideline skips drying the body and goes straight to a plastic bag or wrap. In a 2026 trial, drying very preterm infants before wrapping did not improve normothermia at admission.",
+      "refs": ["RCUK2025", "Cavallin2026"] },
+    { "claim": "c5", "at": "Place temperature probe as soon as",
+      "tip": "The search found no guideline or trial on when to place the probe. ERC/RCUK asks for regular or continuous temperature monitoring after birth. A 2024 trial below 32 weeks looked at where the probe goes, and the upper back worked as well as the axilla.",
+      "refs": ["RCUK2025", "Jani2024"] },
+    { "claim": "c6", "at": "Monitor temperature frequently",
+      "tip": "The search found no source for a 5–10 minute interval. ERC/RCUK says frequent or continuous after resuscitation, without a number. ILCOR asks for careful monitoring in preterm infants to avoid overheating.",
+      "refs": ["RCUK2025", "Liley2025"] },
+    { "claim": "c7", "at": "Maintain axillary temperature between",
+      "tip": "ERC/RCUK and the European RDS guideline use the same 36.5–37.5°C target. They do not name a site. A 2021 trial in VLBW infants defined normothermia by axillary temperature in this range.",
+      "refs": ["RCUK2025", "Sweet2025", "Cavallin2021"] },
+    { "claim": "c8", "at": "Place a thermal mattress",
+      "tip": "Guidelines use it differently. ILCOR considers a mattress below 34 weeks where admission hypothermia is a problem. The European RDS guideline lists it as an added measure during cord clamping. Cochrane found warmer babies when it was added to plastic bags, but more hyperthermia. The search found nothing on routine use at term.",
+      "refs": ["Liley2025", "Sweet2025", "McCall2018", "RCUK2025"] },
+    { "claim": "c9", "at": "Wrap the baby in a polyethylene",
+      "tip": "The wrap fits, but guidelines start it at older gestations. ILCOR recommends it for all babies below 34 weeks. ERC/RCUK and the European RDS guideline use it below 32 weeks. The search found no guideline with a 28-week or 1,000 g cutoff.",
+      "refs": ["Liley2025", "RCUK2025", "Sweet2025"] },
+    { "claim": "c10", "at": "Place a prewarmed hat",
+      "tip": "The European RDS guideline puts a hat on immediately after birth, ERC/RCUK covers the head too, and ILCOR recommends a head covering below 34 weeks. The search found nothing on prewarming the hat.",
+      "refs": ["Sweet2025", "RCUK2025", "Liley2025"] },
+    { "claim": "c11", "at": "Keep the newborn fully covered",
+      "tip": "ERC/RCUK says the same: hat and dry towels from 32 weeks, hat and plastic bag or wrap below that. This comes from guideline consensus. The search found no trial of full covering.",
+      "refs": ["RCUK2025", "Sweet2025"] },
+    { "claim": "c12", "at": "All infants who emerged with active tone",
+      "tip": "Guidelines treat 60 seconds as the minimum, not the maximum. ILCOR and AHA/AAP say at least 60 when no immediate resuscitation is needed. ERC/RCUK prefers longer if the baby can be stabilized on the cord, especially below 34 weeks. For monochorionic twins, ILCOR suggests deciding case by case, and two 2026 cohorts disagree on harm.",
+      "refs": ["Liley2025", "Lee2025", "RCUK2025", "Rondagh2026", "Villeneuve2026"] }
+  ]
+}

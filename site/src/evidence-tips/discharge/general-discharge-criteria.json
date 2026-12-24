@@ -1,0 +1,34 @@
+{
+  "names": { "Anderson2022": "Canadian statement 2022", "Hayes2019": "ATS 2019", "Kapur2020": "TSANZ 2020", "Thornton2015": "Pediatric Endocrine Society 2015", "Embleton2023": "ESPGHAN 2022", "New2011": "Cochrane 2011", "Levin2023": "US expert survey 2023" },
+  "tips": [
+    { "claim": "c1", "at": "In room air for at least 24 hrs, or",
+      "tip": "The Canadian statement wants preterm babies off ventilatory support and preferably off oxygen before discharge. It also prefers home oxygen to a prolonged NICU stay for the right baby and family. The search found no source that sets a minimum time in room air.",
+      "refs": ["Anderson2022"] },
+    { "claim": "c2", "at": "All DME and supplies have been delivered",
+      "tip": "ATS asks for the right equipment, teaching for all home caregivers, and documented competency. A 2026 review has the case manager arrange delivery through a home care company. Neither says who should do the teaching.",
+      "refs": ["Hayes2019", "Dawson2026"] },
+    { "claim": "c3", "at": "CXR and blood gas within 1 week of discharge date",
+      "tip": "The chest film fits: US experts agreed on one before or soon after discharge on home oxygen. They did not agree on a routine gas and left it to individual judgment. In one BPD cohort, predischarge pCO₂ did not track with respiratory readmissions. ATS gets a gas when hypoventilation is a concern. The search found no 1-week window.",
+      "refs": ["Levin2023", "Dawson2026", "Dawson2020", "Hayes2019"] },
+    { "claim": "c4", "at": "Off IV fluid with post-IVF glucose levels",
+      "tip": "The Canadian statement lists euglycemia before discharge for late preterm babies. For high-risk newborns past 48 hours, the Pediatric Endocrine Society aims for a plasma glucose above 60 mg/dL. The search found nothing on glucose checks after stopping IV fluids in older, convalescing preterm babies.",
+      "refs": ["Anderson2022", "Thornton2015"] },
+    { "claim": "c5", "at": "On-demand feeds of at least 150ml/kg/day",
+      "tip": "ESPGHAN says most stable growing preterm infants need 150–180 mL/kg/day, and that 135 may be safe if nutrition needs are met. The search found no guideline that sets an oral volume, a 24 or 48 hour trial, or a 36-week cut-off for discharge. In Sweden, 9 of 36 units required a set breast or bottle amount before neonatal home care.",
+      "refs": ["Embleton2023", "Arwehed2026"] },
+    { "claim": "c6", "at": "On discharge feeding regimen for at least 24 hrs",
+      "tip": "The search found no source that sets a minimum time on the home regimen. The Canadian statement does ask teams to plan the regimen with parents and let them practice preparing fortified or formula feeds before discharge.",
+      "refs": ["Anderson2022"] },
+    { "claim": "c7", "at": "In open crib swaddled with one layer of clothes",
+      "tip": "The Canadian statement wants 36.5–37.5°C while dressed for the room, and all 36 Swedish units surveyed required a normal temperature without a heated mattress. The 24 hours and the single layer are not set by any guideline the search found.",
+      "refs": ["Anderson2022", "Arwehed2026", "New2011"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Echo for pulmonary hypertension before going home with BPD",
+      "tip": "The Canadian statement includes evaluation for BPD-associated pulmonary hypertension before discharge. US experts agreed on an echo after 36 weeks PMA, before discharge, for babies with BPD going home on oxygen.",
+      "refs": ["Anderson2022", "Levin2023"] },
+    { "id": "o2", "title": "Pulse oximetry at home and before discharge on oxygen",
+      "tip": "Guidelines disagree on home monitors. ATS recommends home pulse oximetry with caregiver training. TSANZ does not recommend it routinely, but wants overnight oximetry in the days before discharge and a check that short disconnections from oxygen are safe.",
+      "refs": ["Hayes2019", "Kapur2020"] }
+  ]
+}

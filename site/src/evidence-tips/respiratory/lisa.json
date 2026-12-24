@@ -1,0 +1,26 @@
+{
+  "names": {
+    "Sweet2026": "European RDS guideline 2025", "Reynolds2021": "UK consensus 2021", "Bhandari2023": "US consensus 2023", "Kakkilaya2023": "Kakkilaya 2023 US protocol",
+    "Dargaville2014": "OPTIMIST-A protocol 2014", "Hartel2024": "Härtel 2024 review", "Ramaswamy2023": "Ramaswamy 2023 network meta-analysis"
+  },
+  "tips": [
+    { "claim": "c1", "at": "Either of the following",
+      "tip": "FiO₂ of 0.30 fits: the European guideline uses it above 28 weeks, and a US protocol uses it once CPAP is optimized. Work of breathing alone is the difference. A US consensus calls it subjective and not studied alone, though the European guideline considers early surfactant for retractions in extremely preterm infants.",
+      "refs": ["Sweet2026", "Kakkilaya2023", "Bhandari2023"] },
+    { "claim": "c2", "at": "Remove the stylet and needle",
+      "tip": "The search found no source that describes this step. A 16G Angiocath is one of the published LISA catheters, used in the OPTIMIST-A trial. The UK consensus recommends catheters made for LISA instead.",
+      "refs": ["Dargaville2014", "Hartel2024", "Reynolds2021"] },
+    { "claim": "c3", "at": "insert the catheter 2 cm past the Vocal cords",
+      "tip": "2 cm fits the more mature babies. Published protocols go by gestational age: 1.5 cm at 25–26 weeks in OPTIMIST-A, and 1 cm at 26 weeks or less in a US protocol. Depending on the protocol, 2 cm starts at 27 to 29 weeks. The UK consensus says 1.5–2 cm.",
+      "refs": ["Dargaville2014", "Hartel2024", "Kakkilaya2023", "Reynolds2021"] },
+    { "claim": "c4", "at": "Attach Capnometer via 3.0 ETT adapter",
+      "tip": "One single-center study backs this: CO₂ was detected in all 20 tracheal catheters and in none of 10 esophageal samples. Not everyone agrees. A 2024 cohort paper says CO₂ detection cannot be used here, and the UK consensus relies on seeing the placement. The search found no source for the 3.0 ETT adapter.",
+      "refs": ["Nitzan2023", "Jahmani2024", "Reynolds2021"] },
+    { "claim": "c5", "at": "Attach syringe with Surfactant",
+      "tip": "Times range widely. OPTIMIST-A gave it over 15–30 seconds, a US protocol takes 1–2 minutes, and the UK consensus 2–5 minutes to limit reflux and spells. A 2026 study notes there is no consensus on the best duration.",
+      "refs": ["Dargaville2014", "Kakkilaya2023", "Reynolds2021", "Wolfsberger2026"] },
+    { "claim": "c6", "at": "After completion give 1 ml of air slowly",
+      "tip": "A US protocol also uses 1 mL. OPTIMIST-A used 0.5 mL, sized to a 16G Angiocath with about 0.3 mL of dead space. The search found no study comparing air volumes.",
+      "refs": ["Kakkilaya2023", "Dargaville2014"] }
+  ]
+}

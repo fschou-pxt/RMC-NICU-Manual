@@ -208,6 +208,8 @@ export default function rehypeTables() {
             { type: "element", tagName: "summary", properties: { className: ["tbl-sum"] }, children: [{ type: "text", value: "Show as a table" }] }, table] },
         ];
       }
+      // cards copy the table's cells: an evidence badge's id stays on the card, which is what shows first
+      if (view || layout === "bycol") uniqueIds(frame.children);
       parent.children[index] = frame;
     });
   };
@@ -234,6 +236,13 @@ function markSpans(tbody) {
 }
 
 const el = (tagName, className, children) => ({ type: "element", tagName, properties: className ? { className: [className] } : {}, children });
+const EV_ID = / id="(ev-[^"]+)"/;
+function uniqueIds([cards, table]) {
+  const seen = new Set();
+  const idOf = (n) => (n.type === "raw" ? n.value.match(EV_ID)?.[1] : String(n.properties?.id || "").startsWith("ev-") && n.properties.id);
+  visit(cards, (n) => { const id = idOf(n); if (id) seen.add(id); });
+  visit(table, (n) => { if (!seen.has(idOf(n))) return; if (n.type === "raw") n.value = n.value.replace(EV_ID, ""); else delete n.properties.id; });
+}
 const copy = (td) => structuredClone(td?.children || []);
 
 // Boxes by the text of one column: each box lists its rows (the item columns, the first one in full, the others after

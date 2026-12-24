@@ -1,7 +1,7 @@
 ---
 // Evidence checks: every section with an approved evidence note (evidence/<chapter>/*.json, built in), its verdicts,
 // and its "Let's discuss" counts from this site's /api/discuss: the section's total and its most-tapped items.
-// Counts only: people tap ✋ in the section's own evidence box, after reading it. Most-discussed first, then
+// Counts only: people tap ✋ in the explanation of a badge in the section, after reading it. Most-discussed first, then
 // sections where the evidence differs most.
 import fs from "node:fs";
 import path from "node:path";
@@ -18,10 +18,10 @@ const notes = loadAll().map((ev) => {
   for (const c of ev.claims || []) n[c.verdict] = (n[c.verdict] || 0) + 1;
   const chips = ORDER.filter((v) => n[v]).map((v) => ({ label: VERDICT[v][0], tone: VERDICT[v][1], n: n[v] }));
   if (ev.omissions?.length) chips.push({ label: "Related point", tone: "related", n: ev.omissions.length });
-  // the items a reader can tap (as in the box): claims with a note, then related points
+  // the items a reader can tap: every statement, then related points
   const cut = (t) => (t.length > 110 ? t.slice(0, 108).replace(/\s+\S*$/, "") + "…" : t);
   const items = [
-    ...(ev.claims || []).filter((c) => c.note).map((c) => [c.id, VERDICT[c.verdict][0], VERDICT[c.verdict][1], cut(manualText(c.manual_text))]),
+    ...(ev.claims || []).map((c) => [c.id, VERDICT[c.verdict][0], VERDICT[c.verdict][1], cut(manualText(c.manual_text))]),
     ...(ev.omissions || []).map((o) => [o.id, "Related point", "related", cut(o.topic || "")]),
   ];
   return { ...ev, items, chapter: titleOf(ev.page), statements: (ev.claims || []).length, differs: n.discordant || 0, chips, order: bookOrder(ev.page) };
@@ -41,8 +41,8 @@ const shortTitle = (s) => s.split(" › ")[0];
   <p class="evx-intro">
     Each evidence check compares one section of the manual with current published evidence. It is AI-generated,
     independently AI-reviewed, and does not change the unit protocol.{" "}
-    <b><span aria-hidden="true">✋</span> Let's discuss</b> counts readers who tapped ✋ on an item in the section's evidence box
-    to tell the protocol leads it is worth discussing. To add yours, open the section and read its evidence check first.
+    <b><span aria-hidden="true">✋</span> Let's discuss</b> counts readers who tapped ✋ in the explanation of an item
+    to tell the protocol leads it is worth discussing. To add yours, open the section, point at or tap the badge beside the text, and read why.
   </p>
   <p class="evx-progress">
     {notes.length} {notes.length === 1 ? "section has" : "sections have"} an evidence check{waiting > 0 && <>; {waiting} more are queued, about 4 a night</>}.{" "}
@@ -82,7 +82,7 @@ const shortTitle = (s) => s.split(" › ")[0];
           box.classList.toggle("zero", !n(r));
           box.hidden = false;
           r.hidden = !n(r); // only sections someone has raised a hand on
-          // the section's most-tapped items (up to 3), each linking to its line in the evidence box
+          // the section's most-tapped items (up to 3), each linking to its badge in the section
           const top = (JSON.parse(r.dataset.items || "[]") as string[][]).map(([item, label, tone, text]) => ({ item, label, tone, text, k: Number(per(r)[item]) || 0 }))
             .filter((x) => x.k).sort((a, b) => b.k - a.k).slice(0, 3);
           const ul = r.querySelector<HTMLElement>(".evx-top");

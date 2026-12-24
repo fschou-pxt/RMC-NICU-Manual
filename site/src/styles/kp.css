@@ -332,11 +332,11 @@
 .diagram-zoom .diagram-stage.actual { display: block; }
 
 /* downloads: links to PDFs and slides as file buttons */
-.sl-markdown-content a:is([href$=".pdf"], [href$=".pptx"], [href$=".docx"], [href$=".xlsx"]) {
+.sl-markdown-content a:is([href$=".pdf"], [href$=".pptx"], [href$=".docx"], [href$=".xlsx"]):not(.evidence a) {
   display: inline-flex; align-items: center; gap: 0.5rem; margin-block: 0.6rem 0.25rem; padding: 0.45rem 0.85rem; border-radius: 10px; text-decoration: none; font-weight: 600; font-size: 0.9rem;
   color: var(--sl-color-accent-high); background: var(--sl-color-accent-low); border: 1px solid color-mix(in srgb, var(--sl-color-accent) 30%, transparent);
 }
-.sl-markdown-content a:is([href$=".pdf"], [href$=".pptx"], [href$=".docx"], [href$=".xlsx"])::before {
+.sl-markdown-content a:is([href$=".pdf"], [href$=".pptx"], [href$=".docx"], [href$=".xlsx"]):not(.evidence a)::before {
   content: ""; width: 1rem; height: 1rem; background: currentColor;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/%3E%3Cpolyline points='7 10 12 15 17 10'/%3E%3Cline x1='12' y1='15' x2='12' y2='3'/%3E%3C/svg%3E") center / contain no-repeat;
 }
@@ -1033,3 +1033,22 @@ body:has(.ask-app) .sl-container { max-width: none; }
 .ask-logo span { display: flex; flex-direction: column; line-height: 1.05; }
 .ask-logo small { font-size: 0.8rem; font-weight: 500; letter-spacing: 0; color: var(--sl-color-accent); margin-top: 0.1rem; }
 :root[data-theme="dark"] .ask-logo img, :root[data-theme="dark"] .ask-hello img { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.18); }
+
+/* evidence badges beside the manual's text; the explanation opens on hover, tap or focus */
+.ev-mark { white-space: nowrap; }
+.ev-mark > button, .ev-tip .ev-chip { display: inline-block; font: 750 0.68rem/1.5 var(--sl-font, system-ui); padding: 0.05rem 0.5rem; border-radius: 999px; border: 1px solid transparent; background: var(--sl-color-gray-6); color: var(--sl-color-gray-2); vertical-align: 1px; }
+.ev-mark > button { position: relative; cursor: pointer; }
+.ev-mark > button::after { content: ""; position: absolute; inset: -0.6rem -0.3rem; } /* finger-size target */
+.ev-mark > button:is(:hover, [aria-expanded="true"]) { border-color: currentColor; }
+.ev-mark > button.ev-partly { background: #fdebc4; color: #7a4b00; } .ev-mark > button.ev-differs { background: #fbd9d6; color: #8a1c12; } .ev-mark > button.ev-ok { background: #d8f0e4; color: #0b5e3d; }
+.ev-mark > button.ev-related { background: var(--sl-color-accent-low); color: var(--sl-color-accent-high); }
+.sl-markdown-content .ev-here { margin-top: 0.35rem; }
+.sl-markdown-content .ev-steps { display: grid; gap: 0.35rem; margin-top: 0.75rem; font-size: 0.9rem; line-height: 1.5; }
+.ev-stepped { white-space: normal; } .ev-stepped > b { font-weight: 550; }
+.ev-mark:target > button { outline: 2px solid var(--sl-color-accent); outline-offset: 2px; }
+.sl-markdown-content .evidence.ev-slim { background: none; border: 0; padding: 0; margin-top: 1rem; }
+.evidence .ev-tip { position: fixed; z-index: 1050; width: min(23rem, calc(100vw - 1.5rem)); max-height: calc(100dvh - 1.5rem); overflow-y: auto; padding: 0.7rem 0.9rem 0.75rem; border-radius: 12px; border: 1px solid var(--sl-color-gray-5); background: var(--kp-surface); color: var(--sl-color-gray-1); box-shadow: 0 10px 30px rgb(8 16 28 / 0.22); font-size: 0.88rem; line-height: 1.5; }
+.evidence .ev-tip[hidden] { display: none; }
+.evidence .ev-tip > p + p { margin-top: 0.4rem; }
+.evidence .ev-tip-refs { font-size: 0.78rem; color: var(--sl-color-gray-3); }
+.evidence .ev-tip .ev-discuss { margin: 0.55rem 0 0; }

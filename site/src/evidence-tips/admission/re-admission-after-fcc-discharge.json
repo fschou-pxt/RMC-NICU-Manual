@@ -1,0 +1,15 @@
+{
+  "names": { "Uyeki2019": "IDSA influenza 2018", "Hayden2024": "IDSA COVID-19 2024", "Cochrane2025Antigen": "Cochrane 2025", "Pediatric2023RSV": "Onwuchekwa 2023", "Mills2001": "Cochrane 2001", "Lai2017": "Cochrane 2017" },
+  "tips": [
+    { "claim": "c1", "at": "Instruct family to bring infant to the Emergency Department",
+      "tip": "Testing sick babies fits IDSA. The type of test differs: IDSA prefers molecular tests and keeps rapid antigen for when they are not available. It does not suggest routine COVID NAAT for unexposed patients without symptoms. In infants, one RSV antigen test had a sensitivity of 7.6%.",
+      "refs": ["Hayden2024", "Uyeki2019", "BinaxNOW2020"] },
+    { "claim": "c2", "at": "before direct admission to the NICU",
+      "tip": "Same issue as from home: IDSA prefers molecular tests, and for flu it says not to use rapid antigen tests in hospitalized patients when molecular ones are available. Antigen tests picked up 74% of RSV in children and 51.6% of COVID in children without symptoms.",
+      "refs": ["Uyeki2019", "Hayden2024", "Pediatric2023RSV", "Cochrane2025Antigen"] },
+    { "claim": "c3", "at": "May ask the NICU staff to bring bili-blanket",
+      "tip": "At one children's hospital, phototherapy started a median of 4.2 hours after ED admission versus 0.8 after direct admission. Cochrane found a fiberoptic blanket beats no treatment but trails conventional lights. The formula evidence is indirect, and the search found no study of starting while viral tests are pending.",
+      "refs": ["EDvsDirect2024", "Mills2001", "Luciano2019", "Lai2017"] }
+  ],
+  "related": []
+}

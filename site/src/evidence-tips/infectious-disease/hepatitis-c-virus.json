@@ -1,0 +1,19 @@
+{
+  "names": { "Panagiotakopoulos2023": "CDC 2023", "AASLDIDSA2022": "AASLD-IDSA", "SMFM2021": "SMFM 2021" },
+  "tips": [
+    { "claim": "c1", "at": "Hepatitis C RNA at 2-6 months",
+      "tip": "CDC (2023) and AASLD-IDSA both test at 2–6 months. CDC says one RNA test at that age is enough to determine perinatal infection. The search found no guidance on using corrected age in preterm infants.",
+      "refs": ["Panagiotakopoulos2023", "AASLDIDSA2022"] },
+    { "claim": "c2", "at": "Anti-Hepatitis C Antibody at 18 months",
+      "tip": "AASLD-IDSA and the AAP, as summarized by CDC, check the antibody at 18 months or later whatever the infant RNA showed. CDC itself stops follow-up once the infant RNA is undetectable, and keeps the antibody test for children who were never tested.",
+      "refs": ["Panagiotakopoulos2023", "AASLDIDSA2022"] },
+    { "claim": "c3", "at": "Encouraged provided",
+      "tip": "SMFM and CDC say the same: hepatitis C does not change breastfeeding advice unless the nipples are cracked or bleeding.",
+      "refs": ["SMFM2021", "Panagiotakopoulos2023"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "HCV RNA test after a positive antibody at 18 months",
+      "tip": "CDC, AAP, AASLD-IDSA and NASPGHAN all follow a reactive antibody with an RNA test. If the RNA is undetectable, CDC says the child has no current infection. The antibody might still be the mother's.",
+      "refs": ["Panagiotakopoulos2023"] }
+  ]
+}

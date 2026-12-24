@@ -1,0 +1,22 @@
+{
+  "names": { "Rosen2018": "NASPGHAN/ESPGHAN 2018", "NICE2019": "NICE 2019", "Eichenwald2018": "AAP 2018", "Tighe2023": "Cochrane 2023", "King2025": "Cochrane 2025" },
+  "tips": [
+    { "claim": "c1", "at": "Flex laryngoscope",
+      "tip": "The 2018 NASPGHAN/ESPGHAN guideline moves away from blaming laryngeal findings on reflux. In a blinded pediatric study, how the airway looked did not match any pH-impedance measure. NICE lists unexplained upper airway inflammation as a reason to consider a pH study, not as the diagnosis. The search found no neonatal data.",
+      "refs": ["Rosen2018", "NICE2019"] },
+    { "claim": "c2", "at": "pH meter study",
+      "tip": "A pH study picks up acid reflux but misses non-acid reflux, which is 45–89% of pediatric episodes. NASPGHAN/ESPGHAN does not support it for routine diagnosis and prefers pH-impedance where available. NICE considers either test for specific problems, such as unexplained apnea or suspected recurrent aspiration.",
+      "refs": ["Rosen2018", "NICE2019"] },
+    { "claim": "c3", "at": "Frequent emesis resulting in poor weight gain",
+      "tip": "Poor weight gain can go with GERD, but the guidelines do not use it to make the diagnosis. NICE takes faltering growth with regurgitation as a reason to look further, including for a UTI. Persistent forceful vomiting raises pyloric stenosis.",
+      "refs": ["Rosen2018", "NICE2019"] },
+    { "claim": "c4", "at": "Omeprazole 0.5-1.5mg/kg/dose",
+      "tip": "NASPGHAN/ESPGHAN lists 1–4 mg/kg/day. The lowest dose studied in preterm infants was 0.7, in 10 babies. In a dose-finding trial with a pH endpoint, the minimum effective dose was 1 mg/kg/day for babies born after 32 weeks and 2.5, above this range, for those born earlier. The AAP wants acid blockers used sparingly, if at all, in preterm infants.",
+      "refs": ["Kaguelidou2016", "Omari2007", "Rosen2018", "Eichenwald2018"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Acid suppression as a time-limited trial",
+      "tip": "NICE treats a PPI or H2 blocker as a 4-week trial, then checks the response. NASPGHAN/ESPGHAN looks for other causes if there is no response after 4–8 weeks, and regularly reviews whether long-term treatment is still needed.",
+      "refs": ["NICE2019", "Rosen2018"] }
+  ]
+}

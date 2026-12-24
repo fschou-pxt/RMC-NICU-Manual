@@ -1,0 +1,40 @@
+{
+  "names": {
+    "ATA2026QR": "American Thyroid Association 2026", "ATA2017QR": "American Thyroid Association 2017", "vanderKaay2016": "van der Kaay 2016",
+    "vanDijk2018": "van Dijk 2018 review", "Ozon2018": "Turkish consensus 2018", "Kalra2024": "Kalra 2024 lab guideline",
+    "AbeillonDuPayrat2014": "Abeillon-du Payrat 2014"
+  },
+  "tips": [
+    { "claim": "c1", "under": "Screening Guidelines for Neonatal Graves Disease", "step": "TR Ab or TSI in 2nd/3rd trimester",
+      "tip": "The 2026 thyroid association guideline starts maternal testing in the first trimester. It repeats at 18–22 and 30–34 weeks when the level is over 3 times the upper limit of normal. The 2017 version and a cohort used the late-pregnancy value to decide on monitoring the baby.",
+      "refs": ["ATA2026QR", "ATA2017QR", "Besancon2014"] },
+    { "claim": "c2", "under": "Screening Guidelines for Neonatal Graves Disease", "step": "Positive, unknown or treated: high risk neonate",
+      "tip": "Positive or unknown maternal TRAb fits. Negative TRAb is where sources split. One algorithm needs no follow-up, with no exception for active maternal disease. Others monitor after antithyroid drugs, because babies became hyperthyroid despite low maternal TRAb. In one cohort, none of 8 babies of TRAb-negative, treated mothers did.",
+      "refs": ["vanderKaay2016", "Illouz2018", "Saleh2026", "Besancon2014"] },
+    { "claim": "c3", "under": "Screening Guidelines for Neonatal Graves Disease", "step": "No treatment, negative TR Ab/TSI: no screening",
+      "tip": "A 2016 algorithm also needs no specific follow-up when maternal TRAb is negative. In a cohort of women with Graves disease, no baby of a TRAb-negative mother became hyperthyroid.",
+      "refs": ["vanderKaay2016", "Besancon2014", "Banige2017"] },
+    { "claim": "c4", "under": "Screening Guidelines for Neonatal Graves Disease", "step": "TR Ab/TSI in cord blood or nursery",
+      "tip": "A 2016 algorithm also tests TRAb in cord blood, or as soon as possible after birth. It checks free T4 and TSH at day 3–5. A cohort study sets day 7 as the latest for repeating free T4.",
+      "refs": ["vanderKaay2016", "Besancon2014", "Banige2017"] },
+    { "claim": "c5", "under": "Screening Guidelines for Neonatal Graves Disease", "step": "Positive TR Ab/TSI: high risk neonate",
+      "tip": "A 2014 cohort also calls this high risk. A 2017 cohort used 6.8 IU/L or higher, on one assay, as the point to examine the baby for thyroid dysfunction. Hypothyroidism can happen as well, since some of these antibodies block the receptor.",
+      "refs": ["Besancon2014", "Banige2017", "vanderKaay2016", "Leger2022"] },
+    { "claim": "c6", "under": "Screening Guidelines for Neonatal Graves Disease", "step": "Negative TR Ab/TSI: low risk neonate",
+      "tip": "A 2016 algorithm also discharges these babies from follow-up. Maternal antithyroid drugs can still cause transient hypothyroidism without antibodies. Evidence on that is limited: the cohort that tested a newborn TRAb cutoff had 2 hypothyroid babies.",
+      "refs": ["vanderKaay2016", "Banige2017", "Leger2022"] },
+    { "claim": "c7", "under": "Screening Guidelines for Neonatal Graves Disease", "step": "TSH and free T4 at 3–7 days",
+      "tip": "A 2016 algorithm says day 3–5, and a cohort says day 7 at the latest. In that cohort, a free T4 rise between days 3 and 7 predicted hyperthyroidism. The value at birth did not.",
+      "refs": ["vanderKaay2016", "Besancon2014", "Banige2018", "BenZeev2022"] },
+    { "claim": "c8", "under": "Screening Guidelines for Neonatal Graves Disease", "step": "Abnormal: TSH < 1, free T4 > 2",
+      "tip": "The TSH fits, since a value under 0.90 mIU/L at days 3–7 predicted hyperthyroidism (the unit is mIU/L, not mIU/mL). The free T4 cutoff is less clear. In one term cohort it was below the mean (2.37–2.70 ng/dL at 72–144 hours), and upper limits were 2.91–3.58. A 2018 consensus lists newborn upper limits of 1.94–2.49 and says labs differ.",
+      "refs": ["Banige2018", "Kawahara2002", "Ozon2018"] },
+    { "claim": "c9", "under": "Screening Guidelines for Neonatal Graves Disease", "step": "Normal TSH, free T4: no further workup",
+      "tip": "In TRAb-positive babies, a 2016 algorithm repeats both tests at day 10–14 and follows clinically until 2–3 months. Hyperthyroidism may not show until days 5–10. It generally appears within 3 weeks, but sometimes at 45 days or later.",
+      "refs": ["vanderKaay2016", "Ozon2018", "LevyShraga2014"] },
+    { "claim": "c10", "at": "Though TSI is acceptable",
+      "tip": "The 2026 thyroid association guideline takes either test, and the search found no guideline that prefers one. Binding assays (TRAb) are cheaper and simpler. TSI bioassays show whether the antibody stimulates the receptor, and in one cohort they better picked out mothers who needed close fetal follow-up.",
+      "refs": ["ATA2026QR", "Kalra2024", "AbeillonDuPayrat2014"] }
+  ],
+  "related": []
+}

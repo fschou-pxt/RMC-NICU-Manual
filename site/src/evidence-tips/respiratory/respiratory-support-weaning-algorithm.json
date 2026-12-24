@@ -1,0 +1,34 @@
+{
+  "names": {
+    "Sweet2026RDS": "European RDS guideline 2025", "CochraneCPAPWithdrawal2011": "Cochrane 2011, stopping CPAP", "vanDelft2020Weaning": "van Delft 2020 review", "Amatya2015Weaning": "Amatya 2015 review",
+    "HFNCWeanMeta2024": "Balhareth 2024 meta-analysis", "CochraneHFNCDiscontinuation2015": "Cochrane 2015", "CochraneLoopDiuretics2011": "Cochrane 2011, loop diuretics",
+    "CochraneThiazide2011": "Cochrane 2011, thiazides", "Neonatology2026DiureticsMA": "Kato 2026 meta-analysis", "Hansmann2021BPDPH": "European PH consensus review 2021",
+    "ERS2024DevLungPH": "ERS consensus 2024"
+  },
+  "tips": [
+    { "claim": "c1", "under": "Respiratory Support Weaning Algorithm", "step": "Respiratory support at 32 weeks PMA",
+      "tip": "The search found no guideline that uses 32 weeks as the checkpoint or sorts babies into these four scenarios. A 2015 review puts readiness to wean CPAP at 32–33 weeks and 1600 g. In a 2026 cohort born before 32 weeks, the median age off support was 36.0 weeks. A 2020 review advises each unit to write its own criteria.",
+      "refs": ["Amatya2015Weaning", "Eguchi2026PMAWeaning", "vanDelft2020Weaning"] },
+    { "claim": "c2", "under": "Respiratory Support Weaning Algorithm", "step": "CPAP 5 to 4cmH₂O, then room air trial",
+      "tip": "The European guideline also favors lowering the pressure over stopping suddenly. In a trial of 372 infants, this helped those born before 28 weeks come off at the first try, but not the group overall. The 4 cmH₂O and 24 hours come from trial protocols and were not tested themselves.",
+      "refs": ["Sweet2026RDS", "Jensen2018SuddenVsPressure", "CochraneCPAPWithdrawal2011", "Soonsawad2016HFNC", "AbdelHady2011NC"] },
+    { "claim": "c3", "under": "Respiratory Support Weaning Algorithm", "step": "Wean to HFNC 2LPM for 24-72hrs",
+      "tip": "The European guideline allows HFNC for weaning. But trials at 2 L/min used it as the first step off CPAP, not after a failed room air trial, and disagreed on oxygen time. Pooled, stepping down to cannula added 7.80 days of oxygen versus stopping CPAP. A 2024 meta-analysis advises caution in extremely preterm infants. The search found no study of 24–72 hours.",
+      "refs": ["Sweet2026RDS", "AbdelHady2011NC", "Badiee2015HFNC", "vanDelft2020Weaning", "HFNCWeanMeta2024"] },
+    { "claim": "c4", "under": "Respiratory Support Weaning Algorithm", "step": "Wean flow by 0.25-0.5 LPM q24-48hrs",
+      "tip": "Cochrane found no eligible studies on how to wean HFNC. Trial protocols differ. One went down 0.5 L/min every hour once FiO₂ was 0.21, and another 1 L/min every 24 hours.",
+      "refs": ["CochraneHFNCDiscontinuation2015", "Badiee2015HFNC", "Soonsawad2016HFNC"] },
+    { "claim": "c5", "under": "Respiratory Support Weaning Algorithm", "step": "Consider microflow",
+      "tip": "The search found no study of this step for desaturations during an HFNC wean. The nearest is a 24-hour trial in babies ready to stop CPAP, where low-flow cannula had more desaturation episodes than staying on CPAP, a median of 76 versus 20.",
+      "refs": ["Yazdi2024ExtCPAP", "vanDelft2020Weaning"] },
+    { "claim": "c6", "under": "Respiratory Support Weaning Algorithm", "step": "Wean FiO₂ to 21% by 33 weeks PMA",
+      "tip": "The search found no source that sets this date. Two trials did bring FiO₂ to 0.21 on CPAP before stopping it. In a 2026 cohort, few babies of earlier gestation were off support before 36 weeks.",
+      "refs": ["AbdelHady2011NC", "Badiee2015HFNC", "Eguchi2026PMAWeaning"] },
+    { "claim": "c7", "under": "Respiratory Support Weaning Algorithm", "step": "Consider Diuretics algorithm",
+      "tip": "The search found no source for these triggers. On the drugs themselves, Cochrane found distal diuretics improve lung mechanics after 3 weeks of age in a few trials, but could not recommend routine or sustained loop diuretics. A 2026 meta-analysis found no significant effect on death or BPD.",
+      "refs": ["CochraneLoopDiuretics2011", "CochraneThiazide2011", "Neonatology2026DiureticsMA"] },
+    { "claim": "c8", "under": "Respiratory Support Weaning Algorithm", "step": "Echo for late PH assessment",
+      "tip": "A European review screens for PH with prolonged oxygen need or unsatisfactory improvement, and in established BPD at 36 weeks. A 2024 consensus considers echo on prolonged support, and says the best timing is uncertain.",
+      "refs": ["Hansmann2021BPDPH", "ERS2024DevLungPH"] }
+  ]
+}

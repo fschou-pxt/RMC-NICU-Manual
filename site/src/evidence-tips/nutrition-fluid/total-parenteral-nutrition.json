@@ -1,0 +1,22 @@
+{
+  "names": { "NICE2020": "NICE NG154", "Bolisetty2020": "Australasian consensus 2020", "Diller2023": "Cochrane 2023" },
+  "tips": [
+    { "claim": "c1", "at": "Peripheral",
+      "tip": "Sodium and potassium are close to the Australasian peripheral preterm bag (34 and 22 mmol/L). Calcium and phosphate differ: this row works out to a molar ratio of 0.5:1, below NICE's 0.75:1 to 1:1 (read in mmol). The Australasian bag holds both lower, at 3.5 mmol/L calcium and 3 mmol/L phosphate.",
+      "refs": ["Bolisetty2020", "NICE2020"] },
+    { "claim": "c2", "at": "Central",
+      "tip": "Calcium and phosphate here are 1:1 in mmol, at the top of the NICE range of 0.75:1 to 1:1. The Australasian preterm bag used after 24–48 hours carries more calcium: 17 mmol/L versus 12.5, with phosphate 13. What the baby gets per kg depends on the volume run.",
+      "refs": ["NICE2020", "Bolisetty2020", "Spath2022"] },
+    { "claim": "c3", "at": "Goal serum range",
+      "tip": "Potassium is the clearest difference: a VLBW PN study using ESPGHAN-based definitions calls anything under 3.5 mmol/L hypokalemia, and this range starts at 3. For calcium, phosphate and magnesium, the search found study cutoffs for abnormal values, not goal ranges. One review links phosphate under 5.6 mg/dL to rickets in preterm infants.",
+      "refs": ["Spath2022", "Notarbartolo2025", "Faienza2019"] },
+    { "claim": "c4", "at": "Consider frequent monitoring electrolytes",
+      "tip": "Guidelines go by the phase of PN, not its share of total fluid. NICE checks potassium, chloride and calcium daily while PN is started and advanced, then twice weekly; phosphate goes from daily to weekly. The Australasian consensus does electrolytes daily or as needed for 3–7 days, then once or twice a week.",
+      "refs": ["NICE2020", "Bolisetty2020"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Peripheral PN is meant for short-term use",
+      "tip": "NICE gives neonatal PN through a central line and considers a peripheral line in set situations, such as an expected course under 5 days. The Australasian reduced-mineral peripheral bag is also meant for short periods.",
+      "refs": ["NICE2020", "Bolisetty2020"] }
+  ]
+}

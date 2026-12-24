@@ -1,0 +1,31 @@
+{
+  "names": { "Arachchillage2022": "BSH guideline 2022" },
+  "tips": [
+    { "claim": "c1", "at": "Protein C/S",
+      "tip": "The British (BSH) guideline includes both, and wants them sent urgently in purpura fulminans. Newborn levels are normally low, so a heterozygous deficiency is hard to call. After an acute clot, BSH tests natural anticoagulants after 3 months of anticoagulation, though that advice is not specific to neonates.",
+      "refs": ["Arachchillage2022", "vanOmmen2017", "Andrew1988"] },
+    { "claim": "c2", "at": "Antithrombin III",
+      "tip": "BSH lists antithrombin deficiency among the inherited thrombophilias found in neonates. Severe deficiency needs antithrombin concentrate for heparin to work properly. Levels are normally low at birth and reach adult values over the first 6 months.",
+      "refs": ["Arachchillage2022", "vanOmmen2017"] },
+    { "claim": "c3", "at": "PT/INR",
+      "tip": "The search found no neonatal or pediatric guideline that lists PT/INR or aPTT as thrombophilia tests. One multicenter study from 15 days of age found PT close to adult values and aPTT longer, so it calls for age-specific ranges.",
+      "refs": ["Arachchillage2022", "Toulon2016"] },
+    { "claim": "c4", "at": "Anti-cardiolipin IgG/IgM",
+      "tip": "Anticardiolipin and β2-glycoprotein antibodies are both lab criteria for antiphospholipid syndrome. BSH considers testing in neonates with multiple unexplained clots. About 30% of babies of antibody-positive mothers carry them at birth, and clots in those babies are rare. BSH requires a repeat positive at least 12 weeks later.",
+      "refs": ["Arachchillage2022", "TzatzadakiAmantou2026"] },
+    { "claim": "c5", "at": "Factor V Leiden",
+      "tip": "BSH lists it among the inherited thrombophilias found in neonates, detected by PCR, and classes it as low risk. In a meta-analysis of perinatal arterial stroke, the odds ratio with factor V was 3.56.",
+      "refs": ["Arachchillage2022", "Kenet2010"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Which babies to test for thrombophilia",
+      "tip": "BSH goes by presentation: urgent protein C and S in purpura fulminans, a wider workup considered for multiple unexplained clots, and no routine screen after neonatal stroke. In neonatal VTE, it says inherited thrombophilia testing does not appear to change the type or length of treatment.",
+      "refs": ["Arachchillage2022"] },
+    { "id": "o2", "title": "Lupus anticoagulant is the third antiphospholipid test",
+      "tip": "The lab criteria for antiphospholipid syndrome have three parts: lupus anticoagulant, anticardiolipin and anti-β2-glycoprotein I. The manual's list has the last two. BSH considers antiphospholipid testing in neonates with multiple unexplained clots.",
+      "refs": ["Arachchillage2022"] },
+    { "id": "o3", "title": "Prothrombin G20210A gene variant",
+      "tip": "BSH names this variant and factor V Leiden as the two most commonly tested genes for clot risk, and lists both among defects found in neonates. In a meta-analysis of perinatal arterial stroke, its odds ratio was 2.02.",
+      "refs": ["Arachchillage2022", "Kenet2010"] }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "names": { "ProlactaCR2021": "Prolact CR label", "Prolacta2025": "Prolacta nutrition sheet 2025", "Embleton2023": "ESPGHAN 2022", "Amissah2020": "Cochrane 2020", "AdeniyiIpadeola2024": "Adeniyi-Ipadeola 2024" },
+  "tips": [
+    { "claim": "c1", "at": "When using Prolacta Prolact+ H2MF",
+      "tip": "Studies used cream the same way: on top of milk already fortified with human milk-based fortifier, starting at about 100 mL/kg/day of feeds. The trial enrolled infants of 750–1250 g. ESPGHAN finds too little evidence to recommend human milk-based fortifier routinely in the first place.",
+      "refs": ["Hair2014", "Hair2016", "AdeniyiIpadeola2024", "Embleton2023"] },
+    { "claim": "c2", "at": "Overcome fat absorption by gavage tube",
+      "tip": "Bench studies show fat is lost during delivery: in one, 40% with continuous feeds versus 11% with bolus. In another, fortifier plus cream raised fat delivery from 83% to 92% at 20 mL/hr, the one rate tested. One study called the losses clinically low. The search found no infant data for this reason.",
+      "refs": ["Rogers2010", "Paulsson2021", "Tabata2015", "Zozaya2018"] },
+    { "claim": "c2", "at": "Overcome low fat content in mother",
+      "tip": "The label and the 2014 trial both use cream when milk is under 20 kcal/oz. In that trial of 78 infants at 750–1250 g, weight gain was 14.0 versus 12.4 g/kg/day, and length also grew faster. A Cochrane review of one 14-infant trial found no evidence of an effect on growth.",
+      "refs": ["ProlactaCR2021", "Hair2014", "Amissah2020"] },
+    { "claim": "c3", "at": "Administer by itself through gavage tube",
+      "tip": "Mixing into milk is the way the label and the randomized trial do it. Giving cream by itself first is the difference: the search found it in one VLBW protocol, for continuous feeds, as a bolus every 4 hours, and that protocol calls it not a preferred practice.",
+      "refs": ["ProlactaCR2021", "Hair2016", "Salley2024"] },
+    { "claim": "c4", "at": "Depending on the fortified milk feeding volume",
+      "tip": "4 mL per 100 mL matches a published VLBW protocol, but that protocol counts it as about 2 kcal/oz, not 3.1. The search found no source for the 5 and 6 mL ratios. The label gives 2.6 kcal/mL and leaves the dose to the physician.",
+      "refs": ["Salley2024", "ProlactaCR2021", "Hair2016"] }
+  ]
+}

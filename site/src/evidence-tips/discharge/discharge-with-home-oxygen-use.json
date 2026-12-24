@@ -1,0 +1,28 @@
+{
+  "names": { "Hayes2019": "ATS 2019", "Kapur2020": "TSANZ 2020", "Cristea2021": "ATS 2021", "Duijts2020": "ERS 2020", "Fitzgerald2008": "TSANZ 2008", "Levin2023": "US expert survey 2023" },
+  "tips": [
+    { "claim": "c1", "at": "Dr. McCallin does not like to discharge on lower than 1/8 LPM",
+      "tip": "TSANZ lists 1/8 L/min as the lowest usual step, but says some centers go lower and some home regulators start at 0.02 L/min. ATS describes home flow meters from 0.1 L/min, and would consider a room air trial in a stable infant on less than that. The search found no set minimum for discharge.",
+      "refs": ["Kapur2020", "Hayes2019"] },
+    { "claim": "c2", "at": "Per Dr. McCallin: obtain baseline gas", "after": "atelectasis, etc.).",
+      "tip": "The two tests are weighted the other way in the literature. US experts agreed on a chest film near discharge for babies on home oxygen, with no condition about an earlier film. They did not agree on a routine gas. Cohorts split on whether pCO₂ around discharge predicts readmission: a 2006 one said yes but found no clear cutoff, a 2020 one said no.",
+      "refs": ["Levin2023", "Dawson2026", "DawsonSK2020", "Kovesi2006"] },
+    { "claim": "c3", "at": "Per Dr. McCallin: obtain baseline gas",
+      "tip": "Asking case by case fits, since neither ATS nor ERS wants inhaled bronchodilators or steroids used routinely. For recurrent cough or wheeze, ATS suggests a monitored trial of either. ERS keeps bronchodilators for a subgroup, such as asthma-like symptoms, and advises against inhaled steroids.",
+      "refs": ["Cristea2021", "Duijts2020"] },
+    { "claim": "c4", "at": "Ensure RT teaches mother proper usage of the tank",
+      "tip": "Teaching the equipment before discharge fits. ATS goes further: it wants all home caregivers taught, not the mother alone, with competency documented. The teaching also covers the home pulse oximeter and the risk of smoking and open flames near oxygen. No source found says which discipline should teach.",
+      "refs": ["Hayes2019", "Dawson2026", "Kapur2020"] },
+    { "claim": "c5", "at": "Peds pulm generally likes follow up 2-4 weeks post discharge",
+      "tip": "Timing differs. US experts want an in-person pulmonary visit within 1 month, TSANZ says 4–6 weeks, and a 2026 review has weekly to monthly visits during weaning. ATS asks for regular follow-up without an interval. The search found nothing on seeing the PCP first.",
+      "refs": ["Levin2023", "Kapur2020", "Dawson2026", "Hayes2019"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Overnight oximetry on the home flow before discharge",
+      "tip": "TSANZ wants overnight oximetry in the days before discharge, plus a check that the baby tolerates a short disconnection from oxygen. A 2026 review also finds an overnight study useful to confirm the baby is stable on the home flow.",
+      "refs": ["Kapur2020", "Dawson2026"] },
+    { "id": "o2", "title": "Pulse oximeter at home, with caregiver training",
+      "tip": "ATS recommends pulse oximetry at home for children on home oxygen, and says caregivers need training to use it.",
+      "refs": ["Hayes2019"] }
+  ]
+}

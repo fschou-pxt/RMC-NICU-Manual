@@ -70,6 +70,9 @@ def chapter_label(ch, title):
 
 
 def main_content(html):
+    # evidence badges beside the text are not the manual's words
+    html = re.sub(r' ?<span class="ev-mark[^>]*>(?:<b>[^<]*</b>\s*)?<button[^>]*>[^<]*</button></span>', "", html)
+    html = re.sub(r'<p class="ev-(?:here|steps)">\s*</p>', "", html)
     m = re.search(r'<div class="sl-markdown-content">', html)
     # the content ends where Starlight's footer (previous/next links, chat bubble) begins
     end = html.find("<footer", m.end()) if m else -1

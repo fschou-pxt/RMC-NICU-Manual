@@ -1,0 +1,34 @@
+{
+  "names": { "Embleton2023": "ESPGHAN 2022", "Abiramalatha2021": "Cochrane 2021", "PereiraDaSilva2019": "Pereira-da-Silva 2019", "Bloomfield2022": "Bloomfield 2022 (NEJM)", "SanchezHolgado2025": "Sanchez-Holgado 2025" },
+  "tips": [
+    { "claim": "c1", "at": "Weight gain by 15-20 g/kg/day",
+      "tip": "A 2018 analysis supports 15–20 from 23 to 36 weeks, but not beyond. Expected gain falls with age: on the 2025 Fenton charts it is about 9 g/kg/day at 37–40 weeks, and ESPGHAN puts fetal gain at 10–13 by 35–37 weeks.",
+      "refs": ["Fenton2018", "Fenton2025", "Embleton2023"] },
+    { "claim": "c2", "at": "Length increase by 0.8-1 cm/week",
+      "tip": "This is slower than the charts before 37 weeks. Fenton 2025 shows 1.4 cm/week at 23–31 weeks and 1.1–1.2 at 32–36, reaching 0.8–0.9 at 37–40. A 2019 review is closer to the manual, with a goal of about 0.9–1.1.",
+      "refs": ["Fenton2025", "PereiraDaSilva2019", "Fenton2018"] },
+    { "claim": "c3", "at": "Head circumference increase by 0.8-1 cm/week",
+      "tip": "This fits 23–30 weeks, where a review gives 0.9–1.0 cm/week. Head growth then slows on the 2025 Fenton charts, to 0.7–0.8 at 32–36 weeks and about 0.5 at 37–40 weeks.",
+      "refs": ["PereiraDaSilva2019", "Fenton2025", "Fenton2018"] },
+    { "claim": "c4", "at": "Weight/length/head circumference to follow",
+      "tip": "ESPGHAN also follows all three on a growth chart. Fenton's group aims for growth roughly parallel to the curves and sets no percentile as the goal.",
+      "refs": ["Embleton2023", "Fenton2024", "Fenton2026"] },
+    { "claim": "c5", "at": "Calories: 120-130 kcal/kg/day",
+      "tip": "This sits inside both ESPGHAN's 115–140 and the AAP's 110–130, as listed in a 2025 review. ESPGHAN goes above 140, up to 160, when growth lags and protein is already adequate.",
+      "refs": ["Embleton2023", "Alur2025"] },
+    { "claim": "c6", "at": "Protein: 3.0-3.5 g/kg/day",
+      "tip": "ESPGHAN recommends at least 3.5–4.0 for very preterm infants, up to 4.5 if growth is slow. A 2025 review lists the AAP target as 3.5–4.0. The linked NEJM trial tested extra IV amino acids in the first 5 days, not enteral protein. One meta-analysis does report possible harm at 3.5 or more in the first 4 weeks.",
+      "refs": ["Embleton2023", "Alur2025", "Bloomfield2022", "Das2024"] },
+    { "claim": "c7", "at": "Fluids: 120-180 ml/kg/day",
+      "tip": "The upper end fits. The lower end is the difference: ESPGHAN uses 150–180 for most growing preterm infants and goes as low as 135 if nutrition needs are met. The AAP range, as listed in a review, is 135–200. The search found no source that goes down to 120 on full feeds.",
+      "refs": ["Embleton2023", "Alur2025"] },
+    { "claim": "c8", "at": "Obtain Na, Phos, ALP, BUN",
+      "tip": "Weekly labs fit, though a 2019 review says every other week is also enough in stable infants. Bone labs are timed differently: a 2025 review screens by risk, starting around 4–6 weeks of age and repeating every 1–2 weeks. The 2019 review also finds urine sodium a better marker than serum.",
+      "refs": ["PereiraDaSilva2019", "Grover2025", "Embleton2023"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Calcium is usually checked along with phosphorus and ALP",
+      "tip": "ESPGHAN recommends regular checks of both phosphorus and calcium. Most published bone-disease screening starts with serum calcium, phosphorus and ALP together.",
+      "refs": ["Embleton2023", "Grover2025"] }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "names": {
+    "Stewart2011Loop": "Cochrane 2011, loop diuretics", "Stewart2011Distal": "Cochrane 2011, thiazides", "Hansmann2021EPPVDN": "European PH consensus review 2021",
+    "Varghese2024PPHNet": "ERS consensus 2024", "Abman2017Interdisciplinary": "Severe BPD consensus 2017", "Greenberg2025Furosemide": "Greenberg 2025 trial"
+  },
+  "tips": [
+    { "claim": "c1", "under": "Diuretics Algorithm", "step": "Obtain baseline Chest X-Ray",
+      "tip": "The search found no guideline, review or trial that uses congestion or edema on the film to decide on diuretics. Cochrane does say that lung edema often complicates lung disease in preterm infants.",
+      "refs": ["Stewart2011Loop"] },
+    { "claim": "c2", "under": "Diuretics Algorithm", "step": "Pulmonary congestion/edema? Yes",
+      "tip": "Centers vary widely in using diuretics. Cochrane found that furosemide improves compliance and oxygenation in babies over 3 weeks old with chronic lung disease, but could not recommend routine or sustained use without outcome data. A 2017 consensus lists a diuretic trial as one option for severe spells.",
+      "refs": ["Stewart2011Loop", "Abman2017Interdisciplinary"] },
+    { "claim": "c3", "under": "Diuretics Algorithm", "step": "Pulmonary congestion/edema? No",
+      "tip": "Practice is split. In severe BPD, the share of days on a loop diuretic ran from 7.3% at the lowest-use center to 49.4% at the highest, with no significant difference in mortality. The search found no study comparing an empiric trial with no diuretic in babies without edema on X-ray.",
+      "refs": ["Bamat2021Loop", "Slaughter2013Variation"] },
+    { "claim": "c4", "under": "Diuretics Algorithm", "step": "Lasix IV 1mg/kg/day or PO 2mg/kg/day",
+      "tip": "This was the low-dose arm of a 2025 trial, where electrolyte problems were more frequent than on placebo, and the most common dose in a BPD cohort. The search found no trial of a 2-day course. In that cohort the diuretic response roughly halved on day 2 and again on day 3.",
+      "refs": ["Greenberg2025Furosemide", "Bamat2024Tolerance"] },
+    { "claim": "c5", "under": "Diuretics Algorithm", "step": "Consider Aldactazide for long-term therapy",
+      "tip": "The drugs fit: in Cochrane's few trials, 4 weeks of treatment improved compliance and cut furosemide use in babies over 3 weeks old. But a 2012 review found limited data on long-term benefit, and the search found no study after Lasix has failed. A European review wants a multidisciplinary look at need and duration, because of growth and bone disease.",
+      "refs": ["Stewart2011Distal", "Hansmann2021EPPVDN", "Segar2012Review"] },
+    { "claim": "c6", "under": "Diuretics Algorithm", "step": "Continue to wean respiratory support",
+      "tip": "The search found no source on how to wean after a baby responds to Lasix or starts Aldactazide.",
+      "refs": [] },
+    { "claim": "c7", "under": "Diuretics Algorithm", "step": "Consider further workup and/or wean pressure/flow",
+      "tip": "Consensus papers agree on further workup. They look for pulmonary hypertension by echo, and consider catheterization when a baby does not improve on optimized support or needs more diuretic than the lung disease explains. The search found nothing on weaning pressure or flow empirically at this point.",
+      "refs": ["Hansmann2021EPPVDN", "Varghese2024PPHNet"] },
+    { "claim": "c8", "under": "Diuretics Algorithm", "step": "Consider repeating Chest X-Ray",
+      "tip": "The search found no source on repeating the film when a baby does not respond to diuretics. The nearest is a 2024 consensus saying chest X-ray and CT may help guide ventilator settings.",
+      "refs": ["Varghese2024PPHNet"] },
+    { "claim": "c9", "under": "Diuretics Algorithm", "step": "Echo for late PH assessment",
+      "tip": "A European review screens babies with prolonged oxygen need or unsatisfactory improvement, and everyone with BPD at 36 weeks. A 2024 consensus adds repeat echo on prolonged support, especially with recurrent desaturations.",
+      "refs": ["Hansmann2021EPPVDN", "Varghese2024PPHNet", "Abman2017Interdisciplinary"] },
+    { "claim": "c10", "under": "Diuretics Algorithm", "step": "Consider CBC for Anemia",
+      "tip": "The search found no guideline on checking a CBC for persistent oxygen need. Whether treating anemia helps the desaturations is unsettled. One observational study in ELBW infants saw fewer after transfusion past the first week, but in a trial under 1000 g a liberal transfusion strategy did not reduce them.",
+      "refs": ["AbuJawdeh2014IH", "Franz2025ETTNOIH"] }
+  ]
+}

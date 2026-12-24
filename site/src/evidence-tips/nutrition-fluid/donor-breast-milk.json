@@ -1,0 +1,13 @@
+{
+  "names": { "Embleton2023": "ESPGHAN 2022", "Parker2026": "AAP 2026", "Quigley2024": "Cochrane 2024", "WHO2022": "WHO 2022" },
+  "tips": [
+    { "claim": "c1", "at": "GA < 32 weeks or BW < 1,500g",
+      "tip": "ESPGHAN uses these same cutoffs for fortified donor milk over preterm formula. AAP 2026 recommends donor milk for infants 1500 g or less. Cochrane found it cuts NEC by about half compared with formula in this group.",
+      "refs": ["Embleton2023", "Parker2026", "Quigley2024", "WHO2022"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Donor milk is for when mother's own milk is unavailable or runs short",
+      "tip": "AAP, ESPGHAN and WHO all describe donor milk as the backup to mother's own milk. AAP continues it until NEC risk is low, around 34–36 weeks PMA.",
+      "refs": ["Parker2026", "Embleton2023", "WHO2022"] }
+  ]
+}

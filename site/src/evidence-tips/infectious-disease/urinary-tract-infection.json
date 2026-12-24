@@ -1,0 +1,34 @@
+{
+  "names": { "Bryant2025": "European guideline 2025", "Gnech2026": "EAU/ESPU 2026", "Buettcher2021": "Swiss consensus 2021", "Magers2026": "Magers 2026 (NICU guideline)", "NICE2022": "NICE 2022" },
+  "tips": [
+    { "claim": "c1", "at": "CBC/D",
+      "tip": "European and Swiss guidelines include a CBC in the workup. In one NICU case-control study, the WBC count did not separate babies with UTI from those without.",
+      "refs": ["Bryant2025", "Buettcher2021", "Foglia2012"] },
+    { "claim": "c2", "at": "(optional) CRP",
+      "tip": "Optional fits. European and Swiss guidelines list CRP as a test to consider. A Canadian practice summary reports low sensitivity and specificity for UTI in neonates, and a NICU study found it did not tell who had one.",
+      "refs": ["Bryant2025", "Buettcher2021", "Ting2022", "Foglia2012"] },
+    { "claim": "c3", "at": "Blood culture",
+      "tip": "Swiss and European guidelines include it for neonates. In NICU cohorts, the blood grew the same organism in 13% of UTIs that had a blood culture within 3 days, and in 8% of VLBW infants with UTI.",
+      "refs": ["Buettcher2021", "Bryant2025", "Downey2013", "Kilpatrick2024"] },
+    { "claim": "c4", "at": "Urinalysis (straight cath)",
+      "tip": "This covers the UA and the culture. European and Swiss guidelines and a published NICU guideline use a catheter or suprapubic sample. Under 2 months, clean catch can be contaminated in up to 38%. NICE, writing for all children under 16, prefers clean catch where possible.",
+      "refs": ["Bryant2025", "Buettcher2021", "Gnech2026", "Magers2026", "NICE2022"] },
+    { "claim": "c5", "at": "Ampicillin and gentamicin",
+      "tip": "This is the usual starting pair, including in WHO advice. UTI picked up in the NICU is the difference. After a long stay, earlier antibiotics or a urinary catheter, a 2026 review goes broader, guided by unit resistance and colonization. The European guideline considers vancomycin if the baby is severely unwell.",
+      "refs": ["Bryant2025", "Magers2026", "Ting2022", "Lashkar2026"] },
+    { "claim": "c6", "at": "do not need to repeat urine culture",
+      "tip": "NICE, EAU/ESPU, European and Swiss guidelines agree when the child is well or responding. A published NICU guideline still repeats it for a multidrug-resistant organism, no clinical response, or before a VCUG.",
+      "refs": ["NICE2022", "Gnech2026", "Bryant2025", "Buettcher2021", "Magers2026"] },
+    { "claim": "c7", "at": "repeat of urine culture may be considered",
+      "tip": "European and Swiss guidelines and a published NICU guideline all repeat the urine when the response is inadequate. The European guideline reassesses at 48 hours, looking for the cause rather than simply broadening antibiotics.",
+      "refs": ["Bryant2025", "Buettcher2021", "Magers2026", "Lashkar2026"] },
+    { "claim": "c8", "at": "consult ID if recurrent UTI",
+      "tip": "Referral fits, but usually to someone else. NICE sends recurrent UTI to a pediatric specialist, and European and NICU guidance point to imaging and nephrology/urology. ID is named for premature infants, resistant organisms, treatment failure and some prophylaxis decisions.",
+      "refs": ["NICE2022", "Bryant2025", "Magers2026", "Lashkar2026", "Buettcher2021"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "CSF culture in neonates with UTI",
+      "tip": "Swiss and European guidelines include CSF with the blood and urine cultures in neonates. In a NICU cohort, 7% of UTIs had a CSF culture within 3 days, and 2 of those 77 grew the same organism.",
+      "refs": ["Buettcher2021", "Bryant2025", "Downey2013"] }
+  ]
+}

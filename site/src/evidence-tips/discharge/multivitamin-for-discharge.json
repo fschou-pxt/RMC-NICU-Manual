@@ -1,0 +1,11 @@
+{
+  "names": { "Armstrong2011": "AAP iron report summary 2011", "ESPGHAN2025PostDischarge": "ESPGHAN 2025", "Embleton2023": "ESPGHAN 2022", "Mills2012": "Cochrane 2012", "Wagner2008": "AAP 2008", "Domellof2014": "ESPGHAN 2014" },
+  "tips": [
+    { "claim": "c1", "at": "Birth GA < 37 weeks: multivitamin with iron",
+      "tip": "ESPGHAN also recommends iron and vitamin D after discharge. The difference is that some preterm babies do not need added iron. The AAP summary gives 2 mg/kg/day to breastfed babies, relies on iron-fortified formula for others, and skips it after multiple transfusions. For birth weights under 1,800 g, ESPGHAN holds iron while ferritin is above 300 µg/L.",
+      "refs": ["ESPGHAN2025PostDischarge", "Armstrong2011", "Embleton2023", "Abrams2013"] },
+    { "claim": "c2", "at": "Birth GA ≥ 37 weeks: multivitamin without iron",
+      "tip": "AAP gives all infants vitamin D 400 IU/day, and healthy term babies have enough iron for at least 4 months. Two groups differ: ESPGHAN gives iron 1–2 mg/kg/day at birth weights of 2,000–2,500 g, and the AAP summary adds 1 mg/kg/day from 4 months if mostly or fully breastfed.",
+      "refs": ["Wagner2008", "Armstrong2011", "Domellof2014"] }
+  ]
+}

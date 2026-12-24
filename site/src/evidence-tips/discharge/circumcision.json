@@ -1,0 +1,22 @@
+{
+  "names": { "AAP2012TechReport": "AAP 2012", "AAP2022VitK": "AAP 2022", "UNCNCCC2025": "UNC guideline 2025" },
+  "tips": [
+    { "claim": "c1", "at": "May be performed by the on-call Family Care Center pediatrician",
+      "tip": "Age limits differ. UNC's NICU team does them up to 44 weeks corrected, and one urology clinic under 8 weeks corrected. Complications do rise with age: in a Kenyan program, 1.1% under one month versus 3.4% after.",
+      "refs": ["UNCNCCC2025", "CUAJ2019", "Young2012", "Weiss2010", "Horowitz2001"] },
+    { "claim": "c2", "at": "There must be a statement stating that the patient is medically cleared",
+      "tip": "AAP says to circumcise electively when the baby is stable and healthy, and UNC will not do it in a baby with an illness that still needs monitoring. In one study, NICU and special care babies had 4 times the odds of a complication compared with the well-baby nursery.",
+      "refs": ["AAP2012TechReport", "UNCNCCC2025", "NICUComplications2015"] },
+    { "claim": "c3", "at": "The patient must have received IM Vitamin K prior to the procedure",
+      "tip": "IM vitamin K is the standard, and a single oral dose carried more VKDB than IM. The difference is the firm requirement: a 2024 review and a 2025 paper describe circumcising selected infants without the IM dose, with counseling and a bleeding plan. Multiple oral doses did not differ significantly from IM. None of these sources reports on circumcision at 30 days or older.",
+      "refs": ["AAP2022VitK", "Sankar2016", "JPU2024VitKReview", "Urology2025VitK"] },
+    { "claim": "c4", "at": "Monitor for 2 hrs before discharge",
+      "tip": "The search found no source that tests or recommends a set observation time. One urology clinic watched babies for at least 20 minutes. In another clinic, 4.3% bled during recovery and 0.9% bled after going home and needed the ED.",
+      "refs": ["CUAJ2019", "Williams2020"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Pain control for the procedure",
+      "tip": "AAP calls for adequate analgesia at every newborn circumcision. Sucrose and positioning are add-ons, not enough alone. For low birth weight infants AAP chooses a penile nerve block, because topical creams may irritate their skin more.",
+      "refs": ["AAP2012TechReport"] }
+  ]
+}

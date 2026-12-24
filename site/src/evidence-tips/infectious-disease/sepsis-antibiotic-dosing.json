@@ -1,0 +1,32 @@
+{
+  "names": { "FDA_Ampicillin": "FDA ampicillin label", "FDA_Meropenem": "FDA meropenem label", "FDA_Cefepime": "FDA cefepime label", "FDA_Gentamicin": "FDA gentamicin label", "FDA_Oxacillin": "FDA oxacillin label", "Rao2016": "Cochrane 2016", "Germovsek2018": "NeoMero PK 2018" },
+  "tips": [
+    { "claim": "c1", "at": "Ampicillin", "in": "Table 1",
+      "tip": "Through 28 days, these doses match the AAP 2019 GBS guidance, the FDA label and a neonatal PK study. The search found no neonatal source for the doses from 29 days on.",
+      "refs": ["Daniels2022", "FDA_Ampicillin", "Tremoulet2014"] },
+    { "claim": "c2", "at": "Cefepime", "in": "Table 1",
+      "tip": "A 2021 review supports 30–50 mg/kg q12h in neonates. The 30 mg/kg dose is the question: a neonatal PK model found a high risk of underdosing, and needed 50 mg/kg q12h at an MIC of 4 mg/L or 40 mg/kg q8h at 8 mg/L. Neither source splits doses at 14 days. The FDA label starts at 2 months of age.",
+      "refs": ["McDonald2021", "Zhao2020", "FDA_Cefepime"] },
+    { "claim": "c3", "at": "Gentamicin*", "in": "Table 1",
+      "tip": "Neonatal studies tested 4–5 mg/kg every 24–48 hours in similar age bands. Cochrane found higher peaks and lower troughs with once-daily dosing, mostly in infants above 32 weeks. The FDA label still lists multiple doses a day. The exact bands come from NeoFax, which could not be checked.",
+      "refs": ["Hollander2023", "Rao2016", "FDA_Gentamicin"] },
+    { "claim": "c4", "at": "Oxacillin", "in": "Table 1",
+      "tip": "The highest dose here, 25 mg/kg q6h, is the lowest modeled in a 2026 PK study of 22 infants, and it missed the target. Continuous infusion of 160 mg/kg/day met it for an MIC up to 0.5. The study had one infant below 32 weeks and under 14 days old. The FDA label goes the other way: 25 mg/kg/day for premature infants and neonates.",
+      "refs": ["Lee2026", "FDA_Oxacillin"] },
+    { "claim": "c5", "at": "Meropenem", "in": "Table 1",
+      "tip": "The FDA label, for intra-abdominal infection, gives the same doses, except 30 mg/kg q8h for infants born at 32 weeks or later once they are 2 weeks old. It infuses over 30 minutes. A 102-baby trial in Gram-negative sepsis had better outcomes with 4 hours. A PK study in 19 VLBW infants found 30 minutes acceptable.",
+      "refs": ["FDA_Meropenem", "Smith2011", "Shabaan2017", "Padari2012"] },
+    { "claim": "c6", "at": "Levels should be monitored", "in": "Table 1",
+      "tip": "The FDA label checks gentamicin levels, keeping the trough below 2 mcg/mL. For vancomycin, 2020 consensus guidance prefers AUC over troughs. In a neonatal cohort, troughs above 15 mg/L went with more kidney injury and no better infection outcomes. The search found no source for the 48-hour mark.",
+      "refs": ["FDA_Gentamicin", "Hollander2023", "Coggins2026", "Chung2026"] },
+    { "claim": "c7", "at": "Ampicillin", "in": "Table 2",
+      "tip": "These are the AAP 2019 doses for GBS meningitis through 28 days. The FDA label gives no higher dose for meningitis. A 2022 review found no PK or efficacy data behind the AAP doses, and noted seizures at high levels.",
+      "refs": ["Daniels2022", "FDA_Ampicillin", "Lim2022"] },
+    { "claim": "c8", "at": "Cefepime", "in": "Table 2",
+      "tip": "The search found no source on dosing for neonatal meningitis. The nearest is a 2021 review supporting 30–50 mg/kg q12h in neonates in general, with seizures among the reported side effects. The FDA label has not established safety below 2 months.",
+      "refs": ["McDonald2021", "FDA_Cefepime"] },
+    { "claim": "c9", "at": "Meropenem", "in": "Table 2",
+      "tip": "The dose and intervals match the NeoMero studies. The 4-hour infusion is the difference. NeoMero infused over 30 minutes, and its model found that longer infusions keep CSF above the MIC for less time. A trial used 4 hours for meningitis but did not report those babies separately in its abstract.",
+      "refs": ["Germovsek2018", "Shabaan2017"] }
+  ]
+}

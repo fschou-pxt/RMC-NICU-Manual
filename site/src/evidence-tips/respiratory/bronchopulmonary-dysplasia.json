@@ -1,0 +1,37 @@
+{
+  "names": {
+    "Tyson1999": "NICHD trial 1999", "Darlow2016": "Cochrane 2016", "Brion2003": "Cochrane 2003", "Embleton2023": "ESPGHAN 2022",
+    "Cummings2022": "AAP 2022", "Lemyre2020": "CPS 2020", "Doyle2006": "DART trial 2006", "Anarna2026": "Cochrane 2026"
+  },
+  "tips": [
+    { "claim": "c1", "at": "Reserved for BW < 1,000g AND GA < 28 weeks",
+      "tip": "This is close to the NICHD trial: ELBW infants on respiratory support 24 hours after birth, where IM vitamin A lowered death or chronic lung disease from 62% to 55%. The search found no guideline with a weight or gestational age cutoff. A 2022 umbrella review found less BPD but not less BPD or death combined, and raised a possible increase in mortality.",
+      "refs": ["Tyson1999", "Abiramalatha2022"] },
+    { "claim": "c2", "at": "Dose: 5,000 units 3 times per week",
+      "tip": "Same regimen as the NICHD trial, given IM. When it was compared with other schedules, once-weekly dosing made vitamin A deficiency worse and higher doses did not reduce it. Cochrane notes that the injections hurt.",
+      "refs": ["Tyson1999", "Ambalavanan2003", "Darlow2016"] },
+    { "claim": "c3", "at": "Dose: 250 units/kg/dose SQ",
+      "tip": "The search found no study of this regimen for BPD. Pooling 12 randomized trials of erythropoietin showed no significant effect on BPD at 36 weeks. Two retrospective cohorts did report less BPD with it. Cochrane finds early use probably lowers NEC and severe IVH.",
+      "refs": ["Li2022", "Bui2019", "Rayjada2012", "Anarna2026"] },
+    { "claim": "c4", "at": "Ferrous sulfate 3 mg/kg/dose PO twice daily",
+      "tip": "Twice daily adds up to 6 mg/kg/day. That is ESPGHAN's upper limit for babies on erythropoietin. For other VLBW infants ESPGHAN gives 2–3 mg/kg/day from 2 weeks of age, and says to avoid staying above 3 in most cases.",
+      "refs": ["Embleton2023"] },
+    { "claim": "c5", "at": "Vitamin E 25 units oral twice daily",
+      "tip": "ESPGHAN doses vitamin E by weight, 2.2–11 mg/kg/day, not as a fixed dose. It saw no clinical benefit from supplements, and some data link high intakes to sepsis and NEC. In Cochrane, supplements raised sepsis in VLBW infants but lowered severe ROP. The search found nothing linking vitamin E to BPD prevention.",
+      "refs": ["Embleton2023", "Brion2003"] },
+    { "claim": "c6", "at": "Discontinue Epogen, Ferrous sulfate, and Vitamin E",
+      "tip": "Iron is the difference: ESPGHAN continues it, as supplements or fortified formula, until 6–12 months corrected age. For Epogen and vitamin E the search found no guideline stop date. A 2020 trial stopped erythropoietin at 32 weeks PMA, and one center's BPD bundle continued it to discharge.",
+      "refs": ["Embleton2023", "Juul2020", "Villosis2021"] },
+    { "claim": "c7", "at": "Total of 0.89 mg/kg over 10 days",
+      "tip": "Same total dose and length as the DART trial of ventilator-dependent infants, where 60% were extubated by day 10 versus 12% on placebo. The daily steps could not be checked, because the trial's abstract does not list them. AAP supports low-dose courses and advises against 0.5 mg/kg/day or more.",
+      "refs": ["Doyle2006", "Cummings2022", "Lemyre2020"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Checking ferritin while on iron",
+      "tip": "ESPGHAN follows VLBW infants with repeated ferritin levels, since iron status varies with transfusions and blood draws. Above 300 µg/L, it stops iron and fortification until the level comes back down.",
+      "refs": ["Embleton2023"] },
+    { "id": "o2", "title": "Who gets dexamethasone, when, and talking with parents",
+      "tip": "The Canadian society considers low-dose dexamethasone after the first week, for individual babies at high risk of BPD or with evolving BPD, not for every ventilated baby. AAP says to decide together with the parents and document the discussion.",
+      "refs": ["Lemyre2020", "Cummings2022"] }
+  ]
+}

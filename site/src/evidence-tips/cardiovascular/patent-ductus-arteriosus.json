@@ -1,0 +1,16 @@
+{
+  "names": { "AAP2025PDA": "AAP 2025", "CPS2022PDA": "CPS 2022", "ERDS2025": "European RDS guideline 2025", "Jasani2022Cochrane": "Cochrane 2022", "PDARCT2026": "PDA trial 2026", "JAMANO2026": "Mitra 2026" },
+  "tips": [
+    { "claim": "c1", "at": "Routine screening on DOL7",
+      "tip": "The search found no source for DOL 7, and the Canadian and European guidelines name no routine screening day. Published screening is earlier. A national cohort linked echo before day 3 with lower in-hospital mortality in extremely preterm infants. One center screened at 12–18 hours and had less death or severe BPD than its historical controls.",
+      "refs": ["CPS2022PDA", "ERDS2025", "Roze2015", "Giesinger2023"] },
+    { "claim": "c2", "at": "IV acetaminophen (Tylenol) 15mg/kg",
+      "tip": "The dose fits, and CPS supports a second course. Length differs: 3 days in one trial, 5–7 in others. Drug choice differs too: CPS prefers ibuprofen, and IV acetaminophen closed fewer PDAs in that trial (52% vs 78%), though Cochrane found probably little or no difference. AAP lists either drug. A Canadian cohort under 29 weeks saw higher mortality odds than with ibuprofen, possibly confounded.",
+      "refs": ["CPS2022PDA", "Dani2021", "Jasani2022Cochrane", "AAP2025PDA", "JAMANO2026"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Whether to treat early or wait",
+      "tip": "AAP does not recommend prophylactic or early (under 2 weeks) medical closure, because trials show no benefit over expectant management. In a 2026 trial at 22–28 weeks, death or BPD did not differ between the groups, but survival was higher with expectant management.",
+      "refs": ["AAP2025PDA", "PDARCT2026"] }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "names": {
+    "Hand2022": "AAP report 2022", "AAP2022press": "AAP news release 2022", "Ng2018": "CPS 2018", "Mihatsch2016": "ESPGHAN 2016",
+    "Fiesack2021": "Belgian consensus 2021", "Ardell2018": "Cochrane 2018", "WHO2017": "WHO 2017", "HospiraVitK2025": "Vitamin K label 2025"
+  },
+  "tips": [
+    { "claim": "c1", "at": "Vitamin K Deficiency Bleeding (VKDB) remains",
+      "tip": "The AAP says VKDB appears to be rising with parental refusal. In a 2026 US cohort, babies without vitamin K had 2.4 times the risk of intracranial bleeding. A 2016 review found more VKDB after a single oral dose than after IM. Multiple oral doses did not differ significantly from IM.",
+      "refs": ["Hand2022", "Scott2026", "Simatou2026", "Sankar2016"] },
+    { "claim": "c2", "at": "Vitamin K should be administered to all newborn infants",
+      "tip": "This is the AAP wording, and the Canadian (CPS) dose and 6-hour window are the same. WHO also gives 1 mg IM, after the first hour of skin-to-skin. The US drug label says 0.5–1 mg within one hour of birth.",
+      "refs": ["AAP2022press", "Ng2018", "WHO2017", "HospiraVitK2025"] },
+    { "claim": "c3", "at": "Preterm infants weighing ≤1500 g", "after": "as a single, intramuscular dose.",
+      "tip": "This is the AAP dose. Canada gives a flat 0.5 mg IM at 1,500 g or less, and 1 mg IM is the WHO dose for preterm infants and the Belgian dose below 32 weeks. Cochrane found no studies against no treatment in preterm infants, and dosing studies suggest current doses give levels above physiologic.",
+      "refs": ["AAP2022press", "Ng2018", "WHO2017", "Fiesack2021", "Ardell2018"] },
+    { "claim": "c4", "at": "A single intravenous dose of vitamin K",
+      "tip": "CPS does not support routine IV either, because a single 0.2 mg IV dose may protect less against late VKDB than IM. ESPGHAN agrees IV seems less effective, but says it may be considered in preterm infants. Belgium uses 0.5 mg IV below 32 weeks when IM is not possible, then 1 mg IM once lipids stop.",
+      "refs": ["Ng2018", "Mihatsch2016", "Clarke2006", "Fiesack2021"] },
+    { "claim": "c5", "at": "Pediatricians and other health care providers",
+      "tip": "AAP wording. CPS also advises counseling parents who decline, and ESPGHAN wants the refusal documented. In a US cohort of 5.2 million babies, the share who did not get vitamin K went from 3.1% in 2017 to 6.8% in 2025.",
+      "refs": ["AAP2022press", "Ng2018", "Mihatsch2016", "Scott2026"] },
+    { "claim": "c6", "at": "VKDB should be considered when evaluating bleeding",
+      "tip": "AAP and CPS both say this. Late VKDB usually shows up at 2–8 weeks but can come as late as 6 months. Cases are reported despite the birth dose, including in preterm infants fed breast milk exclusively.",
+      "refs": ["AAP2022press", "Ng2018", "Fiesack2021", "Clarke2022"] },
+    { "claim": "c7", "under": "Dosing table",
+      "tip": "The 1 mg dose is the AAP's, and the next three rows land within its 0.3–0.5 mg/kg. The last row can fall short: 0.1 mg is under 0.3 mg/kg once the baby weighs more than about 333 g. Canada skips the bands and gives 0.5 mg to everyone at 1,500 g or less. The volumes match the 1 mg/0.5 mL product.",
+      "refs": ["AAP2022press", "Ng2018", "HospiraVitK2025"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Oral vitamin K when parents decline the injection",
+      "tip": "If parents still decline after counseling, CPS recommends 2 mg by mouth at the first feed, again at 2–4 weeks and at 6–8 weeks. The Belgian consensus calls its oral regimen slightly inferior. In a 2016 review, a single oral dose carried a higher VKDB risk than IM.",
+      "refs": ["Ng2018", "Fiesack2021", "Sankar2016"] }
+  ]
+}

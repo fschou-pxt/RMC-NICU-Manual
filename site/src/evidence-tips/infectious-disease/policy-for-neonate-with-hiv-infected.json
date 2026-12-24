@@ -1,0 +1,29 @@
+{
+  "names": { "Abuogi2024": "AAP 2024", "Chadwick2020": "AAP 2020", "Byrne2025": "BHIVA 2025", "SPN2026": "Scottish Perinatal Network 2026", "Vijayan2021": "Vijayan 2021", "Pecci2022": "Pecci 2022", "Siegel2007": "CDC/HICPAC 2007" },
+  "tips": [
+    { "claim": "c1", "at": "Universal precautions including eye covers",
+      "tip": "CDC lists HIV under Standard Precautions, with eye protection or a face shield when blood or fluid may splash, such as suctioning or intubation. The search found no HIV newborn guideline on staff protection at delivery.",
+      "refs": ["Siegel2007"] },
+    { "claim": "c2", "at": "Do NOT handle unwashed neonate",
+      "tip": "Early bathing is debated. A Scottish guideline bathes as soon as practical without letting the baby get cold, and a 2021 US review bathes at birth. US perinatal HIV hotline clinicians see no clear evidence for early bathing, and say delayed bathing helps prevent hypothermia and hypoglycemia. The search found no source that limits handling before the bath.",
+      "refs": ["SPN2026", "Vijayan2021", "Pecci2022"] },
+    { "claim": "c3", "at": "Hold all injections until infant is bathed",
+      "tip": "The search found no guideline or study on giving injections before or after the bath in HIV-exposed newborns. The nearest UK guidance says vaccines follow the national schedule.",
+      "refs": ["Byrne2025"] },
+    { "claim": "c4", "at": "All pregnant persons with HIV will be referred",
+      "tip": "BHIVA wants this talk by the end of the second trimester at the latest. US reviews aim for a feeding plan by the third trimester. They describe a team that includes obstetrics, HIV specialists, pediatrics or pediatric ID, and lactation, rather than one referral service.",
+      "refs": ["Byrne2025", "Short2025", "Unwala2026", "Powell2023"] },
+    { "claim": "c5", "at": "While avoidance of breastfeeding is the only infant feeding option",
+      "tip": "This is the 2024 AAP position, including the cutoff of 50 copies/mL. The AAP still recommends against breastfeeding when the parent is not on ART or not suppressed. BHIVA uses the same viral load cutoff and adds good adherence.",
+      "refs": ["Abuogi2024", "Byrne2025", "Short2025"] },
+    { "claim": "c6", "at": "Send off HIV PCR", "after": "blood,",
+      "tip": "UK guidelines send a PCR on every exposed baby before discharge. A 2021 US review, based on the 2020 HHS schedule, tests at birth for high-risk infants and starts at 2–3 weeks for low-risk ones. Both avoid cord blood. The current HHS schedule could not be retrieved.",
+      "refs": ["Byrne2025", "SPN2026", "Vijayan2021"] },
+    { "claim": "c7", "at": "start on retrovir",
+      "tip": "The drug fits: zidovudine alone for 2 weeks is the US regimen for low-risk term infants. The timing runs later than most sources. US reviews say ideally within 6 hours, though one also gives a 6 to 12 hour window. UK guidelines say 4 hours at the latest.",
+      "refs": ["Short2025", "Vijayan2021", "Byrne2025", "SPN2026"] },
+    { "claim": "c8", "at": "Depending on mother’s viral load",
+      "tip": "The three drugs fit, but viral load is not the only trigger. US guidance counts 50 copies/mL or more in the last 4 weeks before delivery, new HIV infection in pregnancy, or no ART. BHIVA adds an unknown viral load or uncertain adherence. US guidance also accepts raltegravir in place of nevirapine.",
+      "refs": ["Short2025", "Byrne2025"] }
+  ]
+}

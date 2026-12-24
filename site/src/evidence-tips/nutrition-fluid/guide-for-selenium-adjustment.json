@@ -1,0 +1,13 @@
+{
+  "names": {
+    "Embleton_2023": "ESPGHAN 2022", "Multrys_2024": "Multrys label 2024", "ChildrensWI_2026": "Children's Wisconsin 2026"
+  },
+  "tips": [
+    { "claim": "c1", "at": "~7–8 mcg/kg/day (TPN + enteral)",
+      "tip": "Guidelines differ more than 2-fold for preterm IV selenium: 7 mcg/kg/day in Europe, 1.5–4.5 from ASPEN 2012. The US trace-element label uses 2, counting both routes. ESPGHAN 2022 gives 7–10 enterally under 1800 g. The search found no guideline with one combined IV plus enteral target.",
+      "refs": ["Eckert_2026", "Zemrani_2018", "Multrys_2024", "Embleton_2023"] },
+    { "claim": "c2", "at": "Preterm EBM + Prolacta +6",
+      "tip": "The search found no guideline, trial or published protocol for stepping IV selenium down as fortified feeds go up. ESPGHAN 2022 calls intakes during combined IV and enteral feeding a key challenge. The table's IV doses of 2–5 fall between the US label's 2 and ESPGHAN 2018's 7 mcg/kg/day.",
+      "refs": ["Embleton_2023", "Zemrani_2018", "Multrys_2024"] }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "names": { "IPEJ2024": "Ciriello 2024 review", "Italian2023WPW": "Italian WPW consensus 2023", "Breinig2026": "French guideline 2026", "Sanatani2012SAMIS": "SAMIS trial 2012", "ANMF2023Adenosine": "ANMF adenosine 2023", "LHSC2026Adenosine": "London, Ontario NICU 2026", "ANMF2019PropranololCardiac": "ANMF propranolol 2019", "ANMF2024Flecainide": "ANMF flecainide 2024" },
+  "tips": [
+    { "claim": "c1", "at": "Ice on face",
+      "tip": "Two reviews and the Australasian neonatal formulary (ANMF) use this first when the baby is hemodynamically stable. The ice goes on for a few seconds. After a newborn developed cold panniculitis, the authors advised limiting the time and wrapping the ice in a towel.",
+      "refs": ["IPEJ2024", "Srinivasan2019", "ANMF2023Adenosine", "Chen2025"] },
+    { "claim": "c2", "at": "Adenosine 50mcg/kg/dose",
+      "tip": "The rapid push and flush fit. The first dose is where it differs: the Australasian formulary and a French guideline start at 100 mcg/kg, and a 2024 review at 100–150. One NICU formulary in London, Ontario does start at 50, then adds 50 every 1–2 minutes up to 300 mcg/kg.",
+      "refs": ["ANMF2023Adenosine", "Breinig2026", "IPEJ2024", "LHSC2026Adenosine"] },
+    { "claim": "c3", "at": "Propranolol 0.25 to 1 mg/kg/dose",
+      "tip": "The daily total of 1–4 mg/kg sits within published ranges for infants. Most sources split it every 8 hours. The Australasian formulary starts at 0.5 mg/kg/dose in preterm or low-weight infants because of hypoglycemia. In an infant trial, SVT recurred in 31% on propranolol and 19% on digoxin (P=0.25).",
+      "refs": ["IPEJ2024", "Srinivasan2019", "ANMF2019PropranololCardiac", "Sanatani2012SAMIS"] },
+    { "claim": "c4", "at": "Flecainide 2mg/kg q12h PO",
+      "tip": "Twice a day fits, and 4 mg/kg/day is within the usual maintenance range. The starting dose differs. Neonatal sources begin at 1 mg/kg every 8–12 hours, or 2 mg/kg/day split every 12 hours, and titrate up. The Australasian formulary starts it in hospital with ECG monitoring and a pediatric cardiologist involved, and contraindicates it when contractility is reduced.",
+      "refs": ["ANMF2024Flecainide", "Srinivasan2019", "Ferlini2009", "IPEJ2024"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "SVT in a baby who is hemodynamically unstable",
+      "tip": "With severe hypotension or decompensated heart failure, the Australasian formulary goes to synchronized cardioversion rather than adenosine. An Italian WPW consensus lists either one, with cardioversion at 0.5–2 J/kg.",
+      "refs": ["ANMF2023Adenosine", "Italian2023WPW"] }
+  ]
+}

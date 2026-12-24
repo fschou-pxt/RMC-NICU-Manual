@@ -1,0 +1,14 @@
+{
+  "names": {
+    "Davis2001": "Cochrane 2001", "Khemani2009": "Cochrane 2009", "PBPK2024": "van der Heijden 2024 dosing study", "NMA2023": "Iyer 2023 network meta-analysis",
+    "AbuSultaneh2023": "Pediatric ventilator liberation guideline 2023", "Courtney1992": "Courtney 1992"
+  },
+  "tips": [
+    { "claim": "c1", "at": "IV dexamethasone 0.25mg/kg/dose",
+      "tip": "The dose fits: in Couser's trial of 50 high-risk preterm infants, stridor hit 10 of 23 controls and 2 of 27 treated, and no treated infant was reintubated. The timing differs from a pediatric guideline that does not cover preterm infants: it starts at least 6 hours before, and says doses under 0.5 mg/kg given later did little. The search found no neonatal guideline.",
+      "refs": ["Couser1992", "PBPK2024", "AbuSultaneh2023"] },
+    { "claim": "c2", "at": "IV dexamethasone 0.5mg/kg/dose",
+      "tip": "The dose is where sources split. Courtney's 1992 trial used exactly this regimen in infants intubated 3 to 30 days. Neonatal drug references list 0.25 mg/kg per dose, and reserve 0.5 for age 1 month and up. The 2001 Cochrane review by Davis left the dose open.",
+      "refs": ["Courtney1992", "PBPK2024", "Davis2001"] }
+  ]
+}

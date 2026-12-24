@@ -1,0 +1,19 @@
+{
+  "names": { "NYSCouncil2016": "New York State 2016", "CAHS2024": "Western Australia 2024", "RCH2025": "RCH Melbourne 2025", "ANZSBT2026": "ANZSBT 2026", "NPAAC2022": "NPAAC Australia 2022", "Kaufman2025": "AAP 2025" },
+  "tips": [
+    { "claim": "c1", "at": "Obtain Type & Screen with confirmation ON ADMISSION",
+      "tip": "The search found no source on typing every ELGAN or ELBW infant at admission. RCH Melbourne ties the test to a planned transfusion or surgery. Australian and New Zealand standards do require the blood group to be confirmed before transfusion, but re-testing the first specimen counts.",
+      "refs": ["RCH2025", "ANZSBT2026", "NPAAC2022", "NYSCouncil2016"] },
+    { "claim": "c2", "at": "one specimen from cord blood",
+      "tip": "AAP says cord blood is reliable for typing and crossmatching, and New York State accepts it for the first ABO/Rh. Australian and New Zealand standards say not to use it for pretransfusion testing. Western Australia's reasons are sample quality and babies who have no ID band yet.",
+      "refs": ["Kaufman2025", "NYSCouncil2016", "ANZSBT2026", "NPAAC2022", "CAHS2024"] },
+    { "claim": "c3", "at": "one specimen from umbilical line during line placement",
+      "tip": "The search found no source on drawing this specimen from an umbilical line at placement. New York State names cord blood or a heelstick, and the Australian standard names a capillary or venous sample. Western Australia checks the baby's ID band before sampling.",
+      "refs": ["NYSCouncil2016", "NPAAC2022", "CAHS2024"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Maternal antibody screen and a DAT on the baby",
+      "tip": "Australian and New Zealand standards start with a maternal ABO/RhD and antibody screen plus the baby's ABO/RhD and DAT. New York State accepts an antibody screen from either the baby or the mother, and does not list a DAT.",
+      "refs": ["ANZSBT2026", "NPAAC2022", "CAHS2024", "NYSCouncil2016"] }
+  ]
+}

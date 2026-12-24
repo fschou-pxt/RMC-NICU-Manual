@@ -1,0 +1,37 @@
+{
+  "names": { "AAP2022SafeSleep": "AAP 2022" },
+  "tips": [
+    { "claim": "c1", "at": "At side, with elbow comfortably bent",
+      "tip": "A 2024 review and a case report describe the arm against the chest with the sleeve pinned and the elbow bent to 90°. A second review uses a soft bandage or pins the sleeve to the shirt. In a case series of shaft fractures, most babies were swaddled, and the authors saw no need for anything more elaborate.",
+      "refs": ["Carvalho2024", "McDonald2024", "Ahmad2026", "Husain2008"] },
+    { "claim": "c2", "at": "Limit to as little to no movement of both shoulder and elbow",
+      "tip": "Healing time backs a short rest period. In one case series all fractures had united within 2 weeks, and a 2024 review starts active movement at about 2–3 weeks. No source found says who should clear the baby.",
+      "refs": ["SherrLurie2011", "Carvalho2024"] },
+    { "claim": "c3", "at": "Movement will be limited to:",
+      "tip": "A 2024 review allows gentle movement of the arm for dressing and washing. The search found nothing on changing pads or how often to check the skin while a newborn's arm is immobilized.",
+      "refs": ["Carvalho2024"] },
+    { "claim": "c4", "at": "To move baby’s arm for cleaning:",
+      "tip": "The search found no source that describes moving the shoulder and elbow as one unit to clean the armpit. The nearest is a 2024 review, which mentions gentle movement for washing and keeps the elbow at 90° while immobilized.",
+      "refs": ["Carvalho2024"] },
+    { "claim": "c5", "at": "Place cotton pad/soft cotton gauze between arm and side",
+      "tip": "The search found no neonatal humerus fracture source that mentions padding the armpit, skin breakdown, or how often to change a pad. That covers three reviews and a case report.",
+      "refs": ["Carvalho2024", "McDonald2024", "TrabuccoAurilio2025", "Ahmad2026"] },
+    { "claim": "c6", "at": "OK to position baby on back and opposite sides",
+      "tip": "The search found nothing on awake positioning with a humerus fracture. For sleep, AAP recommends the back, and a 2022 review counts side-lying as a non-supine sleep position along with prone.",
+      "refs": ["AAP2022SafeSleep", "Priyadarshi2022"] },
+    { "claim": "c7", "at": "Avoid side lying over fractured arm",
+      "tip": "The search found no source on lying on the fractured side. Reviews do describe pain when the arm is moved, and more discomfort likely in the first 7 days.",
+      "refs": ["McDonald2024", "Carvalho2024"] },
+    { "claim": "c8", "at": "Opposite arm: allow functional movement",
+      "tip": "The search found nothing on handling the uninjured arm. The three reviews of newborn arm fractures discuss the affected side alone.",
+      "refs": ["Carvalho2024", "McDonald2024", "TrabuccoAurilio2025"] },
+    { "claim": "c9", "at": "Position arm GENTLY across body",
+      "tip": "If this means the fractured arm, it matches the published method: forearm against the chest, sleeve pinned to the shirt, elbow at 90°. The support comes from reviews and a case report, not trials.",
+      "refs": ["Carvalho2024", "Ahmad2026", "McDonald2024"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Back to sleep still applies",
+      "tip": "AAP recommends the back for sleep, on a firm, noninclined surface. A 2022 review in healthy term newborns grouped side with prone, and found low to very low certainty evidence that back sleeping may lower SIDS and SUDI.",
+      "refs": ["AAP2022SafeSleep", "Priyadarshi2022"] }
+  ]
+}

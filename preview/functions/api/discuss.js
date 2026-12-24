@@ -3,7 +3,7 @@
 // related point), so a page reads one value per evidence box. A plain number (the old one-per-section count) reads as {}.
 // GET ?ids=a,b returns {a: {c4: 2}, b: {}}; POST {id, item, delta: 1 | -1} returns {id: {...}}.
 // Without the KV binding it answers 503 and the page simply shows no counts.
-const ID = /^[a-z0-9-]{1,60}$/; // note ids: "<chapter>-<slug>", lowercase
+const ID = /^[A-Za-z0-9-]{1,80}$/; // note ids: "<chapter>-<slug>" (chapter as in the page name, e.g. VLBW)
 const ITEM = /^[a-z][0-9]{1,3}$/; // item ids: c4, o1
 const json = (body, status = 200) => new Response(JSON.stringify(body), {
   status, headers: { "content-type": "application/json", "cache-control": "no-store" },

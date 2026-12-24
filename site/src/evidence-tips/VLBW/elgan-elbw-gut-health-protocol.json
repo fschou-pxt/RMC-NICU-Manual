@@ -1,0 +1,9 @@
+{
+  "names": { "Anabrees2015": "Cochrane 2015", "ANMF2024Glycerol": "Australasian formulary 2024", "UWMeriter2021Glycerin": "UW/Meriter guideline 2021" },
+  "tips": [
+    { "claim": "c1", "at": "Administer 0.5 mL/kg every 12 hours",
+      "tip": "Cochrane does not support routine prophylactic glycerin: meconium passes earlier, but full feeds come no sooner. An ELGAN nutrition protocol also advises against it. One 2007 before-and-after study did report faster full feeds below 1,500 g, more so below 1,000 g. The 0.5 mL/kg dose appears in one unit's guideline, every 12–24 hours.",
+      "refs": ["Anabrees2015", "Burchard2022", "Kainth2025", "Shim2007", "UWMeriter2021Glycerin"] }
+  ],
+  "related": []
+}

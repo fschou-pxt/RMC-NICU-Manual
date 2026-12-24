@@ -110,10 +110,13 @@ Notes describe evidence; they never instruct ("consider", not "do") and never re
 
 ## Display (in the manual and the app)
 
-- Under the section: "Evidence check (AI-generated, independently AI-reviewed, checked <Mon YYYY>)":
-  counts by verdict and a list of references for concordant claims.
-- For each `partly_concordant` / `discordant` claim and each related point: a line with the note, its citations,
-  and a ✋ **Let's discuss** button, a count per item (the box header shows the section's total; no email). The
+- Beside the manual's own text: a badge with each claim's verdict (✓ when supported). Hovering or tapping it shows a
+  short explanation, its sources and a ✋ **Let's discuss** button. The explanations are written after approval in
+  `site/src/evidence-tips/<chapter>/<section>.json` (rules and checker: the README there), by one agent and checked
+  against the evidence file by another. Without that file the section shows the older yellow box at its end.
+- Under the section: related points, and a folded list of sources with "AI-generated and independently AI-reviewed,
+  checked <Mon YYYY>".
+- ✋ is a count per item (no email). The
   protocol leads review the counts on the site's Evidence checks page and in the MacBook's morning report
   (`evidence/discuss_counts.py`).
 

@@ -1,0 +1,22 @@
+{
+  "names": { "ProstinVR2026Label": "Prostin VR label", "ANMF2025Alprostadil": "ANMF alprostadil 2025", "ANMF2026AlprostadilStdConc": "ANMF standard concentration 2026", "Akkinapally2018Cochrane": "Cochrane 2018" },
+  "tips": [
+    { "claim": "c1", "at": "Alprostadil (Prostin) 2mcg/mL",
+      "tip": "The US label lists a dilution of about 2 mcg/mL, and the Australasian neonatal formulary (ANMF) has 2 mcg/mL as a standard concentration. Both allow D5W. The search found no source for the 25 mL volume. The label says to fit the volume to the pump.",
+      "refs": ["ProstinVR2026Label", "ANMF2026AlprostadilStdConc"] },
+    { "claim": "c2", "at": "Starting dose: 0.05 mcg/kg/min",
+      "tip": "The US label starts at 0.05–0.1 mcg/kg/min. The Australasian formulary starts at 0.01 and goes higher for hypoxic or unstable infants. In one cohort with duct-dependent pulmonary flow, starting at about 0.02 kept the duct open. Cochrane found no trials.",
+      "refs": ["ProstinVR2026Label", "ANMF2025Alprostadil", "Huang2013", "Akkinapally2018Cochrane"] },
+    { "claim": "c3", "at": "Minimum rate: central line 1 mL/hr",
+      "tip": "The search found no minimum rate for alprostadil, central or peripheral. The label says to dilute to suit the pump and prefers a large vein. The Australasian formulary lists rates of 0.1–1 mL/hr at this concentration and does not name a minimum.",
+      "refs": ["ProstinVR2026Label", "ANMF2026AlprostadilStdConc"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Watching for apnea on alprostadil",
+      "tip": "The label reports apnea in about 10–12% of treated newborns with heart defects, most often under 2 kg and in the first hour. It calls for respiratory monitoring throughout and ventilatory help immediately available. The Australasian formulary also wants cardiorespiratory monitoring, with resuscitation equipment ready for immediate use.",
+      "refs": ["ProstinVR2026Label", "ANMF2025Alprostadil"] },
+    { "id": "o2", "title": "Lowering the dose once the baby responds",
+      "tip": "The label lowers the rate to the lowest dose that keeps the response. The Australasian formulary gives a maintenance range of 3–20 ng/kg/min.",
+      "refs": ["ProstinVR2026Label", "ANMF2025Alprostadil"] }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "names": { "ACOG2017": "ACOG/SMFM 2017", "Lemyre2017": "Canadian Paediatric Society 2017", "BAPM2026": "BAPM 2026" },
+  "tips": [
+    { "claim": "c1", "at": "Do NOT resuscitate any newborn with a GA of < 22 0/7 weeks",
+      "tip": "ACOG and BAPM say the same, and Canada describes palliative care as the usual approach. BAPM's exception is uncertain dating, when it starts stabilization unless the baby is clearly below 22+0. In one center's series, 6 of 17 babies resuscitated at 21 weeks survived to discharge.",
+      "refs": ["ACOG2017", "Lemyre2017", "BAPM2026", "Hyland2025", "Dolma2026"] }
+  ],
+  "related": []
+}

@@ -1,0 +1,45 @@
+{
+  "names": {
+    "ACR2026Contrast": "ACR contrast manual 2026", "ASA2024Breastfeeding": "ASA 2024", "LactMedBariumSulfate": "LactMed", "ACRAC2026Lactation": "ACR lactation imaging 2026",
+    "Mitchell2019Radiology": "ABM radiology 2019", "Mitchell2019BreastMasses": "ABM breast masses 2019", "Johnson2020": "ABM breast cancer 2020",
+    "ReeceStremtan2017": "ABM anesthesia 2017", "Bartick2021": "ABM hospitalization 2021", "AssocAnaesthetists2026": "Association of Anaesthetists 2026",
+    "JBI2026Biopsy": "Langman 2026"
+  },
+  "tips": [
+    { "claim": "c1", "at": "MOST medications, medical procedures",
+      "tip": "The Academy of Breastfeeding Medicine (ABM) says the same: most medications are safe, and the vast majority of imaging needs no interruption. The main exception is radioactive agents. ABM also counts the infant's gestational age when weighing a medication.",
+      "refs": ["Bartick2021", "Mitchell2019Radiology", "Sachs2013"] },
+    { "claim": "c2", "at": "X-rays, ultrasound, mammograms",
+      "tip": "ABM says radiation from plain films, fluoroscopy, mammography and CT has no effect on milk, and lists ultrasound and MRI as needing no interruption. ACR adds that imaging should not be put off because a mother is lactating.",
+      "refs": ["Mitchell2019Radiology", "ACRAC2026Lactation"] },
+    { "claim": "c3", "at": "Aspiration and breast biopsy procedures",
+      "tip": "ACR calls core biopsy and aspiration safe during lactation, and ABM does not stop breastfeeding beforehand. ABM calls milk fistula a rare risk. A 2026 single-center cohort counted it in 11 of 88 patients, and 9 of those 11 resolved while breastfeeding continued.",
+      "refs": ["ACRAC2026Lactation", "Mitchell2019BreastMasses", "JBI2026Biopsy"] },
+    { "claim": "c4", "at": "Contrast agents for imaging procedures", "after": "safe to continue breastfeeding",
+      "tip": "The 2026 ACR manual still says this. It puts the share reaching the infant under 0.01% for iodinated contrast and under 0.0004% for gadolinium. ACR does not recommend routine thyroid checks afterward, in premature or term infants.",
+      "refs": ["ACR2026Contrast", "Mitchell2019Radiology", "Bartick2021"] },
+    { "claim": "c5", "at": "Oral barium is sometimes used",
+      "tip": "LactMed says the same: barium sulfate is not absorbed after oral or rectal use, does not enter milk, and needs no special precautions.",
+      "refs": ["LactMedBariumSulfate"] },
+    { "claim": "c6", "at": "If you are worried about any potential effects",
+      "tip": "This follows the ACR manual: a worried mother may hold for 12 to 24 hours, discard milk from both breasts, and pump ahead. ABM says holding or discarding is not required after IV iodinated contrast or gadolinium.",
+      "refs": ["ACR2026Contrast", "Bartick2021"] },
+    { "claim": "c7", "at": "Radiation for breast cancer treatment",
+      "tip": "The treated side fits: ABM describes permanent changes and less milk. The other breast is the difference. ABM says one breast can make enough milk, but after chemotherapy it may make less, so it follows infant weight closely and may add donor milk.",
+      "refs": ["Johnson2020"] },
+    { "claim": "c8", "at": "Surgery with anesthesia",
+      "tip": "ASA says to resume as soon as desired, because drug levels in milk are so low. Preterm and apnea-prone infants are the difference: ASA gives their timing extra thought, and ABM says they may benefit from a 6–12 hour hold, with the milk frozen for later rather than discarded.",
+      "refs": ["ASA2024Breastfeeding", "ReeceStremtan2017", "AssocAnaesthetists2026"] },
+    { "claim": "c9", "at": "If you temporarily stop breastfeeding",
+      "tip": "ABM says the same: express at least as often as the baby would normally feed, around every 2–4 hours depending on age. It considers a hospital-grade double electric pump ideal.",
+      "refs": ["ReeceStremtan2017", "Bartick2021"] },
+    { "claim": "c10", "at": "Ultimately, the decision",
+      "tip": "ACR says this about contrast: explain the facts, then leave the decision to the mother. The search found no guideline that says it for other procedures or medications.",
+      "refs": ["ACR2026Contrast"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Nuclear medicine studies are the exception and can require holding breast milk",
+      "tip": "ABM says radioactive agents generally mean holding breastfeeding or expressed milk until the activity has decayed. The time depends on the agent: 12 hours for Tc-99m MAA, and stopping altogether for this infant after I-131.",
+      "refs": ["Bartick2021", "Mitchell2019Radiology"] }
+  ]
+}

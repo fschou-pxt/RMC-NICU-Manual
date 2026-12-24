@@ -1,0 +1,27 @@
+{
+  "names": {
+    "Vemgal_2012": "Cochrane 2012", "WoS_2026": "West of Scotland 2026", "CAHS_2024": "Western Australia 2024", "BWC_2022": "Birmingham 2022"
+  },
+  "tips": [
+    { "claim": "c1", "at": "0.4mg/kg/dose via nebulizer q2hrs",
+      "tip": "Albuterol every 2 hours fits: in a 2002 preterm trial, potassium fell from 7.06 to 6.34 mmol/L in 4 hours. The per-kg dose is the difference. Preterm trials gave a fixed 400 mcg (0.4 mg) whatever the weight, and Birmingham gives a fixed 2.5 mg. The search found no mg/kg nebulized dose.",
+      "refs": ["Singh_2002", "Saw_2019", "Vemgal_2012", "BWC_2022"] },
+    { "claim": "c2", "at": "Calcium gluconate",
+      "tip": "West of Scotland, Western Australia and Birmingham all give it to stabilize the myocardium. Two of them point out it does not lower potassium. Cochrane notes it has not been tested in neonatal trials.",
+      "refs": ["WoS_2026", "CAHS_2024", "BWC_2022", "Vemgal_2012"] },
+    { "claim": "c3", "at": "Lasix",
+      "tip": "Neonatal guidelines include furosemide as an add-on, since the effect depends on renal function. Western Australia uses it when the infant is oliguric or fluid overloaded. Cochrane notes diuretics have not been tested in neonatal trials.",
+      "refs": ["BWC_2022", "WoS_2026", "CAHS_2024", "Vemgal_2012"] },
+    { "claim": "c4", "at": "Insulin",
+      "tip": "Trials and guidelines include insulin, always with glucose. Cochrane leans toward the pair over rectal resin in preterm infants. Birmingham reaches for salbutamol first: it works as well and is quicker to prepare.",
+      "refs": ["Vemgal_2012", "BWC_2022", "Saw_2019", "CAHS_2024", "WoS_2026"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Calcium is given on ECG monitoring, with repeat doses guided by the ECG",
+      "tip": "West of Scotland and Western Australia repeat calcium after 10 minutes if ECG changes persist. Birmingham starts with calcium when the infant is symptomatic, the ECG is abnormal, or potassium is 7.6 mmol/L or higher.",
+      "refs": ["WoS_2026", "CAHS_2024", "BWC_2022"] },
+    { "id": "o2", "title": "Insulin always goes with glucose and frequent glucose checks",
+      "tip": "Birmingham adds 0.1 units/kg of insulin to 1 g/kg of glucose over 10 minutes. Western Australia checks glucose every 30 minutes. West of Scotland checks every 15–30 minutes for at least 6 hours.",
+      "refs": ["BWC_2022", "CAHS_2024", "WoS_2026"] }
+  ]
+}

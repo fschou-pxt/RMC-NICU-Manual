@@ -1,0 +1,19 @@
+{
+  "names": {
+    "ANMF_2020": "Australasian formulary IV", "ANMF_oral_2024": "Australasian formulary oral", "BWH_2025": "NCCC guideline 2025", "CDHB_2025": "Canterbury NZ 2025",
+    "LHSC_nd": "London Health Sciences", "ScotNPG_nd": "Scottish neonatal monograph", "Sarici_2012": "Sarici 2012"
+  },
+  "tips": [
+    { "claim": "c1", "at": "KCl 0.5mEq/kg over 2 hrs",
+      "tip": "This runs at 0.25 mEq/kg/hr. That meets the ceiling in one US neonatal guideline (0.25) and in Scotland (0.5), but is over the 0.2 set by the Australasian formulary and Canterbury, New Zealand. Canterbury gives 0.6 mmol/kg over 4 hours. The Australasian formulary notes no reported neonatal trials.",
+      "refs": ["BWH_2025", "ScotNPG_nd", "ANMF_2020", "CDHB_2025", "ANMF_oral_2024"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "IV correction is kept for severe or symptomatic hypokalemia",
+      "tip": "Canterbury corrects IV for symptoms or a potassium of 2.0 mmol/L or less; the Australasian formulary, below 1.5 or for symptoms with ECG changes. A US neonatal guideline prefers enteral potassium, and says raising it in the maintenance fluid or TPN is usually enough.",
+      "refs": ["CDHB_2025", "ANMF_2020", "BWH_2025"] },
+    { "id": "o2", "title": "ECG monitoring during IV potassium",
+      "tip": "Canterbury and a US neonatal guideline call ECG monitoring mandatory during IV potassium. The Australasian formulary lists continuous cardiorespiratory monitoring.",
+      "refs": ["CDHB_2025", "BWH_2025", "ANMF_2020"] }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "names": { "Nguyen2014": "UTD consensus 2014", "AAP2025": "AAP 2025", "CUA2018": "Canadian Urological Association 2018", "Swiss2024": "Swiss consensus 2024", "Sinha2013": "Indian guideline 2013", "Gnech2025": "EAU/ESPU 2025", "Damasio2024": "European Society of Paediatric Radiology 2024", "ESR2026": "ESR Essentials 2026", "EAU2026": "EAU 2026", "AUA2017": "AUA 2017" },
+  "tips": [
+    { "claim": "c1", "at": "please obtain a postnatal US at 2-4 weeks of age",
+      "tip": "The timing matches the Swiss, who scan this group at day 15–30. The cutoff is the difference: the UTD, Swiss and Canadian groups include 7 mm itself, so a baby at exactly 7 mm would get a scan. The Indian guideline scans in the first week.",
+      "refs": ["Swiss2024", "Nguyen2014", "CUA2018", "Sinha2013"] },
+    { "claim": "c2", "at": "If first postnatal ultrasound",
+      "tip": "A second scan fits the UTD consensus. The referral is the difference: below 10 mm with nothing else abnormal counts as normal after birth, and the search found no source that refers for it. The Swiss suggest stopping after two normal scans at least 2 months apart.",
+      "refs": ["Nguyen2014", "Swiss2024", "Sinha2013", "CUA2018"] },
+    { "claim": "c3", "at": "If the postnatal ultrasound (#1 or #2) shows", "after": "refer patient to pediatric urology.",
+      "tip": "VCUG for severe dilation fits. At 10–15 mm with nothing else abnormal, UTD leaves it to the clinician, the Canadian guideline skips it for SFU 1–2, and the Swiss repeat the ultrasound at 3–6 months. The 2013 Indian guideline does use above 10 mm.",
+      "refs": ["Nguyen2014", "CUA2018", "Swiss2024", "AUA2017", "Sinha2013"] },
+    { "claim": "c4", "at": "If the postnatal ultrasound (#1 or #2) shows", "after": "(pre, day of, post).",
+      "tip": "European pediatric radiologists say there is no consensus and advise no routine antibiotics for VCUG, with more vigilance or antibiotics in high-risk patients. The Indian guideline gives prophylaxis above 10 mm while awaiting evaluation. The search found no guideline with a 3-day course.",
+      "refs": ["Damasio2024", "Sinha2013"] },
+    { "claim": "c5", "at": "Please arrange for the baby to be placed on antibiotics for UTI prophylaxis (cephalexin 10-20 mg/kg/day in 1-2 doses) for patients with Grade 4-5 VUR",
+      "tip": "Grade 4–5 matches the Swiss; AUA starts at grade III in the first year. The dose reaches higher than the one cephalexin dose found, 10 mg/kg/day in the first 3 months. For newborns, the Swiss use amoxicillin 10 mg/kg/dose twice daily.",
+      "refs": ["Swiss2024", "AUA2017", "Sinha2013"] },
+    { "claim": "c6", "at": "please obtain a kidney + bladder sonogram in the NICU/newborn nursery",
+      "tip": "The scan is agreed on; its timing is the difference. UTD and EAU wait until after 48 hours because early scans underestimate dilation, and the Swiss use day 5–7. The Indian guideline accepts 3–7 days or before discharge. Earlier scans are for suspected urethral obstruction, oligohydramnios, a solitary kidney or severe bilateral dilation.",
+      "refs": ["Nguyen2014", "EAU2026", "CUA2018", "Swiss2024", "Sinha2013"] },
+    { "claim": "c7", "at": "If postnatal ultrasound confirms the measurements", "after": "please obtain a VCUG prior to discharge.",
+      "tip": "Guidelines keep the urgent newborn VCUG for suspected valves or other bladder outlet obstruction. For other reasons, the Indian guideline waits until 4–6 weeks. The search found no guideline that does one before discharge for every baby at 10 mm or more.",
+      "refs": ["CUA2018", "Swiss2024", "Gnech2025", "Sinha2013"] },
+    { "claim": "c8", "at": "Please arrange for a repeat ultrasound at 1 month of age",
+      "tip": "Timing depends on severity. The Swiss scan at 1 month for 15 mm or more, or 10 mm or more with other findings, but at 3–6 months for isolated 10–15 mm. UTD ranges from within 1 month (P3) to 1–6 months (P1). Canada sends persistent high-grade cases to urology right away.",
+      "refs": ["Swiss2024", "Nguyen2014", "CUA2018"] },
+    { "claim": "c9", "at": "If postnatal US does NOT confirm the measurements",
+      "tip": "UTD also repeats an early scan once, since the first can underestimate dilation. When differs: the Society for Fetal Urology, cited by the Canadian guideline, says within the first month, and the Indian guideline says 4–6 weeks.",
+      "refs": ["Nguyen2014", "CUA2018", "Sinha2013", "EAU2026"] },
+    { "claim": "c10", "at": "for all patients with a severe (unilateral or bilateral) hydronephrosis",
+      "tip": "Above 15 mm is the published severe band in the third trimester. The Canadian guideline wants immediate urology consultation for persistent high-grade dilation and treats bilateral cases as more urgent. It does not say a one-sided case must be seen during the birth admission.",
+      "refs": ["Nguyen2014", "CUA2018", "Swiss2024"] },
+    { "claim": "c11", "at": "for all patients with posterior urethral valves on VCUG",
+      "tip": "EAU and the Swiss call for immediate care of valves: bladder drainage, valve ablation and a team with nephrology. AAP advises the consult as soon as there is any concern for obstruction, which may be before the VCUG.",
+      "refs": ["EAU2026", "Swiss2024", "AAP2025", "Gnech2025"] }
+  ],
+  "related": [
+    { "id": "o1", "title": "Bladder drainage and antibiotics when valves are suspected",
+      "tip": "EAU drains the bladder and starts antibiotic prophylaxis in newborns with suspected obstruction such as valves. It also follows creatinine, BUN and electrolytes closely over the first few days.",
+      "refs": ["EAU2026", "Gnech2025"] }
+  ]
+}

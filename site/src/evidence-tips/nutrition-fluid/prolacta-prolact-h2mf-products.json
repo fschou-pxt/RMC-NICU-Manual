@@ -1,0 +1,17 @@
+{
+  "names": { "Embleton2023": "ESPGHAN 2022", "Prolacta2025": "Prolacta nutrition sheet 2025", "Fabrizio2020": "Cochrane 2020", "OConnor2018": "O'Connor 2018", "Lin2026": "Lin 2026 meta-analysis", "Reyes2025": "Reyes 2025 (manufacturer-funded)" },
+  "tips": [
+    { "claim": "c1", "at": "Use Prolacta instead of HMF",
+      "tip": "ESPGHAN finds too little evidence to recommend human milk-based fortifier routinely. A 2026 meta-analysis found no clear benefit over bovine fortifier when both are added to the same human milk diet, and trials in 2018 and 2024 agree. NEC was lower mainly where the comparison group also got preterm formula.",
+      "refs": ["Embleton2023", "Lin2026", "OConnor2018", "Jensen2024"] },
+    { "claim": "c1", "at": "GA < 32 weeks or BW < 1,500g", "after": "1,500g",
+      "tip": "The trials looked at a narrower group: under 1250 g in one, under 28 weeks in another. Data at 28–31 weeks or 1,250–1,499 g are scarce. A manufacturer-funded pooled analysis did find less NEC, mostly in infants 1250 g or less; 15 of its 20 studies were observational.",
+      "refs": ["OConnor2018", "Jensen2024", "Lin2026", "Reyes2025"] },
+    { "claim": "c2", "at": "Start at 26 kcal (Prolact +6 H2MF)",
+      "tip": "Older studies started at +4 kcal/oz; more recent ones commonly start at +6. One 2013 protocol did both, +4 at 60 ml/kg/day and +6 at 100–120. The search found no trial comparing starting strengths. ESPGHAN starts any fortifier at 40–100 ml/kg/day of feeds.",
+      "refs": ["Reyes2025", "Hair2013", "Embleton2023", "Prolacta2025"] },
+    { "claim": "c3", "at": "Increase calories per nutritionist",
+      "tip": "ESPGHAN supports individualized fortification, and Cochrane found it probably adds about 1.9 g/kg/day of weight gain (any fortifier, not specifically human milk-based). A 2013 protocol went to +8 kcal/oz if gain stayed under 15 g/kg/day within a week of full feeds.",
+      "refs": ["Embleton2023", "Fabrizio2020", "Hair2013"] }
+  ]
+}

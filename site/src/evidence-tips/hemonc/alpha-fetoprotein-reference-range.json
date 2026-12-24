@@ -1,0 +1,10 @@
+{
+  "tips": [
+    { "claim": "c1", "under": "Term infants (GA",
+      "tip": "The birth mean and the 181–720 day mean and upper limit match the Blohm paper. A 2019 review reproduces its ranges through 2 months, within 2% of this table, from 10–13 babies per age band. Ranges for 61–180 days and means for days 1–180 could not be checked. That review finds upper limits unreliable for ruling out malignancy up to 4 months.",
+      "refs": ["Blohm1998", "Ferraro2019"] },
+    { "claim": "c2", "under": "Preterm infants (GA",
+      "tip": "The ranges to 6 weeks match Blohm, but a 2019 review shows 4–5 babies per age band. Rows from day 46 and means after day 0 could not be checked. The table pools all babies below 37 weeks, but the fall depends on how preterm the baby is. A 2017 study has a curve for ELBW infants of 24–32 weeks, up to 2 years.",
+      "refs": ["Blohm1998", "Ferraro2019", "Lahdenne1991", "Maruyama2017"] }
+  ]
+}

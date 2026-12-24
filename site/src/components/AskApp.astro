@@ -308,11 +308,10 @@ const askOn = process.env.ASK !== "off"; // ASK=off at build time: Ask is announ
         mock: `<div class="msg-acts"><span class="tour-chip"><i class="bi bi-globe"></i> Search the web (AI summary)</span>
           <span class="tour-chip"><i class="bi bi-person-raised-hand"></i> Let's discuss</span></div>` },
       { icon: "person-raised-hand", title: "Evidence checks: Let's discuss",
-        text: "Some manual sections end with an Evidence check, an AI comparison of that section with current published evidence. If an item in it is worth a conversation, tap the ✋ next to it. The protocol leads see the counts for every section on the Evidence checks page, under Tools.",
-        mock: `<div class="tour-ev"><span class="tour-ev-badge">Evidence check</span>
-          <span class="tour-ev-total">✋ 3 to discuss</span>
-          <p><span class="tour-ev-chip">Evidence differs</span> <span class="tour-line short"></span> <span class="tour-chip on"><span aria-hidden="true">✋</span> 3</span></p>
-          <p><span class="tour-ev-chip partly">Partly supported</span> <span class="tour-line short"></span> <span class="tour-chip"><span aria-hidden="true">✋</span></span></p></div>` },
+        text: "Badges beside the manual's text show how it compares with current published evidence, checked by AI. Point at or tap a badge to see why and the sources. If it is worth a conversation, tap ✋ there. The protocol leads see the counts for every section on the Evidence checks page, under Tools.",
+        mock: `<div class="tour-ev">
+          <p><span class="tour-line short"></span> <span class="tour-ev-chip">Evidence differs</span> <span class="tour-chip on"><span aria-hidden="true">✋</span> 3</span></p>
+          <p><span class="tour-line short"></span> <span class="tour-ev-chip partly">Partly supported</span> <span class="tour-chip"><span aria-hidden="true">✋</span></span></p></div>` },
       { icon: "lightbulb", title: "Good to know",
         text: "Answers can be wrong, and Ask is not medical advice. Check the source before acting on an answer.",
         mock: `<ul class="tour-list">

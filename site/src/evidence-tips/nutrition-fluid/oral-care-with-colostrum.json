@@ -1,0 +1,14 @@
+{
+  "names": { "Embleton2023": "ESPGHAN 2022", "WHO2020": "WHO/UNICEF 2020", "Indriani2025": "Indriani 2025", "Wang2025": "Wang 2025 summary", "Lu2025": "Lu 2025" },
+  "tips": [
+    { "claim": "c1", "at": "Infants of any GA admitted to the NICU",
+      "tip": "Guidance splits. ESPGHAN makes no recommendation for or against and goes by parent preference. WHO/UNICEF describes it for infants who cannot breastfeed yet, and a 2024 meta-analysis found less sepsis and death in preterm infants. Past 32 weeks or 1,500 g, the search found one gastroschisis trial, with no feeding benefit.",
+      "refs": ["Embleton2023", "WHO2020", "Anne2024", "Wang2025", "Pimenta2023"] },
+    { "claim": "c2", "at": "Frequency: 3 TIMES A DAY",
+      "tip": "Published regimens give it more often, every 2 to 4 hours. The least frequent the search found was every 3 hours in the daytime, 0.8 mL a day in 0.2 mL doses. A 2025 trial under 34 weeks found no difference in reaching trophic feeds between every 2 and every 4 hours. How frequency affects outcomes has not been worked out.",
+      "refs": ["Wang2025", "Rodriguez2010", "Aggarwal2021", "Pimenta2023", "Indriani2025"] },
+    { "claim": "c3", "at": "Please provide oral care with colostrum while not orally fed",
+      "tip": "Expert consensus also continues it until the infant takes some oral feeds. In a VLBW trial, mother's milk until oral feeding meant less clinical sepsis than sterile water (47% vs 76%). Another preterm trial found no drop in death, late-onset sepsis or NEC combined. Neither trial studied term infants.",
+      "refs": ["Wang2025", "WHO2020", "Thatrimontrichai2023", "Aggarwal2021"] }
+  ]
+}
