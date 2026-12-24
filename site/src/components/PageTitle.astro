@@ -202,9 +202,10 @@ const oldPage = "https://fschou-pxt.github.io/RMC-NICU-Manual/" + (hasOld ? `${e
     document.addEventListener("keydown", onKey);
     document.documentElement.style.overflow = "hidden"; // the page behind stays put
     document.body.append(layer);
-    // a flowchart opens as wide as the window but never too small to read, at its top, centered on its first box; a picture opens whole
+    // a flowchart opens as wide as the window but never too small to read, at its top, centered on its first box;
+    // so does a detailed figure (1100+ pixels wide) that would shrink below 60% to fit; other pictures open whole
     const wide = (stage.clientWidth - 16) / w;
-    setZoom(chart ? Math.min(1.75, Math.max(wide, Math.min(1, 1000 / w))) : Math.min(1.5, fit()));
+    setZoom(chart || (w >= 1100 && fit() < 0.6) ? Math.min(1.75, Math.max(wide, Math.min(1, 1000 / w))) : Math.min(1.5, fit()));
     const first = copy.querySelector(".node")?.getBoundingClientRect();
     stage.scrollTop = 0;
     if (first) stage.scrollLeft += first.left + first.width / 2 - (stage.getBoundingClientRect().left + stage.clientWidth / 2);
@@ -220,6 +221,6 @@ const oldPage = "https://fschou-pxt.github.io/RMC-NICU-Manual/" + (hasOld ? `${e
     copy.alt = img.alt;
     copy.draggable = false;
     copy.src = img.currentSrc || img.src;
-    openViewer(copy, img.naturalWidth || 1000, img.naturalHeight || 1000, /algorithm|workflow|pathway|flowchart/i.test(copy.src), null);
+    openViewer(copy, img.naturalWidth || 1000, img.naturalHeight || 1000, false, null);
   });
 </script>
