@@ -82,7 +82,9 @@ export function buildPlan({ protocol, bw, ga, fort, milk, cream, day1 }) {
   const firstFortified = p.tf.findIndex((tf) => tf >= 60);
   return p.tf.map((tf, i) => {
     let vol = bw / 1000 * tf / 8;
-    vol = vol < 0.8 ? 0.5 : trueRound(vol, 0);
+    // Under 750 g: always up to the next 0.5 mL (EPS keeps an exact 12 mL at 12). 750 g and above: nearest whole mL.
+    if (bw < 750) vol = Math.ceil(vol * 2 - EPS) / 2;
+    else vol = vol < 0.8 ? 0.5 : trueRound(vol, 0);
     let c = vol * Number(cream);
     c = c < 10 ? trueRound(c, 1) : trueRound(c, 0);
     const creamText = kcal[i] < 26 ? "" : `${c}mL cream,`;
